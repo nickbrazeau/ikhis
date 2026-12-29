@@ -1,6 +1,6 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -96,6 +96,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02237196 | [NCT02237196](#nct02237196) · [36223848](#36223848) |
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
+| NCT02376270 | [31324040](#31324040) · [31547291](#31547291) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
 | NCT02624947 | [32726529](#32726529) · [36655191](#36655191) |
 | NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
@@ -417,6 +418,21 @@ Vaccine · [PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/) · [DOI](h
 - Reported setting · South Africa and Mali
 - PubMed age headings · Infant · Pregnancy
 - Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01430689](#reg-nct01430689)
+
+<a id="31547291"></a>
+### An 2019 · 31547291
+
+**Sugar Beet Pectin Supplementation Did Not Alter Profiles of Fecal Microbiota and Exhaled Breath in Healthy Young Adults and Healthy Elderly.**
+
+Nutrients · [PMID 31547291](https://pubmed.ncbi.nlm.nih.gov/31547291/) · [DOI](https://doi.org/10.3390/nu11092193) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6770243/) · Article results and figures
+
+> Catalog note · Companion to Wilms et al. on intestinal permeability. The age strata, intervention, cohort and losses overlap. These stool profiles do not add a second cohort.
+
+- Study · NCT02376270 · [Fecal microbiota composition and diversity](EVIDENCE.md#pectin-profile)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Aged · Young Adult
+- Registered studies · [NCT02376270](#reg-nct02376270)
 
 <a id="34904856"></a>
 ### Anand 2022 · 34904856
@@ -781,6 +797,20 @@ Front Med (Lausanne) · [PMID 34917633](https://pubmed.ncbi.nlm.nih.gov/34917633
 - Participant groups · Adults (study description)
 - Reported setting · Brazil
 - Registered studies · [NCT04343729](#reg-nct04343729)
+
+<a id="26928196"></a>
+### Bartlett 2016 · 26928196
+
+**Habitual physical activity is associated with the maintenance of neutrophil migratory dynamics in healthy older adults.**
+
+Brain Behav Immun · [PMID 26928196](https://pubmed.ncbi.nlm.nih.gov/26928196/) · [DOI](https://doi.org/10.1016/j.bbi.2016.02.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929133/) · Article results and figures
+
+> Catalog note · Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established.
+
+- Study · PMID-26928196 · [Overall speed by activity group](EVIDENCE.md#motion-speed) · [Directed velocity by activity group](EVIDENCE.md#motion-velocity) · [Accuracy by activity group](EVIDENCE.md#motion-accuracy)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged
 
 <a id="22264504"></a>
 ### Barzaghi 2012 · 22264504
@@ -4032,7 +4062,7 @@ J Clin Invest · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [
 
 > Checked against · [Trial report and Tables 1–2](https://www.jci.org/articles/view/124466/files/pdf)
 
-- Study · NCT02106897 · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin)
+- Study · NCT02106897 · [Normalization of raised MxA staining in skin lesions](EVIDENCE.md#lilac-skin)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 - Registered studies · [NCT02106897](#reg-nct02106897)
@@ -5299,6 +5329,21 @@ N Engl J Med · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Child
 
+<a id="24295403"></a>
+### Isaacs 2013 · 24295403
+
+**Effect of tocilizumab on haematological markers implicates interleukin-6 signalling in the anaemia of rheumatoid arthritis.**
+
+Arthritis Res Ther · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/) · [DOI](https://doi.org/10.1186/ar4397) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3978585/) · Article results and figures
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+- Study · NCT00535782 · [Early serum hepcidin change](EVIDENCE.md#measure-hepcidin) · [C-reactive protein and haptoglobin](EVIDENCE.md#measure-crp) · [Blood hemoglobin](EVIDENCE.md#measure-hgb) · [Ferritin and total iron-binding capacity](EVIDENCE.md#measure-ferritin)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00535782](#reg-nct00535782)
+
 <a id="20978258"></a>
 ### Iwashyna 2010 · 20978258
 
@@ -5326,6 +5371,23 @@ NEJM Evid · [PMID 39998305](https://pubmed.ncbi.nlm.nih.gov/39998305/) · [DOI]
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · France
 - PubMed age headings · Infant · Infant, Newborn
+
+<a id="21698100"></a>
+### Jackson 2011 · 21698100
+
+**A randomized placebo-controlled trial of acetaminophen for prevention of post-vaccination fever in infants.**
+
+PLoS One · [PMID 21698100](https://pubmed.ncbi.nlm.nih.gov/21698100/) · [DOI](https://doi.org/10.1371/journal.pone.0020102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3117800/) · Article and tables
+
+> Catalog note · The main table, its footnote and the abstract disagree about the primary estimate and denominator. The table is used for the comparison. The abstract is reported alongside it.
+
+> Checked against · [AVIS registry results, analyzed temperature denominators](https://clinicaltrials.gov/study/NCT00325819?tab=results)
+
+- Study · NCT00325819 · [Temperature of at least 38 °C after immunization](EVIDENCE.md#avis-fever)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Infant
+- Registered studies · [NCT00325819](#reg-nct00325819)
 
 <a id="36158229"></a>
 ### Jackson 2022 · 36158229
@@ -7097,7 +7159,7 @@ N Engl J Med · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/) · [D
 
 > Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
 
-- Study · NCT02624947 · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Cord to maternal ratio of binding IgG at delivery](EVIDENCE.md#prepare-transfer) · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe)
+- Study · NCT02624947 · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Newborn to maternal ratio of binding IgG around delivery](EVIDENCE.md#prepare-transfer) · [Medically significant RSV lower respiratory illness in the per-protocol analysis](EVIDENCE.md#prepare-primary) · [RSV lower respiratory illness with severe hypoxemia](EVIDENCE.md#prepare-severe)
 - Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Infant · Infant, Newborn · Pregnancy · Young Adult
@@ -9074,7 +9136,7 @@ Blood · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](htt
 
 > Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
 
-- Study · PMID-25477495 · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval)
+- Study · PMID-25477495 · [LDH by residual hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [People diagnosed with an upper respiratory infection during follow-up](EVIDENCE.md#pnh-airway) · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · France
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -10275,6 +10337,19 @@ Lancet · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/) · [DOI](ht
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT03464136](#reg-nct03464136)
+
+<a id="24191150"></a>
+### Sapey 2014 · 24191150
+
+**Phosphoinositide 3-kinase inhibition restores neutrophil accuracy in the elderly: toward targeted treatments for immunosenescence.**
+
+Blood · [PMID 24191150](https://pubmed.ncbi.nlm.nih.gov/24191150/) · [DOI](https://doi.org/10.1182/blood-2013-08-519520) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3888290/) · Article results and figures
+
+> Catalog note · The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate.
+
+- Study · PMID-24191150 · [Speed in any direction](EVIDENCE.md#track-speed) · [Velocity toward the signal](EVIDENCE.md#track-velocity) · [Directional accuracy](EVIDENCE.md#track-accuracy)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
 
 <a id="34147519"></a>
 ### Sasson 2021 · 34147519
@@ -11887,6 +11962,23 @@ Clin Infect Dis · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) ·
 - PubMed age headings · Aged · Aged, 80 and over
 - Registered studies · [NCT00744263](#reg-nct00744263)
 
+<a id="25163699"></a>
+### van Eijk 2014 · 25163699
+
+**Effect of the antihepcidin Spiegelmer lexaptepid on inflammation-induced decrease in serum iron in humans.**
+
+Blood · [PMID 25163699](https://pubmed.ncbi.nlm.nih.gov/25163699/) · [DOI](https://doi.org/10.1182/blood-2014-03-559484) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4208279/) · Article results and figures
+
+> Catalog note · The main article supplies the prespecified nine-hour change and the later direction. The earlier meeting report tabulates the concentrations. Treat the two accounts as one trial.
+
+> Checked against · [Earlier meeting report, table of serum iron concentrations](https://ashpublications.org/blood/article/120/21/3452/84465/Randomized-Double-Blind-Placebo-Controlled-PK-PD)
+
+- Study · NCT01522794 · [Change in serum iron](EVIDENCE.md#lex-iron) · [Serum iron at later visits](EVIDENCE.md#lex-late)
+- Participant groups · Adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adolescent · Adult · Young Adult
+- Registered studies · [NCT01522794](#reg-nct01522794)
+
 <a id="26119135"></a>
 ### van Schaarenburg 2015 · 26119135
 
@@ -12506,6 +12598,21 @@ Clin Transl Immunology · [PMID 40766049](https://pubmed.ncbi.nlm.nih.gov/407660
 - Study · PMCC-CLL · [Relative cell populations inferred from blood RNA](EVIDENCE.md#pmcc-amounts) · [Combined protein response in the blood assay](EVIDENCE.md#pmcc-panel) · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · [Subsequent infection by estimated composition at sampling](EVIDENCE.md#pmcc-mixture-events) · [Protein panel result by subsequent infection](EVIDENCE.md#pmcc-panel-events)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Australia
+
+<a id="31324040"></a>
+### Wilms 2019 · 31324040
+
+**The Impact of Pectin Supplementation on Intestinal Barrier Function in Healthy Young Adults and Healthy Elderly.**
+
+Nutrients · [PMID 31324040](https://pubmed.ncbi.nlm.nih.gov/31324040/) · [DOI](https://doi.org/10.3390/nu11071554) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6683049/) · Article results and figures
+
+> Catalog note · This paper and An et al. report different outcomes from the same groups. The permeability record uses Figure 4. The secretory antibody result comes from the main Results text.
+
+- Study · NCT02376270 · [Colonic and whole-gut permeability by timed urinary probe ratio](EVIDENCE.md#pectin-passage) · [Secretory IgA in feces and salivary IgA subclasses](EVIDENCE.md#pectin-iga)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adolescent · Adult · Aged · Young Adult
+- Registered studies · [NCT02376270](#reg-nct02376270)
 
 <a id="1309369"></a>
 ### Wilson 1992 · 1309369
@@ -15297,6 +15404,38 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 to 75 Years
 - Registry location summary · Germany
 - Linked reports · [37962000](#37962000)
+
+<a id="reg-nct01522794"></a>
+### [NCT01522794](https://clinicaltrials.gov/study/NCT01522794) · Pharmacokinetics/Pharmacodynamics of NOX-H94 in the Human Endotoxemia Model
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 35 Years
+- Registry location summary · Netherlands
+- Linked reports · [25163699](#25163699)
+
+<a id="reg-nct00535782"></a>
+### [NCT00535782](https://clinicaltrials.gov/study/NCT00535782) · A Study of the Effect of Tocilizumab on Markers of Atherogenic Risk in Patients With Moderate to Severe Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Multi-country
+- Linked reports · [24295403](#24295403)
+
+<a id="reg-nct00325819"></a>
+### [NCT00325819](https://clinicaltrials.gov/study/NCT00325819) · Acetaminophen Before Vaccines for Infants Study (AVIS)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 6 Weeks – 9 Months
+- Registry location summary · United States
+- Linked reports · [21698100](#21698100)
+
+<a id="reg-nct02376270"></a>
+### [NCT02376270](https://clinicaltrials.gov/study/NCT02376270) · Pectin, Aging and Intestinal Barrier Function
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Netherlands
+- Linked reports · [31324040](#31324040) · [31547291](#31547291)
 
 <a id="pending"></a>
 ## Reports with an unresolved correction

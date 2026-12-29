@@ -9,7 +9,7 @@ DESIGNS = {
                    "Paired samples", "Paired site controls"),
     "Over time": ("Within person", "Within a trial arm", "Repeated sampling", "Before and after"),
     "Group comparison": ("Cell subsets", "Nested subsets", "Donor groups", "Paired sites",
-                         "Different target systems", "Groups as treated"),
+                         "Different target systems", "Groups as treated", "Sample groups"),
     "Model reference": ("Matched model comparison",),
 }
 GROUP = {design: name for name, values in DESIGNS.items() for design in values}
@@ -58,6 +58,31 @@ def path_roles(net):
     """A step may be used in two paths. Count each directed link once."""
     support = by_link(net)
     return {k: controlled_role(support[k]) for p in net["paths"] for k in steps(p)}
+
+
+def function_coverage(net):
+    """Partition the links touching each function by the strongest available role.
+
+    This is a navigation aid. A measurement on a link may concern the other
+    endpoint, and a link between functions is visible from both ends.
+    """
+    support = by_link(net)
+    result = {n["id"]: dict(varied=0, response=0, other=0, related=0, unmapped=0)
+              for n in net["nodes"] if n["id"].startswith("fn.")}
+    for link in net["links"]:
+        pair = link["source"], link["target"]
+        items = support[pair]
+        role = controlled_role(items)
+        if role:
+            key = "varied" if role == "Input varied" else "response"
+        elif any(b["fit"] != "Related readout" for _, b in items):
+            key = "other"
+        else:
+            key = "related" if items else "unmapped"
+        for k in pair:
+            if k in result:
+                result[k][key] += 1
+    return result
 
 
 def path_readings(net):

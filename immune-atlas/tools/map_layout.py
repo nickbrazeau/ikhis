@@ -10,15 +10,22 @@ from functools import lru_cache
 from heapq import heappop, heappush
 from math import hypot
 
-W, H = 1540, 1216
-WIDTH, HEIGHT = 4 * W, 3 * H
 COLUMNS, MAX_ROWS = 5, 6
 DX, DY = 282, 166
-LEFT, TOP = 206, 235
+# A half-region offset for the short row must preserve the routing lattice.
+W, H = (COLUMNS+1) * DX, 1216
+REGION_ROWS = (5, 5, 4)
+WIDTH, HEIGHT = max(REGION_ROWS) * W, len(REGION_ROWS) * H
+LEFT, TOP = DX, 235
 HALF_W, HALF_H = 79, 28
 HORIZONTAL, VERTICAL = 1, 2
 # Keep ports apart from the diagonal links that enter at ±56.
 VERTICAL_PORTS = (0, 21, -21, 42, -42)
+
+
+def left(region):
+    """Center shorter rows in the common coordinate space."""
+    return (WIDTH - REGION_ROWS[region["row"]] * W) // 2 + region["col"] * W
 
 
 def positions(regions, nodes):
@@ -26,7 +33,7 @@ def positions(regions, nodes):
     centers = {}
     for key, node in nodes.items():
         region = regions[node["family"]]
-        centers[key] = (region["col"] * W + LEFT + node["col"] * DX,
+        centers[key] = (left(region) + LEFT + node["col"] * DX,
                         region["row"] * H + TOP + node["row"] * DY)
     return centers
 
@@ -86,10 +93,14 @@ class Router:
         self.xs = sorted({x+offset for x, y in centers.values()
                           for offset in (-165, -153, -141, -129, -117, -104, -94, *VERTICAL_PORTS,
                                          94, 104, 117, 129, 141, 153, 165)}
-                         | {m*W+i for m in range(5) for i in range(-26, 27, 13) if 0 < m*W+i < WIDTH})
+                         | {m*W+i for m in range(max(REGION_ROWS)+1)
+                            for i in (-104, -94, -80, -68, *VERTICAL_PORTS, 68, 80, 94, 104)
+                            if 0 < m*W+i < WIDTH})
         self.ys = sorted({y+offset for x, y in centers.values()
-                          for offset in (-108, -96, -83, -70, -58, -15, 0, 15, 58, 70, 83, 96, 108)}
-                         | {m*H+i for m in range(4) for i in range(-30, 31, 15) if 0 < m*H+i < HEIGHT})
+                          for offset in (-120, -108, -96, -83, -70, -58, -46, -15, 0, 15,
+                                         46, 58, 70, 83, 96, 108, 120)}
+                         | {m*H+i for m in range(len(REGION_ROWS)+1) for i in range(-30, 31, 15)
+                            if 0 < m*H+i < HEIGHT})
         for rect in self.plates:
             self.reserve(rect, 0)
 
@@ -137,6 +148,10 @@ class Router:
             for off in (0, 15, -15):
                 yield ((x+94*sign, y+off), HORIZONTAL), (x+83*sign, y+off)
             for off in VERTICAL_PORTS:
+                # The short run into a north/south port crosses one grid step.
+                # It is outside the search loop, so check it at both ends here.
+                if ((x+off, y+58*sign), (x+off, y+46*sign)) in self.used_steps:
+                    continue
                 yield ((x+off, y+58*sign), VERTICAL), (x+off, y+33*sign)
 
     def route(self, a, b):

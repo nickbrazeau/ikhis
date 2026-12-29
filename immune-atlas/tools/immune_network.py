@@ -7,7 +7,7 @@ co-occurrence or by using a shared category as a causal intermediate.
 import csv
 
 import experiments
-from map_layout import COLUMNS, MAX_ROWS
+from map_layout import COLUMNS, MAX_ROWS, REGION_ROWS
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -72,13 +72,26 @@ def validate(data):
     require(regions.keys() == {f["id"] for f in data["families"]}, "Map family mismatch")
     unique(net["regions"], lambda v: (v["col"], v["row"]))
     for key, r in regions.items():
-        require(0 <= r["col"] < 4 and 0 <= r["row"] < 3 and
+        require(0 <= r["row"] < len(REGION_ROWS) and 0 <= r["col"] < REGION_ROWS[r["row"]] and
                 re.fullmatch("[0-9a-f]{6}", r["color"]), f"Bad map region {key}")
         require(entries.get(r["example"], {}).get("family") == key, f"Wrong example for {key}")
     unique(net["nodes"], lambda v: (v["family"], v["col"], v["row"]))
     for k, v in nodes.items():
         require(v["family"] in regions and 0 <= v["col"] < COLUMNS and 0 <= v["row"] < MAX_ROWS,
                 f"Bad map position for {k}")
+        if terms[k]["type"] == "function":
+            require(terms[k].get("parent") == v["family"], f"Function family mismatch for {k}")
+    for f in data["families"]:
+        key = f["id"]
+        functions = {k for k, v in nodes.items()
+                     if v["family"] == key and terms[k]["type"] == "function"}
+        covered = []
+        for branch in f["branches"]:
+            require(branch["title"].strip() and branch["reading"].strip() and branch["functions"],
+                    f"Empty branch in {key}")
+            covered.extend(branch["functions"])
+        require(functions and len(covered) == len(functions) and set(covered) == functions,
+                f"Each function needs one branch in {key}")
     for k, r in reading.items():
         a = r["accession"]
         url = (f"https://www.ncbi.nlm.nih.gov/books/{a}/" if a.startswith("NBK") else

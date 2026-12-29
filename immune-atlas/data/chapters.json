@@ -28,6 +28,23 @@
         }
       },
       {
+        "heading": "Where developing cells are selected",
+        "text": "Supporting cells differ between the cortex and medulla of the developing thymus. Immature CD4 and CD8 lineage profiles appeared in the medulla at different stages. Position and developmental stage help interpret a count after surgery, but neither follows a precursor to its final fate.",
+        "observations": [
+          "thymus-epithelium",
+          "thymus-lineages"
+        ]
+      },
+      {
+        "heading": "What a surgical comparison reveals",
+        "text": "A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.",
+        "observations": [
+          "infant-thymus-count",
+          "infant-thymus-antibody",
+          "infant-thymus-admission"
+        ]
+      },
+      {
         "heading": "One trial, two outcomes",
         "text": "In severe chronic neutropenia, the group assigned immediate treatment had a higher median blood neutrophil count and fewer infection-related events per month. The clinical comparison carries information beyond the count. A separate study still found reduced directed migration in treated participants with congenital disease.",
         "observations": [
@@ -337,11 +354,11 @@
   },
   {
     "id": "F04",
-    "title": "Where are the cells, and who received the signal?",
-    "lead": "Immune cells can move between sites while a signal changes what cells already there are doing. A count locates cells at one time. Paired samples, measures of cell origin and measurements of the signal itself help distinguish movement from a change of state.",
+    "title": "How did the cells reach this site?",
+    "lead": "Cells can enter a tissue, remain there or leave. Their numbers also change through division and death. A count locates cells at one time. Following cell origin, crossing a vessel lining and measuring local accumulation answer different parts of the question.",
     "start": "cell-recruitment",
-    "across": "skin-resolution",
-    "open": "When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?",
+    "across": "interferon-response",
+    "open": "When more cells are found at a site, how much reflects arrival, reduced departure or local persistence?",
     "sections": [
       {
         "heading": "Where a cell sits and where it goes",
@@ -376,21 +393,32 @@
         ]
       },
       {
+        "heading": "A local signal and a moving cell",
+        "text": "Eosinophils accumulated after a local chemokine exposure. The investigators also described early neutrophil infiltration but could not demonstrate a direct neutrophil response in their separate assay. The primary report was available here in abstract form, with a secondary review for context. Another skin study shows how the answer changes with the sampling time.",
+        "observations": [
+          "skin-eotaxin",
+          "skin-eotaxin-receptor",
+          "skin-ccl5"
+        ]
+      },
+      {
+        "heading": "Fast or well directed?",
+        "text": "A cell can move quickly while making little progress toward a signal. In the comparison with a control, speed and direction both changed. Among older donors grouped by habitual activity, the more active group had better directed movement without a clear difference in overall speed. The activity comparison cannot establish a training effect. Neither study counted arrivals in skin.",
+        "observations": [
+          "track-speed",
+          "track-velocity",
+          "track-accuracy",
+          "motion-speed",
+          "motion-velocity",
+          "motion-accuracy"
+        ]
+      },
+      {
         "heading": "Blood and skin can tell different stories",
         "text": "In one treatment series, investigators still found viable memory T cells in skin after circulating T cells became undetectable. In a transplant study, some recipients retained their own skin T cells when the blood T cells were entirely of donor origin. Cell origin adds a way to distinguish local persistence from a snapshot of abundance.",
         "observations": [
           "skin-remains",
           "skin-origin"
-        ]
-      },
-      {
-        "heading": "The interferon signal has several readouts",
-        "text": "In a lupus trial, serum interferon and a blood gene score both changed. Each had its own scale. The serum changes correlated only modestly with concurrent joint and skin changes. The response of cells to a signal cannot by itself identify the cells that produced it or explain a clinical effect.",
-        "observations": [
-          "lilac-skin",
-          "lilac-rna",
-          "lilac-correlation",
-          "lilac-joints"
         ]
       },
       {
@@ -412,32 +440,12 @@
         ]
       },
       {
-        "heading": "Which differences persist between people?",
-        "text": "Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.",
-        "observations": [
-          "ifnb-donors",
-          "hfgp-spread",
-          "icu-output",
-          "icu-secondary"
-        ]
-      },
-      {
         "heading": "Small can still be organized",
         "text": "Tonsils from children with recurrent illness had smaller germinal centers than those removed for sleep apnea in one cohort. The light and dark zones remained visible. A separate study found larger centers in enlarged tonsils than in children without an infection history. The comparator matters.",
         "observations": [
           "tonsil-episodes",
           "tonsil-area-one",
           "tonsil-hypertrophy"
-        ]
-      },
-      {
-        "heading": "Blood in the body and blood in a test",
-        "text": "Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.",
-        "observations": [
-          "mott-output",
-          "mott-illness",
-          "periop-paired",
-          "periop-illness"
         ]
       }
     ]
@@ -546,25 +554,23 @@
     "open": "Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?",
     "sections": [
       {
-        "heading": "Selection takes place in a particular region",
-        "text": "The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.",
+        "heading": "Which cells can a biopsy find?",
+        "text": "Five days after vaccination, a marker on helper cells differed more between draining and opposite lymph nodes than at baseline. The investigators obtained 71 of 84 attempted biopsies. Microscopy in another study identified marginal zone B cells in the infant spleen while class-switched cells remained sparse.",
         "observations": [
-          "thymus-epithelium",
-          "thymus-lineages",
+          "node-tfh",
           "spleen-switch"
         ],
         "anatomy": {
-          "place": "Thymus and splenic follicles",
+          "place": "Lymph node and splenic follicles",
           "terms": [
-            "cell.thymocyte",
-            "cell.tec",
-            "site.thymic-cortex",
-            "site.thymic-medulla",
-            "cell.mzb",
-            "site.splenic-marginal"
+            "site.node",
+            "site.gc",
+            "cell.tfh",
+            "site.splenic-marginal",
+            "cell.mzb"
           ],
-          "question": "thymic-selection",
-          "limit": "Position and developmental stage help describe selection. They do not follow a single precursor to its final fate."
+          "question": "b-cell-selection",
+          "limit": "A biopsy captures a site and a visit. A cell marker, a change in antibody class and a change in binding affinity require different tests."
         }
       },
       {
@@ -584,15 +590,6 @@
           "tcr-contraction",
           "tcell-memory-share",
           "tcell-state"
-        ]
-      },
-      {
-        "heading": "What a surgical comparison reveals",
-        "text": "A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.",
-        "observations": [
-          "infant-thymus-count",
-          "infant-thymus-antibody",
-          "infant-thymus-admission"
         ]
       },
       {
@@ -650,16 +647,6 @@
           "aid-centers",
           "aid-switched",
           "aid-sequence"
-        ]
-      },
-      {
-        "heading": "What was different before the booster?",
-        "text": "In one study of health care workers the share of IgG-secreting cells recognizing a particular antigen rose after vaccination. People later reporting an infection already had a lower median share before vaccination. The groups also differed at day 14. Those comparisons do not show whether the same people had a smaller increase.",
-        "observations": [
-          "aiid-rbd",
-          "aiid-cell-groups",
-          "aiid-entry",
-          "aiid-late-rbd"
         ]
       }
     ]
@@ -1091,6 +1078,26 @@
           "zoe-antibody-diagnosis",
           "zoe-diagnosis"
         ]
+      },
+      {
+        "heading": "What was different before the booster?",
+        "text": "In one study of health care workers the share of IgG-secreting cells recognizing a particular antigen rose after vaccination. People later reporting an infection already had a lower median share before vaccination. The groups also differed at day 14. Those comparisons do not show whether the same people had a smaller increase.",
+        "observations": [
+          "aiid-rbd",
+          "aiid-cell-groups",
+          "aiid-entry",
+          "aiid-late-rbd"
+        ]
+      },
+      {
+        "heading": "When the same person tests differently",
+        "text": "A response to an antigen can cross a screening threshold in either direction. Different test rules changed the classification of some participants. These studies address test interpretation. A conversion alone cannot establish a new encounter or a change in the size of a memory population.",
+        "observations": [
+          "athens-positive",
+          "athens-reverse",
+          "athens-disease",
+          "tb-pair"
+        ]
       }
     ]
   },
@@ -1269,16 +1276,6 @@
         ]
       },
       {
-        "heading": "Earlier stability and later events",
-        "text": "In a pneumonia trial, prednisone recipients had lower early C-reactive protein and reached the study’s stability criteria sooner. Follow-up through day 180 recorded more secondary infections in that group. The mortality comparison was imprecise. Choosing the time horizon changes the clinical question.",
-        "observations": [
-          "step-proteins",
-          "step-stable",
-          "step-later",
-          "step-mortality"
-        ]
-      },
-      {
         "heading": "Start before the survivor sample",
         "text": "Forty transplant recipients entered one COVID-19 cohort. Eight died and six survivors did not contribute later immune tests. All 26 tested survivors showed cellular recall by the study criterion. A different registry followed persistent respiratory symptoms. Cellular recall alone cannot establish recovery of breathing or graft function.",
         "observations": [
@@ -1342,6 +1339,132 @@
           "waypoint-diary",
           "waypoint-identify",
           "waypoint-anosmia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F13",
+    "title": "Which cell received the message?",
+    "lead": "A cell may release a protein, a fluid sample may contain it and a second cell may respond. Each step has a different measurement. Start with the same signal across several cell types, then compare blood with tissue.",
+    "start": "interferon-response",
+    "across": "local-signals",
+    "open": "How often do changes in the amount released predict a response in a particular recipient cell at the same site and time?",
+    "sections": [
+      {
+        "heading": "One input, more than one response",
+        "text": "Blood cells from eight donors were studied under both conditions. A group of 401 genes responded broadly to interferon beta. A separate group of 767 showed induction in the myeloid populations. Thousands of genes and cells still represent eight donors.",
+        "observations": [
+          "ifnb-donors",
+          "interferon-shared",
+          "interferon-restricted"
+        ],
+        "anatomy": {
+          "place": "Peripheral blood and its cell populations",
+          "terms": [
+            "site.blood",
+            "mol.ifnb",
+            "fn.respond-to-type-i-interferon"
+          ],
+          "question": "interferon-response",
+          "limit": "Pooled samples preserve donor information but do not provide independent culture replicates for every donor. Expression in a recipient cell does not measure secretion by the source."
+        }
+      },
+      {
+        "heading": "The interferon signal has several readouts",
+        "text": "An early biopsy study compared the proportion of high skin MxA values that normalized. In a separate lupus trial, a blood gene score and serum interferon both changed. The serum changes correlated only modestly with concurrent joint and skin changes. The two trials cannot be read as measurements at successive visits in the same people.",
+        "observations": [
+          "lilac-skin",
+          "lilac-rna",
+          "lilac-correlation",
+          "lilac-joints"
+        ]
+      },
+      {
+        "heading": "Which differences persist between people?",
+        "text": "Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.",
+        "observations": [
+          "ifnb-donors",
+          "hfgp-spread",
+          "icu-output",
+          "icu-secondary"
+        ]
+      },
+      {
+        "heading": "Blood in the body and blood in a test",
+        "text": "Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.",
+        "observations": [
+          "mott-output",
+          "mott-illness",
+          "periop-paired",
+          "periop-illness"
+        ]
+      },
+      {
+        "heading": "Looking at the same visit in two compartments",
+        "text": "A sample of airway fluid and a blood sample can describe different stages of a response. A low value before symptoms and an increase later do not identify the cells that released the protein.",
+        "observations": [
+          "flu27-fluid",
+          "flu27-cell-markers",
+          "cold-nasal-time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F14",
+    "title": "What changes throughout the body?",
+    "lead": "Inflammation can change circulating proteins, the availability of iron and body temperature. These responses unfold on different clocks. Blood measures a circulating pool, while the use of iron in developing red cells takes time.",
+    "start": "pneumonia-course",
+    "across": "clinical-recovery",
+    "open": "Which early shifts in circulating proteins or resources precede a lasting difference in how the same person functions?",
+    "sections": [
+      {
+        "heading": "A protein falls while the cell count rises",
+        "text": "In the STEP trial, the prednisone group had lower C-reactive protein on days 3, 5 and 7 and higher circulating neutrophil counts. Procalcitonin did not consistently distinguish the groups. The serial samples captured several responses to the same treatment.",
+        "observations": [
+          "step-proteins",
+          "step-cells"
+        ],
+        "anatomy": {
+          "place": "Peripheral blood during illness",
+          "terms": [
+            "site.blood",
+            "mol.crp",
+            "mol.pct",
+            "cell.neutrophil"
+          ],
+          "question": "pneumonia-course",
+          "limit": "A concentration does not locate its source. A higher circulating count cannot establish whether more cells reached the lung."
+        }
+      },
+      {
+        "heading": "Earlier stability and later events",
+        "text": "In a pneumonia trial, prednisone recipients had lower early C-reactive protein and reached the study’s stability criteria sooner. Follow-up through day 180 recorded more secondary infections in that group. The mortality comparison was imprecise. Choosing the time horizon changes the clinical question. The parent trial randomized 802 people and retained 785 after eligibility review. Follow-up through day 180 covered 727 of those 785.",
+        "observations": [
+          "step-proteins",
+          "step-stable",
+          "step-later",
+          "step-mortality"
+        ]
+      },
+      {
+        "heading": "Iron in the circulation and iron used by red cells",
+        "text": "In children recovering from illness, the fraction of an oral iron label found in red cells was higher when the first iron was given later. The two groups started at different points in recovery. A comparison on the same calendar day asks a different question.",
+        "observations": [
+          "iron-tracer",
+          "iron-midpoint",
+          "iron-recovery"
+        ]
+      },
+      {
+        "heading": "Does the distinction persist?",
+        "text": "In a separate trial, marker differences were unclear at six months. One criterion differed at twelve months in children enrolled after severe malarial anemia. Other markers and the intervals around the illness rates leave the clinical interpretation open.",
+        "observations": [
+          "iron-six-status",
+          "iron-year-status",
+          "iron-year-receptor",
+          "iron-malaria-sma"
         ]
       }
     ]

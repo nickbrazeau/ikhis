@@ -18,8 +18,8 @@ site.thymic-cortex	cell.thymocyte	action	helps select	Cortical epithelial cells 
 cell.thymocyte	cell.tec	context	contacts	Developing T cells encounter different populations of thymic epithelial cells as they move through the thymus.	thymus
 site.thymic-medulla	cell.tec	context	contains	Medullary thymic epithelial cells help expose developing T cells to self antigens.	thymus
 cell.tec	mol.aire	context	can express	A subset of medullary epithelial cells expresses AIRE, which promotes expression of many tissue-restricted self antigens.	thymus @central-tolerance
-site.thymic-medulla	fn.select-thymus	context	site of	The medulla is an important site of selection against strong self-reactivity. Selection also occurs in the cortex.	thymus self
-fn.select-thymus	cell.naive	action	yields	Cells that complete thymic selection can leave as mature naive T cells. Some develop into regulatory cells.	thymus precursors
+site.thymic-medulla	fn.select-thymus	context	site of	The medulla is an important site of selection against strong self-reactivity. Selection also occurs in the cortex.	thymus self @thymic-selection
+fn.select-thymus	cell.naive	action	yields	Cells that complete thymic selection can leave as mature naive T cells. Some develop into regulatory cells.	thymus precursors @thymic-selection
 cell.thymocyte	fn.thymic-output	action	contributes to	Only a fraction of developing thymocytes complete selection and leave the thymus.	thymus
 fn.thymic-output	fn.rebuild-lymphocytes	action	supports	New T cells from the thymus can contribute to recovery. A blood marker of recent output is sensitive to subsequent cell division.	@thymus-replacement
 cell.naive	fn.maintain-repertoire	context	adds to	Diverse naive T cells carry receptors with different specificities before their first response.	@adult-renewal
@@ -71,19 +71,19 @@ fn.sense-microbial	fn.trigger-inflammation	action	can initiate	Pattern recogniti
 mol.il1b	fn.trigger-inflammation	action	promotes	IL-1β can contribute to local inflammation and systemic fever. The importance of the signal varies with the condition.	innate @periodic-fevers il1-artery selno-blood
 mol.il1b	mol.il1	context	member of	IL-1β is one member of the interleukin-1 family. A study of IL-1 need not distinguish it from IL-1α.	sensors
 mol.il1ra	mol.il1	restraint	antagonizes	IL-1 receptor antagonist competes at the receptor without initiating the same signal as IL-1α or IL-1β.	il1reg @cold-sensing
-fn.trigger-inflammation	mol.crp	action	can raise	Inflammatory cytokines can increase the production of C-reactive protein in the liver.	innate acute il1-artery selno-blood
+fn.trigger-inflammation	mol.crp	action	can raise	Inflammatory cytokines can increase the production of C-reactive protein in the liver.	innate acute il1-artery selno-blood step-blood
 mol.crp	mol.pct	observation	compared to	Clinical studies have assessed C-reactive protein and procalcitonin as different markers of systemic inflammation. Neither alone identifies a specific organism.	@pneumonia-course
 fn.distinguish-repeated	fn.trigger-inflammation	context	can modify	Responses after repeated exposure may be smaller or larger. The stimulus, interval and measured mediator matter.	trained @urate-form
 mol.ifna	fn.respond-to-type-i-interferon	action	triggers	Interferon alpha can elicit a type I interferon response through the shared type I receptor.	innate @interferon-source
 mol.ifnb	fn.respond-to-type-i-interferon	action	triggers	Interferon beta uses the type I receptor. A downstream transcriptional response alone cannot identify which ligand initiated it.	innate @interferon-response
-fn.release-mediators	mol.ifna	context	can include	Interferon alpha is one secreted mediator. A response measured in a recipient cell and secretion at the source are separate observations.	pdc
-fn.release-mediators	mol.il6	context	can include	IL-6 released by activated cells can relay local events to distant tissues.	innate synovial-il10
+fn.release-mediators	mol.ifna	context	can include	Interferon alpha is one secreted mediator. A response measured in a recipient cell and secretion at the source are separate observations.	pdc @interferon-source
+fn.release-mediators	mol.il6	context	can include	IL-6 released by activated cells can relay local events to distant tissues.	innate synovial-il10 @signals-surgery
 fn.release-mediators	mol.tnf	context	can include	TNF acts on several cell types, including the endothelium of nearby vessels.	innate synovial-il10 urate-panel
 mol.ifng	mol.cxcl9	action	can induce	Interferon gamma can induce secretion of CXCL9 in responding tissues.	chemotaxis
 mol.cxcl9	mol.cxcl10	context	shares CXCR3	CXCL9 and CXCL10 can act through CXCR3. A shared receptor does not imply identical tissue distributions.	chemotaxis
 mol.cxcl10	mol.chemokine	context	member of	CXCL10 is a chemokine that helps direct the movement of responsive cells.	chemotaxis
-mol.chemokine	fn.respond-chemokine	action	guides	A cell that senses a chemokine gradient can direct its movement toward a higher local concentration.	innate
-fn.respond-chemokine	fn.recruit-cells-into-tissue	action	supports	Directional movement helps recruit cells into tissue. Adhesion and passage through the vessel wall are additional steps.	innate
+mol.chemokine	fn.respond-chemokine	action	can elicit	A chemokine can change overall speed, direction or both. Only a directional measurement can establish progress toward a signal. A count in tissue answers a different question.	innate @local-signals cell-tracks movement-groups
+fn.respond-chemokine	fn.recruit-cells-into-tissue	action	supports	Directional movement helps recruit cells into tissue. Adhesion and passage through the vessel wall are additional steps.	innate @local-signals
 fn.circulate	fn.recruit-cells-into-tissue	action	enables	Circulating cells can enter tissue at sites of recruitment. A falling blood count alone cannot establish tissue entry.	innate
 mol.tnf	mol.icam1	action	can increase	TNF can increase endothelial expression of adhesion molecules, including ICAM-1.	innate lymph-adhesion
 mol.integrin	mol.icam1	action	binds	Activated LFA-1 on a leukocyte can bind ICAM-1 on endothelium. Other integrins have different binding partners.	innate adhesion
@@ -165,7 +165,7 @@ mol.c3	fn.coat	action	mediates	C3b and derived fragments can mark a surface for 
 mol.c3	mol.c5	action	via convertase	Additional C3b changes the substrate specificity of a convertase, permitting C5 cleavage. Intact C3 does not directly cleave C5.	complement
 mol.c5	fn.terminal-complement	action	C5b initiates	C5 cleavage releases C5b, the starting component for terminal complex assembly.	complement
 fn.terminal-complement	mol.terminal	action	assembles	C5b recruits further components to assemble the terminal C5b–9 complex. Soluble complex and membrane deposition are different measurements.	complement c1q-complexes
-fn.recognize-cell	fn.monitor-cellular	action	supports	Cell-mediated surveillance requires the recognition of features on a potential target. Different cell types use different recognition systems.	killing
+fn.recognize-cell	fn.monitor-cellular	action	supports	Cell-mediated surveillance requires the recognition of features on a potential target. Different cell types use different recognition systems.	killing @transplant-response @cmv-strategy
 fn.recognize-cell	cell.ctl	context	TCR on	Conventional cytotoxic T cells use a T-cell receptor to recognize a particular peptide and MHC combination.	killing
 cell.cd8	cell.ctl	action	can become	Activated CD8 T cells can differentiate into cytotoxic effector cells. A CD8 count alone is not a measure of killing.	killing
 cell.melanocyte	fn.monitor-cellular	observation	studied target	In studies of vitiligo, investigators assessed T cells directed toward antigens associated with pigment-producing cells.	@skin-targets
@@ -178,7 +178,7 @@ mol.perforin	fn.kill-cell	action	supports	Perforin participates in granule-media
 fn.recognize-cell	fn.kill-cell	context	may precede	Recognition can precede target cell death. A contact or binding signal alone does not establish the outcome.	killing melanoma-readouts tumor-outputs
 mol.cd56	cell.nk	context	marker on	CD56 is commonly used to describe human NK populations. It is not unique to NK cells.	nk
 mol.cd16	cell.nk	context	expressed on	Many blood NK cells carry CD16, a receptor for the Fc portion of IgG. Expression varies across NK subsets.	nk
-mol.cd16	fn.antibody-cell	action	mediates	CD16 helps recruit an effector cell to an antibody-coated target.	nk nk-events nk-antibody
+mol.cd16	fn.antibody-cell	action	mediates	CD16 helps recruit an effector cell to an antibody-coated target.	nk nk-events nk-antibody @antibody-effector @myeloma-nk
 mol.slamf7	fn.release-granule	observation	assay target	Researchers measured NK-cell degranulation by surface CD107a in an antibody comparison targeting SLAMF7. The readout was a marker of granule release.	@myeloma-slamf7
 cell.dnk	cell.nk	context	tissue subset	NK cells in the decidua have a different phenotypic distribution from NK cells in circulating blood.	nk @granule-release
 site.decidua	cell.dnk	context	contains	The maternal uterine lining during pregnancy contains decidual NK cells.	@granule-release
@@ -202,7 +202,7 @@ mol.igg	mol.fc	context	contains	IgG carries a gamma heavy-chain constant region.
 mol.igg4	mol.igg	context	subclass	IgG4 is one of four human IgG subclasses. Its effector interactions differ from those of other subclasses.	immunoglobulin
 mol.igg	mol.antibody	context	class of	IgG is abundant in blood. Total IgG does not reveal which antigens the antibodies recognize.	class
 mol.igm	mol.antibody	context	class of	Secreted IgM often forms multimers. Membrane IgM also serves as a receptor on B cells.	class
-mol.iga	mol.antibody	context	class of	IgA occurs in blood and in mucosal secretions, where it is often found in secretory form.	class
+mol.iga	mol.antibody	context	class of	IgA occurs in blood and in mucosal secretions, where it is often found in secretory form.	class @gut-vaccines
 mol.igd	mol.igm	context	co-expressed	Naive mature B cells often express both IgD and IgM as receptors with shared antigen specificity.	immunoglobulin
 mol.igg	fn.transfer	action	cargo for	Maternal IgG reaches the fetal circulation through receptor-mediated transport across the placenta.	class @placental-influenza
 site.placenta	fn.transfer	context	site of	The placenta is the site of prenatal antibody transfer. IgG levels in paired blood samples also depend on timing.	class
@@ -229,7 +229,6 @@ cell.monocyte	fn.innate-recall	context	tested cell	Exposure history can alter su
 fn.innate-recall	fn.tissue-memory	context	distinct from	An altered innate response after an exposure and the persistence of a tissue-resident lymphocyte describe different dimensions of immune memory.	trained tmemory
 fn.persist	cell.tcm	context	includes	The central memory phenotype can identify a persistent population. A single marker cannot demonstrate recall capacity.	tmemory @cmv-central-memory
 mol.hepcidin	mol.ferritin	context	iron handling	Hepcidin regulates iron export from cells. Ferritin stores iron and can also rise in an inflammatory response.	iron @iron-uptake
-fn.limit-injury	fn.limit-activation	context	related aims	Limiting inflammatory activity can spare tissue, but the amount of inflammation and the amount of tissue injury need separate measurement.	tolerance
 mol.il10	fn.limit-activation	action	supports	IL-10 can restrain inflammatory cytokine production in responding cells. Its effect depends on the cell and tissue.	resolution treg synovial-il10
 mol.il10	fn.regulate-intestinal-inflammation	action	supports	IL-10 signaling contributes to control of inflammatory responses in the intestinal mucosa.	gut treg
 fn.regulate-intestinal-inflammation	site.colon	context	tissue site	The colon is one site of intestinal regulation. Tissue injury, symptoms and infection are different clinical endpoints.	gut @bowel-remission selno-blood
@@ -316,10 +315,9 @@ fn.checkpoint	cell.ctl	restraint	can restrain	Inhibitory signaling can restrain 
 cell.tfr	site.gc	context	localizes to	Follicular regulatory cells can enter germinal centers and modulate interactions between helper T cells and B cells.	follicle
 mol.ctla4	mol.cd28	restraint	competes with	CTLA-4 and CD28 share ligands. Competition for those ligands can reduce CD28-mediated costimulation.	checkpoints
 fn.limit-activation	fn.release-mediators	restraint	can limit	Regulatory feedback can reduce further production of inflammatory mediators.	treg resolution synovial-il10
-fn.limit-injury	fn.limit-damage	action	supports	Reducing collateral inflammation can preserve tissue function. Other damage-control processes can contribute independently.	tolerance
 fn.close	fn.maintain-skin-barrier	action	helps restore	Re-epithelialization closes a surface defect. Full barrier function can recover on a different time scale.	repair burn-closure paired-area
 mol.il22	fn.maintain-intestinal-barrier	action	helps maintain	IL-22 signaling to intestinal epithelial cells can support repair and barrier integrity. Its effects depend on the setting.	ilc gut
-mol.il6	mol.hepcidin	action	can induce	During inflammation, IL-6 can stimulate production of hepcidin in the liver. Hepcidin helps control iron availability.	iron human-iron
+mol.il6	mol.hepcidin	action	can induce	During inflammation, IL-6 can stimulate production of hepcidin in the liver. Hepcidin helps control iron availability.	iron human-iron measure
 mol.il6	mol.crp	action	induces	IL-6 signals to hepatocytes to increase production of acute-phase proteins including C-reactive protein.	acute
 cell.monocyte	cell.macrophage	action	can become	Monocytes entering tissue can become macrophages. Some resident macrophage populations instead maintain themselves locally.	macrophages
 fn.distinguish-repeated	fn.innate-recall	context	includes	A persistent change in subsequent innate responsiveness is one possible explanation for an altered repeat response. It is distinct from recall by a selected lymphocyte clone.	trained @trained-responses
@@ -480,3 +478,49 @@ fn.expand	cell.plasmablast	context	can include	Some B cells in expanding clones 
 fn.release-granule	fn.kill-cell	action	can precede	Exposing a granule membrane at the cell surface is one step in a killing response. Target cells can remain largely intact even when the surface marker rises.	killing fhl-assays
 fn.display	mol.mhci	context	class I route	A class I HLA molecule can hold a peptide at the surface of a cell. Measuring T cells that bind the same peptide–HLA combination does not count displayed complexes.	mhc age-priming
 fn.prime	cell.cd8	action	can activate	Antigen recognition with additional signals can initiate a response in naive CD8 T cells. The fraction that binds an antigen probe days later also depends on survival and expansion.	activation age-priming
+fn.limit-activation	fn.limit-damage	context	may spare tissue	Restraint of inflammation can reduce one source of injury. Organ function and tissue damage require observations of their own.	resolution tolerance
+site.intestine	site.lumen	context	encloses	The luminal contents contact an epithelial barrier. Urinary probes address passage across it. Fecal profiles describe a different compartment.	gut diet-barrier diet-profile
+fn.local-antibody	site.lumen	context	can act in	Secretory antibodies can bind material in the intestinal lumen. A fecal concentration does not establish which organisms were coated or whether passage across the epithelium changed.	mucosa diet-barrier
+fn.recruit-cells-into-tissue	fn.retain-and-organize-cells-at-a-site	context	can precede	A cell may remain after arrival. Finding cells in repeat biopsies does not determine their individual residence times.	tmemory @resident-cells
+fn.retain-and-organize-cells-at-a-site	fn.organize-contact	context	can favor	A stable local population can support repeated contacts. Persistence alone does not establish that specific cells interacted.	lymphoid @resident-cells
+fn.efferocytosis	fn.engulf	context	is a form of	Efferocytosis is uptake of dying cells. Other uptake assays may present entirely different cargo.	resolution @clearing-debris
+fn.release-mediators	mol.ifnb	context	can include	A producer can release interferon beta. Adding the protein to a recipient cell tests a later step and bypasses release.	innate @interferon-response
+fn.receive-signal	fn.respond-to-type-i-interferon	context	includes	A change in gene expression after exposure to type I interferon is one example of a recipient response.	innate @interferon-response
+fn.receive-signal	fn.respond-chemokine	context	includes	A chemokine is one type of soluble signal. A response in the receiving cell can occur without a change of position.	chemotaxis @local-signals
+mol.il6	mol.il6r	action	binds	IL-6 binds its receptor alpha chain. Signaling also requires gp130. The circulating concentration of IL-6 does not quantify the cellular response.	receptor
+mol.il6r	fn.receive-signal	action	participates in	Membrane and soluble forms can participate in IL-6 signaling. A change in blood proteins is a downstream response.	receptor measure
+mol.il6r	mol.hepcidin	action	can induce	Signaling through the IL-6 receptor can increase hepcidin production. The human treatment comparison targets the receptor and measures circulating hepcidin.	receptor measure
+mol.il6	fn.acute-phase	action	can induce	IL-6 helps coordinate changes in liver protein production. Different circulating proteins respond at different rates.	receptor acute measure
+site.liver	cell.hepatocyte	context	contains	Hepatocytes make many of the liver proteins released into blood. Other liver cells have different functions.	receptor iron
+cell.hepatocyte	fn.acute-phase	action	contributes	Hepatocytes alter protein synthesis during inflammation. A blood assay captures the net concentration after distribution and removal.	acute receptor
+cell.hepatocyte	mol.hepcidin	action	produces	Hepatocytes are a major source of circulating hepcidin. Iron status and inflammatory signals can both influence production.	iron iron-transport
+fn.acute-phase	mol.crp	action	can increase	C-reactive protein often rises during the acute-phase response. Its fall during treatment can differ from changes in other markers.	acute step-blood @pneumonia-course
+fn.acute-phase	mol.haptoglobin	action	can increase	Haptoglobin can rise during inflammation. Consumption of the protein during hemolysis also affects its concentration.	acute measure
+fn.acute-phase	mol.ferritin	action	can increase	Inflammation can raise ferritin even when less iron is available to developing red cells.	iron measure
+mol.hepcidin	mol.ferroportin	restraint	limits export	Hepcidin binds ferroportin and can reduce iron export. A serum iron change cannot identify surface transporter abundance.	iron-transport iron
+mol.ferroportin	fn.redistribute-iron	action	exports iron	The exporter supplies circulating iron from absorptive cells and internal stores. An assay of serum iron cannot separate these sources.	iron-transport
+mol.hepcidin	fn.redistribute-iron	action	redistributes	Hepcidin can restrict iron supply to plasma. Blocking the hormone changed serum iron differently at early and later visits in a human comparison.	iron serum-iron
+fn.redistribute-iron	mol.transferrin	context	affects load	Changing the supply of plasma iron can change transferrin saturation. The amount of carrier can also change.	iron iron-transport human-iron
+mol.transferrin	fn.incorporate-iron	action	supplies iron	Transferrin supplies developing red cells with iron. Later recovery of a tracer in blood also depends on absorption and use by these cells.	iron-transport @iron-uptake
+fn.incorporate-iron	cell.red	context	seen later in	Iron incorporated during red cell development can later be measured in circulating cells. This does not establish their survival time.	iron-transport @iron-uptake
+fn.incorporate-iron	fn.replace-loss	context	can support	Iron supports red cell production. Incorporation, circulating hemoglobin and recovery after illness are distinct outcomes.	iron @iron-uptake
+fn.trigger-inflammation	mol.pge2	action	can induce	Inflammatory signals can increase prostaglandin E₂ production. Circulating inflammatory markers do not measure its local action in the brain.	fever
+mol.pge2	site.hypothalamus	action	acts in	Prostaglandin E₂ affects neurons involved in thermoregulation. The route shown is one component of the response.	fever
+site.hypothalamus	fn.fever	action	coordinates	Changing the temperature defended by the body can alter heat production and loss. Clinical thermometry alone cannot identify the neural mechanism.	fever fever-infants @cold-sensing
+cell.cd4	fn.rebuild-lymphocytes	context	can recover	After transplantation, the number and composition of circulating CD4 cells may change on different schedules.	@graft-source
+fn.trigger-inflammation	mol.il6	action	can increase	A circulating IL-6 response can follow inflammatory stimulation. The concentration does not specify the source or response of another cell.	innate @adjuvant-response
+cell.monocyte	mol.hladr	context	can display	HLA-DR can be measured on circulating monocytes. Its abundance does not identify which peptides are displayed or whether a T cell responds.	mhc @monocyte-expression
+mol.c1s	fn.activate-complement	action	helps initiate	C1s participates in the classical pathway. Its inhibition can reduce pathway activity while leaving more C4 in the circulation.	cascade @cad-pathway
+fn.supplement	mol.igg	action	can raise	Externally supplied immunoglobulin contributes to the measured IgG concentration. The trough also reflects loss and the interval since administration.	@replacement @cll-cycles
+fn.limit-damage	fn.regain	context	may support	Avoiding damage can help recovery. Surviving an illness, having fewer symptoms and returning to previous activities require distinct observations.	tolerance @graft-survivors
+site.blood	cell.neutrophil	context	sampled for	A circulating neutrophil count can change through release, redistribution or removal. It does not measure the number in tissue.	marrow step-blood
+cell.tfh	mol.cd38	context	can express	Germinal center helper T cells can express CD38. The intensity of staining in a defined population is distinct from the number of these cells in the node.	@b-cell-selection
+site.blood	fn.maintain-repertoire	observation	samples diversity	Blood receptor sequences can describe repertoire complexity at successive visits. The range of antigens actually recognized requires a different test.	@infant-reconstitution @tracking-clones
+site.spleen	fn.complex-disposal	observation	uptake, retention	Imaging tracks the amount of labeled material found in the spleen and how long some remains. Disappearance from an organ need not mean destruction.	@complex-clearance @splenic-filter
+site.blood	fn.complex-disposal	observation	disappearance	An early decline of tracer in blood can reflect its movement into an organ. Some material may later return to the circulation.	@complex-clearance
+fn.persist	site.blood	observation	titers over time	Serial serum titers describe persistence of circulating antibody activity. They cannot by themselves identify the cells that sustain production.	@older-influenza @baff-vaccine
+site.nasal	fn.restore-organ	observation	sense of smell	Odor identification records a function affected by nasal disease. Its improvement need not reflect repair of any one tissue or neural pathway.	@nasal-course
+site.lung	fn.regain	observation	after lung illness	Recovery after a lung illness can be assessed by walking ability or reported symptoms. Neither measure isolates pulmonary physiology.	@lung-after-tb
+site.skin	fn.recruit-cells-into-tissue	observation	counts in skin	Cell counts at a skin site reflect accumulation over time. A count alone cannot distinguish movement into skin from longer survival or a lower rate of departure.	@local-signals @cell-recruitment
+site.blood	fn.renew-cells	observation	cells reappear	Populations can return to circulation on different schedules. A count over time cannot distinguish new production from redistribution.	@cell-turnover
+fn.checkpoint	mol.icos	observation	activation marker	After a change in checkpoint signaling, the frequency of T cells with high ICOS expression can change. Surface ICOS is a marker of activation. It does not quantify net inhibitory activity.	@checkpoint-colitis

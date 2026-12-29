@@ -173,6 +173,13 @@
     "clinical_role": "Regimen comparison"
   },
   {
+    "id": "drug.lexaptepid",
+    "group": "Signals between cells",
+    "note": "A hepcidin antagonist changed serum iron in a short randomized comparison. The nine-hour change and the later levels have different directions.",
+    "host": "lex-iron",
+    "host_role": "Direct comparison"
+  },
+  {
     "id": "pt.tralokinumab",
     "group": "Signals between cells",
     "note": "A vaccine trial measured a serum response. A pooled safety analysis counted skin infections requiring systemic treatment under a separate definition.",
@@ -1316,6 +1323,13 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "pt.pectin",
+    "group": "Allergen exposure and nutrition",
+    "note": "Two reports from the same dietary trial describe permeability, secretory antibodies and fecal profiles. They share participants.",
+    "host": "pectin-passage",
+    "host_role": "Direct comparison"
+  },
+  {
     "id": "pt.peanut-oit",
     "group": "Allergen exposure and nutrition",
     "note": "The food challenge measured tolerance of a specified amount during treatment. The respiratory safety table also included adults, reported separately.",
@@ -1388,7 +1402,8 @@
     "group": "Signals between cells",
     "note": "A randomized comparison in mild asthma measured cell numbers. A second report used biopsies from the same study. A separate challenge study followed selected responders.",
     "host": "il5-airway",
-    "host_role": "Direct comparison"
+    "host_role": "Direct comparison",
+    "reference_row": 24
   },
   {
     "id": "pt.selnoflast",

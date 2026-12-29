@@ -1,6 +1,6 @@
 # IKHIS · Evidence review
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -18,22 +18,24 @@ Additional material includes individual tables, excerpts, registry results, auth
 
 ## Original observations by family
 
-Within each family an observation counts once. An observation can inform several families.
+The original observations are grouped by the current families. Within each family an observation counts once. An observation can inform several families.
 
 | Family | Baseline | Article or manuscript | Additional material | Abstract only |
 |---|---:|---:|---:|---:|
 | [Renewal](ATLAS.md#f01) | 28 | 9 | 16 | 3 |
 | [Interfaces](ATLAS.md#f02) | 17 | 3 | 10 | 4 |
-| [Sensing](ATLAS.md#f03) | 9 | 2 | 7 | 0 |
-| [Coordination](ATLAS.md#f04) | 24 | 9 | 14 | 1 |
+| [Sensing and inflammation](ATLAS.md#f03) | 9 | 2 | 7 | 0 |
+| [Cell traffic](ATLAS.md#f04) | 18 | 6 | 12 | 0 |
 | [Presentation](ATLAS.md#f05) | 11 | 5 | 5 | 1 |
 | [Selection](ATLAS.md#f06) | 10 | 3 | 6 | 1 |
-| [Extracellular clearance](ATLAS.md#f07) | 18 | 3 | 11 | 4 |
+| [Complement and clearance](ATLAS.md#f07) | 18 | 3 | 11 | 4 |
 | [Cellular control](ATLAS.md#f08) | 19 | 11 | 8 | 0 |
 | [Antibody function](ATLAS.md#f09) | 52 | 13 | 38 | 1 |
-| [Memory](ATLAS.md#f10) | 25 | 3 | 21 | 1 |
-| [Regulation](ATLAS.md#f11) | 28 | 13 | 15 | 0 |
-| [Recovery](ATLAS.md#f12) | 19 | 5 | 11 | 3 |
+| [Memory](ATLAS.md#f10) | 37 | 9 | 27 | 1 |
+| [Regulation and tolerance](ATLAS.md#f11) | 16 | 7 | 9 | 0 |
+| [Repair and recovery](ATLAS.md#f12) | 19 | 5 | 11 | 3 |
+| [Signal exchange](ATLAS.md#f13) | 6 | 3 | 2 | 1 |
+| [Systemic responses](ATLAS.md#f14) | 0 | 0 | 0 | 0 |
 | **All distinct** | 245 | 75 | 153 | 17 |
 
 <a id="highlights"></a>

@@ -1,6 +1,6 @@
 # IKHIS · Infections and clinical outcomes
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -491,7 +491,7 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 
 - **FI-KT** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · Laboratory detection
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+  - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 - **PMID-25141276** · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibodies and effector cells](ATLAS.md#antibody-effector)
@@ -506,7 +506,7 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
   - Both arms · [Antibody in human milk](ATLAS.md#milk-antibodies)
 - **FI-KT** · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · Records, registry or codes
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+  - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Local and circulating responses](ATLAS.md#airway-timing)
 - **NCT01427309** · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Expansion and activation in later life](ATLAS.md#older-influenza)
@@ -623,7 +623,7 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 
 - **INPATIENT2011** · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3) · Records, registry or codes
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+  - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals)
 - **HK-HOUSEHOLDS** · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms) · Symptoms or diary
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibodies and effector cells](ATLAS.md#antibody-effector)
@@ -3158,7 +3158,7 @@ Related · [Sepsis and shock](#sepsis) · [Repeat clinical episodes](#repeat) ·
   - Both arms · [Blood signals around surgery](ATLAS.md#signals-surgery)
 - **DREWRY-SEPSIS** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · Clinical assessment
   - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
-  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread)
 - **NCT00973154** · [Secondary infections across sites](EVIDENCE.md#step-later) · Post-discharge assessment
   - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
   - Both arms · [Early stability and later illness](ATLAS.md#pneumonia-course)
@@ -3479,7 +3479,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 - **DREWRY-SEPSIS** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
-  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread)
 - **DRKS00010050** · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · Post-discharge assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
@@ -3959,7 +3959,7 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Both arms · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 - **FI-KT** · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
-  - Both arms · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+  - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Local and circulating responses](ATLAS.md#airway-timing)
 - **FREIBURG-ASPLENIA** · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · Adjudicated outcome
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
@@ -3995,7 +3995,7 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Both arms · [Cell-specific signal reception](ATLAS.md#interferon-response)
 - **PMID-34526357** · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
-  - Both arms · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
+  - Both arms · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance) · [Cell-specific signal reception](ATLAS.md#interferon-response)
 - **PMID-34526357** · [Recurrent serious infection](EVIDENCE.md#lupus-recurrence) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Immune complex handling](ATLAS.md#complex-clearance)
@@ -5195,7 +5195,7 @@ Related · [Testing, identification and carriage](#testing) · [Treatment use, c
   - Both arms · [Saliva and oral health](ATLAS.md#salivary-flow)
 - **DREWRY-SEPSIS** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · Clinical assessment
   - Matched · [Clinically documented infection](DICTIONARY.md#ev.clinically-documented-infection)
-  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+  - Both arms · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread)
 - **US-XLA-2006** · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier) · Recorded clinical history
   - Matched · [Infection counted by clinical syndrome](DICTIONARY.md#ev.syndrome-defined-infection)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)

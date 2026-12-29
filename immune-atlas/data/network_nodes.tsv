@@ -58,42 +58,42 @@ mol.tryptase	F03	3	1	Tryptase
 cell.ilc	F03	4	1	Innate lymphoid cell
 mol.tlr	F03	0	2	Toll-like receptor
 fn.sense-microbial	F03	1	2	Microbial sensing
-fn.distinguish-repeated	F03	2	2	Repeat sensing
+fn.distinguish-repeated	F03	2	2	Repeat response
 cell.pdc	F03	3	2	Plasmacytoid DC
 mol.bdca2	F03	4	2	BDCA2
 mol.hmgb1	F03	0	3	HMGB1
 fn.sense-injury	F03	1	3	Injury sensing
 fn.trigger-inflammation	F03	2	3	Inflammation
-mol.crp	F03	3	3	CRP
-mol.pct	F03	4	3	Procalcitonin
+mol.crp	F14	3	0	CRP
+mol.pct	F14	4	0	Procalcitonin
 mol.urate	F03	0	4	Urate
 mol.inflammasome	F03	1	4	Inflammasome
 mol.il1b	F03	2	4	IL-1β
 mol.il1	F03	3	4	IL-1
 mol.il1ra	F03	4	4	IL-1Ra
-mol.ifna	F04	0	0	IFN-α
-fn.respond-to-type-i-interferon	F04	1	0	Type I IFN response
-mol.ifnb	F04	2	0	IFN-β
-fn.circulate	F04	4	0	Circulation
-fn.release-mediators	F04	0	1	Mediator release
-mol.ifng	F04	1	1	IFN-γ
-mol.cxcl9	F04	2	1	CXCL9
-mol.cxcl10	F04	3	1	CXCL10
-mol.chemokine	F04	4	1	Chemokine
-mol.il6	F04	0	2	IL-6
-mol.tnf	F04	1	2	TNF
-mol.icam1	F04	2	2	ICAM-1
-fn.recruit-cells-into-tissue	F04	3	2	Recruitment
-fn.respond-chemokine	F04	4	2	Chemotaxis
+mol.ifna	F13	0	0	IFN-α
+fn.respond-to-type-i-interferon	F13	1	0	Type I IFN response
+mol.ifnb	F13	2	0	IFN-β
+fn.circulate	F04	1	0	Circulation
+fn.release-mediators	F13	1	1	Mediator release
+mol.ifng	F13	4	0	IFN-γ
+mol.cxcl9	F13	3	1	CXCL9
+mol.cxcl10	F13	4	1	CXCL10
+mol.chemokine	F13	4	2	Chemokine
+mol.il6	F13	0	3	IL-6
+mol.tnf	F13	2	2	TNF
+mol.icam1	F04	2	1	ICAM-1
+fn.recruit-cells-into-tissue	F04	3	1	Recruitment
+fn.respond-chemokine	F04	4	1	Chemokine response
 site.tendon-sheath	F04	0	3	Tendon sheath
 site.synovium	F04	1	3	Synovium
-mol.integrin	F04	2	3	Integrin
-mol.cd11a	F04	3	3	CD11a
-mol.cd18	F04	4	3	CD18
-mol.ox40l	F04	0	4	OX40 ligand
-fn.organize-contact	F04	1	4	Cell contact
-cell.stromal	F04	2	4	Stromal cell
-site.lymphatic	F04	3	4	Lymphatic vessel
+mol.integrin	F04	2	2	Integrin
+mol.cd11a	F04	1	2	CD11a
+mol.cd18	F04	3	2	CD18
+mol.ox40l	F04	4	3	OX40 ligand
+fn.organize-contact	F04	3	3	Cell contact
+cell.stromal	F04	2	3	Stromal cell
+site.lymphatic	F04	3	0	Lymphatic vessel
 cell.langerhans	F05	0	0	Langerhans cell
 cell.dc	F05	1	0	Dendritic cell
 site.node	F05	2	0	Draining node
@@ -135,7 +135,7 @@ cell.ctfh	F06	4	3	Circulating Tfh-like cell
 mol.cd40l	F06	1	4	CD40 ligand
 mol.il21	F06	2	4	IL-21
 mol.icos	F06	3	4	ICOS
-site.liver	F07	0	0	Liver
+site.liver	F14	0	0	Liver
 cell.kupffer	F07	1	0	Kupffer cell
 fn.complex-disposal	F07	2	0	Complex clearance
 cell.red	F07	3	0	Red blood cell
@@ -178,9 +178,9 @@ site.decidua	F08	1	4	Decidua
 cell.dnk	F08	2	4	Decidual NK cell
 mol.nkg2c	F08	3	4	NKG2C
 cell.carnk	F08	4	4	CAR NK cell
-fn.supplement	F09	0	0	Passive antibody
+fn.supplement	F09	0	0	Passive supply
 fn.produce-and-deploy-antibodies	F09	1	0	Antibody production
-fn.switch-class	F09	2	0	Class switching
+fn.switch-class	F06	2	5	Class switching
 mol.aid	F09	3	0	AID
 cell.plasmablast	F09	4	0	Plasmablast
 fn.neutralize	F09	0	1	Neutralization
@@ -212,14 +212,13 @@ cell.gd	F10	0	2	γδ T cell
 cell.memory-t	F10	1	2	Memory T cell
 cell.tem	F10	2	2	Effector memory T cell
 cell.tcm	F10	3	2	Central memory T cell
-fn.retain-and-organize-cells-at-a-site	F10	0	3	Local retention
+fn.retain-and-organize-cells-at-a-site	F04	2	4	Local retention
 cell.trm	F10	1	3	Resident memory T cell
 fn.tissue-memory	F10	2	3	Local memory
 fn.innate-recall	F10	2	4	Innate memory
 cell.monocyte	F10	3	4	Monocyte
-mol.hepcidin	F11	0	0	Hepcidin
-mol.ferritin	F11	1	0	Ferritin
-fn.limit-injury	F11	2	0	Injury limitation
+mol.hepcidin	F14	1	1	Hepcidin
+mol.ferritin	F14	0	1	Ferritin
 mol.il10	F11	3	0	IL-10
 fn.regulate-intestinal-inflammation	F11	4	0	Gut regulation
 mol.c1inh	F11	0	1	C1 inhibitor
@@ -251,7 +250,7 @@ mol.timp1	F12	2	1	TIMP-1
 fn.restore-organ	F12	4	1	Organ recovery
 site.csf	F12	0	2	Cerebrospinal fluid
 fn.resolve-inflammation	F12	1	2	Resolution
-fn.efferocytosis	F12	2	2	Efferocytosis
+fn.efferocytosis	F07	0	0	Efferocytosis
 fn.limit-damage	F12	3	2	Tissue protection
 fn.regain	F12	4	2	Functional recovery
 mol.hsd1	F12	0	3	11β-HSD1
@@ -263,9 +262,9 @@ site.alveoli	F12	2	4	Alveolar space
 site.lung	F12	3	4	Lung
 mol.csf3	F01	1	3	G-CSF
 mol.rara	F01	3	2	RARα
-mol.il13	F03	0	0	IL-13
-mol.sele	F04	3	0	E-selectin
-cell.endothelium	F04	4	4	Endothelial cell
+mol.il13	F13	0	1	IL-13
+mol.sele	F04	0	1	E-selectin
+cell.endothelium	F04	1	1	Endothelial cell
 mol.cd80	F05	0	1	CD80
 mol.il21r	F06	2	3	IL-21R
 mol.stat3	F06	4	0	STAT3
@@ -287,13 +286,26 @@ mol.humanin	F12	4	4	Humanin
 mol.il4	F06	0	0	IL-4
 mol.cd34	F01	2	5	CD34
 mol.thpo	F01	1	5	Thrombopoietin
-mol.il5	F03	4	5	IL-5
-mol.ccl11	F04	3	5	CCL11
-mol.cxcl8	F04	2	5	CXCL8
+mol.il5	F13	1	2	IL-5
+mol.ccl11	F13	3	2	CCL11
+mol.cxcl8	F13	4	3	CXCL8
 site.phagosome	F07	0	5	Phagosome
 cell.gc-b	F06	4	4	GC B cell
 fn.affinity-maturation	F06	0	3	Affinity maturation
 fn.block-ige	F11	3	4	IgE competition
 site.airway-matrix	F12	4	3	Airway matrix
-mol.il31	F03	0	5	IL-31
+mol.il31	F13	0	2	IL-31
 mol.nlrp3	F03	1	5	NLRP3
+site.lumen	F02	2	5	Gut lumen
+mol.il6r	F13	1	3	IL-6 receptor α
+fn.receive-signal	F13	2	3	Signal reception
+cell.hepatocyte	F14	1	0	Hepatocyte
+fn.acute-phase	F14	2	0	Acute-phase response
+mol.haptoglobin	F14	3	1	Haptoglobin
+mol.ferroportin	F14	1	2	Ferroportin
+fn.redistribute-iron	F14	2	2	Iron availability
+mol.transferrin	F14	3	2	Transferrin
+fn.incorporate-iron	F14	4	2	Iron incorporation
+mol.pge2	F14	1	3	Prostaglandin E₂
+site.hypothalamus	F14	2	3	Hypothalamus
+fn.fever	F14	3	3	Fever generation

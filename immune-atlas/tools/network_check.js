@@ -46,6 +46,13 @@ async function checkNetwork(){
     check(all(shape+" .m-arc").length===net.overview.length,"wrong overview");
   }
   for(const e of net.overview) search(e.label,edgeId(e));
+  for(const k of ["fn.limit-injury","Injury limitation"])search(k,"fn.limit-damage");
+  route("#network/fn.limit-injury");
+  check(by("#map-copy").textContent.includes("earlier “Injury limitation” entry"),"retired function");
+  for(const old of ["fn.limit-activation","fn.limit-damage"]){
+    route("#network/fn.limit-injury~"+old);
+    check(by("#map-copy").textContent.includes("one source of injury"),"retired link to "+old);
+  }
   for(const [s,k] of [["Neutrophils","cell.neutrophil"],["T cells","cell.t"],["B cells","cell.b"],
     ["IgA","mol.iga"],["γδ T cell","cell.gd"],["PMID 16421365","s/16421365"],
     ["C3a and C5a","fn.activate-complement~fn.trigger-inflammation"],["IFN-β","mol.ifnb"]])search(s,k);
@@ -77,8 +84,17 @@ async function checkNetwork(){
   for(const e of gaps)check(by("details a[href='#network/"+edgeId(e)+"']"),"missing step without control "+edgeId(e));
   for(const r of net.regions) {
     jump(r.id);
+    const home=new Set(net.nodes.filter(n=>n.family===r.id).map(n=>n.id));
+    check(all(".m-node.lit").length===home.size,"family highlight "+r.id);
+    const expected=net.links.filter(e=>home.has(e.source)||home.has(e.target)).map(edgeId);
+    const visible=new Set(all(".m-edge.lit").map(e=>e.dataset.link));
+    check(visible.size===expected.length&&expected.every(k=>visible.has(k)),"family connections "+r.id);
     jump("region/"+r.id);
     check(by("#map-panel a[href='#network/q/"+r.example+"']"),"no example "+r.id);
+    const family=F.get(r.id);
+    check(all(".map-function-group").length===family.branches.length,"branch count "+r.id);
+    for(const k of family.branches.flatMap(b=>b.functions))
+      check(by(".map-function-group a[href='#network/"+k+"']"),"missing function "+k);
     const p=net.paths.find(item=>item.id===r.id);
     const key="path/"+r.id;
     jump(key);
@@ -127,7 +143,7 @@ async function checkNetwork(){
   };
   const nullResult=r=>["No clear difference","No response detected","Inconclusive"].includes(r.direction);
   verifyList("",tests);
-  check(all(".ex-list").length===12,"missing family in experiment index");
+  check(all(".ex-list").length===net.regions.length,"missing family in experiment index");
   search("bcma-compartments","experiment/bcma-compartments");
   verifyList("?group=Controlled",tests.filter(x=>x.group==="Controlled"));
   verifyList("?group=Model+reference",tests.filter(x=>x.group==="Model reference"));
@@ -207,6 +223,11 @@ async function checkNetwork(){
   for(const n of net.nodes){
     jump(n.id);
     check(by("#map-copy").textContent.includes(T.get(n.id).definition),"missing definition "+n.id);
+    const gap=T.get(n.id).gap;
+    if(gap){
+      check(by("#map-copy").textContent.includes(gap.reason),"missing gap "+n.id);
+      check(by(".function-gap a[href='#network/q/"+gap.question+"']"),"missing comparison for gap "+n.id);
+    }
     if(!local())toggle();
     const neighborIds=net.links.filter(e=>e.source===n.id||e.target===n.id).map(edgeId);
     contains(".map-local [data-target]",neighborIds,"neighbors "+n.id);

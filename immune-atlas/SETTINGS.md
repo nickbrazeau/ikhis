@@ -1,6 +1,6 @@
 # IKHIS · Clinical settings
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -1219,7 +1219,7 @@ Population studies follow kidney and other organ recipients. Influenza trials co
 
 Dictionary · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [High-dose influenza vaccine](DICTIONARY.md#pt.enhanced-flu) · [MF59-adjuvanted influenza vaccination](DICTIONARY.md#pt.mf59) · [Additional vaccine dose](DICTIONARY.md#pt.booster)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
 
 - FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
 - FI-KT · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
@@ -1999,7 +1999,7 @@ A national cohort identified newly diagnosed lupus and comparison participants f
 
 Dictionary · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance) · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 - PMID-34526357 · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission)
 - PMID-34526357 · [First admission for serious infection](EVIDENCE.md#lupus-adjustment)
@@ -2722,7 +2722,7 @@ Adults entered intensive care with sepsis or another critical illness. Some stud
 
 Dictionary · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf)
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 - DREWRY-SEPSIS · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
 - VAN-VUGHT-ICU · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)

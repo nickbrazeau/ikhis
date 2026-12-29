@@ -285,15 +285,18 @@ const networkFocus=(()=>{
     return {g,w,h:top,caption:what,page:start/step,pages:Math.ceil(count/step),
       range:(start+1)+"–"+(start+rows.length)+" of "+count};
   }
-  // Keep the twelve landmarks selectable when the filter panel occupies
+  // Keep the landmarks selectable when the filter panel occupies
   // half a phone screen. Counts use contrasts and never imply sample size.
   function families(counts,available,height) {
-    const tall=height>available*.96, cols=tall?3:4;
+    const tall=height>available*.96, byRow=grouped(n.regions,r=>[r.row]);
+    const longest=Math.max(...[...byRow.values()].map(row=>row.length));
+    const cols=tall?byRow.size:longest, rows=tall?longest:byRow.size;
     const w=Math.max(available,cols*103),cw=w/cols;
-    const dy=Math.min(151,Math.max(81,height*cols/12)), h=12/cols*dy;
+    const dy=Math.min(151,Math.max(86,height/rows)), h=rows*dy;
     let g="";
     for(const r of regions.values()){
-      const x=((tall?r.row:r.col)+.5)*cw, y=((tall?r.col:r.row)+.5)*dy;
+      const place=r.col+(longest-byRow.get(r.row).length)/2;
+      const x=((tall?r.row:place)+.5)*cw,y=((tall?place:r.row)+.5)*dy;
       const n=counts.get(r.id)?.length||0;
       const size=Math.min(16,Math.max(12,cw*.105)), lines=wrap(r.title,cw-8,size);
       const c=n?"#"+r.color:muted;

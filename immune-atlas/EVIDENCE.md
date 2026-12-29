@@ -1,12 +1,12 @@
 # IKHIS · Observation ledger
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-1122 HOST · 933 PATHOGEN · 128 CONTEXT
+1138 HOST · 933 PATHOGEN · 128 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -232,7 +232,7 @@ Article results and figures · Results and Figure 6a–b
 
 [Earlier record · P06-H2](INVENTORY.md#p06-h2)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-h2)
 
@@ -279,7 +279,7 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover)
 <a id="monocyte-return"></a>
 ### monocyte-return · Order of monocyte return after a temporary fall
 
-**Classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later.** Figure 2C displays group means and standard errors. Three people contributed the post-challenge series.
+**After the initial fall in circulating counts, classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later.** Figure 2C displays group means and standard errors. Three people contributed the post-challenge series.
 
 - Human inflammatory challenge · Healthy volunteers in the human challenge component · Peripheral blood
 - Index · Healthy volunteers · Noninfectious challenge · Cell abundance · Blood or serum
@@ -291,6 +291,8 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover)
 [Patel 2017](SOURCES.md#28606987) · PMID-28606987 · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/)
 
 Article and tables · Figure 2B–D and human results on sequential repopulation.
+
+[Experimental comparison · Which monocytes returned to blood first?](EXPERIMENTS.md#monocyte-recovery)
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
@@ -484,6 +486,8 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
 
 Article and tables · Figure 3A and Results, CD38 expression
 
+[Experimental comparison · Did the local marker differ across nodes?](EXPERIMENTS.md#paired-node-help)
+
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#node-tfh)
@@ -660,6 +664,8 @@ Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
 Article results and figures · Results and Figures 1–2, initial clearance and hepatic uptake
 
+[Experimental comparison · Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution)
+
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
 [Measurement index and dictionary terms](MEASURES.md#complex-blood)
@@ -679,6 +685,8 @@ Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 [Davies 1992](SOURCES.md#1430231) · PMID-1430231 · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/)
 
 Article results and figures · Results, splenic uptake and retention, Figure 7A–B
+
+[Experimental comparison · Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution)
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter)
 
@@ -747,6 +755,8 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 [Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/)
 
 Article results and figures · Methods and Figure 2, top panels
+
+[Experimental comparison · Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
@@ -1702,6 +1712,8 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Article and tables · Table 1, Figure 3 and cytokine response text citing Figure S1B
 
+[Experimental comparison · How early did circulating proteins change?](EXPERIMENTS.md#vaccine-early)
+
 > Catalog note · The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group.
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Early inflammatory signals](ATLAS.md#early-signals)
@@ -1834,13 +1846,15 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 - Local challenge with biopsies at three times · Allergic and nonallergic participants · Skin
 - Index · Mixed populations · Noninfectious challenge · Cell abundance · Skin
 - Comparison — Nonallergic versus allergic participants after a local CCL5 signal
-- Denominator — Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison.
+- Denominator — Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison. Figure 1B reports n = 4–7 for the time course without a separate count for each group at each visit.
 - Window — 30 minutes, 6 hours and 24 hours
 - Limits — The enrollment totals cannot be assumed for every time point. Similar means at the final measurement obscured an earlier difference. The study did not assess a clinical infection outcome.
 
 [Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/)
 
-Article results and figures · Table I, statistics, Results on leukocyte recruitment and Figure 1. Abstract for the exact 24-hour means.
+Article results and figures · Table I, statistics, Results on leukocyte recruitment and Figure 1B and legend. Abstract for the exact 24-hour means.
+
+[Experimental comparison · When did eosinophils accumulate in skin?](EXPERIMENTS.md#skin-kinetics)
 
 > Catalog note · Table I describes the 20 participants. The skin time course includes a subset, with six allergic participants described in the Results. The article reports means and standard errors. The exact 24-hour values are given in the abstract.
 
@@ -1949,6 +1963,8 @@ Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redi
 [Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/)
 
 Article results and figures · Figure 2A–C and Results on remaining skin T cells. Table I describes the full treatment series.
+
+[Experimental comparison · Were memory T cells still detectable in skin when blood T cells were undetectable?](EXPERIMENTS.md#skin-persistence)
 
 > Catalog note · Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.
 
@@ -2255,6 +2271,8 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
 Abstract and dissertation evidence · Journal abstract. Baumann pp. 55–56 for the treatment interval. Schefold, section 2.2, p. 18 for day 9. Zimmer, pp. 31 and 43, Table 10 for deaths by visit.
+
+[Experimental comparison · Did a class II surface marker recover?](EXPERIMENTS.md#monocyte-class-ii)
 
 > Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.
 
@@ -2629,7 +2647,7 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 <a id="graft-repertoire"></a>
 ### graft-repertoire · Early changes in T-cell receptor diversity
 
-**CD8 repertoire complexity increased at one month in all four. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair.** These are counts of clones from a selected receptor family. They do not give an interval for the frequency of this pattern across children.
+**CD8 repertoire complexity increased at one month in all four, fell at the later assessment and increased again at nine months. Recovery was delayed in one infant. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair.** These are counts of clones from a selected receptor family. They do not give an interval for the frequency of this pattern across children.
 
 - Longitudinal receptor repertoire study · Patients with severe combined immunodeficiency undergoing stem cell transplantation · Blood T cells
 - Index · Inborn disorder · Reconstitution or replacement · Clonal composition · Blood or serum
@@ -2641,6 +2659,8 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 [Okamoto 2007](SOURCES.md#17374134) · PMID-17374134 · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/)
 
 Article results and figure legend · Results on complexity and sequence sharing, Figures 3 and 5
+
+[Experimental comparison · How did receptor diversity change after grafting?](EXPERIMENTS.md#graft-diversity)
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -2938,6 +2958,8 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
 Article results and figures · Donor description and Results accompanying Figure 3 and supplemental Figure 2
 
+[Experimental comparison · Which red cells remained in the spleen?](EXPERIMENTS.md#splenic-retention)
+
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
 [Measurement index and dictionary terms](MEASURES.md#spleen-filter)
@@ -3027,12 +3049,12 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 [Measurement index and dictionary terms](MEASURES.md#capita-opsonic)
 
 <a id="pnh-activity"></a>
-### pnh-activity · Functional hemolytic activity during treatment
+### pnh-activity · LDH by residual hemolytic activity during treatment
 
 **184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.** P = .002 for lower LDH with low activity. In the longitudinal model, CH50 increased by 1.4% per 100 IU/L increase in LDH (95% CI 0.03–2.7).
 
 - Serial clinical and functional monitoring · People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab · Serum and blood markers
-- Index · Immunomodulatory therapy · Functional test on a sample · Cellular activity · Blood or serum
+- Index · Immunomodulatory therapy · Functional test on a sample · Multiple readouts · Blood or serum
 - Comparison — Samples with activity below the study criterion versus those with measurable residual activity
 - Denominator — 364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15.
 - Window — October 2010 to February 2012. Analysis after at least six months of treatment.
@@ -3041,6 +3063,8 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 [Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
 
 Article and tables · Study design and Statistical analysis. Results, p. 778, Figure 2A and accompanying text. The longitudinal model accounts for repeat measurements and the lower measurement limit.
+
+[Experimental comparison · How did LDH differ between groups of blood samples?](EXPERIMENTS.md#terminal-residual)
 
 > Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
 
@@ -4268,6 +4292,8 @@ Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-co
 
 Article and tables · Table 2 and Figures 2–4, responses over time and by age
 
+[Experimental comparison · How long did the measured boost last?](EXPERIMENTS.md#zoster-recall-response)
+
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 [Measurement index and dictionary terms](MEASURES.md#sps-recall)
@@ -4287,6 +4313,8 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 [McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-TONSIL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/)
 
 Article and tables · Figure 2A–B and tonsil results
+
+[Experimental comparison · Recall in tonsil after childhood priming](EXPERIMENTS.md#pertussis-tonsil)
 
 > Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
 
@@ -4309,6 +4337,8 @@ Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 [McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-NASAL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/)
 
 Article and tables · Figure 2C–D and nasal tissue results
+
+[Experimental comparison · Recall in nasal tissue after childhood priming](EXPERIMENTS.md#pertussis-nasal)
 
 > Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
 
@@ -4566,6 +4596,8 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 Article and tables · Figure 2 and Results, negative stratum. Counts checked against NCT00329784 outcome 1.
 
+[Experimental comparison · Peanut allergy at age five](EXPERIMENTS.md#leap-negative)
+
 > [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
 > Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
@@ -4639,6 +4671,8 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 [Du Toit 2016](SOURCES.md#26942922) · NCT01366846 · [PMID 26942922](https://pubmed.ncbi.nlm.nih.gov/26942922/)
 
 Article and tables · Figure 1 and outcome ascertainment. Counts checked against NCT01366846 outcome 2.
+
+[Experimental comparison · After a year of avoidance](EXPERIMENTS.md#leap-avoidance)
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -4988,6 +5022,8 @@ Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
 Article and tables · Figure 3, immune analyses and limitations
 
+[Experimental comparison · Does a change in regulatory cell frequency establish tolerance?](EXPERIMENTS.md#regulatory-frequency)
+
 > Source note · The methods describe complete samples for 46 and 48 participants. The limitations section gives 42 and 47 for the mechanistic substudy. The clinical endpoint used the randomized groups.
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
@@ -5211,18 +5247,20 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 <a id="ipi-icos"></a>
 ### ipi-icos · CD4 cells with high ICOS expression
 
-**The investigators observed increases in circulating and tumor-associated ICOS-high CD4 cells after therapy.** Descriptive result. No interval was extracted.
+**The frequency of ICOS-high CD4 cells rose in blood at both visits. In a separate comparison, it was higher in treated than untreated tumor tissue.** Blood, P = 0.036 at each visit versus pretreatment. Tumor tissue, P = 0.004 between groups. No intervals were extracted.
 
 - Small clinical study with blood and surgical tissue monitoring · Adults with localized bladder cancer receiving preoperative ipilimumab · Blood and tumor tissue
 - Index · Immunomodulatory therapy · Treatment in clinical care · Cell state or expression · Blood with paired assessment
-- Comparison — After therapy versus baseline or comparison tissue
-- Denominator — 12 participants across two treatment cohorts. Surgical sample availability varied.
-- Window — Preoperative treatment and surgery
+- Comparison — Blood after therapy versus pretreatment in the same cohort. Tumor tissue after therapy versus untreated tissue.
+- Denominator — 12 participants across two treatment cohorts. Figure 3B follows six patients in blood. Figure 1B compares five treated and ten untreated tumor samples.
+- Window — Preoperative treatment and surgery. Figure 3 compares blood at weeks three and seven with pretreatment.
 - Limits — The two small cohorts differed in exposure. The separate retrospective melanoma analysis in the paper is excluded here. This study did not examine the gut immune response.
 
 [Carthon 2010](SOURCES.md#20460488) · PMID-20460488 · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/)
 
-Article and tables · Figures 1–3, presurgical population
+Article and tables · Results and Figures 3B (serial blood) and 1B (tumor tissue), CD4 analyses in the presurgical study.
+
+[Experimental comparison · An activation marker after CTLA-4 blockade](EXPERIMENTS.md#checkpoint-marker)
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
@@ -5536,6 +5574,8 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Article and tables · Figure 2 and primary outcome table
 
+[Experimental comparison · Mobility and symptoms after rehabilitation](EXPERIMENTS.md#walking-recovery)
+
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
 [Measurement index and dictionary terms](MEASURES.md#uganda-walk)
@@ -5548,13 +5588,15 @@ Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 - Randomized single-center trial with blinded outcome assessment · Adults in Uganda with post-tuberculosis lung disease · Patient questionnaire
 - Index · Disease cohort · Rehabilitation or supportive care · Symptoms or reactivity · Whole person
 - Comparison — Pulmonary rehabilitation versus usual care
-- Denominator — Modified intention-to-treat secondary analysis from the trial of 114
+- Denominator — Of 114 randomized, 92 had both walk assessments and entered the modified analysis, 48 in rehabilitation and 44 in usual care. The number with complete questionnaire items was not separately extracted.
 - Window — At baseline and six weeks
 - Limits — Lower scores indicate less impact. This modified intention-to-treat secondary analysis differs from the primary walk test and includes a questionnaire originally developed for another respiratory disease.
 
 [Katagira 2026](SOURCES.md#41796938) · ISRCTN18256843 · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/)
 
 Article and tables · Secondary outcome table, CAT row
+
+[Experimental comparison · Mobility and symptoms after rehabilitation](EXPERIMENTS.md#walking-recovery)
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
@@ -5660,6 +5702,10 @@ Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
 Article and tables · Table 2 and Figure 2A,D
 
+[Experimental comparison · Different responses over a series of blood draws](EXPERIMENTS.md#step-blood)
+
+Follow-up · [An early blood result and later reports in STEP](FOLLOWUP.md#step-time)
+
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#step-proteins)
@@ -5679,6 +5725,8 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 [Raess 2021](SOURCES.md#34031890) · NCT00973154 · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/)
 
 Article and tables · Table 2 and Figure 2C
+
+[Experimental comparison · Different responses over a series of blood draws](EXPERIMENTS.md#step-blood)
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
@@ -6357,7 +6405,7 @@ Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 [Measurement index and dictionary terms](MEASURES.md#prose-surface)
 
 <a id="lilac-skin"></a>
-### lilac-skin · Receptor localization, blood response genes and tissue inflammation
+### lilac-skin · Normalization of raised MxA staining in skin lesions
 
 **Baseline lesional MxA was elevated in 6/7 treated participants and 3/4 controls. By week four, MxA had normalized in all but one of the six and none of the three. Blood response genes and lesional inflammation also declined.** Descriptive comparison in the baseline-high subset. No between-group interval extracted.
 
@@ -6371,6 +6419,8 @@ Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 [Furie 2019](SOURCES.md#30645203) · NCT02106897 · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/)
 
 Article results and figures · Results and Figures 5–6, lupus cohort and skin comparisons
+
+[Experimental comparison · How often did elevated lesion MxA normalize?](EXPERIMENTS.md#interferon-skin)
 
 > Catalog note · Part 2 included 12 adults with lupus. Table 2 gives their mean age as 41.8 years (SD 12.3). Only 11 had evaluable skin assessments. The volunteers described in Table 1 are a different population.
 
@@ -6395,6 +6445,8 @@ Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-sourc
 [Furie 2025](SOURCES.md#40488251) · NCT02847598-A · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/)
 
 Article and tables · Table 1, part A, week 24
+
+[Experimental comparison · A circulating protein and a gene score](EXPERIMENTS.md#interferon-blood)
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
@@ -6783,18 +6835,20 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 <a id="flu-age-persist"></a>
 ### flu-age-persist · Serum antibody responses at four weeks and one year
 
-**The higher-antigen formulation produced larger antibody responses at day 28. The groups had similar responses at day 365.** Descriptive result. No interval was extracted.
+**The higher-antigen formulation produced larger antibody responses at day 28. The groups had similar responses at day 365.** Figure 1 displays 95% confidence intervals. Exact limits were not extracted.
 
 - Randomized vaccination study with immune subgroups · Community adults 65 and over in Nashville enrolled before the 2010–11 season · Blood and serum
 - Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — High-dose versus standard-dose inactivated influenza vaccine
-- Denominator — 105 randomized, 53 versus 52. Cellular analyses included subsets of 12–26 per group.
+- Denominator — 105 randomized, 53 versus 52. Figure 1 reports serum samples from 51 vs 52 at baseline and 49 vs 51 at each later visit. Separate cellular analyses included subsets of 12–26 per group.
 - Window — Days 28 and 365
 - Limits — Later responses may also reflect intervening exposures. A failure to detect separation in this study is not a test of equivalence.
 
 [Kim 2016](SOURCES.md#27473306) · NASHVILLE-2010-IIV · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/)
 
-Article and tables · Figure 1B and results on serum titers
+Article and tables · Figure 1A–B, sample counts, antibody ratios and results on serum titers
+
+[Experimental comparison · Does the early antibody difference last for a year?](EXPERIMENTS.md#titer-duration)
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
@@ -6849,7 +6903,7 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 **Functional C1 inhibitor rose promptly after replacement. C4 reached the normal range by 24 hours. Mean total daily swelling scores were 0.191 during replacement vs 0.500 during placebo.** Standard errors for the daily scores were 0.044 and 0.089, P &lt; .001 by analysis of variance.
 
-- Placebo-controlled studies of prevention and acute attacks · Patients with hereditary angioedema and reduced functional C1 inhibitor · Plasma and swelling symptoms
+- Randomized, double-blind crossover comparison of prophylaxis. The report also describes a separate acute-attack study. · Patients with hereditary angioedema and reduced functional C1 inhibitor · Plasma and swelling symptoms
 - Index · Inborn disorder · Reconstitution or replacement · Multiple readouts · Blood with paired assessment
 - Comparison — C1 inhibitor replacement versus placebo
 - Denominator — Six participants in a crossover comparison, with 90 daily observations per period. Four participants continued androgen therapy.
@@ -6858,7 +6912,9 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 [Waytes 1996](SOURCES.md#8628358) · PMID-8628358 · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/)
 
-Article and tables · Prophylaxis study, Figure 1 and Table 1, total daily symptom score
+Article and tables · Methods and results of the prophylaxis study, Figure 1 and Table 1, total daily symptom score
+
+[Experimental comparison · Activity and swelling during C1 inhibitor replacement](EXPERIMENTS.md#inhibitor-replacement)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -8176,6 +8232,8 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 Article and tables · Table 2, unstimulated flow, Figure 2C and Discussion
 
+[Experimental comparison · How much saliva reached the surface?](EXPERIMENTS.md#saliva-flow)
+
 > [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
 
 Questions · [Symptoms and gland function](ATLAS.md#gland-response)
@@ -9282,6 +9340,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 Article and tables · Table 4, chronic lymphocytic leukemia, three-month column
 
+[Experimental comparison · How much IgG circulates after replacement?](EXPERIMENTS.md#supplied-igg)
+
 [Earlier record · P05-H6](INVENTORY.md#p05-h6)
 
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
@@ -9306,7 +9366,7 @@ Article results and figures · Results, opening paragraph and Figure 1
 
 [Earlier record · P06-H1](INVENTORY.md#p06-h1)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#flu27-groups)
 
@@ -9372,7 +9432,7 @@ Article results and figures · Results, Figure 6e and Extended Data Figure 9d
 
 [Earlier record · P06-H5](INVENTORY.md#p06-h5)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#flu27-later)
 
@@ -10198,6 +10258,8 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 Article results and figures · Figure 2C–E and results on receptor excision circles
 
+[Experimental comparison · Recent thymic output or a changing cell mixture?](EXPERIMENTS.md#graft-circles)
+
 > Source note · The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller.
 
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
@@ -10220,6 +10282,8 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 Article and tables · Tables 1 and 3, chronic symptom row and missing-data analyses
 
+[Experimental comparison · Recovery as described by five-year survivors](EXPERIMENTS.md#graft-late-health)
+
 Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
 [Measurement index and dictionary terms](MEASURES.md#bmt0201-symptoms)
@@ -10239,6 +10303,8 @@ Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 [Lee 2016](SOURCES.md#27532508) · BMT-CTN-0201 · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/)
 
 Article and tables · Tables 1 and 3, adjusted psychological well-being scores
+
+[Experimental comparison · Recovery as described by five-year survivors](EXPERIMENTS.md#graft-late-health)
 
 Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
@@ -10354,6 +10420,8 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 Article and tables · Table 1, Figures 1 and 2, results on the timing of whole-blood assays
 
+[Experimental comparison · Was the difference present before surgery?](EXPERIMENTS.md#bypass-output)
+
 > Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
 
 Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass)
@@ -10440,11 +10508,13 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 - Comparison — Myeloid cells from the two participant groups compared on a common responder population
 - Denominator — Cells from four patients and four controls in Figure 2B. The responding T cells were from healthy donors.
 - Window — Laboratory comparison on a small subset
-- Limits — The cellular assay did not include all 67 patients. More cells of a given phenotype in the blood need not mean greater suppression per cell.
+- Limits — The larger study sampled 74 patients and included 67 in its longitudinal analysis. The cell comparison used four patients and four controls. A higher blood frequency need not mean greater suppression per cell.
 
 [Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
 
 Article and tables · Figure 2A–B, including its sample counts
+
+[Experimental comparison · Do myeloid cells differ in their suppression of T-cell division?](EXPERIMENTS.md#myeloid-suppression)
 
 Follow-up · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
 
@@ -13634,13 +13704,15 @@ Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 - Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Standardized smell assessment
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Airway
 - Comparison — Tezepelumab versus placebo
-- Denominator — 203 vs 205 assigned. Longitudinal analysis of the trial population.
+- Denominator — 203 vs 205 assigned. Observed scores in 197 vs 204 at baseline, 190 vs 198 at week 4 and 177 vs 148 at week 52.
 - Window — Changes at weeks 4 and 52
-- Limits — Higher scores indicate more correct identifications. A gain in the average score does not imply that all participants left the anosmia category.
+- Limits — This prespecified secondary analysis used a longitudinal model. Higher scores indicate more correct identifications. A gain in the average score does not imply that everyone left the anosmia category.
 
 [Mullol 2026](SOURCES.md#41493192) · NCT04851964 · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/)
 
 Article results and figures · Results, UPSIT, Figure 2 and statistical analysis.
+
+[Experimental comparison · Smell identification and the threshold for loss of smell](EXPERIMENTS.md#smell-return)
 
 Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 
@@ -13656,11 +13728,13 @@ Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 - Comparison — Tezepelumab versus placebo
 - Denominator — 149 vs 132 with complete longitudinal data from groups of 203 and 205
 - Window — Baseline and week 52
-- Limits — The analysis excludes participants missing any required score. A difference in prevalence does not supply individual transition counts.
+- Limits — This post hoc analysis excludes participants missing a required score. A difference in prevalence does not supply individual transition counts.
 
 [Mullol 2026](SOURCES.md#41493192) · NCT04851964 · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/)
 
 Article results and figures · Results, anosmia paragraph and Figure 3.
+
+[Experimental comparison · Smell identification and the threshold for loss of smell](EXPERIMENTS.md#smell-return)
 
 Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 
@@ -14350,6 +14424,8 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 Article and tables · Pharmacodynamics and Figure 5A
 
+[Experimental comparison · Activity falls as a component rises](EXPERIMENTS.md#cad-activity)
+
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
 [Measurement index and dictionary terms](MEASURES.md#cadenza-path)
@@ -14369,6 +14445,8 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 [Röth 2022](SOURCES.md#35687757) · CADENZA · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/)
 
 Article and tables · Pharmacodynamics and Figure 5B
+
+[Experimental comparison · Activity falls as a component rises](EXPERIMENTS.md#cad-activity)
 
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
@@ -14535,6 +14613,8 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 [Mahida 2021](SOURCES.md#34112730) · AM-ARDS · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/)
 
 Article results and figures · Sample flow in results and Figure 1A
+
+[Experimental comparison · Uptake of dying cells by alveolar macrophages](EXPERIMENTS.md#alveolar-clearance)
 
 Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
 
@@ -14747,6 +14827,8 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 [Frerichs 2020](SOURCES.md#31558675) · NCT00574288 · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/)
 
 Article results and figures · Results and Figure 1B–C
+
+[Experimental comparison · Which plasma cells remained detectable?](EXPERIMENTS.md#marrow-cells)
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
 
@@ -16532,6 +16614,8 @@ Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 Article results and figures · Results, flow paragraph and Figure 1. Results, Iron incorporation, comparisons at each start and at day 28.
 
+[Experimental comparison · When was the tracer given?](EXPERIMENTS.md#iron-timing)
+
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
 
 > Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
@@ -18066,6 +18150,8 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 Article and tables · Tables 1 and 3, persistent diarrhea and Results p. 292.
 
+[Experimental comparison · Do two measures of permeability agree?](EXPERIMENTS.md#zinc-probes-long)
+
 > Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
 
 > Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
@@ -18113,6 +18199,8 @@ Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-pr
 [Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
 
 Article and tables · Table 3, persistent diarrhea, lactulose/mannitol.
+
+[Experimental comparison · Do two measures of permeability agree?](EXPERIMENTS.md#zinc-probes-long)
 
 > Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
 
@@ -20139,20 +20227,22 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 [Measurement index and dictionary terms](MEASURES.md#prepare-rise)
 
 <a id="prepare-transfer"></a>
-### prepare-transfer · Cord to maternal ratio of binding IgG at delivery
+### prepare-transfer · Newborn to maternal ratio of binding IgG around delivery
 
-**Cord to maternal ratios were 1.17 vs 1.43. The corresponding cord geometric means were 9,501 vs 752 in assay units.** 95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the cord means, 9,224–9,787 and 719–785.
+**Newborn to maternal ratios were 1.17 vs 1.43. Corresponding newborn geometric means were 9,501 vs 752 in assay units.** 95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the newborn means, 9,224–9,787 and 719–785.
 
-- Randomized placebo-controlled maternal vaccination trial · Pregnant participants and infants in the multinational PREPARE trial · Maternal and newborn sera
+- Randomized placebo-controlled maternal vaccination trial · The PREPARE per-protocol infant immunogenicity subset. Eligibility included birth at 37 weeks or later and maternal receipt of the assigned injection at least two weeks before delivery. Further exclusions applied. · Maternal and newborn sera
 - Index · Passive immunization · Vaccine probe · Antibody amount or binding · Maternal and infant blood
 - Comparison — Infants of maternal vaccine versus placebo recipients
 - Denominator — 2,517 vs 1,322 pairs with anti-F IgG ratios, from 2,557 vs 1,343 infant measurements
 - Window — Delivery or up to 72 hours afterwards. The study allowed a newborn blood sample within that window if cord blood was unavailable.
-- Limits — The vaccinated group had a lower ratio alongside a higher absolute cord concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.
+- Limits — The vaccinated group had a lower ratio alongside a higher absolute newborn concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.
 
 [Madhi 2020](SOURCES.md#32726529) · NCT02624947 · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/)
 
 Author manuscript · Madhi et al., Table 3, anti-F IgG at delivery, infant results, paired ratios and per-protocol immunogenicity footnote.
+
+[Experimental comparison · Can the antibody concentration rise while the transfer ratio falls?](EXPERIMENTS.md#maternal-ratio)
 
 > Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
 
@@ -25136,6 +25226,376 @@ Article results and figures · Figure 1C–D, starting subsets and annotated per
 
 [Measurement index and dictionary terms](MEASURES.md#priming-subsets)
 
+<a id="lex-iron"></a>
+### lex-iron · Change in serum iron
+
+**The mean change from baseline was +15.9 µmol/L with lexaptepid and −8.3 µmol/L with placebo.** SD 9.8 and 9.0 µmol/L, respectively. P &lt; .0001 for the group contrast.
+
+- Randomized double-blind placebo comparison · Healthy young adult men in the Netherlands · Serum
+- Index · Acute experimental inflammation · Noninfectious challenge · Soluble marker · Blood or serum
+- Comparison — Lexaptepid versus placebo during the same inflammatory challenge
+- Denominator — 24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately.
+- Window — Nine hours after the start of the challenge
+- Limits — The antagonist binds hepcidin. Total hormone measured in its presence need not reflect active hormone. This short physiological comparison cannot establish a lasting change in red cell production.
+
+[van Eijk 2014](SOURCES.md#25163699) · NCT01522794 · [PMID 25163699](https://pubmed.ncbi.nlm.nih.gov/25163699/)
+
+Article results and figures · Results, prespecified nine-hour comparison and Figure 1C
+
+[Experimental comparison · When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron)
+
+> Catalog note · The main article supplies the prespecified nine-hour change and the later direction. The earlier meeting report tabulates the concentrations. Treat the two accounts as one trial.
+
+> Checked against · [Earlier meeting report, table of serum iron concentrations](https://ashpublications.org/blood/article/120/21/3452/84465/Randomized-Double-Blind-Placebo-Controlled-PK-PD)
+
+[Measurement index and dictionary terms](MEASURES.md#lex-iron)
+
+<a id="lex-late"></a>
+### lex-late · Serum iron at later visits
+
+**Serum iron was lower with lexaptepid at both later visits. The earlier report gives means of 9.3 versus 13.7 µmol/L at 24 hours and 10.1 versus 17.4 µmol/L at 48 hours.** Respective SDs were 5.83 versus 5.96 and 4.17 versus 3.96 µmol/L in the meeting report. No visit-specific interval for the treatment difference was extracted.
+
+- Randomized double-blind placebo comparison · Healthy young adult men in the Netherlands · Serum
+- Index · Acute experimental inflammation · Noninfectious challenge · Soluble marker · Blood or serum
+- Comparison — Lexaptepid versus placebo in the same trial
+- Denominator — 24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately.
+- Window — 24 and 48 hours after the start of the challenge
+- Limits — These are descriptive concentrations at later visits. The primary contrast used the change from baseline at nine hours. The same volunteers contributed to both reports.
+
+[van Eijk 2014](SOURCES.md#25163699) · NCT01522794 · [PMID 25163699](https://pubmed.ncbi.nlm.nih.gov/25163699/)
+
+Article results and figures · Results, late direction after Figure 1C. Earlier meeting report, table rows at 24 and 48 hours
+
+[Experimental comparison · When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron)
+
+> Catalog note · The main article supplies the prespecified nine-hour change and the later direction. The earlier meeting report tabulates the concentrations. Treat the two accounts as one trial.
+
+> Checked against · [Earlier meeting report, table of serum iron concentrations](https://ashpublications.org/blood/article/120/21/3452/84465/Randomized-Double-Blind-Placebo-Controlled-PK-PD)
+
+[Measurement index and dictionary terms](MEASURES.md#lex-late)
+
+<a id="measure-hepcidin"></a>
+### measure-hepcidin · Early serum hepcidin change
+
+**Hepcidin declined more in the tocilizumab group. The authors describe a difference by the first day.** P &lt; .001 versus placebo. No between-group magnitude or confidence interval was extracted.
+
+- Secondary analysis of the MEASURE randomized trial · Adults with active rheumatoid arthritis, median age 57 in both groups · Serum
+- Index · Rheumatoid arthritis during methotrexate treatment · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Tocilizumab plus methotrexate versus placebo plus methotrexate, grouped by treatment received
+- Denominator — 132 randomized, 69 versus 63. One participant assigned placebo received tocilizumab from the start. The analysis used 70 versus 62. No day-one assay count was extracted.
+- Window — Day 1 relative to baseline
+- Limits — The published grouping differs from random allocation. The plotted time series shows only the active group. A later rise in hemoglobin does not establish mediation by hepcidin.
+
+[Isaacs 2013](SOURCES.md#24295403) · NCT00535782 · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/)
+
+Article results and figures · Results, baseline allocation and first paragraph on change over time, immediately before Figure 1
+
+[Experimental comparison · What followed receptor blockade?](EXPERIMENTS.md#receptor-hepcidin)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+[Measurement index and dictionary terms](MEASURES.md#measure-hepcidin)
+
+<a id="measure-crp"></a>
+### measure-crp · C-reactive protein and haptoglobin
+
+**Median changes in CRP and haptoglobin were downward by the first week.** The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Secondary analysis of the MEASURE randomized trial · Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- Index · Rheumatoid arthritis during methotrexate treatment · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — After starting tocilizumab with methotrexate, relative to baseline in the same treatment group
+- Denominator — 70 in the active group as analyzed. Counts for each marker at each visit were not extracted.
+- Window — From baseline through week 1
+- Limits — These proteins have different functions. A fall in both does not show that all circulating proteins changed together.
+
+[Isaacs 2013](SOURCES.md#24295403) · NCT00535782 · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/)
+
+Article results and figures · Results, changes over time and Figure 1, active group only
+
+[Experimental comparison · Which changes were visible first?](EXPERIMENTS.md#measure-times)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+[Measurement index and dictionary terms](MEASURES.md#measure-crp)
+
+<a id="measure-hgb"></a>
+### measure-hgb · Blood hemoglobin
+
+**Hemoglobin rose by week 4 and increased further through week 12.** The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Secondary analysis of the MEASURE randomized trial · Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- Index · Rheumatoid arthritis during methotrexate treatment · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — After starting tocilizumab with methotrexate, relative to baseline in the same treatment group
+- Denominator — 70 in the active group as analyzed. Counts for each marker at each visit were not extracted.
+- Window — Weeks 4 and 12 relative to baseline
+- Limits — A hemoglobin concentration cannot determine how much iron entered developing red cells. The time course alone cannot identify mediation.
+
+[Isaacs 2013](SOURCES.md#24295403) · NCT00535782 · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/)
+
+Article results and figures · Results, changes over time and Figure 1, active group only
+
+[Experimental comparison · Which changes were visible first?](EXPERIMENTS.md#measure-times)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+[Measurement index and dictionary terms](MEASURES.md#measure-hgb)
+
+<a id="measure-ferritin"></a>
+### measure-ferritin · Ferritin and total iron-binding capacity
+
+**Ferritin fell while total iron-binding capacity increased during treatment.** The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Secondary analysis of the MEASURE randomized trial · Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- Index · Rheumatoid arthritis during methotrexate treatment · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — After starting tocilizumab with methotrexate, relative to baseline in the same treatment group
+- Denominator — 70 in the active group as analyzed. Counts for each marker at each visit were not extracted.
+- Window — Baseline through the first 12 weeks
+- Limits — These are different properties of blood. An acute-phase protein level cannot identify iron stores, and binding capacity differs from fractional saturation.
+
+[Isaacs 2013](SOURCES.md#24295403) · NCT00535782 · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/)
+
+Article results and figures · Results, changes over time and Figure 1, active group only
+
+[Experimental comparison · Which changes were visible first?](EXPERIMENTS.md#measure-times)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+[Measurement index and dictionary terms](MEASURES.md#measure-ferritin)
+
+<a id="avis-fever"></a>
+### avis-fever · Temperature of at least 38 °C after immunization
+
+**Table 2 reports 14% versus 22%, relative risk 0.66. The abstract gives 25/176 versus 37/176 and a relative risk of 0.63.** Table 2 gives 95% CI 0.41–1.01 and P = .053. The abstract gives 95% CI 0.40–1.01. Both intervals include 1.
+
+- Randomized double-blind placebo-controlled trial · Infants aged 16–42 weeks in the primary study analysis · Rectal temperature recorded in diaries
+- Index · Routine infant immunizations in the United States · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Acetaminophen versus placebo around routine immunization
+- Denominator — 374 randomized. The report analyzed 352 who received study product and returned a diary, 176 per group. Table 2 excludes one and two missing temperatures, leaving 175 versus 174.
+- Window — First 32 hours after vaccination
+- Limits — The counts, denominators and estimated ratios are inconsistent across the report. The table and footnote anchor this comparison. The observation does not measure the hypothalamic response or vaccine effectiveness.
+
+[Jackson 2011](SOURCES.md#21698100) · NCT00325819 · [PMID 21698100](https://pubmed.ncbi.nlm.nih.gov/21698100/)
+
+Article and tables · Figure 1, Table 2 primary row and missing-temperature footnote, compared with the abstract
+
+[Experimental comparison · How many infants crossed the temperature threshold?](EXPERIMENTS.md#post-vaccine-temperature)
+
+> Catalog note · The main table, its footnote and the abstract disagree about the primary estimate and denominator. The table is used for the comparison. The abstract is reported alongside it.
+
+> Checked against · [AVIS registry results, analyzed temperature denominators](https://clinicaltrials.gov/study/NCT00325819?tab=results)
+
+[Measurement index and dictionary terms](MEASURES.md#avis-fever)
+
+<a id="pectin-passage"></a>
+### pectin-passage · Colonic and whole-gut permeability by timed urinary probe ratio
+
+**Neither the colonic nor the whole-gut ratio clearly differed between treatment groups in either age stratum.** All four reported comparisons P ≥ .130. No interval for the group difference was extracted.
+
+- Double-blind randomized parallel dietary trial · Healthy adults aged 18–40 and 65–75 · Urine reflecting passage across the intestinal barrier
+- Index · Study of intestinal function in the Netherlands · Assigned treatment or comparison · Organ function · Intestine
+- Comparison — Pectin versus placebo, compared separately within each age stratum
+- Denominator — Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted.
+- Window — After four weeks, 5–24 hours and 0–24 hours of urine collection
+- Limits — An absence of a clear contrast does not imply equal permeability. These two windows overlap. They do not assess the composition of the luminal community.
+
+[Wilms 2019](SOURCES.md#31324040) · NCT02376270 · [PMID 31324040](https://pubmed.ncbi.nlm.nih.gov/31324040/)
+
+Article results and figures · Results, intestinal permeability in vivo and Figure 4A–D
+
+[Experimental comparison · Can a urinary probe and secretory antibody stand in for each other?](EXPERIMENTS.md#pectin-barrier)
+
+> Catalog note · This paper and An et al. report different outcomes from the same groups. The permeability record uses Figure 4. The secretory antibody result comes from the main Results text.
+
+[Measurement index and dictionary terms](MEASURES.md#pectin-passage)
+
+<a id="pectin-iga"></a>
+### pectin-iga · Secretory IgA in feces and salivary IgA subclasses
+
+**No clear treatment difference was reported for fecal secretory IgA or either salivary secretory IgA subclass in either age group.** The authors report P ≥ .128 for the set of IgA comparisons, including serum. No outcome-specific interval was extracted.
+
+- Double-blind randomized parallel dietary trial · Healthy adults aged 18–40 and 65–75 · Saliva and stool
+- Index · Study of intestinal function in the Netherlands · Assigned treatment or comparison · Antibody amount or binding · Multiple sites
+- Comparison — Pectin versus placebo, compared separately within each age stratum
+- Denominator — Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted.
+- Window — Baseline and four weeks
+- Limits — Concentration does not determine secretion rate or the fraction of the microbial community bound by antibodies. The same trial supplied the urinary probe comparison.
+
+[Wilms 2019](SOURCES.md#31324040) · NCT02376270 · [PMID 31324040](https://pubmed.ncbi.nlm.nih.gov/31324040/)
+
+Article results and figures · Results, paragraph reporting secretory and serum IgA, referring to Figure S1
+
+[Experimental comparison · Can a urinary probe and secretory antibody stand in for each other?](EXPERIMENTS.md#pectin-barrier)
+
+> Catalog note · This paper and An et al. report different outcomes from the same groups. The permeability record uses Figure 4. The secretory antibody result comes from the main Results text.
+
+[Measurement index and dictionary terms](MEASURES.md#pectin-iga)
+
+<a id="pectin-profile"></a>
+### pectin-profile · Fecal microbiota composition and diversity
+
+**Global fecal community profiles and diversity indices showed no clear change within groups. Between-person variation in one diversity measure fell among the younger pectin recipients.** No single effect interval summarizes these analyses. A change in dispersion within one group cannot establish a treatment-by-time difference.
+
+- Paired pre/post analyses within groups of a randomized dietary trial · Healthy adults aged 18–40 and 65–75 · Stool
+- Index · Study of intestinal function in the Netherlands · Assigned treatment or comparison · Organism or burden · Fecal sample
+- Comparison — Four weeks versus baseline within each treatment and age group
+- Denominator — Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew, two on pectin and one on placebo. A further younger placebo specimen was excluded at follow-up.
+- Window — Baseline and four weeks
+- Limits — Fecal composition cannot establish immune selection, barrier permeability or the distribution of organisms at the lining. This report uses the same population as the permeability study.
+
+[An 2019](SOURCES.md#31547291) · NCT02376270 · [PMID 31547291](https://pubmed.ncbi.nlm.nih.gov/31547291/)
+
+Article results and figures · Results, participant flow and microbiota comparison, Figure 4A–D
+
+[Experimental comparison · What did a stool sample add?](EXPERIMENTS.md#pectin-community)
+
+> Catalog note · Companion to Wilms et al. on intestinal permeability. The age strata, intervention, cohort and losses overlap. These stool profiles do not add a second cohort.
+
+[Measurement index and dictionary terms](MEASURES.md#pectin-profile)
+
+<a id="track-speed"></a>
+### track-speed · Speed in any direction
+
+**Means with CXCL8 and control were 3.6 vs 2.3 µm/min in younger adults and 3.4 vs 2.7 µm/min in older adults.** SDs in the same order were 0.07 vs 0.08 and 0.4 vs 0.1 µm/min. Both within-group P values were .0001.
+
+- Comparison of a chemokine with a negative control in human blood cells · Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Index · Movement of cells from healthy volunteers · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — CXCL8 versus the negative control within each age group
+- Denominator — Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.
+- Window — Single ex vivo assessment
+- Limits — The increase within each group answers a different question from the comparison between ages. Speed alone does not specify a direction.
+
+[Sapey 2014](SOURCES.md#24191150) · PMID-24191150 · [PMID 24191150](https://pubmed.ncbi.nlm.nih.gov/24191150/)
+
+Article results and figures · Results, younger and older groups compared with control, Figure 2A and its legend
+
+[Experimental comparison · Does movement become faster or better directed?](EXPERIMENTS.md#track-motion)
+
+> Catalog note · The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#track-speed)
+
+<a id="motion-speed"></a>
+### motion-speed · Overall speed by activity group
+
+**The authors did not detect a group difference in overall movement speed.** No exact P value for the two activity groups was given in the results text. The reported P = .098 compares younger with older participants.
+
+- Cross-sectional comparison by habitual activity with an ex vivo cell assay · Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Index · Older adults grouped by measured activity in Birmingham, UK · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.
+- Denominator — Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.
+- Window — Single cell assessment after a week of activity monitoring
+- Limits — The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+
+[Bartlett 2016](SOURCES.md#26928196) · PMID-26928196 · [PMID 26928196](https://pubmed.ncbi.nlm.nih.gov/26928196/)
+
+Article results and figures · Results on migration and Figure 1B, including the sample sizes in the legend
+
+[Experimental comparison · Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+
+> Catalog note · Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#motion-speed)
+
+<a id="track-velocity"></a>
+### track-velocity · Velocity toward the signal
+
+**Means with CXCL8 and control were 1.12 vs 0.05 µm/min in younger adults and 0.52 vs 0.04 µm/min in older adults.** SDs in the same order were 0.10 vs 0.07 and 0.10 vs 0.06 µm/min. P &lt; .0001 and P = .001, respectively.
+
+- Comparison of a chemokine with a negative control in human blood cells · Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Index · Movement of cells from healthy volunteers · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — CXCL8 versus the negative control within each age group
+- Denominator — Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.
+- Window — Single ex vivo assessment
+- Limits — The printed means with CXCL8 differ by 0.60 µm/min across ages. The text gives 0.73 for the age contrast. Its basis was not resolved. Only the comparisons with control are mapped.
+
+[Sapey 2014](SOURCES.md#24191150) · PMID-24191150 · [PMID 24191150](https://pubmed.ncbi.nlm.nih.gov/24191150/)
+
+Article results and figures · Results, younger and older groups compared with control, Figure 2C and its legend
+
+[Experimental comparison · Does movement become faster or better directed?](EXPERIMENTS.md#track-motion)
+
+> Catalog note · The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#track-velocity)
+
+<a id="motion-velocity"></a>
+### motion-velocity · Directed velocity by activity group
+
+**Directed velocity was higher in the more active group.** P = .044 for the comparison of the two activity groups. No interval for the difference was extracted.
+
+- Cross-sectional comparison by habitual activity with an ex vivo cell assay · Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Index · Older adults grouped by measured activity in Birmingham, UK · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.
+- Denominator — Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.
+- Window — Single cell assessment after a week of activity monitoring
+- Limits — The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+
+[Bartlett 2016](SOURCES.md#26928196) · PMID-26928196 · [PMID 26928196](https://pubmed.ncbi.nlm.nih.gov/26928196/)
+
+Article results and figures · Results on migration and Figure 1A, including the sample sizes in the legend
+
+[Experimental comparison · Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+
+> Catalog note · Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#motion-velocity)
+
+<a id="track-accuracy"></a>
+### track-accuracy · Directional accuracy
+
+**Mean chemotactic indices with CXCL8 and control were 0.30 vs 0.01 in younger adults and 0.20 vs 0.04 in older adults.** SDs in the same order were 0.01 vs 0.02 and 0.03 vs 0.02. P &lt; .0001 and P = .001, respectively.
+
+- Comparison of a chemokine with a negative control in human blood cells · Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Index · Movement of cells from healthy volunteers · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — CXCL8 versus the negative control within each age group
+- Denominator — Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.
+- Window — Single ex vivo assessment
+- Limits — The displayed indices with CXCL8 differ by 0.10 across ages. The text gives 0.23 for the age contrast. The within-group comparisons are retained separately.
+
+[Sapey 2014](SOURCES.md#24191150) · PMID-24191150 · [PMID 24191150](https://pubmed.ncbi.nlm.nih.gov/24191150/)
+
+Article results and figures · Results, younger and older groups compared with control, Figure 2E and its legend
+
+[Experimental comparison · Does movement become faster or better directed?](EXPERIMENTS.md#track-motion)
+
+> Catalog note · The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#track-accuracy)
+
+<a id="motion-accuracy"></a>
+### motion-accuracy · Accuracy by activity group
+
+**The chemotactic index was higher in the more active group.** P = .002 for the comparison of the two activity groups. No interval for the difference was extracted.
+
+- Cross-sectional comparison by habitual activity with an ex vivo cell assay · Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Index · Older adults grouped by measured activity in Birmingham, UK · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.
+- Denominator — Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.
+- Window — Single cell assessment after a week of activity monitoring
+- Limits — The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+
+[Bartlett 2016](SOURCES.md#26928196) · PMID-26928196 · [PMID 26928196](https://pubmed.ncbi.nlm.nih.gov/26928196/)
+
+Article results and figures · Results on migration and Figure 1C, including the sample sizes in the legend
+
+[Experimental comparison · Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+
+> Catalog note · Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established.
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Measurement index and dictionary terms](MEASURES.md#motion-accuracy)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -25504,7 +25964,7 @@ Clinical setting · [Solid organ transplantation and respiratory illness](SETTIN
 
 [Earlier record · P06-P1](INVENTORY.md#p06-p1)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-p1)
 
@@ -25534,7 +25994,7 @@ Clinical setting · [Solid organ transplantation and respiratory illness](SETTIN
 
 [Earlier record · P06-P3](INVENTORY.md#p06-p3)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-p3)
 
@@ -25696,7 +26156,7 @@ Clinical setting · [Clinical follow-up after a lupus diagnosis](SETTINGS.md#lup
 
 [Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
-Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
+Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance) · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 [Measurement index and dictionary terms](MEASURES.md#lupus-admission)
 
@@ -26496,7 +26956,7 @@ Clinical setting · [New infections during intensive care](SETTINGS.md#secondary
 
 Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early)
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-secondary)
 
@@ -30432,7 +30892,7 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 - Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
 - Index · Disease cohort · Clinical follow-up · Recurrence or reinfection · Post-discharge assessment · Syndrome without specified cause · New event after illness · Randomized groups
 - Comparison — Prednisone versus placebo during the initial illness
-- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Denominator — 727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.
 - Window — Through day 180
 - Limits — A secondary outcome. A subsequent episode can have a different cause. Recurrence does not establish persistence of the initial infection.
 
@@ -30458,7 +30918,7 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 - Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
 - Index · Disease cohort · Clinical follow-up · New event · Post-discharge assessment · Broad infection grouping · New event after illness · Randomized groups
 - Comparison — Prednisone versus placebo during the initial illness
-- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Denominator — 727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.
 - Window — Through day 180
 - Limits — A secondary endpoint combining several sites, with potential recall error. Do not add the counts to recurrent pneumonia.
 
@@ -30474,6 +30934,8 @@ Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#p
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
+Follow-up · [An early blood result and later reports in STEP](FOLLOWUP.md#step-time)
+
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#step-later)
@@ -30486,7 +30948,7 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 - Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
 - Index · Disease cohort · Clinical follow-up · Death or survival · Post-discharge assessment · No organism assigned · Course in diagnosed cases · Randomized groups
 - Comparison — Prednisone versus placebo during the initial illness
-- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Denominator — 727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.
 - Window — Through day 180
 - Limits — The interval spans appreciable differences in either direction. The adjusted time-to-event estimate is distinct from a ratio of raw proportions.
 
@@ -35306,7 +35768,7 @@ Clinical setting · [Solid organ transplantation and respiratory illness](SETTIN
 
 [Earlier record · P06-P2](INVENTORY.md#p06-p2)
 
-Questions · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#fi-kt-admission)
 

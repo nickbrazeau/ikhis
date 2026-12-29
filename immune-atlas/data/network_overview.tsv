@@ -1,20 +1,22 @@
 source	target	label
 cell.epithelium	mol.tslp	Epithelial signals
 fn.trigger-inflammation	fn.release-mediators	Mediator release
+mol.chemokine	fn.respond-chemokine	Chemokine cues
 fn.maintain-neutrophil-supply	fn.circulate	Supplies cells
 fn.close	fn.maintain-skin-barrier	Reseals surface
-fn.activate-complement	fn.trigger-inflammation	C3a and C5a
+fn.trigger-inflammation	mol.crp	Acute phase
+mol.il6	mol.hepcidin	IL-6 and iron
 site.lymphatic	site.node	Lymph flow
 cell.naive	fn.expand	Naive T cells
-cell.phagocyte	fn.efferocytosis	Clears dying cells
+fn.incorporate-iron	fn.replace-loss	Red cell recovery
+site.liver	cell.kupffer	Liver macrophages
 fn.engulf	fn.process	Antigen uptake
 fn.prime	fn.expand	Clonal expansion
-fn.limit-injury	fn.limit-damage	Limits injury
+fn.limit-activation	fn.limit-damage	May limit injury
 fn.kill-cell	fn.efferocytosis	Dying cells
-cell.cd4	fn.switch-class	T-cell help
+mol.igg	mol.c1q	C1q binding
+cell.cd4	fn.recall-t	T-cell recall
 fn.differentiate	cell.memory-b	Memory B cells
 fn.checkpoint	cell.ctl	Restrains activity
 mol.fc	mol.cd16	IgG Fc recognition
 fn.recall-b	fn.secrete	Renewed secretion
-fn.differentiate	cell.plasma	Plasma cells
-mol.igg	mol.c1q	C1q binding

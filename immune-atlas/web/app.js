@@ -106,6 +106,24 @@ function side(q, arm) {
   </section>`;
 }
 
+function questionContext(q,map=false) {
+  const prefix=map?"network/q/":"q/";
+  const shared=q.paired_with ? `The same two featured results also appear in
+    <a href="#${prefix}${q.paired_with}">${esc(Q.get(q.paired_with).name)}</a>.
+    The surrounding studies and interpretation differ.` : "";
+  return shared||q.scope_note ? `<aside class="notice">${esc(q.scope_note||"")}${shared}</aside>` : "";
+}
+function retirementNote(t) {
+  return t.id==="fn.limit-damage" ? `<aside class="notice">The earlier “Injury limitation” entry combined two questions.
+    Compare <a href="#network/fn.limit-activation">restraint of activation</a> with
+    <a href="#network/fn.limit-activation~fn.limit-damage">preservation of tissue function</a>.</aside>` : "";
+}
+function functionGap(t,onMap=false) {
+  if(!t.gap)return "";
+  const question=Q.get(t.gap.question);
+  return `<aside class="notice function-gap"><b>Open measurement</b>
+    ${esc(t.gap.reason)} <a href="#${onMap?"network/q":"q"}/${question.id}">${esc(question.name)}</a></aside>`;
+}
 function reader(q) {
   const family = F.get(q.family);
   const within = entries.filter(r => r.family === q.family);
@@ -127,6 +145,7 @@ function reader(q) {
         </div>
       </div>
       <h1>${esc(q.name)}</h1><p class="question">${esc(q.question)}</p>
+      ${questionContext(q)}
       ${immuneMap.backlink("q/"+q.id)}
       ${hostEvidence.links(hostEvidence.forQuestion(q),"Related HOST comparisons")}
       <div class="pair">${side(q,"HOST")}${side(q,"PATHOGEN")}</div>
@@ -278,6 +297,10 @@ function termPage(t) {
   return `<div class="page narrow">
     <a class="return" href="#dictionary">${icon("left")} Dictionary</a>
     ${sectionHead(t.type,t.label,t.definition)}
+    ${retirementNote(t)}${functionGap(t)}
+    ${t.previous?`<details><summary>Earlier dictionary entry</summary>
+      ${t.previous.parent?`<p>Previously indexed in ${esc(t.previous.parent)}.</p>`:""}
+      ${t.previous.definition?`<p>${esc(t.previous.definition)}</p>`:""}</details>`:""}
     ${immuneMap.backlink(t.id)}
     ${t.apart ? `<p class="notice"><b>Keep distinct</b> ${esc(t.apart)}</p>`:""}
     <dl class="term-info">
@@ -421,7 +444,7 @@ function followupPage(item) {
 function pilotPage(item) {
   if (!item) return `<div class="page narrow">
     <a class="return" href="#coverage">${icon("left")} Coverage and limits</a>
-    ${sectionHead("Earlier work","Six pilot questions","Each comparison leads to a current observation. The pilot used its own F codes, independent of the twelve atlas family numbers.")}
+    ${sectionHead("Earlier work","Six pilot questions","Each comparison leads to a current observation. The pilot used its own F codes, independent of the current atlas family numbers.")}
     <div class="notice">Fit describes the earlier question. Linkage describes how a measurement was connected to an event. A shared trial can have separate, unpaired results. Individual data still need clear timing and an appropriate group at risk.</div>
     ${join(unique(pilot.map(r=>r.topic)), topic=>{
       const rows=pilot.filter(r=>r.topic===topic);
@@ -510,7 +533,7 @@ function evidenceReview() {
         <td>${v.counts[key]}</td></tr>`)}
         <tr><th scope="row">All distinct</th>${join(totals,n=>`<td>${n}</td>`)}<td>${records.length}</td></tr>
       </tbody></table></div>
-    ${detail("Original evidence by family",`<p>Each family counts an observation once. Some observations inform several families.</p>
+    ${detail("Original evidence by family",`<p>The original observations are grouped by the current families. Each family counts an observation once. Some observations inform several families.</p>
       <div class="table-wrap"><table>
       ${tableHead(["Family","Article or manuscript","Additional material","Abstract only","Baseline"])}
       <tbody>${join([...v.families,{...v.counts,total:records.length}],r=>`<tr>
@@ -539,7 +562,7 @@ function coverage() {
   const linked = new Set(observations.flatMap(o=>o.terms));
   return `<div class="page narrow">
     ${sectionHead("Edition "+edition.version+" · "+edition.date,"Coverage and limits",
-      "This edition covers 12 function families through selected human studies. The number of eligible studies in the wider literature is unknown. Independent clinical review is pending.")}
+      `This edition covers ${families.length} function families through selected human studies. The number of eligible studies in the wider literature is unknown. Independent clinical review is pending.`)}
     <div class="metrics">${join([[entries,"Questions"],[observations,"Observations"],[studies,"Sources"],[terms,"Terms"]],
       ([v,label])=>`<div><b>${v.length}</b>${label}</div>`)}</div>
     <h2>Where each arm contributes</h2>

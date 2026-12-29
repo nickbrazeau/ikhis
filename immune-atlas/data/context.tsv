@@ -489,7 +489,7 @@ phosp-recovery	-	-	Whole person	Recovery or persistent effects	Symptoms or diary
 phosp-steroids	-	-	Whole person	Recovery or persistent effects	Symptoms or diary	Viral	Course in diagnosed cases	Observational groups
 pneumo-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 pneumo-functional	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
-pnh-activity	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+pnh-activity	Functional test on a sample	Multiple readouts	Blood or serum	-	-	-	-	-
 pnh-damage	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 pnh-stable	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 poised-basophils	Cell or tissue assay	Clinical association	Blood with paired assessment	-	-	-	-	-
@@ -2182,3 +2182,19 @@ fhl-lysis	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
 fhl-granules	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
 priming-age	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
 priming-subsets	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+lex-iron	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
+lex-late	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
+measure-hepcidin	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+measure-crp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+measure-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+measure-ferritin	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+avis-fever	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+pectin-passage	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
+pectin-iga	Assigned treatment or comparison	Antibody amount or binding	Multiple sites	-	-	-	-	-
+pectin-profile	Assigned treatment or comparison	Organism or burden	Fecal sample	-	-	-	-	-
+track-speed	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+motion-speed	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+track-velocity	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+motion-velocity	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+track-accuracy	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+motion-accuracy	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-

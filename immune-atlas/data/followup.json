@@ -2040,8 +2040,8 @@
     "clinical": "prepare-primary",
     "association": "",
     "timing": "Group results only",
-    "sequence": "Cord to maternal ratios were available in 3,839 pairs. The primary per-protocol clinical analysis followed 4,195 infants for 90 days.",
-    "finding": "The vaccine group had higher cord binding antibody despite a smaller cord to maternal ratio. The efficacy estimate for medically significant illness missed the prespecified criterion.",
+    "sequence": "Newborn to maternal ratios were available in 3,839 pairs. Newborn samples could substitute for cord blood within 72 hours of delivery. The primary per-protocol clinical analysis followed 4,195 infants for 90 days.",
+    "finding": "The vaccine group had higher newborn binding antibody despite a smaller newborn to maternal ratio. The efficacy estimate for medically significant illness missed the prespecified criterion.",
     "limit": "These aggregate results do not relate the ratio for each pair to that infant’s illness. The South African analysis models distinct antibody measurements in a subset."
   },
   {
@@ -2268,5 +2268,19 @@
     "sequence": "The allergy assessment at age five was stratified by the initial skin test. The pooled adverse-event table covers the observation period from infancy.",
     "finding": "The allergy result here concerns 98 children in one stratum. Safety results include 640 children across both strata. The registry also reports nonserious events within each stratum.",
     "limit": "The table cannot separate illness by eventual allergy status. Participant and event analyses use the same children and do not represent independent trials."
+  },
+  {
+    "id": "step-time",
+    "name": "An early blood result and later reports in STEP",
+    "questions": [
+      "pneumonia-course"
+    ],
+    "measurement": "step-proteins",
+    "clinical": "step-later",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Of 802 randomized participants, 785 entered the original analysis after eligibility review. The early biomarker report included 711 people and the follow-up report included 727. Their overlap at the individual level is unclear.",
+    "finding": "The prednisone group had lower mean C-reactive protein on days 3, 5 and 7. Secondary infections were recorded for more people in that group by day 180.",
+    "limit": "These are treatment-group comparisons. The later endpoint combines several sites. They do not show whether the people with the largest marker falls were the ones with a later event."
   }
 ]

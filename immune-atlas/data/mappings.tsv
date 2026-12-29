@@ -534,3 +534,18 @@ mol.il31	Encoding gene	HGNC:19372	IL31	UniProtKB cross-reference	2026-12-29	-	Un
 mol.il31	Human protein	UniProtKB:Q6EBC2	Interleukin-31	Reviewed human record	2026-12-29	-	HGNC:19372
 mol.nlrp3	Encoding gene	HGNC:16400	NLRP3	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q96P20
 mol.nlrp3	Human protein	UniProtKB:Q96P20	NACHT, LRR and PYD domains-containing protein 3	Reviewed human record	2026-12-29	-	HGNC:16400
+mol.haptoglobin	Encoding gene	HGNC:5141	HP	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P00738
+mol.haptoglobin	Human protein	UniProtKB:P00738	Haptoglobin	Reviewed human record	2026-12-29	-	HGNC:5141
+mol.transferrin	Encoding gene	HGNC:11740	TF	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P02787
+mol.transferrin	Human protein	UniProtKB:P02787	Serotransferrin	Reviewed human record	2026-12-29	-	HGNC:11740
+mol.il6r	Encoding gene	HGNC:6019	IL6R	UniProtKB cross-reference	2026-12-29	-	UniProtKB:P08887
+mol.il6r	Human protein	UniProtKB:P08887	Interleukin-6 receptor subunit alpha	Reviewed human record	2026-12-29	-	HGNC:6019
+mol.ferroportin	Encoding gene	HGNC:10909	SLC40A1	UniProtKB cross-reference	2026-12-29	-	UniProtKB:Q9NP59
+mol.ferroportin	Human protein	UniProtKB:Q9NP59	Ferroportin	Reviewed human record	2026-12-29	-	HGNC:10909
+fn.acute-phase	Concept	GO:0006953	acute-phase response	QuickGO	2026-12-29	-	-
+fn.fever	Concept	GO:0001660	fever generation	QuickGO	2026-12-29	-	-
+fn.redistribute-iron	Related process	GO:0006826	iron ion transport	QuickGO	2026-12-29	Transport helps redistribute iron. This term does not specify the inflammatory setting or the effect on a circulating pool.	-
+fn.receive-signal	Broader category	GO:0007267	cell-cell signaling	QuickGO	2026-12-29	The atlas focuses on the recipient and on soluble signals. The broader term also covers contact and the sending cell.	-
+cell.hepatocyte	Concept	CL:0000182	hepatocyte	2026-11-13	2026-12-29	-	-
+site.hypothalamus	Concept	UBERON:0001898	hypothalamus	2026-11-05	2026-12-29	-	-
+site.lumen	Concept	UBERON:0018543	lumen of intestine	2026-11-05	2026-12-29	-	-

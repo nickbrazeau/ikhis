@@ -79,29 +79,27 @@
   },
   {
     "id": "F04",
-    "entry": "signals-surgery",
-    "title": "Two meanings of a cytokine measurement",
+    "entry": "local-signals",
+    "title": "What reached the tissue?",
     "observations": [
-      "mott-output",
-      "mott-illness",
-      "mott-serum",
-      "mott-day",
-      "periop-paired",
-      "periop-illness"
+      "skin-eotaxin",
+      "skin-eotaxin-receptor",
+      "skin-ccl5",
+      "oulu-signals",
+      "oulu-local-course"
     ],
     "followup": [
-      "bypass",
-      "paired-pool"
+      "oulu-local-time"
     ],
     "judgment": "Different questions",
-    "question": "Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?",
-    "answer": "The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.",
-    "host": "Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.",
-    "clinical": "Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.",
-    "comparison": "A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.",
-    "bias": "Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.",
-    "without": "Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.",
-    "change": "Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change."
+    "question": "Can an early local signal explain which cells arrived, or what happened later?",
+    "answer": "A tissue count does not separate direct recruitment from responses relayed by other cells. A separate association with outcome during illness cannot fill in that step.",
+    "host": "Eosinophils accumulated after a local exposure. Neutrophils were present early, yet a separate assay did not detect the predicted neutrophil response. The abstract gives no participant count. In another study the early skin contrast was less apparent at the last visit.",
+    "clinical": "In Oulu, local IL-10 in the first 48 hours of organ failure was higher in people who later died. There were 11 deaths among 44 patients. The number of usable samples per group is unclear.",
+    "comparison": "One study counted cells in skin. The clinical study compared a different mediator in local fluid during established illness. The timing analysis links that measurement to survival only within Oulu.",
+    "bias": "Severity might influence both the fluid measurement and survival. The tissue sample does not reveal every route by which a cell accumulated.",
+    "without": "Leaving out the abstract still shows a timing difference in skin. It removes the specific contrast between local accumulation and the isolated response.",
+    "change": "A linked human record of cell origin, local abundance and changes over time could distinguish new arrivals from cells already present."
   },
   {
     "id": "F05",
@@ -293,5 +291,55 @@
     "bias": "Initial severity could depress vascular responsiveness and increase mortality. In the healing study, both early discharge and death could remove people from later assessments. Resting wound flow and a response to a stimulus need not move together.",
     "without": "Without the wound study, the shock comparison provides no measure of barrier repair. Without the shock cohort, the healing measurements do not link local responses to individual survival.",
     "change": "Linked observations of vascular response and barrier restoration in the same people and sites, with severity and missed visits accounted for, could test the proposed connection."
+  },
+  {
+    "id": "F13",
+    "entry": "signals-surgery",
+    "title": "Two meanings of a cytokine measurement",
+    "observations": [
+      "mott-output",
+      "mott-illness",
+      "mott-serum",
+      "mott-day",
+      "periop-paired",
+      "periop-illness"
+    ],
+    "followup": [
+      "bypass",
+      "paired-pool"
+    ],
+    "judgment": "Different questions",
+    "question": "Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?",
+    "answer": "The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.",
+    "host": "Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.",
+    "clinical": "Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.",
+    "comparison": "A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.",
+    "bias": "Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.",
+    "without": "Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.",
+    "change": "Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change."
+  },
+  {
+    "id": "F14",
+    "entry": "pneumonia-course",
+    "title": "Three clocks in one trial",
+    "observations": [
+      "step-proteins",
+      "step-cells",
+      "step-stable",
+      "step-later",
+      "step-mortality"
+    ],
+    "followup": [
+      "step-time"
+    ],
+    "judgment": "Dependent",
+    "question": "Does an earlier fall in C-reactive protein identify who recovered?",
+    "answer": "The trial shows treatment differences in group averages. Those averages cannot identify which participants recovered or had a later event.",
+    "host": "The biomarker analysis included 711 participants. Mean C-reactive protein was 46% lower with prednisone across days 3, 5 and 7. Neutrophil counts were higher. The difference in procalcitonin depended on the visit and analysis.",
+    "clinical": "Median time to clinical stability was 3.0 versus 4.4 days. Among 727 people with longer follow-up, secondary infections were recorded for 62 of 361 versus 35 of 366. The mortality interval allowed differences in both directions.",
+    "comparison": "These publications describe overlapping groups from STEP. Stability, a circulating protein and an event by day 180 use different denominators and clocks. They cannot count as independent replications.",
+    "bias": "Treatment can change C-reactive protein directly. The event definition combines several sites, recall can be imperfect and the analysis of stability censored deaths.",
+    "without": "Without the later report the evidence still shows earlier stability and changes in blood. It would say little about what followed recovery.",
+    "change": "A participant-level analysis with dated events, competing deaths and losses accounted for could relate early measurements to later outcomes."
   }
 ]

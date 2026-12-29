@@ -1,13 +1,15 @@
 id	col	row	title	examples	color	example
 F02	0	0	Barriers	Skin · Airway · Gut	0c7c76	airway-clearance
-F03	1	0	Sensing	Receptors · Danger signals	af6027	urate-form
-F04	2	0	Coordination	Cytokines · Cell traffic	116784	cell-recruitment
-F01	3	0	Cell renewal	Marrow · Thymus	a34253	neutrophil-supply
-F12	0	1	Tissue repair	Resolution · Recovery	26745d	wound-repair
-F07	1	1	Extracellular clearance	Complement · Phagocytes	926121	coat-and-ingest
-F05	2	1	Antigen presentation	Dendritic cells · MHC	4c5d9c	antigen-display
-F06	3	1	Clonal selection	T cells · B cells	824785	b-cell-selection
-F11	0	2	Regulation	Tolerance · Checkpoints	347154	regulatory-function
+F03	1	0	Sensing	Recognition · Inflammation	af6027	urate-form
+F13	2	0	Signal exchange	Release · Recipient response	176485	interferon-response
+F04	3	0	Cell traffic	Entry · Residence · Contact	116784	cell-recruitment
+F01	4	0	Cell renewal	Marrow · Thymus	a34253	neutrophil-supply
+F12	0	1	Repair and recovery	Injury · Tissue function	26745d	wound-repair
+F14	1	1	Systemic responses	Blood proteins · Iron · Fever	9a4944	iron-uptake
+F07	2	1	Complement and clearance	Marking · Uptake · Disposal	926121	coat-and-ingest
+F05	3	1	Antigen presentation	Dendritic cells · MHC	4c5d9c	antigen-display
+F06	4	1	Clonal selection	Growth · Differentiation	824785	b-cell-selection
+F11	0	2	Regulation and tolerance	Restraint · Specificity	347154	regulatory-function
 F08	1	2	Cellular control	NK cells · Cytotoxic T cells	a64051	granule-release
 F09	2	2	Antibodies	Binding · Neutralization	4651a3	methotrexate-response
 F10	3	2	Immune memory	Persistence · Recall	824579	b-cell-memory

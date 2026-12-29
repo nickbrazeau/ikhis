@@ -1,33 +1,37 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 2183 observations · 962 source records · 1230 terms
+286 questions across 14 families · 2199 observations · 969 source records · 1251 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 962 source records, 9 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 969 source records, 9 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
+[Explore the full diagram](index.html#network) · [Family decisions](FAMILIES.md) · [Experimental coverage by function](COVERAGE.md#functions)
+
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Interpreting a return of malaria](#malaria-return) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Cell mixture and activity across visits](#cll-time-windows) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Interpreting a return of malaria](#malaria-return) · [Marrow release and circulating supply](#marrow-release) · [From marrow to blood and skin](#marrow-egress) · [Blood and marrow in WHIM syndrome](#whim-mobilization) · [Two active treatments for WHIM syndrome](#whim-crossover) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Cell mixture and activity across visits](#cll-time-windows) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) · [Thymic output after early surgery](#thymic-selection) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
-| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Fewer cells in a joint lining](#synovial-cellularity) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F03 · Sensing and inflammation](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
+| [F04 · Cell traffic](#f04) | [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Fewer cells in a joint lining](#synovial-cellularity) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Counting helper cells and testing their function](#follicle-help) · [Which B cells change during BAFF inhibition?](#baff-subsets) · [Populations that return at different times](#care-recovery) · [Who contributes to late follow-up?](#care-late) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Antibody class and sequence diversity](#switch-diversity) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [Blood-cell phenotype before illness and separate tracking of clones](#effector-memory) · [Serum follow-up and separate lymph node studies](#node-immunization) · [A changing fraction of responding B cells](#recalled-secretion) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Counting helper cells and testing their function](#follicle-help) · [Which B cells change during BAFF inhibition?](#baff-subsets) · [Populations that return at different times](#care-recovery) · [Who contributes to late follow-up?](#care-late) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Antibody class and sequence diversity](#switch-diversity) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Blood-cell phenotype before illness and separate tracking of clones](#effector-memory) · [Serum follow-up and separate lymph node studies](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F07 · Complement and clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [First detection, persistence and immune recovery](#cmv-central-memory) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Pretransplant function and later antigen binding](#liver-polyfunction) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Antibody recovery and overlapping illness](#cll-iga) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response after changes in cell populations](#care-vaccine) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Two measures of recall in leukemia](#rzv-cll) · [A randomized comparison among treated patients](#improve-booster) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [A vaccine comparison and an antibody comparison](#kilifi-titer) · [First episodes and cumulative burden](#kilifi-years) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Initial reactivity and later disease](#tb-immune-followup) · [Immune recognition, symptoms and timing](#tb-diagnosis) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Cellular responses and symptoms at positive visits](#prism-response) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Mite allergy and respiratory reports](#mite-comparisons) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Which arthritis comparison is being made?](#joint-targets) · [Interpreting immune tests during therapy](#screening-context) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Which records count as mycobacterial disease?](#mycobacterial-records) · [Symptoms, diagnosis and survival in HIV care](#tb-ascertainment) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [Parasite detection and symptoms](#malaria-detection) · [A wound, a limb and a person](#infected-wound) |
+| [F10 · Memory](#f10) | [A changing fraction of responding B cells](#recalled-secretion) · [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Two measures of recall in leukemia](#rzv-cll) · [A randomized comparison among treated patients](#improve-booster) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [A vaccine comparison and an antibody comparison](#kilifi-titer) · [First episodes and cumulative burden](#kilifi-years) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Initial reactivity and later disease](#tb-immune-followup) · [Immune recognition, symptoms and timing](#tb-diagnosis) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) · [Interpreting immune tests during therapy](#screening-context) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Which records count as mycobacterial disease?](#mycobacterial-records) · [Symptoms, diagnosis and survival in HIV care](#tb-ascertainment) |
+| [F11 · Regulation and tolerance](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Cellular responses and symptoms at positive visits](#prism-response) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Mite allergy and respiratory reports](#mite-comparisons) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Which arthritis comparison is being made?](#joint-targets) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F12 · Repair and recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [Parasite detection and symptoms](#malaria-detection) · [A wound, a limb and a person](#infected-wound) |
+| [F13 · Signal exchange](#f13) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Sources of a tissue interferon response](#interferon-source) |
+| [F14 · Systemic responses](#f14) | [Early stability and later illness](#pneumonia-course) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake) |
 
 ## How the observations connect
 
@@ -47,6 +51,20 @@ Each question highlights two results. The relationship beside them refers to tha
 
 Keep distinct — cell production, survival, movement and measured abundance.
 
+[Explore F01 in the network](index.html#network/region/F01) · [Experimental comparisons](EXPERIMENTS.md#f01)
+
+**Production and release** · A blood count can rise by release from marrow or by slower loss.
+
+[Renew a circulating cell population](DICTIONARY.md#fn.renew-cells) · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Release cells from marrow](DICTIONARY.md#fn.release-marrow)
+
+**Development in the thymus** · Following new cells and testing which clones pass selection are different tasks.
+
+[Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
+
+**Reconstitution** · Cell numbers can recover before the repertoire does.
+
+[Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+
 ### When does a higher count mean recovery?
 
 A blood sample is a snapshot. New cells enter the circulation, existing cells divide, and cells leave for tissues or die. Each process can change the count. The studies below distinguish the size of that change from its clinical meaning.
@@ -60,6 +78,18 @@ In prenatal tissue, the share of myeloid progenitors fell in liver and rose in m
 Read the comparisons · [Relative abundance of myeloid progenitors](EVIDENCE.md#prenatal-supply) · [Position of progenitors within adult bone marrow](EVIDENCE.md#femur-map)
 
 Tissue guide · [Liver and bone marrow](TISSUES.md#f01)
+
+**Where developing cells are selected**
+
+Supporting cells differ between the cortex and medulla of the developing thymus. Immature CD4 and CD8 lineage profiles appeared in the medulla at different stages. Position and developmental stage help interpret a count after surgery, but neither follows a precursor to its final fate.
+
+Read the comparisons · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium) · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages)
+
+**What a surgical comparison reveals**
+
+A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.
+
+Read the comparisons · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
 
 **One trial, two outcomes**
 
@@ -269,7 +299,7 @@ A modeled blood half-life in healthy volunteers cannot time the onset of sepsis 
 
 **What would change this reading?** Evidence that the same turnover estimate holds during recovery from injury would narrow the population gap. The exclusion of early deaths would still matter.
 
-Related HOST comparisons · [Time from marrow to blood](EXPERIMENTS.md#csf-journey)
+Related HOST comparisons · [Time from marrow to blood](EXPERIMENTS.md#csf-journey) · [Which monocytes returned to blood first?](EXPERIMENTS.md#monocyte-recovery)
 
 Each experiment has its own participants, reference and limits.
 
@@ -667,6 +697,10 @@ Later measurements compare conditioning groups among children available at one y
 
 **What would change this reading?** Survival after the one-year assessment within the original infection strata would address a different, later question without using future counts to explain earlier deaths.
 
+Related HOST comparisons · [How did receptor diversity change after grafting?](EXPERIMENTS.md#graft-diversity)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01186913
 
 **Shared cohort** — Screening detects a production signal at birth. Count and receptor breadth describe different aspects of reconstitution. The clinical comparison illustrates how illness before treatment can shape the later population.
@@ -999,6 +1033,10 @@ Faster engraftment and lower estimated two-year incidence of a first qualifying 
 
 **What would change this reading?** An association within each graft group using the same audited recipients and infections after engraftment would support a closer connection.
 
+Related HOST comparisons · [Recent thymic output or a changing cell mixture?](EXPERIMENTS.md#graft-circles)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · BMT-CTN-0201 · PMID-11369627
 
 Follow-up · [Blood counts during the infection follow-up period](FOLLOWUP.md#graft-early)
@@ -1049,6 +1087,48 @@ Related questions · [Two sources of blood-forming cells](#graft-source) · [Rec
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
+<a id="thymic-selection"></a>
+### Thymic output after early surgery
+
+**How does early removal of thymic tissue relate to later immune function?**
+
+**HOST** — Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.
+
+Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [T-cell receptor excision circles in adults and children](EVIDENCE.md#thymus-late)
+
+**PATHOGEN** — In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.
+
+Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any) · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
+
+Supporting context · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
+
+**Two results in detail** · [Group results only](FOLLOWUP.md#postsurgical-thymus)
+
+- **HOST** · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [Rojas 2026](SOURCES.md#42999988) · Article and table excerpts
+- **PATHOGEN** · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness) · [Rojas 2026](SOURCES.md#42999988) · Article and table excerpts
+
+Only 46 of 105 children had paired counts. The six-month test falls inside the day 90 to month 12 infection window. Surgical complexity and earlier illness may influence the result.
+
+**What would change this reading?** A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85.
+
+Related HOST comparisons · [Recent thymic output or a changing cell mixture?](EXPERIMENTS.md#graft-circles)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · PMID-23312343 · PMID-42999988
+
+Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
+
+**Shared cohort** — The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.
+
+**Limits** — Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test. Cell counts after surgery cannot identify which developing clones passed selection.
+
+Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
+
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones) · [Self-tolerance and mucosal disease](#central-tolerance) · [Counting regulatory cells and testing function](#regulatory-function) · [Selection in a lymph node](#b-cell-selection)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
 
 <a id="f02"></a>
 ## F02 · Interfaces
@@ -1056,6 +1136,20 @@ Related questions · [Two sources of blood-forming cells](#graft-source) · [Rec
 **Maintain physical and chemical barriers**
 
 Keep distinct — physical integrity, local secretions, colonization and disease.
+
+[Explore F02 in the network](index.html#network/region/F02) · [Experimental comparisons](EXPERIMENTS.md#f02)
+
+**Surface integrity** · Water loss through skin and intestinal probe passage depend on different barriers.
+
+[Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+
+**Secretions and transport** · How much fluid is secreted and how far mucus moves can diverge.
+
+[Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+
+**Antibodies at surfaces** · A secretory antibody concentration does not tell us which organisms it coats.
+
+[Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
 
 ### What changes at a body surface?
 
@@ -1595,6 +1689,10 @@ Earlier infection can leave a mucosal signal alongside other lasting immune chan
 
 Worked comparison · [What the mucosal sample adds](SYNTHESIS.md#f02)
 
+Related HOST comparisons · [Can a urinary probe and secretory antibody stand in for each other?](EXPERIMENTS.md#pectin-barrier)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · COMMUNITY-2022
 
 Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway) · [Serum binding and later symptoms](FOLLOWUP.md#serum-screen) · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
@@ -1664,6 +1762,10 @@ The trial separated resting flow from how dry participants felt. A few serious i
 **What would change this reading?** Paired changes in dryness and flow could test whether preserving secretion helped symptoms. Infection counts alone cannot settle that question.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [How much saliva reached the surface?](EXPERIMENTS.md#saliva-flow)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · TRACTISS
 
@@ -1741,6 +1843,10 @@ The early change in the persistent diarrhea group had faded by day 15. The later
 
 **What would change this reading?** A linked analysis of children with both serial samples and symptom histories would distinguish a transient change from a sustained association.
 
+Related HOST comparisons · [Do two measures of permeability agree?](EXPERIMENTS.md#zinc-probes-long) · [Can a urinary probe and secretory antibody stand in for each other?](EXPERIMENTS.md#pectin-barrier) · [What did a stool sample add?](EXPERIMENTS.md#pectin-community)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — The ratio fell in both groups as mannitol recovery rose. A within-group change does not establish a difference between treatments. The urinary tests cannot directly establish tissue closure or explain subsequent symptoms.
 
 **Limits** — Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.
@@ -1753,11 +1859,21 @@ Related questions · [Intestinal injury during treatment](#gut-injury) · [Growt
 
 
 <a id="f03"></a>
-## F03 · Sensing
+## F03 · Sensing and inflammation
 
-**Detect changes in the tissue environment**
+**Detect change and initiate inflammation**
 
-Keep distinct — presence of a sensor, evidence of recognition and the downstream response.
+Keep distinct — sensor abundance, recognition, inflammatory output and durable memory.
+
+[Explore F03 in the network](index.html#network/region/F03) · [Experimental comparisons](EXPERIMENTS.md#f03)
+
+**What was detected?** · The stimulus, its recognition and the subsequent response can be measured separately.
+
+[Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen)
+
+**First and later responses** · A changed response on repeat exposure has several possible explanations, including changes in cell mixture.
+
+[Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated)
 
 ### Which part of a response has been measured?
 
@@ -1847,11 +1963,11 @@ Symptoms followed cold exposure in four affected adults. The clinical registry c
 
 **Limits** — The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.
 
-Dictionary · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Interleukin-1](DICTIONARY.md#mol.il1) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
+Dictionary · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Interleukin-1](DICTIONARY.md#mol.il1) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Generate a febrile response](DICTIONARY.md#fn.fever)
 
 Related questions · [Control of inflammatory flares](#fever-control) · [Early inflammatory signals](#early-signals) · [Mast cells in chronic urticaria](#mast-cell-response)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="blood-responsiveness"></a>
 ### Blood responses in critical illness
@@ -1891,7 +2007,7 @@ Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) 
 
 Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread) · [Cell responses after injury](#trauma-response) · [Regulation during critical illness](#regulation-in-icu)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="surgery-response"></a>
 ### Responses after tissue injury
@@ -1927,7 +2043,7 @@ Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury
 
 Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Removal of dying cells](#clearing-debris) · [Wound repair](#wound-repair) · [Cell responses after injury](#trauma-response) · [Patient cells and donor cells](#cirrhosis-uptake) · [Blood signals around surgery](#signals-surgery)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="trauma-response"></a>
 ### Cell responses after injury
@@ -1965,7 +2081,7 @@ Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury
 
 Related questions · [Responses after tissue injury](#surgery-response) · [Blood responses in critical illness](#blood-responsiveness) · [Cell turnover](#cell-turnover) · [Skin circulation and clinical course](#sepsis-perfusion)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="urate-form"></a>
 ### Urate and sterile inflammation
@@ -2003,7 +2119,7 @@ Dictionary · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Control of inflammatory flares](#fever-control)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="periodic-fevers"></a>
 ### Inherited inflammatory flares
@@ -2039,7 +2155,7 @@ Dictionary · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalo
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Urate and sterile inflammation](#urate-form) · [Control of inflammatory flares](#fever-control)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="adjuvant-response"></a>
 ### Early signals after vaccination
@@ -2063,6 +2179,10 @@ The second A/H1N1 antibody measurement was higher with the adjuvanted vaccine am
 
 **What would change this reading?** Clinical results in the same previously unvaccinated children, separated by the strains evaluated in the assay, would distinguish population mix from a weak clinical association.
 
+Related HOST comparisons · [How early did circulating proteins change?](EXPERIMENTS.md#vaccine-early)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01964989
 
 **Shared trial** — A first response can shape what a later blood measurement means. Higher antibody titers against one antigen and a clear additional benefit against all circulating strains are separate claims.
@@ -2073,7 +2193,7 @@ Dictionary · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distingu
 
 Related questions · [Early inflammatory signals](#early-signals) · [Responses to oral and injected antigens](#gut-vaccines) · [Selection in a lymph node](#b-cell-selection) · [Antibody persistence during dialysis](#dialysis-persistence)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="mast-cell-response"></a>
 ### Mast cells in chronic urticaria
@@ -2109,7 +2229,7 @@ Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-infla
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [IgE and tissue sensitivity](#allergen-sensing) · [Skin permeability](#skin-barrier)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="allergen-sensing"></a>
 ### IgE and tissue sensitivity
@@ -2145,7 +2265,7 @@ Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recogniz
 
 Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airflow early and late in an allergic response](#allergen-time)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="airway-cells"></a>
 ### Bronchial inflammation and epithelial integrity
@@ -2183,7 +2303,7 @@ Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-infla
 
 Related questions · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Airway clearance](#airway-clearance)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="airway-attacks"></a>
 ### Airway signals, asthma attacks and respiratory illness
@@ -2221,7 +2341,7 @@ Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-infla
 
 Related questions · [Bronchial inflammation and epithelial integrity](#airway-cells) · [IgE and tissue sensitivity](#allergen-sensing) · [Regaining the sense of smell](#nasal-course)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="allergen-time"></a>
 ### Airflow early and late in an allergic response
@@ -2257,7 +2377,7 @@ Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recogniz
 
 Related questions · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Peak symptoms and the full response](#nasal-time) · [IgE and tissue sensitivity](#allergen-sensing)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="nasal-time"></a>
 ### Peak symptoms and the full response
@@ -2293,7 +2413,7 @@ Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recogniz
 
 Related questions · [Airflow early and late in an allergic response](#allergen-time) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Regaining the sense of smell](#nasal-course)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 <a id="neonatal-response"></a>
 ### Signals in early infancy
@@ -2331,21 +2451,31 @@ Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) 
 
 Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Antigen display and recognition](#antigen-display) · [Passive antibody in infancy](#infant-antibody)
 
-[Back to Sensing](#f03) · [All questions](ATLAS.md)
+[Back to Sensing and inflammation](#f03) · [All questions](ATLAS.md)
 
 
 <a id="f04"></a>
-## F04 · Coordination
+## F04 · Cell traffic
 
-**Communicate and position immune responses**
+**Position cells in the body**
 
-Keep distinct — rna, secreted protein, recipient activity and movement between compartments.
+Keep distinct — a chemokine gradient, directed movement, local abundance and residence.
 
-### Where are the cells, and who received the signal?
+[Explore F04 in the network](index.html#network/region/F04) · [Experimental comparisons](EXPERIMENTS.md#f04)
 
-Immune cells can move between sites while a signal changes what cells already there are doing. A count locates cells at one time. Paired samples, measures of cell origin and measurements of the signal itself help distinguish movement from a change of state.
+**Circulation and entry** · A chemokine can change cell behavior. Directed migration requires evidence about movement.
 
-Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f04)
+[Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respond to a chemokine](DICTIONARY.md#fn.respond-chemokine) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
+
+**Residence and contact** · A persisting population need not contain the same cells at every visit.
+
+[Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+
+### How did the cells reach this site?
+
+Cells can enter a tissue, remain there or leave. Their numbers also change through division and death. A count locates cells at one time. Following cell origin, crossing a vessel lining and measuring local accumulation answer different parts of the question.
+
+Worked comparison · [What reached the tissue?](SYNTHESIS.md#f04)
 
 **Where a cell sits and where it goes**
 
@@ -2361,17 +2491,23 @@ After a local challenge, neutrophils predominated in early samples and declined 
 
 Read the comparisons · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Local monocyte and macrophage numbers](EVIDENCE.md#skin-monocytes) · [Persistent neutrophilia](EVIDENCE.md#lad-count) · [Reported skin infections within a broader category of skin and soft tissue disease](EVIDENCE.md#lad-skin)
 
+**A local signal and a moving cell**
+
+Eosinophils accumulated after a local chemokine exposure. The investigators also described early neutrophil infiltration but could not demonstrate a direct neutrophil response in their separate assay. The primary report was available here in abstract form, with a secondary review for context. Another skin study shows how the answer changes with the sampling time.
+
+Read the comparisons · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5)
+
+**Fast or well directed?**
+
+A cell can move quickly while making little progress toward a signal. In the comparison with a control, speed and direction both changed. Among older donors grouped by habitual activity, the more active group had better directed movement without a clear difference in overall speed. The activity comparison cannot establish a training effect. Neither study counted arrivals in skin.
+
+Read the comparisons · [Speed in any direction](EVIDENCE.md#track-speed) · [Velocity toward the signal](EVIDENCE.md#track-velocity) · [Directional accuracy](EVIDENCE.md#track-accuracy) · [Overall speed by activity group](EVIDENCE.md#motion-speed) · [Directed velocity by activity group](EVIDENCE.md#motion-velocity) · [Accuracy by activity group](EVIDENCE.md#motion-accuracy)
+
 **Blood and skin can tell different stories**
 
 In one treatment series, investigators still found viable memory T cells in skin after circulating T cells became undetectable. In a transplant study, some recipients retained their own skin T cells when the blood T cells were entirely of donor origin. Cell origin adds a way to distinguish local persistence from a snapshot of abundance.
 
 Read the comparisons · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains) · [Persistence of T cells of recipient origin](EVIDENCE.md#skin-origin)
-
-**The interferon signal has several readouts**
-
-In a lupus trial, serum interferon and a blood gene score both changed. Each had its own scale. The serum changes correlated only modestly with concurrent joint and skin changes. The response of cells to a signal cannot by itself identify the cells that produced it or explain a clinical effect.
-
-Read the comparisons · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Change in active joint count](EVIDENCE.md#lilac-joints)
 
 **A trial and its pooled analysis**
 
@@ -2385,95 +2521,15 @@ In the second exercise trial, 84 of 137 exercise participants and 82 of 138 cont
 
 Read the comparisons · [Immediate changes in circulating cell counts](EVIDENCE.md#exercise-lymphocytes) · [Number of people affected and number of respiratory episodes](EVIDENCE.md#mepari2-events) · [Viral detection in sampled respiratory episodes](EVIDENCE.md#mepari2-tested)
 
-**Which differences persist between people?**
-
-Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.
-
-Read the comparisons · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
-
 **Small can still be organized**
 
 Tonsils from children with recurrent illness had smaller germinal centers than those removed for sleep apnea in one cohort. The light and dark zones remained visible. A separate study found larger centers in enlarged tonsils than in children without an infection history. The comparator matters.
 
 Read the comparisons · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes) · [Area of individual germinal centers in sections](EVIDENCE.md#tonsil-area-one) · [Germinal center area in enlarged tonsils](EVIDENCE.md#tonsil-hypertrophy)
 
-**Blood in the body and blood in a test**
+**Open question** — When more cells are found at a site, how much reflects arrival, reduced departure or local persistence?
 
-Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.
-
-Read the comparisons · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
-
-**Open question** — When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?
-
-Start here · [Recruitment into tissue](#cell-recruitment) · Across families · [Resolving sterile inflammation](#skin-resolution)
-
-<a id="early-signals"></a>
-### Early inflammatory signals
-
-**Does a blood-cell response before illness distinguish who later has symptoms?**
-
-**HOST** — Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.
-
-Evidence · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later) · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal)
-
-**PATHOGEN** — Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.
-
-Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
-
-Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection) · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
-
-**Two results in detail** · Different study labels
-
-- **HOST** · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Papargyris 2026](SOURCES.md#42387215) · Article results and figures
-- **PATHOGEN** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Helanterä 2021](SOURCES.md#33252189) · Article and tables
-
-The blood test compares later symptoms among infected volunteers. Finnish surveillance counts laboratory diagnoses among kidney recipients and the wider population. Testing and admission thresholds can affect the latter comparison.
-
-**What would change this reading?** Recorded symptoms among routinely tested people with positive results would align the clinical denominator more closely with the volunteer comparison.
-
-**Separate studies** — The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.
-
-**Limits** — Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.
-
-Dictionary · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
-
-Related questions · [Sensing a change in temperature](#cold-sensing) · [Cell response and later disease](#transplant-response) · [Recovery after illness](#clinical-recovery) · [Early signals after vaccination](#adjuvant-response) · [Local and circulating responses](#airway-timing) · [Who returns for follow-up?](#post-illness-selection)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
-
-<a id="airway-timing"></a>
-### Local and circulating responses
-
-**When do changes in nasal samples and blood tell the same story?**
-
-**HOST** — In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.
-
-Evidence · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Changes in epithelial RNA after rhinovirus exposure](EVIDENCE.md#cold-nasal-time) · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers)
-
-**PATHOGEN** — The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.
-
-Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
-
-Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
-
-**Two results in detail** · Different study labels
-
-- **HOST** · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Papargyris 2026](SOURCES.md#42387215) · Article results and figures
-- **PATHOGEN** · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · [Helanterä 2021](SOURCES.md#33252189) · Article and tables
-
-The nasal profiles follow a known starting time. Admission records start much later and can include influenza recorded as a secondary diagnosis. Admission dates cannot locate the first nasal change.
-
-**What would change this reading?** Paired nasal and blood measurements aligned to symptom onset, including people never admitted, would indicate how much timing depends on severity.
-
-**Separate studies** — A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.
-
-**Limits** — The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.
-
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respiratory tract](DICTIONARY.md#site.airway) · [Peripheral blood](DICTIONARY.md#site.blood) · [Inflammatory protein in nasal fluid](DICTIONARY.md#read.nasal-mediator) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine)
-
-Related questions · [Early inflammatory signals](#early-signals) · [Inflammation in the bronchial wall](#airway-inflammation) · [Antibody timing during influenza](#respiratory-secretion) · [Who returns for follow-up?](#post-illness-selection)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+Start here · [Recruitment into tissue](#cell-recruitment) · Across families · [Cell-specific signal reception](#interferon-response)
 
 <a id="cell-recruitment"></a>
 ### Recruitment into tissue
@@ -2511,7 +2567,7 @@ Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-ti
 
 Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [From marrow to blood and skin](#marrow-egress)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="adhesion-history"></a>
 ### Movement, blood counts and a changing history
@@ -2545,7 +2601,7 @@ Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-ti
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover) · [Neutrophils and the mouth](#neutrophil-oral) · [Adhesion markers after treatment](#adhesion-restoration)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="adhesion-restoration"></a>
 ### Adhesion markers after treatment
@@ -2583,119 +2639,7 @@ Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-ti
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Circulating neutrophils](#neutrophil-supply)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
-
-<a id="interferon-response"></a>
-### Cell-specific signal reception
-
-**Which parts of a blood-cell response are shared across cell types?**
-
-**HOST** — After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.
-
-Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
-
-**PATHOGEN** — The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.
-
-Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission) · [First admission for serious infection](EVIDENCE.md#lupus-adjustment)
-
-**Two results in detail** · Different study labels
-
-- **HOST** · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [Kang 2018](SOURCES.md#29227470) · Article results and figures
-- **PATHOGEN** · [First admission for serious infection](EVIDENCE.md#lupus-adjustment) · [Simard 2021](SOURCES.md#34526357) · Article and tables
-
-The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.
-
-**What would change this reading?** Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed.
-
-Related HOST comparisons · [Shared and cell-specific responses to interferon](EXPERIMENTS.md#ifnb-programs)
-
-Each experiment has its own participants, reference and limits.
-
-**Related observations** — A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.
-
-**Limits** — The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.
-
-Dictionary · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
-
-Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris) · [Sources of a tissue interferon response](#interferon-source) · [Variation across people](#response-spread)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
-
-<a id="response-spread"></a>
-### Variation across people
-
-**Do large differences between donors tell us who will go on to develop illness?**
-
-**HOST** — The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.
-
-Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation) · [Number of people with cytokine measurements and linked genotype data](EVIDENCE.md#hfgp-rounds) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Covariation of measured cytokines across participants](EVIDENCE.md#hfgp-groups) · [Correlation of cytokine output with circulating cell numbers](EVIDENCE.md#hfgp-counts) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output)
-
-**PATHOGEN** — Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.
-
-Evidence · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
-
-**Two results in detail** · [Earlier measurement](FOLLOWUP.md#sepsis-early)
-
-- **HOST** · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output) · [Drewry 2016](SOURCES.md#27760554) · Article and tables
-- **PATHOGEN** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · [Drewry 2016](SOURCES.md#27760554) · Article and tables
-
-Only 72 of 83 patients contributed to the early response comparison. Variation in production was visible without clear separation by later infection, and follow-up ended sooner for some patients.
-
-**What would change this reading?** Stable separation among patients with comparable initial severity and time in care would strengthen the interpretation beyond variation alone.
-
-Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
-
-Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early) · [First morning in intensive care](FOLLOWUP.md#admission-blood)
-
-**Shared cohort** — Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.
-
-**Limits** — The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.
-
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Inter-individual variability](DICTIONARY.md#da.inter-individual-variability) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression)
-
-Related questions · [Cell-specific signal reception](#interferon-response) · [Blood responses in critical illness](#blood-responsiveness) · [Early inflammatory signals](#early-signals) · [Blood signals around surgery](#signals-surgery)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
-
-<a id="signals-surgery"></a>
-### Blood signals around surgery
-
-**Can a high circulating signal coexist with low production in a blood test?**
-
-**HOST** — In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.
-
-Evidence · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Direction of multiple cytokine responses after bypass](EVIDENCE.md#cardiac-reversing) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired)
-
-**PATHOGEN** — In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.
-
-Evidence · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [First-day response classification by infection status](EVIDENCE.md#mott-day) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
-
-Supporting context · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum)
-
-**Two results in detail** · [Earlier measurement](FOLLOWUP.md#bypass)
-
-- **HOST** · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Cornell 2012](SOURCES.md#21996297) · Article and tables
-- **PATHOGEN** · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [Cornell 2012](SOURCES.md#21996297) · Article and tables
-
-The pre-bypass result comes before postoperative illness. A child’s underlying cardiac condition could affect both the response and the complexity of surgery.
-
-**What would change this reading?** A similar difference within surgical complexity groups and among children with complete paired samples would weaken that explanation.
-
-Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f04)
-
-Shared study labels · MOTT-CPB · SURGICAL-POOL-JACOBS
-
-Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
-
-**Individual follow-up** — A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.
-
-**Limits** — The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.
-
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Infection after surgery](DICTIONARY.md#event.postoperative) · [Serum cytokine concentration](DICTIONARY.md#read.serum-cytokine)
-
-Related questions · [Responses after tissue injury](#surgery-response) · [Variation across people](#response-spread) · [Blood responses in critical illness](#blood-responsiveness)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="synovial-cellularity"></a>
 ### Fewer cells in a joint lining
@@ -2727,16 +2671,16 @@ Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-ti
 
 Related questions · [Inflammation before clinical arthritis](#synovial-regulation) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Which arthritis comparison is being made?](#joint-targets) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="local-signals"></a>
 ### Local signals and cell arrival
 
 **Does finding a cell in inflamed skin show that it directly sensed the initiating signal?**
 
-**HOST** — Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.
+**HOST** — Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers. Separate blood cell studies distinguished speed from direction in response to CXCL8.
 
-Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins)
+Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Speed in any direction](EVIDENCE.md#track-speed) · [Velocity toward the signal](EVIDENCE.md#track-velocity) · [Directional accuracy](EVIDENCE.md#track-accuracy) · [Overall speed by activity group](EVIDENCE.md#motion-speed) · [Directed velocity by activity group](EVIDENCE.md#motion-velocity) · [Accuracy by activity group](EVIDENCE.md#motion-accuracy)
 
 **PATHOGEN** — During severe sepsis, investigators measured soluble signals in serum and fluid from skin and compared local values by subsequent survival. Those measurements do not identify which cells arrived or sensed a signal.
 
@@ -2755,17 +2699,23 @@ The local proteins changed over time in volunteers. The clinical comparison conc
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
+Worked comparison · [What reached the tissue?](SYNTHESIS.md#f04)
+
+Related HOST comparisons · [When did eosinophils accumulate in skin?](EXPERIMENTS.md#skin-kinetics) · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+
+Each experiment has its own participants, reference and limits.
+
 Follow-up · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time)
 
 **Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
-**Limits** — The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection.
+**Limits** — The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection. A count in tissue alone cannot establish directed movement toward a signal.
 
-Dictionary · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
+Dictionary · [Respond to a chemokine](DICTIONARY.md#fn.respond-chemokine) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Interleukin-8](DICTIONARY.md#mol.cxcl8) · [Cell speed](DICTIONARY.md#read.cell-speed) · [Directed velocity](DICTIONARY.md#read.directional-speed) · [Chemotactic index](DICTIONARY.md#read.chemotactic-index) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Inflammation in the bronchial wall](#airway-inflammation) · [Barrier recovery during sepsis](#epidermal-restoration)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Inflammation in the bronchial wall](#airway-inflammation) · [Barrier recovery during sepsis](#epidermal-restoration) · [Cell-specific signal reception](#interferon-response)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="circulating-lymphocytes"></a>
 ### Lymphocytes in circulation
@@ -2801,7 +2751,7 @@ Dictionary · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
 
 Related questions · [Cell turnover](#cell-turnover) · [Antibody responses during therapy](#treatment-antibodies) · [Recruitment into tissue](#cell-recruitment) · [Fewer cells in a joint lining](#synovial-cellularity)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="short-redistribution"></a>
 ### Exercise, blood cells and respiratory illness
@@ -2825,6 +2775,10 @@ Eight participants supplied the acute exercise comparison. A longer training pro
 
 **What would change this reading?** An association between the acute change and later independently documented illness within the training cohort would connect the two timescales.
 
+Related HOST comparisons · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01057771
 
 **Shared trial** — Short-term redistribution, the immune response to vaccination and the burden of respiratory symptoms have different time scales. The number of illnesses also depends on whether people experience repeated episodes.
@@ -2835,7 +2789,7 @@ Dictionary · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
 
 Related questions · [Lymphocytes in circulation](#circulating-lymphocytes) · [Cell turnover](#cell-turnover)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="resident-cells"></a>
 ### Persistence in skin
@@ -2861,6 +2815,10 @@ Skin lymphocytes persisted when circulating T cells were undetectable. A probabl
 
 **What would change this reading?** A comparison of skin outcomes in people with different documented persistence and similar preventive care would address the tissue-specific claim.
 
+Related HOST comparisons · [Were memory T cells still detectable in skin when blood T cells were undetectable?](EXPERIMENTS.md#skin-persistence) · [Recall in tonsil after childhood priming](EXPERIMENTS.md#pertussis-tonsil) · [Recall in nasal tissue after childhood priming](EXPERIMENTS.md#pertussis-nasal)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · CLARK-CTCL
 
 **Shared cohort** — The paired compartments establish a discrepancy that blood alone would miss. Transplant chimerism gives additional evidence of persistence.
@@ -2871,7 +2829,7 @@ Dictionary · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Skin permeability](#skin-barrier) · [Memory at respiratory surfaces](#pertussis-recall) · [Populations that return at different times](#care-recovery)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="gut-trafficking"></a>
 ### Immune cells in the colon
@@ -2905,7 +2863,7 @@ Dictionary · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
 
 Related questions · [Responses to oral and injected antigens](#gut-vaccines) · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation) · [Recognition of supplied fragments](#peptide-readout) · [Carriage and symptomatic illness](#bowel-detection)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="follicular-contact"></a>
 ### Organization of a follicle
@@ -2943,45 +2901,7 @@ Dictionary · [Bring potential partners together in tissue](DICTIONARY.md#fn.org
 
 Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in skin](#resident-cells) · [Vaccination in adults living with HIV](#influenza-hiv) · [Serum follow-up and separate lymph node studies](#node-immunization) · [Expansion and activation in later life](#older-influenza) · [Selection after recurrent tonsillitis](#tonsil-recurrence)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
-
-<a id="interferon-source"></a>
-### Sources of a tissue interferon response
-
-**Does a change in an interferon-responsive gene score identify the cell that made the signal?**
-
-**HOST** — Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.
-
-Evidence · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Change in active joint count](EVIDENCE.md#lilac-joints)
-
-**PATHOGEN** — The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.
-
-Evidence · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
-
-Supporting context · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Cellular distribution of interferon kappa RNA in skin](EVIDENCE.md#lupus-sources)
-
-**Two results in detail** · Same study
-
-- **HOST** · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Furie 2025](SOURCES.md#40488251) · Article and tables
-- **PATHOGEN** · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry) · [LILAC](SOURCES.md#nct02847598) · Registry results
-
-The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.
-
-**What would change this reading?** Separate measures of cell abundance and signal production in the same participants would help localize the change.
-
-> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
-
-Shared study labels · NCT02847598-A
-
-**Shared trial** — A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.
-
-**Limits** — The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.
-
-Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Litifilimab](DICTIONARY.md#drug.litifilimab)
-
-Related questions · [Cell-specific signal reception](#interferon-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Early inflammatory signals](#early-signals)
-
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 <a id="airway-inflammation"></a>
 ### Inflammation in the bronchial wall
@@ -3013,7 +2933,7 @@ Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-ti
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Local signals and cell arrival](#local-signals) · [Airway clearance](#airway-clearance) · [Antibodies at a mucosal surface](#surface-antibodies) · [Macrophage measurements across compartments](#airway-uptake)
 
-[Back to Coordination](#f04) · [All questions](ATLAS.md)
+[Back to Cell traffic](#f04) · [All questions](ATLAS.md)
 
 
 <a id="f05"></a>
@@ -3022,6 +2942,16 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Local sign
 **Capture, process and present antigen**
 
 Keep distinct — abundance of machinery, displayed material and functional recognition.
+
+[Explore F05 in the network](index.html#network/region/F05) · [Experimental comparisons](EXPERIMENTS.md#f05)
+
+**Processing and display** · Surface machinery, displayed material and recognition of that material answer distinct questions.
+
+[Process captured material for presentation](DICTIONARY.md#fn.process) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display) · [Present external material through class I](DICTIONARY.md#fn.cross-present)
+
+**Priming** · A response depends on more than the presence of antigen.
+
+[Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime)
 
 ### What did an antigen-presenting cell actually show?
 
@@ -3439,6 +3369,10 @@ The trial showed more marker recovery during treatment. A later chart review cou
 
 **What would change this reading?** Events beginning after a common assessment among participants still hospitalized and free of a second infection would give a clearer sequence.
 
+Related HOST comparisons · [Did a class II surface marker recover?](EXPERIMENTS.md#monocyte-class-ii)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00252915
 
 Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness) · [Changing marker associations in intensive care](FOLLOWUP.md#lyon-icu-first)
@@ -3605,19 +3539,29 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Cos
 
 Keep distinct — relative frequency, absolute expansion, lineage and specificity.
 
+[Explore F06 in the network](index.html#network/region/F06) · [Experimental comparisons](EXPERIMENTS.md#f06)
+
+**Selection and cell number** · The share of a clone in a sample is not its absolute size.
+
+[Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand)
+
+**Cell fate and antibody change** · A change of class can occur without an increase in affinity.
+
+[Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Improve antibody affinity during a B-cell response](DICTIONARY.md#fn.affinity-maturation)
+
 ### Which cells account for a response?
 
 A response can grow through expansion of a few lineages or participation by many. A receptor sequence helps trace related cells across samples. Its frequency, the number of participating cells and the function of a later descendant answer different questions.
 
 Worked comparison · [A lymph node, a serum sample and two outcomes](SYNTHESIS.md#f06)
 
-**Selection takes place in a particular region**
+**Which cells can a biopsy find?**
 
-The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.
+Five days after vaccination, a marker on helper cells differed more between draining and opposite lymph nodes than at baseline. The investigators obtained 71 of 84 attempted biopsies. Microscopy in another study identified marginal zone B cells in the infant spleen while class-switched cells remained sparse.
 
-Read the comparisons · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium) · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
+Read the comparisons · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch)
 
-Tissue guide · [Thymus and splenic follicles](TISSUES.md#f06)
+Tissue guide · [Lymph node and splenic follicles](TISSUES.md#f06)
 
 **Blood captures part of selection**
 
@@ -3630,12 +3574,6 @@ Read the comparisons · [Share of node sequences clonally related to early circu
 Many sequences that contracted after vaccination had expanded earlier. The reverse comparison recovered a smaller share of expanding sequences. Later sampling showed that individual clones favored different memory states. The denominator changes when counting responding sequences instead of the cells carrying them.
 
 Read the comparisons · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state)
-
-**What a surgical comparison reveals**
-
-A surgical study compared 17 infants with complete thymic removal against nine with partial and six with no removal, grouped together. Complete removal was followed by lower CD4 and CD8 counts, weaker vaccine antibody responses and more infection-related admissions. The general T-cell proliferation test was similar across groups. These comparisons do not identify individual cell lineages lost during selection.
-
-Read the comparisons · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
 
 **A threshold changes who counts as a responder**
 
@@ -3673,12 +3611,6 @@ In two sisters, unusually large germinal centers coexisted with almost no switch
 
 Read the comparisons · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence)
 
-**What was different before the booster?**
-
-In one study of health care workers the share of IgG-secreting cells recognizing a particular antigen rose after vaccination. People later reporting an infection already had a lower median share before vaccination. The groups also differed at day 14. Those comparisons do not show whether the same people had a smaller increase.
-
-Read the comparisons · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
-
 **Open question** — Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?
 
 Start here · [Selection in a lymph node](#b-cell-selection) · Across families · [Persistence in blood](#b-cell-memory)
@@ -3707,7 +3639,7 @@ Blood and node sequences showed variable overlap in three vaccinated people. Vir
 
 **What would change this reading?** A consistent relation between the blood and tissue findings in paired samples from the clinical population would support extrapolation from the vaccine study.
 
-Related HOST comparisons · [Were responding B cells found in the sampled nodes?](EXPERIMENTS.md#node-early) · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood) · [Did antigen-specific cells remain detectable?](EXPERIMENTS.md#node-late) · [A closer look at one B-cell lineage](EXPERIMENTS.md#node-lineage) · [Did the example hold across the sampled lineages?](EXPERIMENTS.md#node-lineages) · [Did the largest B-cell clone expand after vaccination?](EXPERIMENTS.md#vaccine-clones) · [Which cell states appeared within expanding clones?](EXPERIMENTS.md#vaccine-clone-states)
+Related HOST comparisons · [Did the local marker differ across nodes?](EXPERIMENTS.md#paired-node-help) · [Were responding B cells found in the sampled nodes?](EXPERIMENTS.md#node-early) · [Related B cells in a node and in blood after vaccination](EXPERIMENTS.md#node-blood) · [Did antigen-specific cells remain detectable?](EXPERIMENTS.md#node-late) · [A closer look at one B-cell lineage](EXPERIMENTS.md#node-lineage) · [Did the example hold across the sampled lineages?](EXPERIMENTS.md#node-lineages) · [Did the largest B-cell clone expand after vaccination?](EXPERIMENTS.md#vaccine-clones) · [Which cell states appeared within expanding clones?](EXPERIMENTS.md#vaccine-clone-states)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3715,9 +3647,9 @@ Each experiment has its own participants, reference and limits.
 
 **Limits** — Four reports reuse the eight-person WU321 cohort. Only two people contributed to longer B-cell lineage follow-up. The clinical biopsies came from a separate series.
 
-Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Improve antibody affinity during a B-cell response](DICTIONARY.md#fn.affinity-maturation)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Thymic output after early surgery](#thymic-selection)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -3965,6 +3897,10 @@ Only some expanding sequences had independent evidence of recognition in a vacci
 
 **What would change this reading?** A verified antigen-specific sequence present before the episode would strengthen a claim about recognition already present at baseline.
 
+Related HOST comparisons · [How did receptor diversity change after grafting?](EXPERIMENTS.md#graft-diversity)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — A change in the frequency of a clone can follow an event. Timing matters as much as specificity when asking whether an immune difference preceded an infection.
 
 **Limits** — Small vaccine studies and transplant cohorts differ in age, treatment and sampling. One receptor chain only partly identifies specificity. Later samples select for survival. The overlap score does not identify which antigen expanded a clone.
@@ -4155,44 +4091,6 @@ Related questions · [A blood response and an oral test](#fanconi-antibodies) ·
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
-<a id="thymic-selection"></a>
-### Thymic output after early surgery
-
-**How does early removal of thymic tissue relate to later immune function?**
-
-**HOST** — Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.
-
-Evidence · [Changes in circulating T cells and B cells](EVIDENCE.md#infant-thymus-count) · [Vaccine antibody titers and broad T-cell proliferation](EVIDENCE.md#infant-thymus-antibody) · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [T-cell receptor excision circles in adults and children](EVIDENCE.md#thymus-late)
-
-**PATHOGEN** — In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.
-
-Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · [Any documented infection after the initial 90 days](EVIDENCE.md#neonate-thymus-any) · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness)
-
-Supporting context · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
-
-**Two results in detail** · [Group results only](FOLLOWUP.md#postsurgical-thymus)
-
-- **HOST** · [Median change in lymphocyte count](EVIDENCE.md#neonate-thymus-count) · [Rojas 2026](SOURCES.md#42999988) · Article and table excerpts
-- **PATHOGEN** · [At least two clinically distinct infections](EVIDENCE.md#neonate-thymus-illness) · [Rojas 2026](SOURCES.md#42999988) · Article and table excerpts
-
-Only 46 of 105 children had paired counts. The six-month test falls inside the day 90 to month 12 infection window. Surgical complexity and earlier illness may influence the result.
-
-**What would change this reading?** A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85.
-
-Shared study labels · PMID-23312343 · PMID-42999988
-
-Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
-
-**Shared cohort** — The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.
-
-**Limits** — Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test.
-
-Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
-
-Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones) · [Self-tolerance and mucosal disease](#central-tolerance) · [Counting regulatory cells and testing function](#regulatory-function)
-
-[Back to Selection](#f06) · [All questions](ATLAS.md)
-
 <a id="effector-memory"></a>
 ### Blood-cell phenotype before illness and separate tracking of clones
 
@@ -4269,46 +4167,6 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Organiza
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
-<a id="recalled-secretion"></a>
-### A changing fraction of responding B cells
-
-**Did the groups who later reported infection already differ before the booster?**
-
-**HOST** — The share of recalled IgG secretion specific for two antigens rose in the blood substudy. The same people contributed to both time points. The denominator was the assay’s set of IgG-secreting cells.
-
-Evidence · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike) · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody)
-
-**PATHOGEN** — Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.
-
-Evidence · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
-
-**Two results in detail** · [Earlier measurement](FOLLOWUP.md#aiid-entry)
-
-- **HOST** · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Byrne 2024](SOURCES.md#39355249) · Article and tables
-- **PATHOGEN** · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Byrne 2024](SOURCES.md#39355249) · Article and tables
-
-The cellular groups already differed before dose three. Previous illness and reporting behavior could contribute to their different follow-up even after adjustment for baseline antibody.
-
-**What would change this reading?** A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself.
-
-Related HOST comparisons · [Memory-cell recall and serum binding after vaccination](EXPERIMENTS.md#worker-recall)
-
-Each experiment has its own participants, reference and limits.
-
-Shared study labels · AIID-HEALTH-WORKERS
-
-Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry) · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later) · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
-
-**Individual follow-up** — A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.
-
-**Limits** — The study used a selected cellular subset. Reported counts conflict between the text, table and figures. Neither the circulating antibody comparison nor the cellular association establishes the superiority of a test or a causal effect.
-
-Dictionary · [Expand a responding population](DICTIONARY.md#fn.expand) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Antigen-specific share of recalled IgG secretion](DICTIONARY.md#read.recalled-secretion) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
-
-Related questions · [Serum follow-up and separate lymph node studies](#node-immunization) · [Persistence in blood](#b-cell-memory) · [Antibodies at a mucosal surface](#surface-antibodies)
-
-[Back to Selection](#f06) · [All questions](ATLAS.md)
-
 <a id="older-influenza"></a>
 ### Expansion and activation in later life
 
@@ -4331,6 +4189,10 @@ The H1N1 analyses cover the same seasons. Illness counted from day 14, before th
 
 **What would change this reading?** Outcomes starting after the blood draw among participants actually tested would clarify whether the precise antibody contrast carried forward to later illness.
 
+Related HOST comparisons · [Does the early antibody difference last for a year?](EXPERIMENTS.md#titer-duration)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01427309
 
 Follow-up · [A precise serum difference and few subtype cases](FOLLOWUP.md#older-h1)
@@ -4347,11 +4209,25 @@ Related questions · [Tracking T-cell clones](#tracking-clones) · [Cellular mem
 
 
 <a id="f07"></a>
-## F07 · Extracellular clearance
+## F07 · Complement and clearance
 
 **Mark, ingest and clear extracellular material**
 
-Keep distinct — binding, deposition, uptake and completed clearance.
+Keep distinct — complement activity, deposition, uptake and completed clearance.
+
+[Explore F07 in the network](index.html#network/region/F07) · [Experimental comparisons](EXPERIMENTS.md#f07)
+
+**Complement** · An initiating pathway, a component concentration and terminal activity can give different answers.
+
+[Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
+
+**Marking and physical clearance** · Mechanical retention can occur without ingestion.
+
+[Mark material for uptake](DICTIONARY.md#fn.coat) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
+
+**Uptake and disposal** · Engulfing a dying cell connects this family to the resolution of inflammation.
+
+[Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Process material after engulfment](DICTIONARY.md#fn.after-uptake)
 
 ### Where does the material go?
 
@@ -4459,7 +4335,7 @@ Dictionary · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apop
 
 Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Resolving sterile inflammation](#skin-resolution)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="complex-clearance"></a>
 ### Immune complex handling
@@ -4485,6 +4361,10 @@ The same report found rapid disappearance from blood and lower retention in the 
 
 **What would change this reading?** Individual covariation of blood and organ signals would clarify redistribution. Evidence of breakdown would still be needed to establish final disposal.
 
+Related HOST comparisons · [Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — A blood curve describes disappearance from one compartment. Organ imaging adds a second observation about where the tracer goes and how long it stays.
 
 **Limits** — The tracer preparations differ. Early clearance estimates are not interchangeable, and retention cannot establish final degradation. The clinical records cannot attribute an event to this process.
@@ -4493,7 +4373,7 @@ Dictionary · [Immune complex handling](DICTIONARY.md#read.complex) · [Peripher
 
 Related questions · [Removal of dying cells](#clearing-debris) · [Serious infections in lupus trials and clinical care](#baff-safety)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="coat-and-ingest"></a>
 ### Coating and engulfment
@@ -4531,7 +4411,7 @@ Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Ingest mater
 
 Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Influenza antibody in early life](#placental-influenza) · [Complement recovery after transplantation](#c1q-function)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="alveolar-uptake"></a>
 ### Dying cells in the alveolar space
@@ -4561,6 +4441,10 @@ Both comparisons split the 22 measured patients into groups of 11. The first gro
 
 Worked comparison · [Dying cells and their removal](SYNTHESIS.md#f07)
 
+Related HOST comparisons · [Uptake of dying cells by alveolar macrophages](EXPERIMENTS.md#alveolar-clearance)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · AM-ARDS
 
 Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
@@ -4573,7 +4457,7 @@ Dictionary · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Acute res
 
 Related questions · [Resolving sterile inflammation](#skin-resolution) · [Removal of dying cells](#clearing-debris) · [Independence after sepsis](#sepsis-recovery)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="airway-uptake"></a>
 ### Macrophage measurements across compartments
@@ -4607,7 +4491,7 @@ Dictionary · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Ingest ma
 
 Related questions · [Dying cells in the alveolar space](#alveolar-uptake) · [Inflammation in the bronchial wall](#airway-inflammation) · [Coating and engulfment](#coat-and-ingest)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="c1q-function"></a>
 ### Complement recovery after transplantation
@@ -4641,7 +4525,7 @@ Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.
 
 Related questions · [Coating and engulfment](#coat-and-ingest) · [Terminal complement and red cell injury](#terminal-complement) · [Recovery years after transplantation](#graft-survivors) · [Complement consumption and recovery](#cad-pathway)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="complement-circulation"></a>
 ### Complement during dialysis
@@ -4673,7 +4557,7 @@ Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.
 
 Related questions · [Coating and engulfment](#coat-and-ingest) · [Immune complex handling](#complex-clearance) · [Terminal complement and red cell injury](#terminal-complement) · [Plasma regulation and tissue swelling](#plasma-regulation)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="splenic-filter"></a>
 ### Splenic filtration
@@ -4697,6 +4581,10 @@ Red cell retention demonstrates a physical function. The first severe sepsis com
 
 **What would change this reading?** An association with measured filtration within comparable comorbidity and care groups would support a contribution beyond the indication for surgery.
 
+Related HOST comparisons · [Which red cells remained in the spleen?](EXPERIMENTS.md#splenic-retention) · [Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — The physical retention of red cells is one capability of the spleen. Clinical outcomes after splenectomy reflect multiple functions as well as other disease and the preventive care available.
 
 **Limits** — The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.
@@ -4705,7 +4593,7 @@ Dictionary · [Spleen](DICTIONARY.md#site.spleen) · [Filter circulating cells a
 
 Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Antibody responses with an absent spleen](#splenic-origins)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="splenic-origins"></a>
 ### Antibody responses with an absent spleen
@@ -4737,7 +4625,7 @@ Dictionary · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) 
 
 Related questions · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="infant-spleen"></a>
 ### Size and function of the spleen
@@ -4779,7 +4667,7 @@ Dictionary · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) 
 
 Related questions · [Splenic filtration](#splenic-filter) · [Prevention at different ages](#spleen-prevention)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="spleen-prevention"></a>
 ### Prevention at different ages
@@ -4817,7 +4705,7 @@ Dictionary · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Red cell inclusi
 
 Related questions · [Size and function of the spleen](#infant-spleen) · [Splenic filtration](#splenic-filter)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="opsonic-vaccine"></a>
 ### Antibody-assisted clearance
@@ -4851,7 +4739,7 @@ Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Opsonophagoc
 
 Related questions · [Prevention at different ages](#spleen-prevention) · [Responses in antibody deficiency](#antibody-response) · [Passive antibody in infancy](#infant-antibody) · [Antibody function at birth](#cord-function)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="terminal-complement"></a>
 ### Terminal complement and red cell injury
@@ -4860,7 +4748,7 @@ Related questions · [Prevention at different ages](#spleen-prevention) · [Resp
 
 **HOST** — In one cohort of 22 adults, lower serum complement activity accompanied lower LDH. In TRIUMPH, 21 of 43 eculizumab recipients and none of 44 placebo recipients maintained hemoglobin above an individual threshold without transfusion.
 
-Evidence · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage) · [Transfusion independence during the randomized period](EVIDENCE.md#triumph-free)
+Evidence · [LDH by residual hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage) · [Transfusion independence during the randomized period](EVIDENCE.md#triumph-free)
 
 **PATHOGEN** — TRIUMPH recorded at least one infection in 26 of 43 vs 28 of 44 participants. Two tables disagree on serious infection. The smaller cohort reported no clear association between activity and infection. A separate surveillance program counted meningococcal disease across indications.
 
@@ -4868,12 +4756,16 @@ Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-u
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#pnh-ch50)
 
-- **HOST** · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and tables
+- **HOST** · [LDH by residual hemolytic activity during treatment](EVIDENCE.md#pnh-activity) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and tables
 - **PATHOGEN** · [Infections between visits according to serum complement activity](EVIDENCE.md#pnh-interval) · [Peffault de Latour 2015](SOURCES.md#25477495) · Article and tables
 
 The same 22 people contributed repeated measurements. The reported association with LDH was clearer than the comparison of infections between visits. The paper gives no effect size for the clinical comparison.
 
 **What would change this reading?** Counts of people at risk and infections after each measurement, with allowances for repeated visits, would show how precisely a clinical association could be estimated.
+
+Related HOST comparisons · [How did LDH differ between groups of blood samples?](EXPERIMENTS.md#terminal-residual)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · PMID-25477495 · TRIUMPH-PNH
 
@@ -4887,7 +4779,7 @@ Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturn
 
 Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest) · [Recall and breakthrough illness](#meningococcal-recall) · [Red cell survival beyond a serum marker](#red-survival)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="red-survival"></a>
 ### Red cell survival beyond a serum marker
@@ -4925,7 +4817,7 @@ Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Filter circu
 
 Related questions · [Terminal complement and red cell injury](#terminal-complement) · [Splenic filtration](#splenic-filter) · [Coating and engulfment](#coat-and-ingest) · [Complement on red cells during add-on treatment](#add-on-complement) · [Activity after ingestion](#after-engulfment)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="add-on-complement"></a>
 ### Complement on red cells during add-on treatment
@@ -4963,7 +4855,7 @@ Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Complement d
 
 Related questions · [Red cell survival beyond a serum marker](#red-survival) · [Terminal complement and red cell injury](#terminal-complement) · [Observed and estimated responses in PNH](#pnh-response)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="pnh-response"></a>
 ### Observed and estimated responses in PNH
@@ -5001,7 +4893,7 @@ Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.
 
 Related questions · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="cad-pathway"></a>
 ### Complement consumption and recovery
@@ -5027,6 +4919,10 @@ The functional comparison showed lower activity on treatment. Ten participants i
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Activity falls as a component rises](EXPERIMENTS.md#cad-activity)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · CADENZA · CARDINAL-CAD
 
 **Shared trial** — C4 concentration describes a pool. Functional testing asks what the pathway can do. Reduced consumption could account for the opposing directions.
@@ -5037,7 +4933,7 @@ Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.
 
 Related questions · [Terminal complement and red cell injury](#terminal-complement) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="after-engulfment"></a>
 ### Activity after ingestion
@@ -5073,7 +4969,7 @@ Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake)
 
 Related questions · [Coating and engulfment](#coat-and-ingest) · [Circulating neutrophils](#neutrophil-supply) · [Patient cells and donor cells](#cirrhosis-uptake) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="carrier-function"></a>
 ### Mixed neutrophil populations and clinical history
@@ -5109,7 +5005,7 @@ Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake)
 
 Related questions · [Activity after ingestion](#after-engulfment) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="oxidative-recovery"></a>
 ### Functional recovery after cell therapy
@@ -5145,7 +5041,7 @@ Dictionary · [Process material after engulfment](DICTIONARY.md#fn.after-uptake)
 
 Related questions · [Mixed neutrophil populations and clinical history](#carrier-function) · [Activity after ingestion](#after-engulfment) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) · [Timing of neutrophil recovery](#engraftment-time)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="cirrhosis-uptake"></a>
 ### Patient cells and donor cells
@@ -5183,7 +5079,7 @@ Dictionary · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Process
 
 Related questions · [Activity after ingestion](#after-engulfment) · [Removal of dying cells](#clearing-debris) · [Responses after tissue injury](#surgery-response)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 <a id="cord-function"></a>
 ### Antibody function at birth
@@ -5215,7 +5111,7 @@ Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Transfer ant
 
 Related questions · [Antibody-assisted clearance](#opsonic-vaccine) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza)
 
-[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+[Back to Complement and clearance](#f07) · [All questions](ATLAS.md)
 
 
 <a id="f08"></a>
@@ -5224,6 +5120,16 @@ Related questions · [Antibody-assisted clearance](#opsonic-vaccine) · [Antibod
 **Recognize and remove abnormal cells**
 
 Keep distinct — expression of effector molecules, measured activity and tissue outcome.
+
+[Explore F08 in the network](index.html#network/region/F08) · [Experimental comparisons](EXPERIMENTS.md#f08)
+
+**Recognition** · Recognition can involve antibody. A response to a test stimulus need not establish target removal.
+
+[Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell)
+
+**Delivery and damage** · Granule positioning, exposure at the cell surface and the death of a target require distinct observations.
+
+[Orient cytotoxic granules toward a contact](DICTIONARY.md#fn.polarize-granules) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
 
 ### What counts as restored cellular control?
 
@@ -5312,6 +5218,10 @@ Evidence · [At least one infection recorded after transplantation](EVIDENCE.md#
 The laboratory study counted cells showing granule release. The clinical series recorded illness after 444 transplants in 431 people. Repeated transplants and differences in preventive care affect the latter denominator.
 
 **What would change this reading?** Paired activity measurements in the same recipients before follow-up would show whether distinct functions returned together.
+
+Related HOST comparisons · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
+
+Each experiment has its own participants, reference and limits.
 
 **Separate studies** — Recovery depends on the activity being measured. A broad clinical infection count spans many processes that an individual cell assay cannot capture.
 
@@ -5457,15 +5367,15 @@ The referral study compared laboratory results with genetic categories in differ
 
 **What would change this reading?** A paired comparison in the 276 with all three results against a common genetic reference would show whether the differences persist.
 
-Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface) · [Can T cells release granules while causing little target damage?](EXPERIMENTS.md#fhl-separate-assays)
+Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface) · [Can T cells release granules while causing little target damage?](EXPERIMENTS.md#fhl-separate-assays) · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
 
 Each experiment has its own participants, reference and limits.
 
 **Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
 
-**Limits** — Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.
+**Limits** — Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event. Neither surface exposure nor target lysis measures the preceding orientation of granules toward a contact.
 
-Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis)
+Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Orient cytotoxic granules toward a contact](DICTIONARY.md#fn.polarize-granules)
 
 Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity after ingestion](#after-engulfment) · [From enzyme activity to later illness](#cellular-readouts) · [Measures of response in primary HLH](#hlh-activation) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7)
 
@@ -6027,6 +5937,20 @@ Related questions · [Delivery and target loss](#granule-release) · [Expansion 
 
 Keep distinct — endogenous production, passive replacement, binding and measured function.
 
+[Explore F09 in the network](index.html#network/region/F09) · [Experimental comparisons](EXPERIMENTS.md#f09)
+
+**Production** · Serum antibody reflects supply and removal together.
+
+[Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+
+**External supply** · Transfer or replacement changes what is present without requiring the recipient to make it.
+
+[Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement)
+
+**Binding and function** · A binding result alone cannot establish neutralization.
+
+[Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
+
 ### Who made the antibody, and what can it do?
 
 An antibody can persist after the cells that first responded have disappeared from blood. It can also come from replacement treatment or a parent. The origin, amount, binding and measured activity of that antibody each affect how a clinical observation can be interpreted.
@@ -6100,6 +6024,8 @@ Start here · [Replacement antibodies](#replacement) · Across families · [Sele
 
 **What changes when immunoglobulin is supplied from outside the body?**
 
+The same two featured results also appear in [Episodes, people and observation time](#replacement-endpoints). The surrounding studies and interpretation differ.
+
 **HOST** — In a crossover trial in primary hypogammaglobulinemia, mean trough IgG was 6.6 g/L in the standard replacement period and 9.4 g/L in the higher replacement period.
 
 Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
@@ -6117,13 +6043,17 @@ Higher trough IgG and fewer reported episodes occurred in the higher replacement
 
 **What would change this reading?** Reconciliation of each participant’s two periods with the episode totals would clarify the magnitude of the clinical contrast.
 
+Related HOST comparisons · [How much IgG circulates after replacement?](EXPERIMENTS.md#supplied-igg)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · DUTCH-IVIG-DOSE
 
 **Shared trial** — The crossover connects passive supply and clinical events within a trial. It does not show that recipients recovered the ability to make antibodies or that a particular concentration explained the clinical difference.
 
 **Limits** — The published paired estimate and the crude episode totals cannot be fully reconciled from the report. The leukemia evidence concerns an acquired disorder and different event definitions.
 
-Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+Dictionary · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
 
 Related questions · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Replacement in myeloma](#myeloma-replacement) · [T cells and supplied antibodies](#xla-followup) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints)
 
@@ -6150,6 +6080,10 @@ Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-
 Median IgG rose in the 96 of 259 recipients tested before and after starting treatment. A separate cohort compared periods for 524 of 753 recipients. Patients may have stopped when they were doing well.
 
 **What would change this reading?** A similar rate difference in periods with comparable preceding illness and reasons for continuing care would reduce concern about selection.
+
+Related HOST comparisons · [How much IgG circulates after replacement?](EXPERIMENTS.md#supplied-igg)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · MGB-RPDR-CLL-NHL
 
@@ -6203,6 +6137,8 @@ Related questions · [Normal B cells during leukemia treatment](#cll-recovery) �
 ### Episodes, people and observation time
 
 **Which infection endpoint did a replacement study count?**
+
+The same two featured results also appear in [Replacement antibodies](#replacement). The surrounding studies and interpretation differ.
 
 **HOST** — A crossover trial compared trough IgG and illnesses under two replacement regimens. Another used the number of infusions as its denominator. A synthesis related trough concentrations to pneumonia incidence.
 
@@ -6463,7 +6399,7 @@ Study overlap · BLISS-52 · BLISS-76
 
 **Limits** — The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations. The registry did not compare serious infection according to the laboratory response studied here.
 
-Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [B-cell activating factor](DICTIONARY.md#mol.baff) · [Belimumab](DICTIONARY.md#drug.belimumab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody)
+Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [B-cell activating factor](DICTIONARY.md#mol.baff) · [Belimumab](DICTIONARY.md#drug.belimumab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody)
 
 Related questions · [Which B cells change during BAFF inhibition?](#baff-subsets) · [Antibody responses during therapy](#treatment-antibodies) · [Serious infections in lupus trials and clinical care](#baff-safety)
 
@@ -7070,9 +7006,9 @@ Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibod
 
 **How do maternal response, transfer at birth and infant illness differ?**
 
-**HOST** — In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, cord binding IgG was higher after maternal vaccination despite a lower cord to maternal ratio.
+**HOST** — In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, newborn binding IgG was higher after maternal vaccination despite a lower newborn to maternal ratio.
 
-Evidence · [Maternal combined neutralizing titers relative to baseline](EVIDENCE.md#matisse-maternal) · [Ratio of newborn to maternal neutralizing titer for combined RSV subtypes](EVIDENCE.md#matisse-transfer) · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Cord to maternal ratio of binding IgG at delivery](EVIDENCE.md#prepare-transfer) · [Maternal rise in binding IgG by infant illness group](EVIDENCE.md#prepare-sa-rise) · [Binding IgG at birth by subsequent RSV outcome](EVIDENCE.md#prepare-sa-cord)
+Evidence · [Maternal combined neutralizing titers relative to baseline](EVIDENCE.md#matisse-maternal) · [Ratio of newborn to maternal neutralizing titer for combined RSV subtypes](EVIDENCE.md#matisse-transfer) · [Maternal IgG binding to RSV F protein](EVIDENCE.md#prepare-rise) · [Newborn to maternal ratio of binding IgG around delivery](EVIDENCE.md#prepare-transfer) · [Maternal rise in binding IgG by infant illness group](EVIDENCE.md#prepare-sa-rise) · [Binding IgG at birth by subsequent RSV outcome](EVIDENCE.md#prepare-sa-cord)
 
 **PATHOGEN** — In MATISSE the severe illness endpoint met its interim criterion and the broader medically attended endpoint did not. PREPARE missed its primary efficacy criterion. Its South African substudy linked antibody results to infant outcomes through 90 days.
 
@@ -7087,7 +7023,11 @@ Supporting context · [Cord neutralizing activity before RSV hospitalization](EV
 
 Transfer ratios use maternal and newborn samples at birth. The severe illness comparison uses randomized groups. Differences by interval to delivery also reflect which pregnancies ended earlier.
 
-**What would change this reading?** Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed cord results after a different vaccine.
+**What would change this reading?** Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed newborn antibody after a different vaccine.
+
+Related HOST comparisons · [Can the antibody concentration rise while the transfer ratio falls?](EXPERIMENTS.md#maternal-ratio)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT02624947 · NCT04424316
 
@@ -7311,6 +7251,10 @@ The response percentages cannot be reconstructed from all 27 participants. One p
 
 **What would change this reading?** A complete response table with subsequent type-specific illness would show whether the single history illustrates a wider pattern.
 
+Related HOST comparisons · [Which plasma cells remained detectable?](EXPERIMENTS.md#marrow-cells)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · DARA-VACCINES
 
 **Shared cohort** — Concentration at rest and response to a probe describe different aspects of antibody production. A low starting concentration can coexist with an increase after vaccination.
@@ -7507,6 +7451,20 @@ Related questions · [Sustaining antibody production](#secretion-persistence) ·
 
 Keep distinct — a response at one visit, persistence, recall and clinical protection.
 
+[Explore F10 in the network](index.html#network/region/F10) · [Experimental comparisons](EXPERIMENTS.md#f10)
+
+**Persistence and breadth** · Persistence, location and the diversity of targets recognized can change independently.
+
+[Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory)
+
+**Adaptive recall** · A response after re-exposure differs from a positive test at a single visit.
+
+[Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t)
+
+**Innate responses** · A repeat response alone cannot establish a durable change in an innate cell.
+
+[Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall)
+
 ### What survives between encounters?
 
 Memory can appear as persisting antibody, a population of cells or a response that returns on re-exposure. The three need not be visible at the same visit. Clinical follow-up adds a fourth question about the outcome when an encounter occurs.
@@ -7563,9 +7521,61 @@ One month after vaccination, all 12 evaluable recipients with B-cell lymphoma me
 
 Read the comparisons · [Cellular response by underlying diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [Antibody response by underlying diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [First confirmed zoster by underlying diagnosis](EVIDENCE.md#zoe-diagnosis)
 
+**What was different before the booster?**
+
+In one study of health care workers the share of IgG-secreting cells recognizing a particular antigen rose after vaccination. People later reporting an infection already had a lower median share before vaccination. The groups also differed at day 14. Those comparisons do not show whether the same people had a smaller increase.
+
+Read the comparisons · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
+
+**When the same person tests differently**
+
+A response to an antigen can cross a screening threshold in either direction. Different test rules changed the classification of some participants. These studies address test interpretation. A conversion alone cannot establish a new encounter or a change in the size of a memory population.
+
+Read the comparisons · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease) · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair)
+
 **Open question** — Which clinical outcomes track the amount present before exposure, and which track the speed or magnitude of recall?
 
 Start here · [Hepatitis B memory across decades](#hepb-decades) · Across families · [Sustaining antibody production](#secretion-persistence)
+
+<a id="recalled-secretion"></a>
+### A changing fraction of responding B cells
+
+**Did the groups who later reported infection already differ before the booster?**
+
+**HOST** — The share of recalled IgG secretion specific for two antigens rose in the blood substudy. The same people contributed to both time points. The denominator was the assay’s set of IgG-secreting cells.
+
+Evidence · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike) · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody)
+
+**PATHOGEN** — Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.
+
+Evidence · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
+
+**Two results in detail** · [Earlier measurement](FOLLOWUP.md#aiid-entry)
+
+- **HOST** · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Byrne 2024](SOURCES.md#39355249) · Article and tables
+- **PATHOGEN** · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Byrne 2024](SOURCES.md#39355249) · Article and tables
+
+The cellular groups already differed before dose three. Previous illness and reporting behavior could contribute to their different follow-up even after adjustment for baseline antibody.
+
+**What would change this reading?** A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself.
+
+Related HOST comparisons · [Memory-cell recall and serum binding after vaccination](EXPERIMENTS.md#worker-recall)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · AIID-HEALTH-WORKERS
+
+Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry) · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later) · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
+
+**Individual follow-up** — A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.
+
+**Limits** — The study used a selected cellular subset. Reported counts conflict between the text, table and figures. Neither the circulating antibody comparison nor the cellular association establishes the superiority of a test or a causal effect.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Antigen-specific share of recalled IgG secretion](DICTIONARY.md#read.recalled-secretion) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+
+Related questions · [Serum follow-up and separate lymph node studies](#node-immunization) · [Persistence in blood](#b-cell-memory) · [Antibodies at a mucosal surface](#surface-antibodies)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
 
 <a id="zoster-recall"></a>
 ### Recall after transplantation
@@ -7817,7 +7827,7 @@ Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
 
 **Limits** — The confidence intervals allow differences in both directions. This trial used a different vaccine and population from the shingles cohort, and tested no untreated control.
 
-Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Geometric mean titer ratio](DICTIONARY.md#design.gmt-ratio)
+Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Geometric mean titer ratio](DICTIONARY.md#design.gmt-ratio) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t)
 
 Related questions · [Two measures of recall in leukemia](#rzv-cll) · [Timing of reactivation](#zoster-order) · [Normal B cells during leukemia treatment](#cll-recovery)
 
@@ -8425,6 +8435,10 @@ The immune substudy began with 1,395 people. The randomized illness comparison c
 
 **What would change this reading?** Matching the time since enrollment in cases and noncases, and tracking the same people at each visit, would help distinguish a response to illness from a change in who was sampled.
 
+Related HOST comparisons · [How long did the measured boost last?](EXPERIMENTS.md#zoster-recall-response)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · SHINGLES-PREVENTION
 
 Follow-up · [Before and after rash in the placebo group](FOLLOWUP.md#sps-rash) · [Serum antibody around rash onset](FOLLOWUP.md#sps-rash-serum)
@@ -8496,6 +8510,10 @@ Supporting context · [Memory T-cell fractions across early-life tissues](EVIDEN
 The tissue comparison involved 20 adult surgical patients. The clinical comparison used positive and negative tests in a separate population. Age, earlier exposures and selection for surgery complicate transfer.
 
 **What would change this reading?** Blood and local measurements before illness in comparably followed groups would clarify whether local responses add information beyond blood.
+
+Related HOST comparisons · [Recall in tonsil after childhood priming](EXPERIMENTS.md#pertussis-tonsil) · [Recall in nasal tissue after childhood priming](EXPERIMENTS.md#pertussis-nasal)
+
+Each experiment has its own participants, reference and limits.
 
 **Separate studies** — The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.
 
@@ -8652,6 +8670,8 @@ Related questions · [Changing innate responsiveness](#trained-responses) · [Co
 
 **What did two blood tests and three readings of a skin response tell us about later tuberculosis?**
 
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
+
 **HOST** — The three skin-test rules identified different numbers of positive responses. The blood classifications also differed. All five comparisons in the UK primary analysis used the same 6,380 people.
 
 Evidence · [Positive classifications by two blood tests and skin testing](EVIDENCE.md#predict-split) · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response)
@@ -8687,6 +8707,8 @@ Related questions · [Conversion and reversion during biologic therapy](#tb-rete
 ### Immune recognition, symptoms and timing
 
 **How does the clinical question change between initial screening and follow-up in people with HIV?**
+
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
 
 **HOST** — A South African study measured blood reactivity in adults with HIV. In separate pediatric data, children living with HIV had fewer positive blood tests than peers without HIV. The skin response gave similar proportions.
 
@@ -8893,13 +8915,171 @@ Related questions · [Breadth of memory after measles](#post-measles) · [Cellul
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 
+<a id="screening-context"></a>
+### Interpreting immune tests during therapy
+
+**How does background treatment affect the interpretation of a tuberculosis screening result?**
+
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
+
+**HOST** — A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.
+
+Evidence · [Indeterminate interferon-gamma blood tests](EVIDENCE.md#tb-controls) · [Positive blood and skin tests in the screening population](EVIDENCE.md#tb-screens) · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair)
+
+**PATHOGEN** — In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.
+
+Evidence · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
+
+**Two results in detail** · Same study
+
+- **HOST** · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair) · [Tang 2020](SOURCES.md#32245912) · Article and tables
+- **PATHOGEN** · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Tang 2020](SOURCES.md#32245912) · Article and tables
+
+Twenty-four of 94 definitive pairs disagreed. Clinical follow-up averaged 72.2 months with single testing and 38.7 with dual testing for the 9 of 121 versus 1 of 96 cases. Preventive care could also differ.
+
+**What would change this reading?** Outcomes over a common interval with subsequent care documented would help distinguish longer observation from differences in management.
+
+Shared study labels · RHEUM-SCREEN
+
+**Shared cohort** — A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.
+
+**Limits** — Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.
+
+Dictionary · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [Inflammation before clinical arthritis](#synovial-regulation) · [Intestinal inflammation](#gut-regulation) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Immune recognition, symptoms and timing](#tb-diagnosis)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="tb-retesting"></a>
+### Conversion and reversion during biologic therapy
+
+**What follows a newly positive immune test in someone already receiving treatment?**
+
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
+
+**HOST** — Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.
+
+Evidence · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Screening conversions during treatment for bowel disease](EVIDENCE.md#ibd-new-test) · [Reversion after preventive therapy](EVIDENCE.md#ibd-reverse) · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Newly positive screening result among participants with inflammatory bowel disease](EVIDENCE.md#lee-ibd)
+
+**PATHOGEN** — Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.
+
+Evidence · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease) · [Tuberculosis during the retesting study](EVIDENCE.md#ibd-tb) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course) · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
+
+**Two results in detail** · [Uncertain order](FOLLOWUP.md#kim-order)
+
+- **HOST** · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
+- **PATHOGEN** · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
+
+Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.
+
+**What would change this reading?** Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event.
+
+Shared study labels · KIM2020-RESCREEN · LEE2018-SERIAL · PAPAY2012-RETEST · THOMAS2020-RESCREEN
+
+Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order) · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
+
+**Shared cohort** — The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.
+
+**Limits** — Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Conversion of a tuberculosis immune test](DICTIONARY.md#hm.tst-igra-conversion) · [Tuberculosis test reversion](DICTIONARY.md#read.tb-reversion) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+Related questions · [Interpreting immune tests during therapy](#screening-context) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Which records count as mycobacterial disease?](#mycobacterial-records) · [Initial reactivity and later disease](#tb-immune-followup)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="mycobacterial-records"></a>
+### Which records count as mycobacterial disease?
+
+**How often do screening, culture and diagnosis records describe the same clinical event?**
+
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
+
+**HOST** — Blood and skin screening responses differed in some people. A test could also change at a repeat visit. Neither result counts cases of active disease.
+
+Evidence · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair) · [New positive test after negative screening](EVIDENCE.md#athens-positive)
+
+**PATHOGEN** — In one health system, codes captured only half the confirmed cases of nontuberculous disease. For tuberculosis, all confirmed cases had codes but some additional coded patients had no active disease. Other cohorts measured new disease or positive specimens.
+
+Evidence · [Active tuberculosis compared with diagnostic codes](EVIDENCE.md#kp-tb-validation) · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation) · [Proportion of culture-positive people meeting clinical criteria](EVIDENCE.md#kp-ntm-culture) · [Additional mycobacteria found during pulmonary tuberculosis treatment](EVIDENCE.md#jun-ntm) · [Tuberculosis after starting a TNF inhibitor](EVIDENCE.md#kp-rate-tb) · [Nontuberculous mycobacterial disease after starting a TNF inhibitor](EVIDENCE.md#kp-rate-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb) · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis recorded by diagnosis and registration codes](EVIDENCE.md#nhis-index-tb)
+
+**Two results in detail** · Different study labels
+
+- **HOST** · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Thomas 2020](SOURCES.md#32258853) · Article and tables
+- **PATHOGEN** · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation) · [Winthrop 2011](SOURCES.md#21351303) · Article results and figures
+
+The repeat screening study measures changing immune reactivity. In a separate review of nontuberculous disease, codes captured half of 18 confirmed cases. Neither proportion measures the other test’s accuracy.
+
+**What would change this reading?** Independent clinical review of people with and without a code for the same disease would clarify how often ascertainment misses cases.
+
+**Related observations** — The definition changes both who enters a numerator and who belongs in its denominator. A chart review can reject coded cases, while a patient with several detections can still represent just one person under observation.
+
+**Limits** — Health systems, case definitions and years differ. Positive predictive value depends on the population. Some validation and incidence records may refer to the same patients. No study here converts an immune-test result into an individual risk estimate.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Non-tuberculous mycobacteria](DICTIONARY.md#og.non-tuberculous-mycobacteria) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Clinical validation of recorded diagnoses](DICTIONARY.md#design.case-validation)
+
+Related questions · [Interpreting immune tests during therapy](#screening-context) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Which arthritis comparison is being made?](#joint-targets) · [Lung function after tuberculosis](#lung-after-tb) · [Symptoms, diagnosis and survival in HIV care](#tb-ascertainment) · [Initial reactivity and later disease](#tb-immune-followup)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="tb-ascertainment"></a>
+### Symptoms, diagnosis and survival in HIV care
+
+**When more tuberculosis is diagnosed, which clinical outcomes change with it?**
+
+Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection.
+
+**HOST** — Community blood testing measured a response to selected antigens. Some adults already had disease at that visit. In hospital, the trial compared diagnostic strategies without using that blood response to define benefit.
+
+Evidence · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response)
+
+**PATHOGEN** — Persistent symptoms had several explanations in an outpatient series. Among hospitalized adults, the added tests increased microbiological confirmation and reduced diagnoses without confirmation. The interval for 56-day mortality included no difference.
+
+Evidence · [Pulmonary tuberculosis classified as present at enrollment](EVIDENCE.md#cortis-prevalent) · [Final tuberculosis classifications after continuing symptoms](EVIDENCE.md#xphactor-symptoms) · [Other diagnoses in people evaluated for tuberculosis](EVIDENCE.md#xphactor-other) · [Tuberculosis considered in the admitting differential diagnosis](EVIDENCE.md#stamp-suspected) · [Patients diagnosed with tuberculosis during admission](EVIDENCE.md#stamp-diagnosis) · [Microbiologically confirmed tuberculosis under the study definition](EVIDENCE.md#stamp-confirmed) · [Clinical diagnosis in the absence of microbiological confirmation](EVIDENCE.md#stamp-clinical) · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival)
+
+**Two results in detail** · Different study labels
+
+- **HOST** · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response) · [Mendelsohn 2022](SOURCES.md#35274090) · Article and tables
+- **PATHOGEN** · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival) · [Gupta-Wright 2018](SOURCES.md#30032978) · Article results and figures
+
+An entry immune test in one cohort and additional diagnostic testing during admission in another answer different questions. More diagnoses in the hospital trial accompanied an inconclusive difference in all-cause mortality.
+
+**What would change this reading?** Cause-specific follow-up and the timing of care after diagnosis would clarify how additional detection might affect survival.
+
+Shared study labels · CORTIS-HR
+
+**Related observations** — Finding more disease and improving survival require separate comparisons. The diagnostic strategy itself changed who entered the confirmed group, so comparing only diagnosed cases would discard the original randomized contrast.
+
+**Limits** — The trial concerned hospitalized adults and all-cause mortality. It cannot identify the contribution of immune regulation or describe the benefit of testing a community population without symptoms.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Presumptive tuberculosis](DICTIONARY.md#ev.presumptive-tb) · [Tuberculosis considered at admission](DICTIONARY.md#event.tb-differential) · [Tuberculosis disease, bacteriologically confirmed](DICTIONARY.md#ev.tb-disease-confirmed) · [Tuberculosis disease, clinically diagnosed](DICTIONARY.md#ev.tb-disease-clinically-diagnosed) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+Related questions · [Immune recognition, symptoms and timing](#tb-diagnosis) · [Which records count as mycobacterial disease?](#mycobacterial-records) · [Independence after sepsis](#sepsis-recovery)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
 
 <a id="f11"></a>
-## F11 · Regulation
+## F11 · Regulation and tolerance
 
 **Set limits on immune activation**
 
-Keep distinct — control of inflammation, immune tolerance to an antigen and control of infection.
+Keep distinct — broad restraint, antigen-specific tolerance and preserved tissue function.
+
+[Explore F11 in the network](index.html#network/region/F11) · [Experimental comparisons](EXPERIMENTS.md#f11)
+
+**Restraint of activity** · Counting regulatory cells, measuring suppression and observing tissue injury are different tests.
+
+[Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control) · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation)
+
+**Tolerance to self** · Self-reactive cells may be removed during development or restrained later.
+
+[Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+
+**Allergen-specific responses** · Inhibition of IgE binding in serum cannot establish sustained tolerance after treatment ends.
+
+[Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Interfere with allergen binding by IgE](DICTIONARY.md#fn.block-ige)
 
 ### What type of regulation changed?
 
@@ -9023,7 +9203,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Inflammation during preventive care](#inflammation-followup) · [Intestinal injury during treatment](#gut-injury) · [Counting regulatory cells and testing function](#regulatory-function) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Definitions of remission](#bowel-remission)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="bowel-remission"></a>
 ### Definitions of remission
@@ -9059,7 +9239,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="crohn-therapy"></a>
 ### Clinical and endoscopic remission in Crohn’s disease
@@ -9093,7 +9273,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Definitions of remission](#bowel-remission) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="crohn-monitoring"></a>
 ### What counts as mucosal healing?
@@ -9131,7 +9311,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [Definitions of remission](#bowel-remission) · [Intestinal inflammation](#gut-regulation)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="bowel-detection"></a>
 ### Carriage and symptomatic illness
@@ -9163,7 +9343,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Definitions of remission](#bowel-remission) · [Immune cells in the colon](#gut-trafficking) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Hospital records and infection](#bowel-hospital) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="bowel-hospital"></a>
 ### Hospital records and infection
@@ -9199,7 +9379,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Carriage and symptomatic illness](#bowel-detection) · [Definitions of remission](#bowel-remission) · [When the observation period begins](#inflammation-intervals)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="inflammation-intervals"></a>
 ### When the observation period begins
@@ -9235,7 +9415,7 @@ Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intes
 
 Related questions · [Definitions of remission](#bowel-remission) · [Hospital records and infection](#bowel-hospital) · [Intestinal inflammation](#gut-regulation) · [Inflammation and treatment changes in VEXAS](#vexas-course)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="vexas-course"></a>
 ### Inflammation and treatment changes in VEXAS
@@ -9273,7 +9453,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Recovery after severe anemia](#anemia-recovery) · [Different signs of improvement in arthritis](#anakinra-arthritis)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="hlh-activation"></a>
 ### Measures of response in primary HLH
@@ -9307,7 +9487,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Delivery and target loss](#granule-release) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [When the observation period begins](#inflammation-intervals)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="acute-gvhd"></a>
 ### Control of acute graft-versus-host disease
@@ -9343,7 +9523,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Whose assessment, and which visit?](#chronic-gvhd) · [Two sources of blood-forming cells](#graft-source) · [Recovery years after transplantation](#graft-survivors)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="chronic-gvhd"></a>
 ### Whose assessment, and which visit?
@@ -9377,7 +9557,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Control of acute graft-versus-host disease](#acute-gvhd) · [Recovery years after transplantation](#graft-survivors) · [Two sources of blood-forming cells](#graft-source)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="fever-control"></a>
 ### Control of inflammatory flares
@@ -9413,7 +9593,7 @@ Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Early inflammatory signals](#early-signals) · [Inherited inflammatory flares](#periodic-fevers) · [Urate and sterile inflammation](#urate-form)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="inflammation-followup"></a>
 ### Inflammation during preventive care
@@ -9447,7 +9627,7 @@ Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv) · [CD4 recovery and recurrent illness during HIV care](#promote-recovery) · [Cellular responses and symptoms at positive visits](#prism-response)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="prism-response"></a>
 ### Cellular responses and symptoms at positive visits
@@ -9485,7 +9665,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Illness at a given infection burden](#disease-tolerance) · [Parasite detection and symptoms](#malaria-detection) · [Inflammation during preventive care](#inflammation-followup)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="food-tolerance"></a>
 ### Specificity of oral tolerance
@@ -9511,6 +9691,10 @@ The age-five assessment identified peanut allergy in 5 of 47 versus 18 of 51 ini
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Peanut allergy at age five](EXPERIMENTS.md#leap-negative) · [After a year of avoidance](EXPERIMENTS.md#leap-avoidance)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00329784
 
 Study overlap · NCT00329784
@@ -9525,7 +9709,7 @@ Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen
 
 Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="allergy-withdrawal"></a>
 ### Desensitization after treatment
@@ -9561,7 +9745,7 @@ Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen
 
 Related questions · [Specificity of oral tolerance](#food-tolerance) · [Allergic responses across tissues](#grass-pollen)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="grass-pollen"></a>
 ### Allergic responses across tissues
@@ -9601,7 +9785,7 @@ Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen
 
 Related questions · [Desensitization after treatment](#allergy-withdrawal) · [Specificity of oral tolerance](#food-tolerance) · [Allergy, airflow and recorded illness](#rhinitis-outcomes)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="rhinitis-outcomes"></a>
 ### Allergy, airflow and recorded illness
@@ -9635,7 +9819,7 @@ Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen
 
 Related questions · [Allergic responses across tissues](#grass-pollen) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [IgE and tissue sensitivity](#allergen-sensing) · [Peak symptoms and the full response](#nasal-time) · [Mite allergy and respiratory reports](#mite-comparisons)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="mite-comparisons"></a>
 ### Mite allergy and respiratory reports
@@ -9671,11 +9855,11 @@ Follow-up · [End-of-treatment serum and events across the trial](FOLLOWUP.md#ma
 
 **Limits** — Adverse event reporting, diary criteria and the symptom score capture different experiences. The smaller series may share participants. Differences between reports can arise from case definitions or selection into treatment.
 
-Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [House dust mite allergen immunotherapy](DICTIONARY.md#pt.mite-allergen) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Allergen binding inhibition](DICTIONARY.md#read.ige-inhibition) · [Combined rhinitis symptom and medication score](DICTIONARY.md#read.rhinitis-combined) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [House dust mite allergen immunotherapy](DICTIONARY.md#pt.mite-allergen) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Allergen binding inhibition](DICTIONARY.md#read.ige-inhibition) · [Combined rhinitis symptom and medication score](DICTIONARY.md#read.rhinitis-combined) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Interfere with allergen binding by IgE](DICTIONARY.md#fn.block-ige)
 
 Related questions · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Allergic responses across tissues](#grass-pollen) · [Desensitization after treatment](#allergy-withdrawal)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="regulatory-function"></a>
 ### Counting regulatory cells and testing function
@@ -9713,7 +9897,7 @@ Dictionary · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other im
 
 Related questions · [Thymic output after early surgery](#thymic-selection) · [Intestinal inflammation](#gut-regulation) · [Self-tolerance and mucosal disease](#central-tolerance) · [When a higher count includes regulatory cells](#expansion-regulation) · [Regulation during critical illness](#regulation-in-icu)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="regulation-in-icu"></a>
 ### Regulation during critical illness
@@ -9739,6 +9923,10 @@ Compared with controls, patients showed lower secretion and similar average prol
 
 **What would change this reading?** An infection-specific comparison accounting for observation time and competing deaths would clarify the association.
 
+Related HOST comparisons · [Do myeloid cells differ in their suppression of T-cell division?](EXPERIMENTS.md#myeloid-suppression)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · PMID-22742734 · UF-SEPSIS-MYEL
 
 Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course) · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing) · [A cell fraction that changed during intensive care](FOLLOWUP.md#icu-changing-fraction)
@@ -9751,7 +9939,7 @@ Dictionary · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Reg
 
 Related questions · [Counting regulatory cells and testing function](#regulatory-function) · [Blood responses in critical illness](#blood-responsiveness) · [Independence after sepsis](#sepsis-recovery) · [Blood signals around surgery](#signals-surgery)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="central-tolerance"></a>
 ### Self-tolerance and mucosal disease
@@ -9787,7 +9975,7 @@ Dictionary · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) ·
 
 Related questions · [Counting regulatory cells and testing function](#regulatory-function) · [Thymic output after early surgery](#thymic-selection) · [Skin improvement and mucosal outcomes](#psoriasis-balance)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="psoriasis-balance"></a>
 ### Skin improvement and mucosal outcomes
@@ -9815,13 +10003,13 @@ Shared study labels · NCT03536884
 
 **Shared trial** — A single trial can capture improvement at one site and an adverse outcome at another. The measurements use different times and cannot be subtracted to estimate a patient’s net clinical benefit.
 
-**Limits** — Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment.
+**Limits** — Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment. Lesion RNA describes a local response. It cannot demonstrate prevention of tissue injury.
 
-Dictionary · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Restrain inflammatory damage](DICTIONARY.md#fn.limit-injury)
+Dictionary · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 
 Related questions · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin permeability](#skin-barrier) · [Intestinal inflammation](#gut-regulation)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="islet-regulation"></a>
 ### Self-tolerance and residual insulin production
@@ -9847,6 +10035,10 @@ Higher stimulated C-peptide at two years concerns 103 tested participants. The s
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Does a change in regulatory cell frequency establish tolerance?](EXPERIMENTS.md#regulatory-frequency)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00505375
 
 **Shared trial** — Cell phenotype, progression, organ function and recall respond on different scales. The trial after diagnosis connects these at the trial level, without showing that a cell change explained a clinical result.
@@ -9857,7 +10049,7 @@ Dictionary · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) ·
 
 Related questions · [Costimulation and downstream response](#costimulation) · [Recall during B-cell recovery](#recovered-recall) · [Inflammation before clinical arthritis](#synovial-regulation)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="synovial-regulation"></a>
 ### Inflammation before clinical arthritis
@@ -9889,7 +10081,7 @@ Dictionary · [Abatacept](DICTIONARY.md#drug.abatacept) · [Autoantibody](DICTIO
 
 Related questions · [Self-tolerance and residual insulin production](#islet-regulation) · [Costimulation and downstream response](#costimulation) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody response and inflammatory disease](#methotrexate-response)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="anakinra-arthritis"></a>
 ### Different signs of improvement in arthritis
@@ -9925,7 +10117,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Inflammation before clinical arthritis](#synovial-regulation) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Inflammation and treatment changes in VEXAS](#vexas-course)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="toci-arthritis"></a>
 ### Measuring a change during IL-6 receptor blockade
@@ -9959,7 +10151,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Inflammation before clinical arthritis](#synovial-regulation) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Which arthritis comparison is being made?](#joint-targets)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="joint-targets"></a>
 ### Which arthritis comparison is being made?
@@ -9995,143 +10187,7 @@ Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit
 
 Related questions · [Fewer cells in a joint lining](#synovial-cellularity) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Inflammation before clinical arthritis](#synovial-regulation) · [Which records count as mycobacterial disease?](#mycobacterial-records)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
-
-<a id="screening-context"></a>
-### Interpreting immune tests during therapy
-
-**How does background treatment affect the interpretation of a tuberculosis screening result?**
-
-**HOST** — A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.
-
-Evidence · [Indeterminate interferon-gamma blood tests](EVIDENCE.md#tb-controls) · [Positive blood and skin tests in the screening population](EVIDENCE.md#tb-screens) · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair)
-
-**PATHOGEN** — In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.
-
-Evidence · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
-
-**Two results in detail** · Same study
-
-- **HOST** · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair) · [Tang 2020](SOURCES.md#32245912) · Article and tables
-- **PATHOGEN** · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident) · [Tang 2020](SOURCES.md#32245912) · Article and tables
-
-Twenty-four of 94 definitive pairs disagreed. Clinical follow-up averaged 72.2 months with single testing and 38.7 with dual testing for the 9 of 121 versus 1 of 96 cases. Preventive care could also differ.
-
-**What would change this reading?** Outcomes over a common interval with subsequent care documented would help distinguish longer observation from differences in management.
-
-Shared study labels · RHEUM-SCREEN
-
-**Shared cohort** — A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.
-
-**Limits** — Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.
-
-Dictionary · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
-
-Related questions · [Cell-specific signal reception](#interferon-response) · [Inflammation before clinical arthritis](#synovial-regulation) · [Intestinal inflammation](#gut-regulation) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Immune recognition, symptoms and timing](#tb-diagnosis)
-
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
-
-<a id="tb-retesting"></a>
-### Conversion and reversion during biologic therapy
-
-**What follows a newly positive immune test in someone already receiving treatment?**
-
-**HOST** — Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.
-
-Evidence · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Return to negative results in early converters](EVIDENCE.md#athens-reverse) · [Screening conversions during treatment for bowel disease](EVIDENCE.md#ibd-new-test) · [Reversion after preventive therapy](EVIDENCE.md#ibd-reverse) · [Change in study classification during treatment](EVIDENCE.md#lee-conversion) · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Newly positive screening result among participants with inflammatory bowel disease](EVIDENCE.md#lee-ibd)
-
-**PATHOGEN** — Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.
-
-Evidence · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease) · [Tuberculosis during the retesting study](EVIDENCE.md#ibd-tb) · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course) · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
-
-**Two results in detail** · [Uncertain order](FOLLOWUP.md#kim-order)
-
-- **HOST** · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
-- **PATHOGEN** · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
-
-Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.
-
-**What would change this reading?** Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event.
-
-Shared study labels · KIM2020-RESCREEN · LEE2018-SERIAL · PAPAY2012-RETEST · THOMAS2020-RESCREEN
-
-Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order) · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
-
-**Shared cohort** — The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.
-
-**Limits** — Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.
-
-Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Conversion of a tuberculosis immune test](DICTIONARY.md#hm.tst-igra-conversion) · [Tuberculosis test reversion](DICTIONARY.md#read.tb-reversion) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
-
-Related questions · [Interpreting immune tests during therapy](#screening-context) · [Revaccination and persistent blood-test responses](#bcg-conversion) · [Which records count as mycobacterial disease?](#mycobacterial-records)
-
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
-
-<a id="mycobacterial-records"></a>
-### Which records count as mycobacterial disease?
-
-**How often do screening, culture and diagnosis records describe the same clinical event?**
-
-**HOST** — Blood and skin screening responses differed in some people. A test could also change at a repeat visit. Neither result counts cases of active disease.
-
-Evidence · [Agreement of blood and skin screening tests](EVIDENCE.md#tb-pair) · [New positive test after negative screening](EVIDENCE.md#athens-positive)
-
-**PATHOGEN** — In one health system, codes captured only half the confirmed cases of nontuberculous disease. For tuberculosis, all confirmed cases had codes but some additional coded patients had no active disease. Other cohorts measured new disease or positive specimens.
-
-Evidence · [Active tuberculosis compared with diagnostic codes](EVIDENCE.md#kp-tb-validation) · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation) · [Proportion of culture-positive people meeting clinical criteria](EVIDENCE.md#kp-ntm-culture) · [Additional mycobacteria found during pulmonary tuberculosis treatment](EVIDENCE.md#jun-ntm) · [Tuberculosis after starting a TNF inhibitor](EVIDENCE.md#kp-rate-tb) · [Nontuberculous mycobacterial disease after starting a TNF inhibitor](EVIDENCE.md#kp-rate-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb) · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis recorded by diagnosis and registration codes](EVIDENCE.md#nhis-index-tb)
-
-**Two results in detail** · Different study labels
-
-- **HOST** · [New positive test after negative screening](EVIDENCE.md#athens-positive) · [Thomas 2020](SOURCES.md#32258853) · Article and tables
-- **PATHOGEN** · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation) · [Winthrop 2011](SOURCES.md#21351303) · Article results and figures
-
-The repeat screening study measures changing immune reactivity. In a separate review of nontuberculous disease, codes captured half of 18 confirmed cases. Neither proportion measures the other test’s accuracy.
-
-**What would change this reading?** Independent clinical review of people with and without a code for the same disease would clarify how often ascertainment misses cases.
-
-**Related observations** — The definition changes both who enters a numerator and who belongs in its denominator. A chart review can reject coded cases, while a patient with several detections can still represent just one person under observation.
-
-**Limits** — Health systems, case definitions and years differ. Positive predictive value depends on the population. Some validation and incidence records may refer to the same patients. No study here converts an immune-test result into an individual risk estimate.
-
-Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Non-tuberculous mycobacteria](DICTIONARY.md#og.non-tuberculous-mycobacteria) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Clinical validation of recorded diagnoses](DICTIONARY.md#design.case-validation)
-
-Related questions · [Interpreting immune tests during therapy](#screening-context) · [Conversion and reversion during biologic therapy](#tb-retesting) · [Which arthritis comparison is being made?](#joint-targets) · [Lung function after tuberculosis](#lung-after-tb) · [Symptoms, diagnosis and survival in HIV care](#tb-ascertainment)
-
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
-
-<a id="tb-ascertainment"></a>
-### Symptoms, diagnosis and survival in HIV care
-
-**When more tuberculosis is diagnosed, which clinical outcomes change with it?**
-
-**HOST** — Community blood testing measured a response to selected antigens. Some adults already had disease at that visit. In hospital, the trial compared diagnostic strategies without using that blood response to define benefit.
-
-Evidence · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response)
-
-**PATHOGEN** — Persistent symptoms had several explanations in an outpatient series. Among hospitalized adults, the added tests increased microbiological confirmation and reduced diagnoses without confirmation. The interval for 56-day mortality included no difference.
-
-Evidence · [Pulmonary tuberculosis classified as present at enrollment](EVIDENCE.md#cortis-prevalent) · [Final tuberculosis classifications after continuing symptoms](EVIDENCE.md#xphactor-symptoms) · [Other diagnoses in people evaluated for tuberculosis](EVIDENCE.md#xphactor-other) · [Tuberculosis considered in the admitting differential diagnosis](EVIDENCE.md#stamp-suspected) · [Patients diagnosed with tuberculosis during admission](EVIDENCE.md#stamp-diagnosis) · [Microbiologically confirmed tuberculosis under the study definition](EVIDENCE.md#stamp-confirmed) · [Clinical diagnosis in the absence of microbiological confirmation](EVIDENCE.md#stamp-clinical) · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival)
-
-**Two results in detail** · Different study labels
-
-- **HOST** · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response) · [Mendelsohn 2022](SOURCES.md#35274090) · Article and tables
-- **PATHOGEN** · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival) · [Gupta-Wright 2018](SOURCES.md#30032978) · Article results and figures
-
-An entry immune test in one cohort and additional diagnostic testing during admission in another answer different questions. More diagnoses in the hospital trial accompanied an inconclusive difference in all-cause mortality.
-
-**What would change this reading?** Cause-specific follow-up and the timing of care after diagnosis would clarify how additional detection might affect survival.
-
-Shared study labels · CORTIS-HR
-
-**Related observations** — Finding more disease and improving survival require separate comparisons. The diagnostic strategy itself changed who entered the confirmed group, so comparing only diagnosed cases would discard the original randomized contrast.
-
-**Limits** — The trial concerned hospitalized adults and all-cause mortality. It cannot identify the contribution of immune regulation or describe the benefit of testing a community population without symptoms.
-
-Dictionary · [Restrain inflammatory damage](DICTIONARY.md#fn.limit-injury) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Presumptive tuberculosis](DICTIONARY.md#ev.presumptive-tb) · [Tuberculosis considered at admission](DICTIONARY.md#event.tb-differential) · [Tuberculosis disease, bacteriologically confirmed](DICTIONARY.md#ev.tb-disease-confirmed) · [Tuberculosis disease, clinically diagnosed](DICTIONARY.md#ev.tb-disease-clinically-diagnosed) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
-
-Related questions · [Immune recognition, symptoms and timing](#tb-diagnosis) · [Which records count as mycobacterial disease?](#mycobacterial-records) · [Independence after sepsis](#sepsis-recovery)
-
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="checkpoint-colitis"></a>
 ### Inflammation and infection during cancer care
@@ -10157,6 +10213,10 @@ Increased ICOS expression in blood and tumor samples cannot assign the cause of 
 
 **What would change this reading?** A consistent examination of the same symptomatic patients, with timing of testing and treatment, would clarify how often the two conditions coexist.
 
+Related HOST comparisons · [An activation marker after CTLA-4 blockade](EXPERIMENTS.md#checkpoint-marker)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — A stool result and evidence of inflammatory injury can coexist. The sequence of cancer therapy, toxicity, additional treatment and subsequent infection is essential to interpretation.
 
 **Limits** — The symptomatic sample cannot estimate incidence among all checkpoint recipients. Severity and treatment indication can explain part of the infection association. No study here measured the whole sequence in the same people.
@@ -10165,7 +10225,7 @@ Dictionary · [Modulate activation through inhibitory receptors](DICTIONARY.md#f
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Persistence in skin](#resident-cells) · [Self-tolerance and residual insulin production](#islet-regulation) · [Carriage and symptomatic illness](#bowel-detection) · [Cell changes and cancer treatment courses](#checkpoint-courses)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="checkpoint-courses"></a>
 ### Cell changes and cancer treatment courses
@@ -10199,7 +10259,7 @@ Dictionary · [Modulate activation through inhibitory receptors](DICTIONARY.md#f
 
 Related questions · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Counting regulatory cells and testing function](#regulatory-function) · [When a higher count includes regulatory cells](#expansion-regulation)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="plasma-regulation"></a>
 ### Plasma regulation and tissue swelling
@@ -10225,6 +10285,10 @@ The crossover counted attacks of swelling in each period. The safety comparison 
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Activity and swelling during C1 inhibitor replacement](EXPERIMENTS.md#inhibitor-replacement)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01912456 · NCT02247739
 
 Follow-up · [Swelling attacks and respiratory events in COMPACT](FOLLOWUP.md#hae-periods)
@@ -10237,7 +10301,7 @@ Dictionary · [Limit activation of circulating protease systems](DICTIONARY.md#f
 
 Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 <a id="expansion-regulation"></a>
 ### When a higher count includes regulatory cells
@@ -10275,15 +10339,29 @@ Dictionary · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Int
 
 Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Counting regulatory cells and testing function](#regulatory-function) · [Thymic output after early surgery](#thymic-selection) · [Recovery by six months](#cd4-landmark)
 
-[Back to Regulation](#f11) · [All questions](ATLAS.md)
+[Back to Regulation and tolerance](#f11) · [All questions](ATLAS.md)
 
 
 <a id="f12"></a>
-## F12 · Recovery
+## F12 · Repair and recovery
 
 **Limit damage and restore tissue function**
 
 Keep distinct — falling inflammatory markers, reduced infection burden and functional recovery.
+
+[Explore F12 in the network](index.html#network/region/F12) · [Experimental comparisons](EXPERIMENTS.md#f12)
+
+**Resolution and tissue repair** · Surface closure can precede recovery of barrier function.
+
+[Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss)
+
+**Limiting injury during illness** · Disease tolerance concerns health at a given burden. It differs from tolerance of an antigen.
+
+[Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance)
+
+**Recovery of function** · An organ measurement and a person’s reported return to activity need separate follow-up.
+
+[Regain organ function](DICTIONARY.md#fn.restore-organ) · [Regain everyday function](DICTIONARY.md#fn.regain)
 
 ### When has someone recovered?
 
@@ -10304,12 +10382,6 @@ Tissue guide · [Wound margin and oral mucosa](TISSUES.md#f12)
 In paired oral and skin wounds, the oral surface was almost covered by day three while deeper tissue was still healing. In a different skin study, fewer cells from older donors bound or ingested material. Among cells that made contact, the proportion internalizing it was similar. A single aggregate measure can conceal which step differs.
 
 Read the comparisons · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
-
-**Earlier stability and later events**
-
-In a pneumonia trial, prednisone recipients had lower early C-reactive protein and reached the study’s stability criteria sooner. Follow-up through day 180 recorded more secondary infections in that group. The mortality comparison was imprecise. Choosing the time horizon changes the clinical question.
-
-Read the comparisons · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) · [Secondary infections across sites](EVIDENCE.md#step-later) · [Time to death from any cause](EVIDENCE.md#step-mortality)
 
 **Start before the survivor sample**
 
@@ -10401,7 +10473,7 @@ Dictionary · [Wound repair](DICTIONARY.md#read.repair) · [Skin](DICTIONARY.md#
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="epidermal-restoration"></a>
 ### Barrier recovery during sepsis
@@ -10445,7 +10517,7 @@ Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Maintain
 
 Related questions · [Wound repair](#wound-repair) · [Resolving sterile inflammation](#skin-resolution) · [Skin circulation and clinical course](#sepsis-perfusion) · [Independence after sepsis](#sepsis-recovery) · [Local signals and cell arrival](#local-signals)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="sepsis-perfusion"></a>
 ### Skin circulation and clinical course
@@ -10485,12 +10557,14 @@ Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) 
 
 Related questions · [Barrier recovery during sepsis](#epidermal-restoration) · [Illness at a given infection burden](#disease-tolerance) · [Specific symptoms and global health](#sepsis-aftercare)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="clinical-recovery"></a>
 ### Recovery after illness
 
 **After COVID-19 in kidney transplant recipients, what counts as recovery?**
+
+The same two featured results also appear in [Who returns for follow-up?](#post-illness-selection). The surrounding studies and interpretation differ.
 
 **HOST** — An antigen response test detected reactive T cells in all 26 transplant recipients sampled after recovery in one cohort. This assay addresses immune recall in survivors. It does not measure repair of the kidney.
 
@@ -10521,14 +10595,16 @@ Shared study labels · PMID-34805494
 
 Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot)
 
-Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Who returns for follow-up?](#post-illness-selection)
+Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="post-illness-selection"></a>
 ### Who returns for follow-up?
 
 **What can a later immune measurement tell us about the original illness cohort?**
+
+The same two featured results also appear in [Recovery after illness](#clinical-recovery). The surrounding studies and interpretation differ.
 
 **HOST** — A follow-up assay in the influenza challenge retained the group difference in cell response among 13 volunteers. In a separate kidney transplant cohort, the survival count and convalescent T-cell result came from the same study. Testing required survival to the follow-up visit.
 
@@ -10557,7 +10633,7 @@ Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Solid orga
 
 Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response) · [Recovery years after transplantation](#graft-survivors) · [Vaccine responses after an organ transplant](#organ-flu)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="graft-survivors"></a>
 ### Recovery years after transplantation
@@ -10576,12 +10652,16 @@ Supporting context · [Survival among all participants as randomized](EVIDENCE.m
 
 **Two results in detail** · Same study
 
-- **HOST** · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Anasetti 2012](SOURCES.md#23075175) · Article and tables
+- **HOST** · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms) · [Lee 2016](SOURCES.md#27532508) · Article and tables
 - **PATHOGEN** · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Young 2016](SOURCES.md#26409243) · Article and tables
 
-Neutrophil recovery was five days earlier with peripheral blood. Infection follow-up covered 499 audited recipients. Among 152 of 195 eligible five-year survivors who responded, marrow recipients reported fewer symptoms and better well-being.
+Five years after assignment, marrow recipients who returned the survey reported fewer symptoms. The survey reached 152 of 195 eligible survivors from 551 randomized participants. First infections were assessed earlier in 499 audited recipients. The two estimates describe different populations.
 
-**What would change this reading?** Recovery dates and intervening illness linked to later function with losses documented would show how much survivor selection affects this contrast.
+**What would change this reading?** Individual event histories, later symptom scores and the reasons for missing follow-up would help separate recovery from selection of survivors.
+
+Related HOST comparisons · [Recovery as described by five-year survivors](EXPERIMENTS.md#graft-late-health)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · BMT-CTN-0201
 
@@ -10591,9 +10671,9 @@ Shared study labels · BMT-CTN-0201
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Health-related quality of life](DICTIONARY.md#read.health) · [Symptoms of chronic graft-versus-host disease](DICTIONARY.md#read.gvhd-symptoms) · [Work status at follow-up](DICTIONARY.md#read.work-status)
 
-Related questions · [Two sources of blood-forming cells](#graft-source) · [Who returns for follow-up?](#post-illness-selection) · [Specific symptoms and global health](#sepsis-aftercare) · [Whose assessment, and which visit?](#chronic-gvhd)
+Related questions · [Two sources of blood-forming cells](#graft-source) · [Who returns for follow-up?](#post-illness-selection) · [Specific symptoms and global health](#sepsis-aftercare) · [Whose assessment, and which visit?](#chronic-gvhd) · [Recovery after illness](#clinical-recovery)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="skin-resolution"></a>
 ### Resolving sterile inflammation
@@ -10635,7 +10715,7 @@ Dictionary · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [
 
 Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment) · [A wound, a limb and a person](#infected-wound) · [Barrier recovery during sepsis](#epidermal-restoration) · [Dying cells in the alveolar space](#alveolar-uptake)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="oral-recovery"></a>
 ### Limiting mucosal injury during treatment
@@ -10669,7 +10749,7 @@ Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Paliferm
 
 Related questions · [Wound repair](#wound-repair) · [Intestinal injury during treatment](#gut-injury) · [Supply during chemotherapy](#chemotherapy-recovery)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="lung-after-tb"></a>
 ### Lung function after tuberculosis
@@ -10695,6 +10775,10 @@ The six-week walking test measures overall functional capacity. The separate thr
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
+Related HOST comparisons · [Mobility and symptoms after rehabilitation](EXPERIMENTS.md#walking-recovery)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — A clinical cohort makes persistent impairment visible. A trial in a different population tests whether a particular aspect of function can improve. Neither walking distance nor symptoms substitute for spirometry.
 
 **Limits** — The two Malawi reports follow the same cohort. Availability of paired high-quality measurements limits the group that can be assessed for individual change.
@@ -10703,7 +10787,7 @@ Dictionary · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Regain
 
 Related questions · [Recovery after illness](#clinical-recovery) · [Interpreting immune tests during therapy](#screening-context) · [Life after hospital discharge](#covid-rehabilitation)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="covid-rehabilitation"></a>
 ### Life after hospital discharge
@@ -10739,7 +10823,7 @@ Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Post-COVID
 
 Related questions · [Recovery after illness](#clinical-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Inflammation, survival and lung function](#acute-survival)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="acute-survival"></a>
 ### Inflammation, survival and lung function
@@ -10775,41 +10859,7 @@ Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) 
 
 Related questions · [Life after hospital discharge](#covid-rehabilitation) · [Lung function after tuberculosis](#lung-after-tb) · [Early stability and later illness](#pneumonia-course) · [Recovery after illness](#clinical-recovery)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
-
-<a id="pneumonia-course"></a>
-### Early stability and later illness
-
-**Do a fall in C-reactive protein and earlier stable vital signs imply an easier six months after pneumonia?**
-
-**HOST** — In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.
-
-Evidence · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells)
-
-**PATHOGEN** — Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.
-
-Evidence · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) · [Recurrent pneumonia](EVIDENCE.md#step-relapse) · [Secondary infections across sites](EVIDENCE.md#step-later) · [Time to death from any cause](EVIDENCE.md#step-mortality)
-
-**Two results in detail** · Same study
-
-- **HOST** · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Raess 2021](SOURCES.md#34031890) · Article and tables
-- **PATHOGEN** · [Secondary infections across sites](EVIDENCE.md#step-later) · [Blum 2023](SOURCES.md#38082273) · Article and tables
-
-Mean CRP was 46% lower with prednisone across days 3, 5 and 7. More people in that group reported secondary infections by day 180. Treatment can affect CRP directly. The later endpoint spans several sites.
-
-**What would change this reading?** Confirmed, dated episodes related to each person’s earlier marker change would distinguish an individual association from the group treatment contrast.
-
-Shared study labels · NCT00973154
-
-**Shared trial** — The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.
-
-**Limits** — These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.
-
-Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Time to clinical stability](DICTIONARY.md#read.stability) · [C-reactive protein](DICTIONARY.md#mol.crp)
-
-Related questions · [Inflammation, survival and lung function](#acute-survival) · [Independence after sepsis](#sepsis-recovery) · [Circulating neutrophils](#neutrophil-supply) · [Inflammation during preventive care](#inflammation-followup)
-
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="sepsis-recovery"></a>
 ### Independence after sepsis
@@ -10847,7 +10897,7 @@ Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Rehabilita
 
 Related questions · [Specific symptoms and global health](#sepsis-aftercare) · [Early stability and later illness](#pneumonia-course) · [Life after hospital discharge](#covid-rehabilitation) · [Barrier recovery during sepsis](#epidermal-restoration)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="sepsis-aftercare"></a>
 ### Specific symptoms and global health
@@ -10881,7 +10931,7 @@ Dictionary · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyd
 
 Related questions · [Independence after sepsis](#sepsis-recovery) · [Life after hospital discharge](#covid-rehabilitation)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="meningitis-hearing"></a>
 ### Hearing after meningitis
@@ -10919,7 +10969,7 @@ Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) 
 
 Related questions · [Independence after sepsis](#sepsis-recovery) · [Inflammation, survival and lung function](#acute-survival) · [Prevention at different ages](#spleen-prevention) · [Regaining the sense of smell](#nasal-course)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="nasal-course"></a>
 ### Regaining the sense of smell
@@ -10945,6 +10995,10 @@ Measured odor identification improved through week 52. Respiratory reports exten
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Smell identification and the threshold for loss of smell](EXPERIMENTS.md#smell-return)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT04851964
 
 **Shared trial** — Improvement lowers a difficulty score and raises an identification score. The threshold analysis asks how many remain severely affected. Only a subset completed all the relevant tests.
@@ -10955,7 +11009,7 @@ Dictionary · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Chroni
 
 Related questions · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Peak symptoms and the full response](#nasal-time) · [Hearing after meningitis](#meningitis-hearing)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="anemia-recovery"></a>
 ### Recovery after severe anemia
@@ -10989,75 +11043,7 @@ Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.rep
 
 Related questions · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Independence after sepsis](#sepsis-recovery) · [Size and function of the spleen](#infant-spleen) · [Organ injury during acute illness](#kidney-injury) · [Iron status and malaria during recovery](#iron-long) · [Iron incorporation and later illness](#iron-uptake)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
-
-<a id="iron-long"></a>
-### Iron status and malaria during recovery
-
-**When a marker improves at a later visit, does illness over the year also differ?**
-
-**HOST** — The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.
-
-Evidence · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb) · [Zinc protoporphyrin at six months by enrollment group](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Average soluble transferrin receptor across follow-up after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma) · [Hemoglobin at six months by enrollment group](EVIDENCE.md#iron-six-hgb) · [Average zinc protoporphyrin across follow-up after severe malarial anemia](EVIDENCE.md#iron-mean-zpp)
-
-**PATHOGEN** — The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.
-
-Evidence · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc)
-
-**Two results in detail** · Same study
-
-- **HOST** · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
-- **PATHOGEN** · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
-
-The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.
-
-**What would change this reading?** Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness.
-
-Shared study labels · NCT01093989
-
-**Shared trial** — The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.
-
-**Limits** — A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.
-
-Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Zinc protoporphyrin](DICTIONARY.md#read.zpp) · [Blood markers of iron regulation](DICTIONARY.md#read.iron-status) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
-
-Related questions · [Iron incorporation and later illness](#iron-uptake) · [Recovery after severe anemia](#anemia-recovery) · [Illness at a given infection burden](#disease-tolerance)
-
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
-
-<a id="iron-uptake"></a>
-### Iron incorporation and later illness
-
-**How can greater red cell incorporation coexist with less hemoglobin at the interim visit?**
-
-**HOST** — The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.
-
-Evidence · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery) · [Zinc protoporphyrin at the final common visit](EVIDENCE.md#iron-recovery-zpp) · [Soluble transferrin receptor at the final common visit](EVIDENCE.md#iron-recovery-stfr)
-
-**PATHOGEN** — A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.
-
-Evidence · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Visits attributed to malaria](EVIDENCE.md#iron-fever) · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity)
-
-**Two results in detail** · Same study
-
-- **HOST** · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Cusick 2016](SOURCES.md#27358418) · Article results and figures
-- **PATHOGEN** · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Jaramillo 2017](SOURCES.md#28854208) · Article and tables
-
-The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.
-
-**What would change this reading?** Common-day measures of hemoglobin and incorporation alongside illness recorded independently of visits would clarify these differences.
-
-Shared study labels · NCT01754701
-
-**Shared trial** — Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.
-
-**Limits** — The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.
-
-Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron incorporation into red cells](DICTIONARY.md#read.iron-incorporation) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Unscheduled visit for illness](DICTIONARY.md#event.sick-visit) · [Uncomplicated malaria](DICTIONARY.md#ev.uncomplicated-malaria)
-
-Related questions · [Iron status and malaria during recovery](#iron-long) · [Recovery after severe anemia](#anemia-recovery)
-
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="enteric-growth"></a>
 ### Mucosal health and childhood growth
@@ -11091,7 +11077,7 @@ Dictionary · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Maintain the
 
 Related questions · [Growth without recorded diarrhea](#enteric-course) · [Intestinal injury during treatment](#gut-injury) · [Responses to oral and injected antigens](#gut-vaccines)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="enteric-course"></a>
 ### Growth without recorded diarrhea
@@ -11125,7 +11111,7 @@ Dictionary · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or
 
 Related questions · [Mucosal health and childhood growth](#enteric-growth) · [Intestinal injury during treatment](#gut-injury) · [Intestinal inflammation](#gut-regulation) · [Intestinal permeability and later symptoms](#intestinal-probes)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="kidney-injury"></a>
 ### Organ injury during acute illness
@@ -11161,7 +11147,7 @@ Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) 
 
 Related questions · [Independence after sepsis](#sepsis-recovery) · [Recovery after severe anemia](#anemia-recovery) · [Illness at a given infection burden](#disease-tolerance)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="disease-tolerance"></a>
 ### Illness at a given infection burden
@@ -11195,7 +11181,7 @@ Dictionary · [Preserve health at a given burden of infection](DICTIONARY.md#fn.
 
 Related questions · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Organ injury during acute illness](#kidney-injury) · [Specificity of oral tolerance](#food-tolerance) · [Skin circulation and clinical course](#sepsis-perfusion) · [Cellular responses and symptoms at positive visits](#prism-response) · [Parasite detection and symptoms](#malaria-detection)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="malaria-detection"></a>
 ### Parasite detection and symptoms
@@ -11231,7 +11217,7 @@ Dictionary · [Preserve health at a given burden of infection](DICTIONARY.md#fn.
 
 Related questions · [Cellular responses and symptoms at positive visits](#prism-response) · [Illness at a given infection burden](#disease-tolerance) · [First episodes and cumulative burden](#kilifi-years)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
 
 <a id="infected-wound"></a>
 ### A wound, a limb and a person
@@ -11265,4 +11251,470 @@ Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Resolve 
 
 Related questions · [Resolving sterile inflammation](#skin-resolution) · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris)
 
-[Back to Recovery](#f12) · [All questions](ATLAS.md)
+[Back to Repair and recovery](#f12) · [All questions](ATLAS.md)
+
+
+<a id="f13"></a>
+## F13 · Signal exchange
+
+**Send and receive immune signals**
+
+Keep distinct — rna in the producer, secreted protein, receptor binding and recipient response.
+
+[Explore F13 in the network](index.html#network/region/F13) · [Experimental comparisons](EXPERIMENTS.md#f13)
+
+**Production and release** · A concentration in fluid can change through release, distribution or removal.
+
+[Release mediators](DICTIONARY.md#fn.release-mediators)
+
+**Response in another cell** · Supplying a signal directly bypasses its production. Recipient cell types can differ in their responses.
+
+[Respond to a soluble signal](DICTIONARY.md#fn.receive-signal) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon)
+
+### Which cell received the message?
+
+A cell may release a protein, a fluid sample may contain it and a second cell may respond. Each step has a different measurement. Start with the same signal across several cell types, then compare blood with tissue.
+
+Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f13)
+
+**One input, more than one response**
+
+Blood cells from eight donors were studied under both conditions. A group of 401 genes responded broadly to interferon beta. A separate group of 767 showed induction in the myeloid populations. Thousands of genes and cells still represent eight donors.
+
+Read the comparisons · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted)
+
+Tissue guide · [Peripheral blood and its cell populations](TISSUES.md#f13)
+
+**The interferon signal has several readouts**
+
+An early biopsy study compared the proportion of high skin MxA values that normalized. In a separate lupus trial, a blood gene score and serum interferon both changed. The serum changes correlated only modestly with concurrent joint and skin changes. The two trials cannot be read as measurements at successive visits in the same people.
+
+Read the comparisons · [Normalization of raised MxA staining in skin lesions](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Change in active joint count](EVIDENCE.md#lilac-joints)
+
+**Which differences persist between people?**
+
+Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.
+
+Read the comparisons · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
+
+**Blood in the body and blood in a test**
+
+Children who later met an infection definition already differed in stimulated cytokine production before cardiac bypass. In a larger pooled analysis of surgery, circulating and induced signals could differ in direction. The timing, the material tested and the clinical definition all matter.
+
+Read the comparisons · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
+**Looking at the same visit in two compartments**
+
+A sample of airway fluid and a blood sample can describe different stages of a response. A low value before symptoms and an increase later do not identify the cells that released the protein.
+
+Read the comparisons · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [Changes in epithelial RNA after rhinovirus exposure](EVIDENCE.md#cold-nasal-time)
+
+**Open question** — How often do changes in the amount released predict a response in a particular recipient cell at the same site and time?
+
+Start here · [Cell-specific signal reception](#interferon-response) · Across families · [Local signals and cell arrival](#local-signals)
+
+<a id="early-signals"></a>
+### Early inflammatory signals
+
+**Does a blood-cell response before illness distinguish who later has symptoms?**
+
+**HOST** — Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.
+
+Evidence · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later) · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal)
+
+**PATHOGEN** — Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.
+
+Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
+
+Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection) · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
+
+**Two results in detail** · Different study labels
+
+- **HOST** · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Papargyris 2026](SOURCES.md#42387215) · Article results and figures
+- **PATHOGEN** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Helanterä 2021](SOURCES.md#33252189) · Article and tables
+
+The blood test compares later symptoms among infected volunteers. Finnish surveillance counts laboratory diagnoses among kidney recipients and the wider population. Testing and admission thresholds can affect the latter comparison.
+
+**What would change this reading?** Recorded symptoms among routinely tested people with positive results would align the clinical denominator more closely with the volunteer comparison.
+
+Related HOST comparisons · [How early did circulating proteins change?](EXPERIMENTS.md#vaccine-early)
+
+Each experiment has its own participants, reference and limits.
+
+**Separate studies** — The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.
+
+**Limits** — Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.
+
+Dictionary · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
+
+Related questions · [Sensing a change in temperature](#cold-sensing) · [Cell response and later disease](#transplant-response) · [Recovery after illness](#clinical-recovery) · [Early signals after vaccination](#adjuvant-response) · [Local and circulating responses](#airway-timing) · [Who returns for follow-up?](#post-illness-selection)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+<a id="airway-timing"></a>
+### Local and circulating responses
+
+**When do changes in nasal samples and blood tell the same story?**
+
+**HOST** — In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.
+
+Evidence · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Changes in epithelial RNA after rhinovirus exposure](EVIDENCE.md#cold-nasal-time) · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers)
+
+**PATHOGEN** — The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.
+
+Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
+
+Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
+
+**Two results in detail** · Different study labels
+
+- **HOST** · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Papargyris 2026](SOURCES.md#42387215) · Article results and figures
+- **PATHOGEN** · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · [Helanterä 2021](SOURCES.md#33252189) · Article and tables
+
+The nasal profiles follow a known starting time. Admission records start much later and can include influenza recorded as a secondary diagnosis. Admission dates cannot locate the first nasal change.
+
+**What would change this reading?** Paired nasal and blood measurements aligned to symptom onset, including people never admitted, would indicate how much timing depends on severity.
+
+**Separate studies** — A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.
+
+**Limits** — The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respiratory tract](DICTIONARY.md#site.airway) · [Peripheral blood](DICTIONARY.md#site.blood) · [Inflammatory protein in nasal fluid](DICTIONARY.md#read.nasal-mediator) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine)
+
+Related questions · [Early inflammatory signals](#early-signals) · [Inflammation in the bronchial wall](#airway-inflammation) · [Antibody timing during influenza](#respiratory-secretion) · [Who returns for follow-up?](#post-illness-selection)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+<a id="interferon-response"></a>
+### Cell-specific signal reception
+
+**Which parts of a blood-cell response are shared across cell types?**
+
+**HOST** — After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.
+
+Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
+
+**PATHOGEN** — The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.
+
+Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission) · [First admission for serious infection](EVIDENCE.md#lupus-adjustment)
+
+**Two results in detail** · Different study labels
+
+- **HOST** · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [Kang 2018](SOURCES.md#29227470) · Article results and figures
+- **PATHOGEN** · [First admission for serious infection](EVIDENCE.md#lupus-adjustment) · [Simard 2021](SOURCES.md#34526357) · Article and tables
+
+The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.
+
+**What would change this reading?** Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed.
+
+Related HOST comparisons · [Shared and cell-specific responses to interferon](EXPERIMENTS.md#ifnb-programs) · [A circulating protein and a gene score](EXPERIMENTS.md#interferon-blood)
+
+Each experiment has its own participants, reference and limits.
+
+**Related observations** — A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.
+
+**Limits** — The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.
+
+Dictionary · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Interferon beta](DICTIONARY.md#mol.ifnb) · [Peripheral blood](DICTIONARY.md#site.blood) · [Respond to a soluble signal](DICTIONARY.md#fn.receive-signal)
+
+Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris) · [Sources of a tissue interferon response](#interferon-source) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+<a id="response-spread"></a>
+### Variation across people
+
+**Do large differences between donors tell us who will go on to develop illness?**
+
+**HOST** — The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.
+
+Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation) · [Number of people with cytokine measurements and linked genotype data](EVIDENCE.md#hfgp-rounds) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Covariation of measured cytokines across participants](EVIDENCE.md#hfgp-groups) · [Correlation of cytokine output with circulating cell numbers](EVIDENCE.md#hfgp-counts) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output)
+
+**PATHOGEN** — Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.
+
+Evidence · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+
+**Two results in detail** · [Earlier measurement](FOLLOWUP.md#sepsis-early)
+
+- **HOST** · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output) · [Drewry 2016](SOURCES.md#27760554) · Article and tables
+- **PATHOGEN** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · [Drewry 2016](SOURCES.md#27760554) · Article and tables
+
+Only 72 of 83 patients contributed to the early response comparison. Variation in production was visible without clear separation by later infection, and follow-up ended sooner for some patients.
+
+**What would change this reading?** Stable separation among patients with comparable initial severity and time in care would strengthen the interpretation beyond variation alone.
+
+Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
+
+Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early) · [First morning in intensive care](FOLLOWUP.md#admission-blood)
+
+**Shared cohort** — Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.
+
+**Limits** — The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Inter-individual variability](DICTIONARY.md#da.inter-individual-variability) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [Blood responses in critical illness](#blood-responsiveness) · [Early inflammatory signals](#early-signals) · [Blood signals around surgery](#signals-surgery)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+<a id="signals-surgery"></a>
+### Blood signals around surgery
+
+**Can a high circulating signal coexist with low production in a blood test?**
+
+**HOST** — In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.
+
+Evidence · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Direction of multiple cytokine responses after bypass](EVIDENCE.md#cardiac-reversing) · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired)
+
+**PATHOGEN** — In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.
+
+Evidence · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [First-day response classification by infection status](EVIDENCE.md#mott-day) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
+Supporting context · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum)
+
+**Two results in detail** · [Earlier measurement](FOLLOWUP.md#bypass)
+
+- **HOST** · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · [Cornell 2012](SOURCES.md#21996297) · Article and tables
+- **PATHOGEN** · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) · [Cornell 2012](SOURCES.md#21996297) · Article and tables
+
+The pre-bypass result comes before postoperative illness. A child’s underlying cardiac condition could affect both the response and the complexity of surgery.
+
+**What would change this reading?** A similar difference within surgical complexity groups and among children with complete paired samples would weaken that explanation.
+
+Worked comparison · [Two meanings of a cytokine measurement](SYNTHESIS.md#f13)
+
+Related HOST comparisons · [Was the difference present before surgery?](EXPERIMENTS.md#bypass-output)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · MOTT-CPB · SURGICAL-POOL-JACOBS
+
+Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
+
+**Individual follow-up** — A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.
+
+**Limits** — The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass) · [Plasma cytokine concentration](DICTIONARY.md#read.plasma-cytokine) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Infection after surgery](DICTIONARY.md#event.postoperative) · [Serum cytokine concentration](DICTIONARY.md#read.serum-cytokine)
+
+Related questions · [Responses after tissue injury](#surgery-response) · [Variation across people](#response-spread) · [Blood responses in critical illness](#blood-responsiveness)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+<a id="interferon-source"></a>
+### Sources of a tissue interferon response
+
+**Does a change in an interferon-responsive gene score identify the cell that made the signal?**
+
+**HOST** — Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.
+
+Evidence · [Normalization of raised MxA staining in skin lesions](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Change in active joint count](EVIDENCE.md#lilac-joints)
+
+**PATHOGEN** — The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.
+
+Evidence · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
+
+Supporting context · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Cellular distribution of interferon kappa RNA in skin](EVIDENCE.md#lupus-sources)
+
+**Two results in detail** · Same study
+
+- **HOST** · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Furie 2025](SOURCES.md#40488251) · Article and tables
+- **PATHOGEN** · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry) · [LILAC](SOURCES.md#nct02847598) · Registry results
+
+The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.
+
+**What would change this reading?** Separate measures of cell abundance and signal production in the same participants would help localize the change.
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [How often did elevated lesion MxA normalize?](EXPERIMENTS.md#interferon-skin) · [A circulating protein and a gene score](EXPERIMENTS.md#interferon-blood)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · NCT02847598-A
+
+**Shared trial** — A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.
+
+**Limits** — The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Litifilimab](DICTIONARY.md#drug.litifilimab)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Early inflammatory signals](#early-signals)
+
+[Back to Signal exchange](#f13) · [All questions](ATLAS.md)
+
+
+<a id="f14"></a>
+## F14 · Systemic responses
+
+**Adjust blood proteins, iron availability and body temperature**
+
+Keep distinct — blood concentrations, subsequent use of iron, a temperature reading and recovery of function.
+
+[Explore F14 in the network](index.html#network/region/F14) · [Experimental comparisons](EXPERIMENTS.md#f14)
+
+**Acute-phase proteins** · Blood proteins may change before function improves, and can move in opposite directions.
+
+[Mount an acute-phase response](DICTIONARY.md#fn.acute-phase)
+
+**Iron availability and use** · An early change in serum iron differs from later incorporation in red cells.
+
+[Redistribute iron during inflammation](DICTIONARY.md#fn.redistribute-iron) · [Incorporate available iron into red cells](DICTIONARY.md#fn.incorporate-iron)
+
+**Body temperature** · Thermometry records the outcome. The human comparison here did not measure the neural pathway.
+
+[Generate a febrile response](DICTIONARY.md#fn.fever)
+
+### What changes throughout the body?
+
+Inflammation can change circulating proteins, the availability of iron and body temperature. These responses unfold on different clocks. Blood measures a circulating pool, while the use of iron in developing red cells takes time.
+
+Worked comparison · [Three clocks in one trial](SYNTHESIS.md#f14)
+
+**A protein falls while the cell count rises**
+
+In the STEP trial, the prednisone group had lower C-reactive protein on days 3, 5 and 7 and higher circulating neutrophil counts. Procalcitonin did not consistently distinguish the groups. The serial samples captured several responses to the same treatment.
+
+Read the comparisons · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells)
+
+Tissue guide · [Peripheral blood during illness](TISSUES.md#f14)
+
+**Earlier stability and later events**
+
+In a pneumonia trial, prednisone recipients had lower early C-reactive protein and reached the study’s stability criteria sooner. Follow-up through day 180 recorded more secondary infections in that group. The mortality comparison was imprecise. Choosing the time horizon changes the clinical question. The parent trial randomized 802 people and retained 785 after eligibility review. Follow-up through day 180 covered 727 of those 785.
+
+Read the comparisons · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) · [Secondary infections across sites](EVIDENCE.md#step-later) · [Time to death from any cause](EVIDENCE.md#step-mortality)
+
+**Iron in the circulation and iron used by red cells**
+
+In children recovering from illness, the fraction of an oral iron label found in red cells was higher when the first iron was given later. The two groups started at different points in recovery. A comparison on the same calendar day asks a different question.
+
+Read the comparisons · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery)
+
+**Does the distinction persist?**
+
+In a separate trial, marker differences were unclear at six months. One criterion differed at twelve months in children enrolled after severe malarial anemia. Other markers and the intervals around the illness rates leave the clinical interpretation open.
+
+Read the comparisons · [Zinc protoporphyrin at six months by enrollment group](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Average soluble transferrin receptor across follow-up after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma)
+
+**Open question** — Which early shifts in circulating proteins or resources precede a lasting difference in how the same person functions?
+
+Start here · [Early stability and later illness](#pneumonia-course) · Across families · [Recovery after illness](#clinical-recovery)
+
+<a id="pneumonia-course"></a>
+### Early stability and later illness
+
+**Do changes in circulating proteins track early stability and later illness?**
+
+**HOST** — In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.
+
+Evidence · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells)
+
+**PATHOGEN** — Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.
+
+Evidence · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) · [Recurrent pneumonia](EVIDENCE.md#step-relapse) · [Secondary infections across sites](EVIDENCE.md#step-later) · [Time to death from any cause](EVIDENCE.md#step-mortality)
+
+**Two results in detail** · [Group results only](FOLLOWUP.md#step-time)
+
+- **HOST** · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Raess 2021](SOURCES.md#34031890) · Article and tables
+- **PATHOGEN** · [Secondary infections across sites](EVIDENCE.md#step-later) · [Blum 2023](SOURCES.md#38082273) · Article and tables
+
+Mean CRP was 46% lower with prednisone across days 3, 5 and 7. Secondary infections were recorded for more people in that group by day 180. Treatment can affect CRP directly. The later endpoint spans several sites.
+
+**What would change this reading?** Confirmed, dated episodes related to each person’s earlier marker change would distinguish an individual association from the group treatment contrast.
+
+Worked comparison · [Three clocks in one trial](SYNTHESIS.md#f14)
+
+Related HOST comparisons · [Different responses over a series of blood draws](EXPERIMENTS.md#step-blood) · [Which changes were visible first?](EXPERIMENTS.md#measure-times)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · NCT00973154
+
+Follow-up · [An early blood result and later reports in STEP](FOLLOWUP.md#step-time)
+
+**Shared trial** — The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.
+
+**Limits** — These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.
+
+Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Time to clinical stability](DICTIONARY.md#read.stability) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Mount an acute-phase response](DICTIONARY.md#fn.acute-phase) · [Procalcitonin](DICTIONARY.md#mol.pct) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+Related questions · [Inflammation, survival and lung function](#acute-survival) · [Independence after sepsis](#sepsis-recovery) · [Circulating neutrophils](#neutrophil-supply) · [Inflammation during preventive care](#inflammation-followup) · [Iron incorporation and later illness](#iron-uptake)
+
+[Back to Systemic responses](#f14) · [All questions](ATLAS.md)
+
+<a id="iron-long"></a>
+### Iron status and malaria during recovery
+
+**When a marker improves at a later visit, does illness over the year also differ?**
+
+**HOST** — The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.
+
+Evidence · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb) · [Zinc protoporphyrin at six months by enrollment group](EVIDENCE.md#iron-six-status) · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Average soluble transferrin receptor across follow-up after severe malarial anemia](EVIDENCE.md#iron-year-receptor) · [General cognitive ability after cerebral malaria](EVIDENCE.md#iron-cognition-cm) · [General cognitive ability after severe malarial anemia](EVIDENCE.md#iron-cognition-sma) · [Hemoglobin at six months by enrollment group](EVIDENCE.md#iron-six-hgb) · [Average zinc protoporphyrin across follow-up after severe malarial anemia](EVIDENCE.md#iron-mean-zpp)
+
+**PATHOGEN** — The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.
+
+Evidence · [Deaths before study treatment in cerebral malaria](EVIDENCE.md#iron-early-loss) · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Malaria admissions after severe malarial anemia](EVIDENCE.md#iron-malaria-stay) · [Febrile malaria after cerebral malaria](EVIDENCE.md#iron-malaria-cm) · [Febrile malaria after community enrollment](EVIDENCE.md#iron-malaria-cc)
+
+**Two results in detail** · Same study
+
+- **HOST** · [Zinc protoporphyrin after severe malarial anemia](EVIDENCE.md#iron-year-status) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
+- **PATHOGEN** · [Febrile malaria after severe malarial anemia](EVIDENCE.md#iron-malaria-sma) · [Cusick 2020](SOURCES.md#32005992) · Article and tables
+
+The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.
+
+**What would change this reading?** Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness.
+
+Related HOST comparisons · [When was the tracer given?](EXPERIMENTS.md#iron-timing) · [When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron) · [Which changes were visible first?](EXPERIMENTS.md#measure-times)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · NCT01093989
+
+**Shared trial** — The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.
+
+**Limits** — A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.
+
+Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Zinc protoporphyrin](DICTIONARY.md#read.zpp) · [Blood markers of iron regulation](DICTIONARY.md#read.iron-status) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Redistribute iron during inflammation](DICTIONARY.md#fn.redistribute-iron) · [Red blood cell](DICTIONARY.md#cell.red) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hepcidin](DICTIONARY.md#mol.hepcidin) · [Ferritin](DICTIONARY.md#mol.ferritin)
+
+Related questions · [Iron incorporation and later illness](#iron-uptake) · [Recovery after severe anemia](#anemia-recovery) · [Illness at a given infection burden](#disease-tolerance)
+
+[Back to Systemic responses](#f14) · [All questions](ATLAS.md)
+
+<a id="iron-uptake"></a>
+### Iron incorporation and later illness
+
+**How can greater red cell incorporation coexist with less hemoglobin at the interim visit?**
+
+**HOST** — The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.
+
+Evidence · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Hemoglobin at the interim visit](EVIDENCE.md#iron-midpoint) · [Hemoglobin and laboratory measures of iron status](EVIDENCE.md#iron-recovery) · [Zinc protoporphyrin at the final common visit](EVIDENCE.md#iron-recovery-zpp) · [Soluble transferrin receptor at the final common visit](EVIDENCE.md#iron-recovery-stfr)
+
+**PATHOGEN** — A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.
+
+Evidence · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Visits attributed to malaria](EVIDENCE.md#iron-fever) · [Uncomplicated and severe malaria diagnoses at visits](EVIDENCE.md#iron-severity)
+
+**Two results in detail** · Same study
+
+- **HOST** · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer) · [Cusick 2016](SOURCES.md#27358418) · Article results and figures
+- **PATHOGEN** · [Children returning sick and total visits](EVIDENCE.md#iron-visits) · [Jaramillo 2017](SOURCES.md#28854208) · Article and tables
+
+The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.
+
+**What would change this reading?** Common-day measures of hemoglobin and incorporation alongside illness recorded independently of visits would clarify these differences.
+
+Related HOST comparisons · [When was the tracer given?](EXPERIMENTS.md#iron-timing) · [When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron) · [What followed receptor blockade?](EXPERIMENTS.md#receptor-hepcidin)
+
+Each experiment has its own participants, reference and limits.
+
+Shared study labels · NCT01754701
+
+**Shared trial** — Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.
+
+**Limits** — The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.
+
+Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Iron incorporation into red cells](DICTIONARY.md#read.iron-incorporation) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Iron supplementation](DICTIONARY.md#pt.iron) · [Unscheduled visit for illness](DICTIONARY.md#event.sick-visit) · [Uncomplicated malaria](DICTIONARY.md#ev.uncomplicated-malaria) · [Redistribute iron during inflammation](DICTIONARY.md#fn.redistribute-iron) · [Red blood cell](DICTIONARY.md#cell.red) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hepcidin](DICTIONARY.md#mol.hepcidin) · [Incorporate available iron into red cells](DICTIONARY.md#fn.incorporate-iron)
+
+Related questions · [Iron status and malaria during recovery](#iron-long) · [Recovery after severe anemia](#anemia-recovery) · [Early stability and later illness](#pneumonia-course)
+
+[Back to Systemic responses](#f14) · [All questions](ATLAS.md)

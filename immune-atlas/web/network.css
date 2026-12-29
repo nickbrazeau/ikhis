@@ -154,6 +154,11 @@
   font-size:13px; line-height:1.32; font-weight:500; color:var(--ink);
 }
 .map-chip:hover { background:#e6eeea; }
+.map-function-group { padding:11px 0; border-bottom:1px solid #183a4119; }
+.map-function-group h4 { margin:0; font-size:14px; }
+#map-copy .map-function-group p { margin:4px 0 0; font-size:13px; color:var(--sub); }
+.map-function-group .map-cloud { margin:8px 0 0; }
+#map-copy .map-support { border-left:3px solid var(--teal); padding-left:10px; }
 .map-subject { border-left:3px solid var(--region); padding:2px 0 2px 14px; margin:15px 0 17px; }
 .map-subject > div { color:var(--region); font-weight:550; padding:4px 11px; display:flex; align-items:center; gap:8px; }
 .map-subject > div > span { display:inline-block; transform:rotate(90deg); font-size:19px; line-height:22px; }

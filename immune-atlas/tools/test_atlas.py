@@ -42,7 +42,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (210, 40))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (220, 90))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,11 +54,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=165, controlled=123, unclear=39,
-                                        results=250, standalone=210, reports=105, marked=205))
+        self.assertEqual(rows[-1], dict(family="", comparisons=210, controlled=147, unclear=45,
+                                        results=310, standalone=220, reports=148, marked=239))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 165 | 123 | 39 | 250 | 105 | 205 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 210 | 147 | 45 | 310 | 148 | 239 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -69,8 +69,8 @@ class AtlasTests(unittest.TestCase):
             url = (f"index.html#compare/{r['first']},{r['second']}?link={r['source']}~{r['target']}"
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
-        self.assertIn("33 of 38 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("105 source records", guide)
+        self.assertIn("35 of 42 distinct steps", self.markdown["COVERAGE.md"])
+        self.assertIn("148 source records", guide)
 
     def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
         assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
@@ -149,15 +149,91 @@ class AtlasTests(unittest.TestCase):
     def test_all_markdown_references_resolve(self):
         anchors = {"README.md": set(re.findall(
             r'<a id="([^"]+)"></a>', build.read(build.ROOT / "README.md")))}
-        for name, content in self.markdown.items():
+        pages = dict(self.markdown)
+        pages["FAMILIES.md"] = build.read(build.ROOT / "FAMILIES.md")
+        for name, content in pages.items():
             matches = re.findall(r'<a id="([^"]+)"></a>', content)
             self.assertEqual(len(set(matches)), len(matches))
             anchors[name] = set(matches)
-        for name, content in self.markdown.items():
+        for name, content in pages.items():
             for filename, anchor in re.findall(r"\]\(([A-Z]*\.md|)#([a-z0-9.-]+)\)", content):
                 self.assertIn(anchor, anchors[filename or name])
             for path in re.findall(r"\]\((?!https?:|#)([^#)]+)(?:#[^)]*)?\)", content):
                 self.assertTrue((build.ROOT / path).is_file(), path)
+
+    def test_family_review_and_function_gaps_are_navigable(self):
+        review = build.read(build.ROOT / "FAMILIES.md")
+        self.assertEqual(re.findall(r"^\| \[(F\d+) · ", review, re.M),
+                         [f["id"] for f in self.data["families"]])
+        experiments = build.index(self.data["network"]["experiments"])
+        examples = re.findall(r"index.html#network/experiment/([\w-]+)", review)
+        self.assertEqual({experiments[k]["family"] for k in examples}, set(build.index(self.data["families"])))
+        keys = re.findall(r"index.html#network/(fn\.[\w-]+)\)", self.markdown["COVERAGE.md"])
+        self.assertEqual(Counter(keys), Counter(t["id"] for t in self.terms.values() if t["type"] == "function"))
+        for t in self.terms.values():
+            if "gap" in t:
+                self.assertIn(t["gap"]["reason"], self.markdown["COVERAGE.md"])
+                self.assertIn(t["id"], self.entries[t["gap"]["question"]]["terms"])
+        self.assertIn(build.anchor("fn.limit-injury"), self.markdown["DICTIONARY.md"])
+        self.assertEqual(self.terms["fn.release-mediators"]["previous"]["parent"], "F04")
+        self.assertEqual(self.terms["fn.release-mediators"]["parent"], "F13")
+        self.assertIn("Hepatocytes", self.terms["site.liver"]["definition"])
+        partial = copy.deepcopy(self.data["terms"])
+        build.index(partial)["fn.select-thymus"]["gap"]["question"] = "platelets"
+        with self.assertRaisesRegex(ValueError, "explanation linked"):
+            build.validate(dict(self.data, terms=partial))
+
+    def test_repeat_pairs_and_assay_only_readings_are_visible(self):
+        counts = Counter((r["focus"]["host"], r["focus"]["clinical"]) for r in self.entries.values())
+        repeated = set()
+        for k, q in self.entries.items():
+            pair = (q["focus"]["host"], q["focus"]["clinical"])
+            self.assertEqual("paired_with" in q, counts[pair] > 1, k)
+            if "paired_with" in q:
+                repeated.add(k)
+                self.assertEqual(self.entries[q["paired_with"]]["paired_with"], k)
+            if "scope_note" in q:
+                self.assertEqual(q["family"], "F10")
+                self.assertIn(q["scope_note"], self.markdown["ATLAS.md"])
+        self.assertEqual(repeated, {"replacement", "replacement-endpoints", "clinical-recovery", "post-illness-selection"})
+        self.assertEqual({k for k, v in self.entries.items() if v.get("scope_note")},
+                         {"screening-context", "tb-retesting", "mycobacterial-records", "tb-ascertainment",
+                          "tb-immune-followup", "tb-diagnosis"})
+        self.assertIn("fn.recall-t", self.obs["improve-cells"]["terms"])
+        for oid in ("baff-pps", "baff-breadth"):
+            self.assertIn("read.breadth", self.obs[oid]["terms"])
+            self.assertNotIn("fn.memory-breadth", self.obs[oid]["terms"])
+
+    def test_experimental_arms_preserve_comparators_and_discrepancies(self):
+        xs = build.index(self.data["network"]["experiments"])
+        self.assertEqual(xs["track-motion"]["group"], "Controlled")
+        self.assertEqual(xs["motion-groups"]["group"], "Group comparison")
+        for name, values in (("velocity", ("0.60", "0.73")), ("accuracy", ("0.10", "0.23"))):
+            record = self.obs["track-" + name]
+            for value in values:
+                self.assertIn(value, record["qualification"])
+            self.assertIn("Ten donors per age group", record["denominator"])
+        self.assertIn("younger with older", self.obs["motion-speed"]["uncertainty"])
+        self.assertEqual(xs["motion-groups"]["results"][0]["direction"], "No clear difference")
+        self.assertEqual([r["direction"] for r in xs["hepcidin-iron"]["results"]], ["Higher", "Lower"])
+        self.assertIn("+15.9", self.obs["lex-iron"]["estimate"])
+        self.assertIn("−8.3", self.obs["lex-iron"]["estimate"])
+        self.assertEqual(xs["receptor-hepcidin"]["design"], "Groups as treated")
+        self.assertEqual(xs["measure-times"]["design"], "Within a trial arm")
+        self.assertIn("69 versus 63", self.obs["measure-hepcidin"]["denominator"])
+        self.assertEqual(xs["post-vaccine-temperature"]["results"][0]["direction"], "No clear difference")
+        for ratio in ("0.66", "0.63"):
+            self.assertIn(ratio, self.obs["avis-fever"]["estimate"])
+        self.assertEqual({self.obs[k]["study"] for k in ("pectin-passage", "pectin-iga", "pectin-profile")},
+                         {"NCT02376270"})
+        self.assertEqual(xs["pectin-community"]["group"], "Over time")
+        self.assertEqual(xs["pectin-barrier"]["group"], "Controlled")
+        self.assertTrue(self.obs["pnh-activity"]["outcome"].startswith("LDH"))
+        self.assertIn("364 samples from 22 people", xs["terminal-residual"]["links"][0]["scope"])
+        self.assertIn("177 vs 148", self.obs["waypoint-identify"]["denominator"])
+        self.assertIn("149 vs 132", self.obs["waypoint-anosmia"]["denominator"])
+        self.assertIn("48 in rehabilitation and 44", self.obs["uganda-symptoms"]["denominator"])
+        self.assertEqual(xs["inhibitor-replacement"]["design"], "Randomized crossover")
 
     def test_prevention_and_method_of_comparison_are_distinct(self):
         # A trial can report a pooled count or a marker association even when
@@ -271,6 +347,7 @@ class AtlasTests(unittest.TestCase):
         items = build.index(self.data["interventions"])
         matched = [r for r in items.values() if "reference_row" in r]
         self.assertEqual(len(build.agent_matches(self.data)), len(matched) - 1)
+        self.assertEqual(items["pt.mepolizumab"]["reference_row"], 24)
         self.assertEqual(items["drug.rux-cream"]["reference_row"], items["drug.ruxolitinib"]["reference_row"])
         self.assertNotEqual(items["drug.rux-cream"]["host"], items["drug.ruxolitinib"]["host"])
         self.assertNotIn("reference_row", items["pt.anti-tnf-therapy"])
@@ -418,7 +495,7 @@ class AtlasTests(unittest.TestCase):
     def test_worked_comparison_per_family(self):
         readings = self.data["synthesis"]
         self.assertEqual([r["id"] for r in readings], [f["id"] for f in self.data["families"]])
-        self.assertEqual(len({r["question"] for r in readings}), 12)
+        self.assertEqual(len({r["question"] for r in readings}), 14)
         for r in readings:
             q = self.entries[r["entry"]]
             self.assertEqual(r["id"], q["family"])
@@ -478,7 +555,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_focused_readings_link_exact_observations(self):
         pairs = [q["focus"] for q in self.entries.values()]
-        self.assertEqual(len({(r["host"], r["clinical"]) for r in pairs}), 283)
+        self.assertEqual(len({(r["host"], r["clinical"]) for r in pairs}), 284)
         for r in pairs:
             q = self.entries[r["id"]]
             for field, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
@@ -516,7 +593,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 161)
+        self.assertEqual(len(pairs), 162)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -529,7 +606,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("47 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("48 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -537,7 +614,15 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("three weeks after", self.obs["kidney-lysis"]["estimate"])
         self.assertIn("15 specimens from four recipients", self.obs["kidney-lysis"]["denominator"])
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
-        self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
+        # Separating cell movement from signaling moves the three earlier HOST
+        # comparisons to F13. A group trajectory in F14 cannot fill this gap.
+        families = {self.entries[k]["family"] for k in questions}
+        self.assertEqual(set(build.index(self.data["families"])) - families, {"F04", "F14"})
+        traces = build.index(pairs)
+        for trace in ("sepsis-early", "admission-blood", "bypass"):
+            self.assertIn("F13", {self.entries[q]["family"] for q in traces[trace]["questions"]})
+        self.assertEqual(traces["step-time"]["timing"], "Group results only")
+        self.assertEqual(self.obs[traces["oulu-local-time"]["measurement"]]["arm"], "CONTEXT")
         for row in pairs:
             for oid in [row["measurement"], row["clinical"]]:
                 self.assertIn("(EVIDENCE.md#" + oid.lower() + ")", self.markdown["FOLLOWUP.md"])
@@ -600,7 +685,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_separate_record_sets(self):
         self.assertEqual(len(self.data["history"]), 160)
-        self.assertEqual(len(self.data["families"]), 12)
+        self.assertEqual(len(self.data["families"]), 14)
         self.assertNotIn("C1-O1", self.obs)
         self.assertIn("C1-O1", build.index(self.data["history"]))
         self.assertNotEqual(self.obs["P02-P1"]["outcome"], self.obs["uc-detection"]["outcome"])
@@ -655,8 +740,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 423)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 535)
+        self.assertEqual(len(mapped), 434)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 550)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -1720,13 +1805,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2183, 962, 1230))
+                         (286, 2199, 969, 1251))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1122, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1138, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 9)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 18)
-        self.assertEqual(len(self.data["registrations"]), 289)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 364)
+        self.assertEqual(len(self.data["registrations"]), 293)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 369)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

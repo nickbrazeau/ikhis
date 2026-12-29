@@ -1,12 +1,12 @@
 # IKHIS · Human experiments on the map
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-**165 comparisons · 250 HOST results · 105 source records**
+**210 comparisons · 310 HOST results · 148 source records**
 
 Each comparison specifies the condition and its reference. A single report can supply several measurements or comparisons. Multiple links to a measurement reuse that result. The counts do not measure independence or certainty.
 
@@ -20,27 +20,29 @@ Read higher and lower relative to the reference. Earlier and faster refer to tim
 - **Response measured** · The study measured the indicated response or feature. It may have varied a different input.
 - **Related readout** · A neighboring measurement helps interpret the link. It does not test the stated relationship.
 
-The chart marks 67 links with a varied input and 138 further links with a measured response. Another 48 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [twelve paths](#paths) to read two results side by side.
+The chart marks 71 links with a varied input and 168 further links with a measured response. Another 71 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [guided paths](#paths) to read two results side by side.
 
 | Family | Comparisons | Controlled | HOST results |
 |---|---:|---:|---:|
-| [Cell renewal](#f01) | 12 | 9 | 16 |
-| [Barriers](#f02) | 13 | 8 | 19 |
-| [Sensing](#f03) | 18 | 15 | 32 |
-| [Coordination](#f04) | 13 | 11 | 20 |
-| [Antigen presentation](#f05) | 12 | 9 | 16 |
-| [Clonal selection](#f06) | 19 | 9 | 24 |
-| [Extracellular clearance](#f07) | 8 | 8 | 13 |
-| [Cellular control](#f08) | 11 | 9 | 17 |
-| [Antibodies](#f09) | 10 | 9 | 20 |
-| [Immune memory](#f10) | 18 | 10 | 27 |
-| [Regulation](#f11) | 12 | 11 | 18 |
-| [Tissue repair](#f12) | 19 | 15 | 28 |
+| [Cell renewal](#f01) | 15 | 10 | 19 |
+| [Barriers](#f02) | 19 | 13 | 27 |
+| [Sensing](#f03) | 17 | 13 | 29 |
+| [Cell traffic](#f04) | 15 | 11 | 24 |
+| [Antigen presentation](#f05) | 13 | 10 | 17 |
+| [Clonal selection](#f06) | 21 | 10 | 27 |
+| [Complement and clearance](#f07) | 14 | 10 | 21 |
+| [Cellular control](#f08) | 12 | 9 | 18 |
+| [Antibodies](#f09) | 15 | 11 | 27 |
+| [Immune memory](#f10) | 19 | 10 | 25 |
+| [Regulation and tolerance](#f11) | 18 | 15 | 24 |
+| [Repair and recovery](#f12) | 19 | 16 | 31 |
+| [Signal exchange](#f13) | 7 | 5 | 10 |
+| [Systemic responses](#f14) | 6 | 4 | 11 |
 
 <a id="paths"></a>
-## Twelve paths through the evidence
+## 14 paths through the evidence
 
-Across 38 distinct steps, controlled comparisons varied an input on 10 and measured a response on 23 more. A step shared by two paths counts once in these totals. Controls apply to individual comparisons. A path is a guide to reading the network and cannot establish a combined effect.
+Across 42 distinct steps, controlled comparisons varied an input on 12 and measured a response on 23 more. A step shared by two paths counts once in these totals. Controls apply to individual comparisons. A path is a guide to reading the network and cannot establish a combined effect.
 
 | Path | Steps with controls | Open two results | What to look for |
 |---|---:|---|---|
@@ -56,6 +58,8 @@ Across 38 distinct steps, controlled comparisons varied an input on 10 and measu
 | [F10 · How memory renews an antibody response](index.html#network/path/F10) | 3 of 3 | [Whose response is the reference?](index.html#compare/menc-crm-tt,menc-tt-control?link=cell.memory-b~fn.recall-b&step=F10/1) | The same 34 children primed with the tetanus toxoid carrier serve as the reference in one comparison and the study group in the other. Of these two contrasts, only the difference between the two carrier vaccines remained clear after adjustment for multiple comparisons. |
 | [F11 · How regulatory T cells limit inflammation](index.html#network/path/F11) | 4 of 4 | [More regulatory cells or a larger share of CD4 cells?](index.html#compare/df-il2-share,df-il2-count?link=cell.treg~fn.regulatory&step=F11/2) | Two reports from the same 24-person trial describe a proportion and an absolute count. Neither measure alone establishes what those cells suppressed. |
 | [F12 · How a wound regains its barrier](index.html#network/path/F12) | 2 of 2 | [Does more DNA synthesis mean faster wound closure?](index.html#compare/foot-division,foot-closure?link=cell.fibroblast~fn.close&step=F12/1) | The intact model showed more DNA synthesis with ulcer-derived support, while the wounded model showed less surface coverage. A single fibroblast strain represented each source. |
+| [F13 · Who responds to interferon?](index.html#network/path/F13) | 1 of 2 | [Did every cell type respond in the same way?](index.html#compare/interferon-shared,interferon-restricted?link=mol.ifnb~fn.respond-to-type-i-interferon&step=F13/2) | One cluster of genes changed broadly. A different cluster responded in myeloid populations. These are two readings from the same eight donors, both downstream of the supplied signal. |
+| [F14 · How inflammation changes iron availability](index.html#network/path/F14) | 1 of 2 | [Did the direction persist?](index.html#compare/lex-iron,lex-late?link=mol.hepcidin~fn.redistribute-iron&step=F14/2) | At nine hours the increase from baseline was greater with the hepcidin antagonist. At 24–48 hours the authors describe lower concentrations in that group. An early change and a later level answer different questions in the same trial. |
 
 ### Steps without a controlled input or response
 
@@ -66,6 +70,8 @@ A related measurement alone cannot test the step, even when it has a control. Ot
 - [B cell · undergoes · Clonal selection](index.html#network/cell.b~fn.select-clones) · Related measurement only
 - [Clonal selection · can lead to · Differentiation](index.html#network/fn.select-clones~fn.differentiate) · Response measured in another design
 - [Perforin · supports · Target cell killing](index.html#network/mol.perforin~fn.kill-cell) · Response measured in another design
+- [Mediator release · can include · IFN-β](index.html#network/fn.release-mediators~mol.ifnb) · No mapped comparison
+- [IL-6 · can induce · Hepcidin](index.html#network/mol.il6~mol.hepcidin) · Input varied in another design
 
 <a id="f01"></a>
 ## F01 · Cell renewal
@@ -448,6 +454,87 @@ Related questions · [Recovery after cord blood transplantation](ATLAS.md#cord-b
 
 [Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
 
+<a id="graft-circles"></a>
+### Recent thymic output or a changing cell mixture?
+
+[Open on the network](index.html#network/experiment/graft-circles) · People · Controlled · Randomized groups
+
+**Condition** · Bone marrow graft
+
+**Reference** · Mobilized peripheral blood graft
+
+[Waller 2019](SOURCES.md#31345792) · [PMID 31345792](https://pubmed.ncbi.nlm.nih.gov/31345792/) · [DOI](https://doi.org/10.1182/bloodadvances.2018029892) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6693008/)
+
+> Source note · The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller.
+
+**Mixed** · [CD4 cells bearing T-cell receptor excision circles](EVIDENCE.md#bmt0201-circles)
+
+At month three more CD4 cells per unit blood carried circles in peripheral blood graft recipients. About 6% of naive CD4 cells carried circles in both groups between months three and 24. Approximate fraction from the text. The two comparisons have different parent populations.
+
+- People receiving a transplant for a hematologic malignancy in the United States or Canada · Blood
+- Subset of participants with post-transplant testing. The 410 with cell measurements are not a per-visit denominator. · Month three, with follow-up of naive-cell percentages through month 24
+- A concentration among all CD4 cells and a fraction among naive cells need not move together. The count alone cannot distinguish production from persistence.
+- Article results and figures · Figure 2C–E and results on receptor excision circles
+
+- **Response measured** · [CD4 T cell · can recover · Lymphocyte recovery](index.html#network/cell.cd4~fn.rebuild-lymphocytes) · Fewer CD4 cells per blood volume carried excision circles in the marrow group at month three. Within naive CD4 cells, the fractions were similar. Testing covered a subset. [bmt0201-circles](EVIDENCE.md#bmt0201-circles)
+- **Related readout** · [Thymic output · supports · Lymphocyte recovery](index.html#network/fn.thymic-output~fn.rebuild-lymphocytes) · Excision circles can be diluted by cell division. The analysis did not count cells leaving the thymus. [bmt0201-circles](EVIDENCE.md#bmt0201-circles)
+
+Related questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="graft-diversity"></a>
+### How did receptor diversity change after grafting?
+
+[Open on the network](index.html#network/experiment/graft-diversity) · People · Over time · Before and after
+
+**Condition** · Blood T cells after transplantation
+
+**Reference** · Blood T cells before transplantation
+
+[Okamoto 2007](SOURCES.md#17374134) · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/) · [DOI](https://doi.org/10.1111/j.1365-2249.2007.03378.x)
+
+**Mixed** · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire)
+
+CD8 repertoire complexity increased at one month in all four, fell at the later assessment and increased again at nine months. Recovery was delayed in one infant. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair. These are counts of clones from a selected receptor family. They do not give an interval for the frequency of this pattern across children.
+
+- Patients with severe combined immunodeficiency undergoing stem cell transplantation · Blood T cells
+- Four infants with severe combined immunodeficiency. Two donor–recipient pairs had detailed CD4 sequence comparisons. One pair had serial comparisons through month 9. · The first month after transplantation, with serial repertoire assessments through nine months
+- The study tracked sampled sequences. Early expansion can include mature donor cells. A shared sequence does not establish antigen specificity.
+- Article results and figure legend · Results on complexity and sequence sharing, Figures 3 and 5
+
+- **Response measured** · [Blood · samples diversity · Repertoire diversity](index.html#network/site.blood~fn.maintain-repertoire) · After the rise at one month, CD8 complexity fell and then rose again by month nine. Four infants contributed, only two pairs had detailed sequence comparisons, and early diversity could include mature donor cells. [graft-repertoire](EVIDENCE.md#graft-repertoire)
+
+Related questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="monocyte-recovery"></a>
+### Which monocytes returned to blood first?
+
+[Open on the network](index.html#network/experiment/monocyte-recovery) · People · Over time · Repeated sampling
+
+**Condition** · Serial counts after a transient inflammatory challenge
+
+**Reference** · Pre-challenge counts in the same volunteers
+
+[Patel 2017](SOURCES.md#28606987) · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI](https://doi.org/10.1084/jem.20170355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5502436/)
+
+**Mixed** · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return)
+
+After the initial fall in circulating counts, classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later. Figure 2C displays group means and standard errors. Three people contributed the post-challenge series.
+
+- Healthy volunteers in the human challenge component · Peripheral blood
+- Three volunteers in the serial count comparison. A separate steady-state tracer comparison used four volunteers. · Acute response with serial counts beginning within hours.
+- Movement and maturation both affect counts. The separate animal lineage experiment is outside this record.
+- Article and tables · Figure 2B–D and human results on sequential repopulation.
+
+- **Response measured** · [Blood · cells reappear · Cell renewal](index.html#network/site.blood~fn.renew-cells) · Counts fell before cells reappeared. Classical monocytes appeared before the other subsets in a series of three people. Counts alone do not identify the source of returning cells. [monocyte-return](EVIDENCE.md#monocyte-return)
+
+Related questions · [Cell turnover](ATLAS.md#cell-turnover)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f02"></a>
 ## F02 · Barriers
@@ -603,6 +690,64 @@ Human epithelial cultures released TSLP in response to the cytokine combination.
 - Article results and figures · Results, epithelial TSLP production and Figure 3A
 
 - **Response measured** · [Epithelial cell · releases · TSLP](index.html#network/cell.epithelium~mol.tslp) · The study measured TSLP in fluid from the epithelial cultures. A separate experiment in this paper studied the responding mast cells. [epithelial-tslp](EVIDENCE.md#epithelial-tslp)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-acidity"></a>
+### Surface conditions and the return of barrier function
+
+[Open on the network](index.html#network/experiment/skin-acidity) · People · Controlled · Paired site controls
+
+**Condition** · Acidified forearm sites
+
+**Reference** · Vehicle or neutralized comparison sites
+
+[Gunathilake 2009](SOURCES.md#19177137) · [PMID 19177137](https://pubmed.ncbi.nlm.nih.gov/19177137/) · [DOI](https://doi.org/10.1038/jid.2008.442) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695842/)
+
+> Catalog note · The text and Figure 7d report different times for the barrier measurements. This record preserves the agreement on direction and records the timing discrepancy. It does not compare people by pigmentation.
+
+**Faster** · [Recovery of water retention after superficial barrier disruption](EVIDENCE.md#skin-acidity)
+
+The authors describe faster recovery by water loss measurements with either acidifying preparation. Significant in the report. No common numerical estimate was extracted across preparations and times.
+
+- Sixteen volunteers in a human forearm comparison · Forearm skin
+- 16 volunteers in the surface comparison · Early recovery. The Results report 1, 6 and 24 hours, while the Figure 7d legend lists 0, 3, 24 and 48 hours.
+- The source gives conflicting times, so no precise onset is assigned. A change in water loss does not measure closure of a deeper wound.
+- Article results and figures · Results, surface acidification and Figure 7d
+
+- **Response measured** · [Epidermis · provides · Skin barrier](index.html#network/site.epidermis~fn.maintain-skin-barrier) · The functional measurement was recovery of water retention at a disrupted site. The text and caption disagree on the timing. [skin-acidity](EVIDENCE.md#skin-acidity)
+- **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · The study tested barrier function after superficial disruption. The closure of an open wound was not timed. [skin-acidity](EVIDENCE.md#skin-acidity)
+
+Related questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-environment"></a>
+### A randomized test of early barrier recovery
+
+[Open on the network](index.html#network/experiment/skin-environment) · People · Controlled · Randomized groups
+
+**Condition** · Three sensory environments during recovery
+
+**Reference** · A common comparison period with magazines
+
+[Law 2020](SOURCES.md#32555211) · [PMID 32555211](https://pubmed.ncbi.nlm.nih.gov/32555211/) · [DOI](https://doi.org/10.1038/s41598-020-66687-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299948/)
+
+> Catalog note · The environmental comparison concerns short-term barrier function following superficial disruption. The arm-specific numbers used in the analysis differ from the randomized allocation.
+
+**No clear difference** · [Percent recovery of water retention under different conditions](EVIDENCE.md#skin-environment)
+
+The adjusted differences were 1.24, 1.78 and 2.70 percentage points for the comfort, audio and interactive comparisons. No clear group difference was detected. 95% intervals were −5.94 to 8.42, −5.42 to 8.97 and −4.30 to 9.70 points. The overall added group term had P = .895.
+
+- Adult volunteers in a study of early skin barrier recovery · Forearm skin
+- 120 randomized, 30 per arm. The analysis retained 27 controls, 26 in the comfort group, 27 in the audio group and 29 in the interactive group. · 30-minute recovery period
+- The analysis excluded unreliable measurements and used a short recovery window. The intervals allow effects in both directions.
+- Article results and figures · Methods, water loss analysis, Results, skin barrier recovery and Table 3
+
+- **Response measured** · [Epidermis · provides · Skin barrier](index.html#network/site.epidermis~fn.maintain-skin-barrier) · The study used water loss as an epidermal function measurement. The intervention varied the environment during recovery. [skin-environment](EVIDENCE.md#skin-environment)
+- **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · This short assay did not measure re-epithelialization or deeper wound repair. [skin-environment](EVIDENCE.md#skin-environment)
+
+Related questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
 
@@ -864,6 +1009,141 @@ Table 3 gives 15.58% with dry salt versus 15.40% with placebo. SDs 9.75 and 8.76
 - **Response measured** · [Lung · tracked by tracer · Surface clearance](index.html#network/site.lung~fn.clear-surfaces) · The paper reports cumulative percentages at two time points. Its abstract and displayed tables disagree. The two estimates remain flagged. [dry-clearance-one](EVIDENCE.md#dry-clearance-one) · [dry-clearance-two](EVIDENCE.md#dry-clearance-two)
 - **Response measured** · [Respiratory tract · clearance measured · Surface clearance](index.html#network/site.airway~fn.clear-surfaces) · Tracer clearance in people combines multiple airway processes. The measurements do not isolate the contribution of cilia. [dry-clearance-one](EVIDENCE.md#dry-clearance-one) · [dry-clearance-two](EVIDENCE.md#dry-clearance-two)
 - **Related readout** · [Motile cilia · drive · Surface clearance](index.html#network/site.cilia~fn.clear-surfaces) · The scan did not measure beat frequency or the coordination of cilia. [dry-clearance-one](EVIDENCE.md#dry-clearance-one) · [dry-clearance-two](EVIDENCE.md#dry-clearance-two)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="saliva-flow"></a>
+### How much saliva reached the surface?
+
+[Open on the network](index.html#network/experiment/saliva-flow) · People · Controlled · Randomized groups
+
+**Condition** · Rituximab
+
+**Reference** · Placebo
+
+[Bowman 2017](SOURCES.md#28296257) · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/) · [DOI](https://doi.org/10.1002/art.40093) · [Reviewed copy](https://eprints.whiterose.ac.uk/id/eprint/113397/7/art40093.pdf)
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+**Higher** · [Unstimulated salivary flow](EVIDENCE.md#tractiss-flow)
+
+Back-transformed means were 1.0 vs 0.6 mL over 15 minutes. The ratio was 1.71. 95% CI 1.23–2.37, P = .0015. Interaction with time P = .066.
+
+- Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Saliva
+- 67 assigned rituximab and 66 placebo. Model estimates use available repeated measurements. · Week 48
+- This secondary comparison was one of many. The authors describe maintained flow with treatment and a decline with placebo. Stimulated flow showed no clear benefit.
+- Article and tables · Table 2, unstimulated flow, Figure 2C and Discussion
+
+- **Response measured** · [Saliva · example of · Surface secretions](index.html#network/site.saliva~fn.secrete-surface) · The week 48 flow measurement favored treatment, largely through preserved flow. This secondary outcome does not establish a change in antibody secretion. [tractiss-flow](EVIDENCE.md#tractiss-flow)
+
+Related questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="zinc-probes-long"></a>
+### Do two measures of permeability agree?
+
+[Open on the network](index.html#network/experiment/zinc-probes-long) · People · Controlled · Randomized groups
+
+**Condition** · Zinc during persistent diarrhea
+
+**Reference** · Placebo during the same illness
+
+[Roy 1992](SOURCES.md#1432467) · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/) · [DOI](https://doi.org/10.1097/00005176-199210000-00010)
+
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
+
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
+
+**Inconclusive** · [Urinary lactulose recovery during persistent diarrhea](EVIDENCE.md#zinc-persistent)
+
+Geometric means were 0.46% vs 0.42% of the dose on day 1, 0.25% vs 0.33% on day 8 and 0.41% vs 0.42% on day 15. Day 15 arm-specific 95% CIs 0.32% to 0.52% vs 0.33% to 0.54%.
+
+- Children aged 3–24 months in Bangladesh with persistent diarrhea · Urinary recovery of intestinal probes
+- 190 enrolled, 180 with serial assessments. Table 3 gives 79 vs 72 for lactulose. · Days 1, 8 and 15
+- The authors describe loss of the early decline by day 15. The asterisk compares visits within a group. It cannot establish a treatment difference.
+- Article and tables · Tables 1 and 3, persistent diarrhea and Results p. 292.
+
+**Inconclusive** · [Lactulose-to-mannitol ratio during persistent diarrhea](EVIDENCE.md#zinc-ratio-persistent)
+
+The geometric mean ratio went from 0.39 vs 0.35 on day 1 to 0.18 vs 0.15 on day 15. Day 15 arm-specific 95% CIs 0.14 to 0.23 vs 0.12 to 0.19.
+
+- Children aged 3–24 months in Bangladesh with persistent diarrhea · Urinary recovery of intestinal probes
+- 74 vs 71 children with paired probe data · Days 1 and 15
+- Mannitol recovery also changed. A ratio can fall even when little changes in lactulose alone. The paired ratio uses the children with both measurements.
+- Article and tables · Table 3, persistent diarrhea, lactulose/mannitol.
+
+- **Response measured** · [Gut mucosa · site of · Gut barrier](index.html#network/site.intestine~fn.maintain-intestinal-barrier) · Urinary recovery and a ratio of two probes both sample intestinal passage. Within-group changes and arm-specific intervals cannot establish a treatment difference on day 15. [zinc-persistent](EVIDENCE.md#zinc-persistent) · [zinc-ratio-persistent](EVIDENCE.md#zinc-ratio-persistent)
+
+Related questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="pectin-barrier"></a>
+### Can a urinary probe and secretory antibody stand in for each other?
+
+[Open on the network](index.html#network/experiment/pectin-barrier) · People · Controlled · Randomized groups
+
+**Condition** · Pectin for four weeks
+
+**Reference** · Placebo in each of two age groups
+
+[Wilms 2019](SOURCES.md#31324040) · [PMID 31324040](https://pubmed.ncbi.nlm.nih.gov/31324040/) · [DOI](https://doi.org/10.3390/nu11071554) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6683049/)
+
+> Catalog note · This paper and An et al. report different outcomes from the same groups. The permeability record uses Figure 4. The secretory antibody result comes from the main Results text.
+
+**No clear difference** · [Colonic and whole-gut permeability by timed urinary probe ratio](EVIDENCE.md#pectin-passage)
+
+Neither the colonic nor the whole-gut ratio clearly differed between treatment groups in either age stratum. All four reported comparisons P ≥ .130. No interval for the group difference was extracted.
+
+- Healthy adults aged 18–40 and 65–75 · Urine reflecting passage across the intestinal barrier
+- Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted. · After four weeks, 5–24 hours and 0–24 hours of urine collection
+- An absence of a clear contrast does not imply equal permeability. These two windows overlap. They do not assess the composition of the luminal community.
+- Article results and figures · Results, intestinal permeability in vivo and Figure 4A–D
+
+**No clear difference** · [Secretory IgA in feces and salivary IgA subclasses](EVIDENCE.md#pectin-iga)
+
+No clear treatment difference was reported for fecal secretory IgA or either salivary secretory IgA subclass in either age group. The authors report P ≥ .128 for the set of IgA comparisons, including serum. No outcome-specific interval was extracted.
+
+- Healthy adults aged 18–40 and 65–75 · Saliva and stool
+- Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted. · Baseline and four weeks
+- Concentration does not determine secretion rate or the fraction of the microbial community bound by antibodies. The same trial supplied the urinary probe comparison.
+- Article results and figures · Results, paragraph reporting secretory and serum IgA, referring to Figure S1
+
+- **Response measured** · [Gut mucosa · site of · Gut barrier](index.html#network/site.intestine~fn.maintain-intestinal-barrier) · Timed probe ratios gave no clear group contrast in either age stratum. This limits inference about passage across the barrier. [pectin-passage](EVIDENCE.md#pectin-passage)
+- **Response measured** · [IgA · major class in · Mucosal antibody](index.html#network/mol.iga~fn.local-antibody) · Secretory antibody concentrations also gave no clear contrast. This does not test antigen binding. [pectin-iga](EVIDENCE.md#pectin-iga)
+- **Related readout** · [Mucosal antibody · can act in · Gut lumen](index.html#network/fn.local-antibody~site.lumen) · A stool IgA result cannot determine which organisms carried antibody. [pectin-iga](EVIDENCE.md#pectin-iga)
+
+Related questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="pectin-community"></a>
+### What did a stool sample add?
+
+[Open on the network](index.html#network/experiment/pectin-community) · People · Over time · Within a trial arm
+
+**Condition** · Four-week samples within each age and treatment group
+
+**Reference** · Baseline in the same group
+
+[An 2019](SOURCES.md#31547291) · [PMID 31547291](https://pubmed.ncbi.nlm.nih.gov/31547291/) · [DOI](https://doi.org/10.3390/nu11092193) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6770243/)
+
+> Catalog note · Companion to Wilms et al. on intestinal permeability. The age strata, intervention, cohort and losses overlap. These stool profiles do not add a second cohort.
+
+**No clear difference** · [Fecal microbiota composition and diversity](EVIDENCE.md#pectin-profile)
+
+Global fecal community profiles and diversity indices showed no clear change within groups. Between-person variation in one diversity measure fell among the younger pectin recipients. No single effect interval summarizes these analyses. A change in dispersion within one group cannot establish a treatment-by-time difference.
+
+- Healthy adults aged 18–40 and 65–75 · Stool
+- Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew, two on pectin and one on placebo. A further younger placebo specimen was excluded at follow-up. · Baseline and four weeks
+- Fecal composition cannot establish immune selection, barrier permeability or the distribution of organisms at the lining. This report uses the same population as the permeability study.
+- Article results and figures · Results, participant flow and microbiota comparison, Figure 4A–D
+
+- **Related readout** · [Gut mucosa · encloses · Gut lumen](index.html#network/site.intestine~site.lumen) · The paired analyses by age and treatment showed no clear global change. One subgroup differed in dispersion. A within-group change cannot establish a difference in changes between treatment groups. [pectin-profile](EVIDENCE.md#pectin-profile)
+- **Related readout** · [Mucosal antibody · can act in · Gut lumen](index.html#network/fn.local-antibody~site.lumen) · No antibody binding was measured by this community profile. These participants also contributed to the separate secretory antibody report. [pectin-profile](EVIDENCE.md#pectin-profile)
+
+Related questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
 
 [Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
 
@@ -1347,82 +1627,6 @@ Related questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
 [Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
 
-<a id="local-il13"></a>
-### How much IL-13 appeared in nasal secretions?
-
-[Open on the network](index.html#network/experiment/local-il13) · People · Controlled · Paired samples
-
-**Condition** · Local allergen visit
-
-**Reference** · Diluent control visit in the same volunteers
-
-[Baumann 2012](SOURCES.md#22853438) · [PMID 22853438](https://pubmed.ncbi.nlm.nih.gov/22853438/) · [DOI](https://doi.org/10.1186/2045-7022-2-13) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3509028/)
-
-> Catalog note · Seven of eleven adults were analyzed. Two had nasal bleeding, one did not comply and one lacked a positive symptom response. Control visits took place on a different day. The tests in the Results concern time profiles, so the atlas keeps them separate from a direct comparison of visits.
-
-**Higher** · [Nasal IL-13 concentration at five hours](EVIDENCE.md#local-il13-concentration)
-
-The allergen visit yielded 2,482 ± 1,629 pg/mL (mean ± SEM). The diluent visit showed no clear change over time. Friedman test for the allergen time profile, P = 0.006. The test does not estimate a difference between visits at five hours.
-
-- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
-- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
-- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
-- Article results and figures · Results on nasal IL-13 and Figure 2A–B, plots of concentration and content
-
-**Higher** · [Nasal IL-13 amount at five hours](EVIDENCE.md#local-il13-amount)
-
-The allergen visit yielded 141 ± 108.9 pg (mean ± SEM). The diluent visit showed no clear change over time. Friedman test for the allergen time profile, P = 0.031. The test does not estimate a difference between visits at five hours.
-
-- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
-- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
-- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
-- Article results and figures · Results on nasal IL-13 and Figure 2A–B, plots of concentration and content
-
-- **Response measured** · [Mediator release · can include · IL-13](index.html#network/fn.release-mediators~mol.il13) · Both measures describe IL-13 in the same fluid samples. The authors present time profiles separately for the two visits. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
-- **Response measured** · [Nasal mucosa · local secretions · Mediator release](index.html#network/site.nasal~fn.release-mediators) · Sampling distinguished the exposed side from the other side of the nose. This pair concerns the exposed side only. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
-- **Response measured** · [Inflammation · promotes · Mediator release](index.html#network/fn.trigger-inflammation~fn.release-mediators) · These local protein measurements describe the response to allergen and diluent. Neither directly measures secretion per cell. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
-- **Response measured** · [Nasal mucosa · local response · Inflammation](index.html#network/site.nasal~fn.trigger-inflammation) · The local response on the allergen visit was compared with a separate control visit. Excluding a symptom nonresponder limits generalization. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
-
-[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
-
-<a id="local-il31"></a>
-### How much IL-31 appeared in nasal secretions?
-
-[Open on the network](index.html#network/experiment/local-il31) · People · Controlled · Paired samples
-
-**Condition** · Local allergen visit
-
-**Reference** · Diluent control visit in the same volunteers
-
-[Baumann 2012](SOURCES.md#22853438) · [PMID 22853438](https://pubmed.ncbi.nlm.nih.gov/22853438/) · [DOI](https://doi.org/10.1186/2045-7022-2-13) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3509028/)
-
-> Catalog note · Seven of eleven adults were analyzed. Two had nasal bleeding, one did not comply and one lacked a positive symptom response. Control visits took place on a different day. The tests in the Results concern time profiles, so the atlas keeps them separate from a direct comparison of visits.
-
-**Higher** · [Nasal IL-31 concentration at five hours](EVIDENCE.md#local-il31-concentration)
-
-The allergen visit yielded 786 ± 522 pg/mL (mean ± SEM). Four of seven showed a rise at five hours. No IL-31 was detected on the control visit. Friedman test for the allergen time profile, P &lt; 0.001. The test does not estimate a difference between visits at five hours.
-
-- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
-- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
-- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
-- Article results and figures · Results on nasal IL-31 and Figure 2C–D, plots of concentration and content
-
-**Higher** · [Nasal IL-31 amount at five hours](EVIDENCE.md#local-il31-amount)
-
-The allergen visit yielded 44 ± 35.4 pg (mean ± SEM). Four of seven showed a rise at five hours. No IL-31 was detected on the control visit. Friedman test for the allergen time profile, P &lt; 0.001. The test does not estimate a difference between visits at five hours.
-
-- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
-- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
-- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
-- Article results and figures · Results on nasal IL-31 and Figure 2C–D, plots of concentration and content
-
-- **Response measured** · [Mediator release · can include · IL-31](index.html#network/fn.release-mediators~mol.il31) · Both measures describe IL-31 in the same fluid samples. The authors present time profiles separately for the two visits. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
-- **Response measured** · [Nasal mucosa · local secretions · Mediator release](index.html#network/site.nasal~fn.release-mediators) · Sampling distinguished the exposed side from the other side of the nose. This pair concerns the exposed side only. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
-- **Response measured** · [Inflammation · promotes · Mediator release](index.html#network/fn.trigger-inflammation~fn.release-mediators) · These local protein measurements describe the response to allergen and diluent. Neither directly measures secretion per cell. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
-- **Response measured** · [Nasal mucosa · local response · Inflammation](index.html#network/site.nasal~fn.trigger-inflammation) · The local response on the allergen visit was compared with a separate control visit. Excluding a symptom nonresponder limits generalization. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
-
-[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
-
 <a id="selno-blood"></a>
 ### Did inhibiting NLRP3 change the response of blood cells?
 
@@ -1526,9 +1730,38 @@ The mean change on selnoflast was −13.23 cells/mm². Neither arm showed a clea
 
 [Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
 
+<a id="vaccine-early"></a>
+### How early did circulating proteins change?
+
+[Open on the network](index.html#network/experiment/vaccine-early) · People · Over time · Before and after
+
+**Condition** · One day after a first vaccination
+
+**Reference** · Baseline in the same formulation groups
+
+[Burny 2017](SOURCES.md#28855902) · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/)
+
+> Catalog note · The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group.
+
+**Higher** · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal)
+
+Across groups, IL-6 rose 1.6- to 4-fold and TNF-α rose 1.7- to 2-fold. The ranges span formulations. They are not confidence intervals.
+
+- Healthy adults aged 18–45 without prior hepatitis B immunity · Serum
+- 291 in the per-protocol innate cohort across five groups, drawn from 713 vaccinated participants · One day after first vaccination relative to baseline
+- These transient systemic changes cannot identify which cells or receptors initiated the response.
+- Article and tables · Table 1, Figure 3 and cytokine response text citing Figure S1B
+
+- **Response measured** · [Inflammation · can increase · IL-6](index.html#network/fn.trigger-inflammation~mol.il6) · The reported fold changes span five formulations in a nested cohort. This comparison uses each group’s own baseline. [adjuvant-signal](EVIDENCE.md#adjuvant-signal)
+- **Related readout** · [Repeat response · can modify · Inflammation](index.html#network/fn.distinguish-repeated~fn.trigger-inflammation) · These are first-dose measurements. An increase cannot establish an altered response on subsequent exposure. [adjuvant-signal](EVIDENCE.md#adjuvant-signal)
+
+Related questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Early inflammatory signals](ATLAS.md#early-signals)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f04"></a>
-## F04 · Coordination
+## F04 · Cell traffic
 
 <a id="lymph-adhesion"></a>
 ### Two adhesion proteins appear on different schedules
@@ -1566,7 +1799,7 @@ E-selectin rose transiently, with a reported induction half-time of about 4 hour
 - **Response measured** · [Endothelial cell · can display · ICAM-1](index.html#network/cell.endothelium~mol.icam1) · The measured protein was on the endothelial cells. Passage across that layer required a separate experiment. [lymph-icam](EVIDENCE.md#lymph-icam)
 - **Response measured** · [Endothelial cell · can display · E-selectin](index.html#network/cell.endothelium~mol.sele) · The time series shows that the endothelial surface changes during the response. [lymph-selectin](EVIDENCE.md#lymph-selectin)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="lymph-passage"></a>
 ### Crossing a lymphatic lining
@@ -1591,11 +1824,11 @@ ICAM-1 blockade reduced the extra passage seen with an activated lining. Some ce
 - Article results and figures · Results, analysis of transmigration, Figure 7A, C and D
 
 - **Input varied** · [ICAM-1 · aids passage · Dendritic cell](index.html#network/mol.icam1~cell.dc) · The investigators changed ICAM-1 availability and counted the passage of dendritic cells. [lymph-passage](EVIDENCE.md#lymph-passage)
-- **Response measured** · [Endothelial cell · lines · Lymphatic vessel](index.html#network/cell.endothelium~site.lymphatic) · The model used a human dermal lymphatic endothelial layer. [lymph-passage](EVIDENCE.md#lymph-passage)
+- **Related readout** · [Endothelial cell · lines · Lymphatic vessel](index.html#network/cell.endothelium~site.lymphatic) · The vessel lining was the model. The experiment measured cell passage across it, not formation of a lymphatic vessel or a change of endothelial identity. [lymph-passage](EVIDENCE.md#lymph-passage)
 - **Related readout** · [ICAM-1 · supports · Recruitment](index.html#network/mol.icam1~fn.recruit-cells-into-tissue) · The direction here is toward lymph. Blood-to-tissue recruitment has a different starting point. [lymph-passage](EVIDENCE.md#lymph-passage)
 - **Related readout** · [Dendritic cell · migrates to · Draining node](index.html#network/cell.dc~site.node) · Crossing a lining is one stage of the route to a node. The study did not count human cells arriving at the node. [lymph-passage](EVIDENCE.md#lymph-passage)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="vascular-adhesion"></a>
 ### Surface contact and the limit of an adhesion assay
@@ -1634,42 +1867,7 @@ Fewer neutrophils attached in the miR-31 mimic comparison. Figure 4A shows means
 
 Related questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
-
-<a id="ifnb-programs"></a>
-### Shared and cell-specific responses to interferon
-
-[Open on the network](index.html#network/experiment/ifnb-programs) · Cell assays · Controlled · Paired samples
-
-**Condition** · Interferon-β in blood cells from eight donors
-
-**Reference** · Unstimulated cells from the same donors
-
-[Kang 2018](SOURCES.md#29227470) · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/)
-
-> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
-
-**Higher** · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared)
-
-The investigators reported a cluster of 401 genes with increased expression across the leukocyte groups. Thresholded gene counts. No per-gene intervals transcribed.
-
-- Eight people with lupus contributing blood cells · Peripheral blood mononuclear cells
-- 8 donors in each condition. Eight assigned cell types. · One six-hour time point
-- A cell contributes a measurement nested in its donor. Pooling was linked to condition. A shared RNA response cannot establish secretion of a protein.
-- Article results and figures · Results, cell-type response analysis and figure 3b
-
-**Higher** · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted)
-
-A different cluster of 767 genes increased only in the assigned myeloid cell groups. Thresholded counts depend on the expression and significance criteria.
-
-- Eight people with lupus contributing blood cells · Peripheral blood mononuclear cells
-- 8 donors in both conditions. Eight assigned cell types. · One six-hour time point
-- The clusters come from one set of donors. Computational cell labels and unequal detection across cell types affect the apparent restriction.
-- Article results and figures · Results, cell-type response analysis and figure 3b
-
-- **Input varied** · [IFN-β · triggers · Type I IFN response](index.html#network/mol.ifnb~fn.respond-to-type-i-interferon) · Both patterns came from the same samples. The cell types and genes are not additional donor replicates. [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
-
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="blister-count"></a>
 ### Cell numbers at two times after skin injury
@@ -1694,43 +1892,7 @@ Neutrophils predominated at 24 hours and their absolute numbers declined by 72 h
 - **Response measured** · [Neutrophil · counted in · Skin](index.html#network/cell.neutrophil~site.skin) · Local cells were enumerated at two times. Each volunteer contributed two distinct sampling sites. [skin-neutrophils](EVIDENCE.md#skin-neutrophils)
 - **Related readout** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · A count reflects arrival and loss. The two samples came from different sites on the same person. [skin-neutrophils](EVIDENCE.md#skin-neutrophils)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
-
-<a id="il6-iron"></a>
-### A hormone rises as circulating iron falls
-
-[Open on the network](index.html#network/experiment/il6-iron) · People · Over time · Before and after
-
-**Condition** · After an IL-6 infusion
-
-**Reference** · Before infusion in the same six people
-
-[Nemeth 2004](SOURCES.md#15124018) · [PMID 15124018](https://pubmed.ncbi.nlm.nih.gov/15124018/) · [DOI](https://doi.org/10.1172/JCI20945) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC398432/)
-
-> Catalog note · The human comparison in Figure 4 follows six volunteers over time. The separate oral iron series, liver experiments and animal comparisons are outside this selection.
-
-**Higher** · [Urinary hepcidin after IL-6](EVIDENCE.md#il6-hepcidin)
-
-Urinary hepcidin rose to 7.5 times baseline on average and later moved back toward baseline. Figure 4B shows the geometric mean. P &lt; .001 in the repeated-measures analysis.
-
-- Six healthy volunteers · Urine
-- Six volunteers · Two hours after the end of the infusion, with a later urine sample at 24 hours
-- Excretion is an indirect measure of hormone production. There was no concurrent placebo group.
-- Article results and figures · Results, human IL-6 study, Figure 4A–B
-
-**Lower** · [Serum iron and transferrin saturation after IL-6](EVIDENCE.md#il6-iron)
-
-Mean serum iron fell by 34% and transferrin saturation by 33% from baseline. Both P &lt; .001 in repeated-measures analyses. Figure 4C–D shows arithmetic means.
-
-- Six healthy volunteers · Serum
-- The same six volunteers · Two hours after the end of the infusion
-- Hepcidin was not independently varied. Concurrent changes do not identify mediation or predict a later hemoglobin value.
-- Article results and figures · Results, human IL-6 study, Figure 4C–D
-
-- **Input varied** · [IL-6 · can induce · Hepcidin](index.html#network/mol.il6~mol.hepcidin) · IL-6 was given and hepcidin was measured in urine. The comparison is with the person’s own baseline. [il6-hepcidin](EVIDENCE.md#il6-hepcidin)
-- **Related readout** · [Hepcidin · iron handling · Ferritin](index.html#network/mol.hepcidin~mol.ferritin) · The study measured circulating iron and transferrin saturation. Neither measurement is a ferritin concentration. [il6-iron](EVIDENCE.md#il6-iron)
-
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="tnf-steps"></a>
 ### Attaching to a lining and crossing it
@@ -1768,7 +1930,7 @@ More neutrophils crossed the layer after TNF exposure. ANOVA for TNF, P &lt; 0.0
 - **Response measured** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · The second panel measured actual neutrophil passage across a model layer. [flowless-transit](EVIDENCE.md#flowless-transit)
 - **Related readout** · [ICAM-1 · supports · Recruitment](index.html#network/mol.icam1~fn.recruit-cells-into-tissue) · This TNF comparison alone cannot isolate adhesion through ICAM-1. [flowless-adhesion](EVIDENCE.md#flowless-adhesion) · [flowless-transit](EVIDENCE.md#flowless-transit)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="stroma-neutrophils"></a>
 ### Did fibroblasts alter neutrophil passage?
@@ -1795,7 +1957,7 @@ There was no clear effect of fibroblasts on neutrophil passage with or without T
 - **Input varied** · [Fibroblast · can alter passage · Recruitment](index.html#network/cell.fibroblast~fn.recruit-cells-into-tissue) · Fibroblast presence was varied within the same experiment used to assess TNF. [stroma-neutrophils](EVIDENCE.md#stroma-neutrophils)
 - **Response measured** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · The measured outcome was passage of neutrophils in a static model. [stroma-neutrophils](EVIDENCE.md#stroma-neutrophils)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="stroma-lymphocytes"></a>
 ### Fibroblasts and lymphocyte passage
@@ -1822,7 +1984,7 @@ Fewer lymphocytes migrated in the presence of fibroblasts. Both CD4 and CD8 subs
 - **Input varied** · [Fibroblast · can alter passage · Recruitment](index.html#network/cell.fibroblast~fn.recruit-cells-into-tissue) · This comparison varied fibroblasts and measured lymphocyte migration. The neutrophil assay had a different duration. [stroma-lymphocytes](EVIDENCE.md#stroma-lymphocytes)
 - **Response measured** · [Endothelial cell · controls passage · Recruitment](index.html#network/cell.endothelium~fn.recruit-cells-into-tissue) · The result includes movement through the culture assembly. It cannot localize the entire effect to the endothelial layer. [stroma-lymphocytes](EVIDENCE.md#stroma-lymphocytes)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="icam-crossing"></a>
 ### When ICAM-1 availability changed
@@ -1850,7 +2012,7 @@ The authors report a decreasing fraction crossing as ICAM-1 blockade increased a
 - **Response measured** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · The migrating cells were neutrophils crossing a cultured human monolayer. [icam-passage](EVIDENCE.md#icam-passage)
 - **Response measured** · [Endothelial cell · controls passage · Recruitment](index.html#network/cell.endothelium~fn.recruit-cells-into-tissue) · This measured passage across an endothelial layer in a model of recruitment. [icam-passage](EVIDENCE.md#icam-passage)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="lining-stiffness"></a>
 ### Passage can change without a clear staining difference
@@ -1888,7 +2050,7 @@ There was no clear difference in surface ICAM-1 signal across the three supports
 - **Response measured** · [Endothelial cell · can display · ICAM-1](index.html#network/cell.endothelium~mol.icam1) · The researchers measured surface ICAM-1 across three supports in a separate assay. [stiff-icam](EVIDENCE.md#stiff-icam)
 - **Related readout** · [ICAM-1 · supports · Recruitment](index.html#network/mol.icam1~fn.recruit-cells-into-tissue) · The variable here was stiffness. A different comparison in this paper varied ICAM-1 availability. [stiff-passage](EVIDENCE.md#stiff-passage) · [stiff-icam](EVIDENCE.md#stiff-icam)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="skin-tnf"></a>
 ### Did TNF blockade change local neutrophil concentration?
@@ -1918,7 +2080,7 @@ Mean change on the log scale was −0.31 with adalimumab versus +0.18 with place
 - **Response measured** · [Neutrophil · counted in · Skin](index.html#network/cell.neutrophil~site.skin) · The outcome was a log concentration at a skin site. [skin-tnf-pmn](EVIDENCE.md#skin-tnf-pmn)
 - **Related readout** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · The comparison did not track passage across a blood vessel. [skin-tnf-pmn](EVIDENCE.md#skin-tnf-pmn)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 <a id="skin-steroid"></a>
 ### Did the two cell readouts move together?
@@ -1957,7 +2119,162 @@ The eosinophil share decreased more with methylprednisolone than with placebo. T
 - **Response measured** · [Eosinophil · sampled in · Skin](index.html#network/cell.eosinophil~site.skin) · The investigators also measured the proportion of eosinophils in fluid. [skin-steroid-eos](EVIDENCE.md#skin-steroid-eos)
 - **Related readout** · [Recruitment · can involve · Neutrophil](index.html#network/fn.recruit-cells-into-tissue~cell.neutrophil) · No individual neutrophil was tracked into the tissue. [skin-steroid-pmn](EVIDENCE.md#skin-steroid-pmn)
 
-[Back to Coordination](#f04) · [All experiments](EXPERIMENTS.md)
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-persistence"></a>
+### Were memory T cells still detectable in skin when blood T cells were undetectable?
+
+[Open on the network](index.html#network/experiment/skin-persistence) · People · Over time · Before and after
+
+**Condition** · After treatment with alemtuzumab
+
+**Reference** · Pretreatment in the same clinical series
+
+[Clark 2012](SOURCES.md#22261031) · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/)
+
+> Catalog note · Table I lists 18 people aged 59–86. The infection column contains one pneumonia entry. The clinical narrative describes the diagnosis as probable. The remaining skin cell analyses used subsets of this treatment series.
+
+> Checked against · [Clark et al., author manuscript, Table I, clinical response and infections](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#T1) · [Clark et al., Figure 2, blood and skin lymphocytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/#F2)
+
+**Mixed** · [Remaining skin lymphocytes when circulating T cells were undetectable](EVIDENCE.md#skin-remains)
+
+Viable memory T cells remained in sampled skin, including both CD4 and CD8 cells, despite loss of detectable circulating T cells. Descriptive result. No interval was extracted.
+
+- Patients with refractory leukemic cutaneous T-cell lymphoma · Blood and skin biopsies
+- 18 people in the treatment series. The tissue analyses used subsets. · After treatment, response-dependent treatment length
+- Some skin cells expressed markers of regulatory T cells. Phenotype and survival in the sampled sites establish neither long-term behavior nor protection.
+- Article results and figures · Figure 2A–C and Results on remaining skin T cells. Table I describes the full treatment series.
+
+- **Response measured** · [Local retention · supports · Resident memory T cell](index.html#network/fn.retain-and-organize-cells-at-a-site~cell.trm) · Memory T cells were still found in sampled skin despite loss of detectable blood T cells. This documents compartment-specific persistence, without tracking individual cells. [skin-remains](EVIDENCE.md#skin-remains)
+- **Related readout** · [Recruitment · can precede · Local retention](index.html#network/fn.recruit-cells-into-tissue~fn.retain-and-organize-cells-at-a-site) · The study did not independently measure new arrivals or the rate of departure. [skin-remains](EVIDENCE.md#skin-remains)
+
+Related questions · [Persistence in skin](ATLAS.md#resident-cells)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-kinetics"></a>
+### When did eosinophils accumulate in skin?
+
+[Open on the network](index.html#network/experiment/skin-kinetics) · People · Group comparison · Donor groups
+
+**Condition** · Nonallergic participants after a local CCL5 signal
+
+**Reference** · Allergic participants after the same signal
+
+[Beck 1997](SOURCES.md#9300720) · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/) · [DOI](https://doi.org/10.4049/jimmunol.159.6.2962) · [Reviewed copy](https://doi.org/10.4049/jimmunol.159.6.2962)
+
+> Catalog note · Table I describes the 20 participants. The skin time course includes a subset, with six allergic participants described in the Results. The article reports means and standard errors. The exact 24-hour values are given in the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
+
+**Mixed** · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5)
+
+Among those six, three showed an increase at 30 minutes and all six by six hours. Early tissue counts remained near zero in the nonallergic group. At 24 hours the means were 110 and 113 eosinophils per mm², respectively for nonallergic and allergic participants. Standard errors at 24 hours were 24 and 38 per mm², respectively. The six-hour comparison gave P &lt; 0.01.
+
+- Allergic and nonallergic participants · Skin
+- Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison. Figure 1B reports n = 4–7 for the time course without a separate count for each group at each visit. · 30 minutes, 6 hours and 24 hours
+- The enrollment totals cannot be assumed for every time point. Similar means at the final measurement obscured an earlier difference. The study did not assess a clinical infection outcome.
+- Article results and figures · Table I, statistics, Results on leukocyte recruitment and Figure 1B and legend. Abstract for the exact 24-hour means.
+
+- **Response measured** · [Skin · counts in skin · Recruitment](index.html#network/site.skin~fn.recruit-cells-into-tissue) · The nonallergic group had lower early counts and similar mean densities at 24 hours. The early comparison describes six allergic participants, fewer than the ten enrolled. [skin-ccl5](EVIDENCE.md#skin-ccl5)
+- **Related readout** · [Chemokine response · supports · Recruitment](index.html#network/fn.respond-chemokine~fn.recruit-cells-into-tissue) · A tissue count after CCL5 exposure does not track the direction taken by an individual cell. [skin-ccl5](EVIDENCE.md#skin-ccl5)
+
+Related questions · [Local signals and cell arrival](ATLAS.md#local-signals)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="track-motion"></a>
+### Does movement become faster or better directed?
+
+[Open on the network](index.html#network/experiment/track-motion) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CXCL8 in each age group
+
+**Reference** · Negative control in the same age group
+
+[Sapey 2014](SOURCES.md#24191150) · [PMID 24191150](https://pubmed.ncbi.nlm.nih.gov/24191150/) · [DOI](https://doi.org/10.1182/blood-2013-08-519520) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3888290/)
+
+> Catalog note · The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate.
+
+**Higher** · [Speed in any direction](EVIDENCE.md#track-speed)
+
+Means with CXCL8 and control were 3.6 vs 2.3 µm/min in younger adults and 3.4 vs 2.7 µm/min in older adults. SDs in the same order were 0.07 vs 0.08 and 0.4 vs 0.1 µm/min. Both within-group P values were .0001.
+
+- Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group. · Single ex vivo assessment
+- The increase within each group answers a different question from the comparison between ages. Speed alone does not specify a direction.
+- Article results and figures · Results, younger and older groups compared with control, Figure 2A and its legend
+
+**Higher** · [Velocity toward the signal](EVIDENCE.md#track-velocity)
+
+Means with CXCL8 and control were 1.12 vs 0.05 µm/min in younger adults and 0.52 vs 0.04 µm/min in older adults. SDs in the same order were 0.10 vs 0.07 and 0.10 vs 0.06 µm/min. P &lt; .0001 and P = .001, respectively.
+
+- Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group. · Single ex vivo assessment
+- The printed means with CXCL8 differ by 0.60 µm/min across ages. The text gives 0.73 for the age contrast. Its basis was not resolved. Only the comparisons with control are mapped.
+- Article results and figures · Results, younger and older groups compared with control, Figure 2C and its legend
+
+**Higher** · [Directional accuracy](EVIDENCE.md#track-accuracy)
+
+Mean chemotactic indices with CXCL8 and control were 0.30 vs 0.01 in younger adults and 0.20 vs 0.04 in older adults. SDs in the same order were 0.01 vs 0.02 and 0.03 vs 0.02. P &lt; .0001 and P = .001, respectively.
+
+- Adults younger than 35 or older than 65 in the Figure 2 comparison · Blood neutrophils assessed outside the body
+- Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group. · Single ex vivo assessment
+- The displayed indices with CXCL8 differ by 0.10 across ages. The text gives 0.23 for the age contrast. The within-group comparisons are retained separately.
+- Article results and figures · Results, younger and older groups compared with control, Figure 2E and its legend
+
+- **Input varied** · [Chemokine · can elicit · Chemokine response](index.html#network/mol.chemokine~fn.respond-chemokine) · All three measures increased within both age groups. The donors recur across outcomes. Published age differences for velocity and accuracy do not reconcile with the displayed means. [track-speed](EVIDENCE.md#track-speed) · [track-velocity](EVIDENCE.md#track-velocity) · [track-accuracy](EVIDENCE.md#track-accuracy)
+- **Related readout** · [Chemokine response · supports · Recruitment](index.html#network/fn.respond-chemokine~fn.recruit-cells-into-tissue) · Directed movement in a cell assay does not count arrivals in a tissue. [track-speed](EVIDENCE.md#track-speed) · [track-velocity](EVIDENCE.md#track-velocity) · [track-accuracy](EVIDENCE.md#track-accuracy)
+
+Related questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="motion-groups"></a>
+### Can direction change without a clear difference in speed?
+
+[Open on the network](index.html#network/experiment/motion-groups) · Cell assays · Group comparison · Donor groups
+
+**Condition** · More active older donors
+
+**Reference** · Less active older donors
+
+[Bartlett 2016](SOURCES.md#26928196) · [PMID 26928196](https://pubmed.ncbi.nlm.nih.gov/26928196/) · [DOI](https://doi.org/10.1016/j.bbi.2016.02.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929133/)
+
+> Catalog note · Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established.
+
+**No clear difference** · [Overall speed by activity group](EVIDENCE.md#motion-speed)
+
+The authors did not detect a group difference in overall movement speed. No exact P value for the two activity groups was given in the results text. The reported P = .098 compares younger with older participants.
+
+- Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference. · Single cell assessment after a week of activity monitoring
+- The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+- Article results and figures · Results on migration and Figure 1B, including the sample sizes in the legend
+
+**Higher** · [Directed velocity by activity group](EVIDENCE.md#motion-velocity)
+
+Directed velocity was higher in the more active group. P = .044 for the comparison of the two activity groups. No interval for the difference was extracted.
+
+- Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference. · Single cell assessment after a week of activity monitoring
+- The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+- Article results and figures · Results on migration and Figure 1A, including the sample sizes in the legend
+
+**Higher** · [Accuracy by activity group](EVIDENCE.md#motion-accuracy)
+
+The chemotactic index was higher in the more active group. P = .002 for the comparison of the two activity groups. No interval for the difference was extracted.
+
+- Two groups of healthy older adults matched on age and sex · Blood neutrophils assessed outside the body
+- Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference. · Single cell assessment after a week of activity monitoring
+- The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.
+- Article results and figures · Results on migration and Figure 1C, including the sample sizes in the legend
+
+- **Response measured** · [Chemokine · can elicit · Chemokine response](index.html#network/mol.chemokine~fn.respond-chemokine) · Both groups supplied cells assessed with the same signal. The more active group had higher directed velocity and accuracy. Overall speed showed no clear difference. Activity was observed, so this is not a trial of exercise. [motion-speed](EVIDENCE.md#motion-speed) · [motion-velocity](EVIDENCE.md#motion-velocity) · [motion-accuracy](EVIDENCE.md#motion-accuracy)
+
+Related questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
 
 <a id="f05"></a>
@@ -2311,7 +2628,7 @@ The fraction of tetramer-binding CD8 T cells was lower among older donors. Figur
 - Article results and figures · Figure 3A, legend and study population in Methods
 
 - **Response measured** · [T-cell priming · can activate · CD8 T cell](index.html#network/fn.prime~cell.cd8) · The experiment counted antigen-binding CD8 T cells after priming. Binding does not demonstrate killing. [priming-age](EVIDENCE.md#priming-age)
-- **Response measured** · [T-cell priming · promotes · Clonal expansion](index.html#network/fn.prime~fn.expand) · The day ten fraction reflects accumulation of responding cells. The study did not count individual cell divisions in this panel. [priming-age](EVIDENCE.md#priming-age)
+- **Related readout** · [T-cell priming · promotes · Clonal expansion](index.html#network/fn.prime~fn.expand) · A frequency at day ten cannot distinguish an absolute increase in responding cells from changes in the other cells counted. [priming-age](EVIDENCE.md#priming-age)
 - **Response measured** · [MHC class I · recognized by · CD8 T cell](index.html#network/mol.mhci~cell.cd8) · A peptide paired with class I HLA identified cells with compatible receptors in donors who expressed HLA-A2. [priming-age](EVIDENCE.md#priming-age)
 - **Related readout** · [Peptide display · class I route · MHC class I](index.html#network/fn.display~mol.mhci) · The probe identifies responsive cells. It does not measure how much peptide was displayed. [priming-age](EVIDENCE.md#priming-age)
 - **Related readout** · [Peptide display · signals · T-cell priming](index.html#network/fn.display~fn.prime) · This age comparison did not manipulate peptide display or show that altered display caused the response difference. [priming-age](EVIDENCE.md#priming-age)
@@ -2346,6 +2663,37 @@ The example shows 1.2% for naive cells, 0% for memory cells and 2% for total CD8
 - **Response measured** · [T-cell priming · can activate · CD8 T cell](index.html#network/fn.prime~cell.cd8) · The final fraction counts cells able to bind the probe. It does not quantify protection or persistence. [priming-subsets](EVIDENCE.md#priming-subsets)
 
 Related questions · [First response or recall?](ATLAS.md#new-antigen)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="monocyte-class-ii"></a>
+### Did a class II surface marker recover?
+
+[Open on the network](index.html#network/experiment/monocyte-class-ii) · People · Controlled · Randomized groups
+
+**Condition** · GM-CSF
+
+**Reference** · Placebo
+
+[Meisel 2009](SOURCES.md#19590022) · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc)
+
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants. The Schefold account uses day 9 for the marker comparison. Baumann describes response during treatment. Zimmer reports a death in the intervention group within visits 1–9. The randomized denominators cannot establish complete testing on day 9.
+
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=43) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80) · [Schefold, section 2.2, p. 18, day 9 account](https://d-nb.info/1011948060/34#page=18) · [Zimmer, p. 31, visit definitions and timing](https://d-nb.info/1202043739/34#page=31)
+
+**Higher** · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression)
+
+Normalization was reported for 19/19 versus 3/19 over the treatment interval. P &lt; 0.001.
+
+- Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Blood monocytes
+- 19 allocated per group. A complete set of 19 measurements in each group at the final visit is not established. · During the eight-day treatment interval. One account labels the comparison day 9.
+- The timing accounts differ. One intervention participant died within visits 1–9. Cumulative normalization cannot establish persistence at a fixed later visit or directly measure antigen-specific function.
+- Abstract and dissertation evidence · Journal abstract. Baumann pp. 55–56 for the treatment interval. Schefold, section 2.2, p. 18 for day 9. Zimmer, pp. 31 and 43, Table 10 for deaths by visit.
+
+- **Response measured** · [Monocyte · can display · HLA-DR](index.html#network/cell.monocyte~mol.hladr) · More participants reached the surface HLA-DR criterion. The report describes cumulative recovery and gives inconsistent visit timing. [gm-expression](EVIDENCE.md#gm-expression)
+- **Related readout** · [MHC class II · includes · HLA-DR](index.html#network/mol.mhcii~mol.hladr) · The assay concerns one class II protein on monocytes. Peptide loading and T-cell recognition were not measured by this comparison. [gm-expression](EVIDENCE.md#gm-expression)
+
+Related questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 [Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
 
@@ -2862,6 +3210,45 @@ Related questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
 [Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
 
+<a id="cd40-late"></a>
+### Does continuing a signal change the fate of activated B cells?
+
+[Open on the network](index.html#network/experiment/cd40-late) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Continued CD40 ligand in the later culture
+
+**Reference** · Matched stage with residual CD40 ligand blocked
+
+[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
+
+> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
+
+**Lower** · [Plasma cell phenotype among descendants of memory B cells](EVIDENCE.md#late-cd40-memory)
+
+Cells with low or absent CD20 and high CD38 averaged 23.8% versus 62.4%. SDs were 7.8 and 11.9 percentage points. No paired interval was given.
+
+- Tonsil cells from children undergoing tonsillectomy · Human tonsil B cells cultured with supporting cells
+- Four experiments with memory cells. A separate number of donors was not specified for these means. · End of the four-day second phase, after initial activation
+- Both groups had earlier activation. The later conditions differ in supporting cells and ligand blockade. The markers do not give a secretion rate.
+- Article results and figures · Table 1, memory cells, and Figure 1C and D
+
+**Lower** · [Plasma cell phenotype among descendants of naive B cells](EVIDENCE.md#late-cd40-naive)
+
+Cells with low or absent CD20 and high CD38 averaged 3.7% versus 16.4%. SDs were 1.8 and 6.6 percentage points. No paired interval was given.
+
+- Tonsil cells from children undergoing tonsillectomy · Human tonsil B cells cultured with supporting cells
+- Seven experiments with naive cells. A separate number of donors was not specified for these means. · End of the four-day second phase, after initial activation
+- Both groups had earlier activation. The later conditions differ in supporting cells and ligand blockade. The markers do not give a secretion rate.
+- Article results and figures · Table 1, naive cells, and Figure 1A and B
+
+- **Input varied** · [CD40 ligand · can shape fate · Differentiation](index.html#network/mol.cd40l~fn.differentiate) · A late signal differed after a shared activation phase. The result does not describe the effect of removing that early signal. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
+- **Response measured** · [Memory B cell · can produce · Plasma cell](index.html#network/cell.memory-b~cell.plasma) · This subset started with memory cells. The measured endpoint was a plasma cell phenotype. [late-cd40-memory](EVIDENCE.md#late-cd40-memory)
+- **Response measured** · [Differentiation · can yield · Plasma cell](index.html#network/fn.differentiate~cell.plasma) · The authors used the same phenotype for descendants of both cell populations. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
+- **Response measured** · [Plasma cell · can express · CD38](index.html#network/cell.plasma~mol.cd38) · High CD38 was one component of a two-marker definition. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
+- **Related readout** · [Memory B cell · supports · B-cell recall](index.html#network/cell.memory-b~fn.recall-b) · Memory cell origin does not establish a response to renewed exposure to a specific antigen. [late-cd40-memory](EVIDENCE.md#late-cd40-memory)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
 <a id="vaccine-clones"></a>
 ### Did the largest B-cell clone expand after vaccination?
 
@@ -2894,8 +3281,8 @@ In order Y1–Y3 then O1–O3, baseline shares were 0.07%, 0.10%, 0.04%, 0.10%, 
 - Article results and figures · Results on clone size and expansion and Figure 3A–B
 
 - **Related readout** · [B cell · undergoes · Clonal selection](index.html#network/cell.b~fn.select-clones) · Clone size and change in frequency describe which B-cell families were present. Neither identifies the antigen or signal that selected a family. [flu-clone-count](EVIDENCE.md#flu-clone-count) · [flu-largest](EVIDENCE.md#flu-largest)
-- **Response measured** · [Clonal selection · guides · Clonal expansion](index.html#network/fn.select-clones~fn.expand) · The count uses a test for change in relative frequency. No cell divisions were tracked. [flu-clone-count](EVIDENCE.md#flu-clone-count)
-- **Response measured** · [Clonal expansion · includes · B cell](index.html#network/fn.expand~cell.b) · The units are B-cell clones per person, each defined by related receptor sequences. [flu-clone-count](EVIDENCE.md#flu-clone-count)
+- **Related readout** · [Clonal selection · guides · Clonal expansion](index.html#network/fn.select-clones~fn.expand) · More clones met a criterion for change in relative frequency. The analysis cannot distinguish absolute growth from a shift in the sampled mixture. [flu-clone-count](EVIDENCE.md#flu-clone-count)
+- **Related readout** · [Clonal expansion · includes · B cell](index.html#network/fn.expand~cell.b) · The unit is a sequence-defined B-cell clone. Its share of a sample can change without a net increase in its cell count. [flu-clone-count](EVIDENCE.md#flu-clone-count)
 
 Related questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
@@ -2930,9 +3317,37 @@ Related questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
 [Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
 
+<a id="paired-node-help"></a>
+### Did the local marker differ across nodes?
+
+[Open on the network](index.html#network/experiment/paired-node-help) · Human samples · Group comparison · Paired sites
+
+**Condition** · Vaccine-draining lymph node
+
+**Reference** · Opposite-side node in the same participants
+
+[Law 2022](SOURCES.md#35028536) · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/)
+
+**Higher** · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh)
+
+The median difference in helper-cell CD38 fluorescence between draining and opposite nodes was 481.5 at baseline and 3,797.5 on day 5. Instrument signal in study units. No interval extracted.
+
+- Healthy volunteers receiving seasonal influenza vaccine · Axillary lymph nodes
+- 22 volunteers in the analysis, 71 successful of 84 attempted biopsies. Paired subsets vary. · Five days after vaccination
+- These are local marker measurements. A blood sample could miss a local response, and markers alone do not measure delivery of help to individual B cells.
+- Article and tables · Figure 3A and Results, CD38 expression
+
+- **Response measured** · [Follicular helper T cell · can express · CD38](index.html#network/cell.tfh~mol.cd38) · The CD38 staining contrast between node sites was larger on day five than at baseline. Fluorescence does not count cells. [node-tfh](EVIDENCE.md#node-tfh)
+- **Related readout** · [Germinal center · supports · Clonal selection](index.html#network/site.gc~fn.select-clones) · Cell fluorescence does not count the number of clones selected. [node-tfh](EVIDENCE.md#node-tfh)
+- **Related readout** · [Follicular helper T cell · localizes to · Germinal center](index.html#network/cell.tfh~site.gc) · The germinal center population defined the sample. This assay did not measure relocation to a follicle. [node-tfh](EVIDENCE.md#node-tfh)
+
+Related questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f07"></a>
-## F07 · Extracellular clearance
+## F07 · Complement and clearance
 
 <a id="c1q-restored"></a>
 ### Restoring the surface mark and restoring uptake
@@ -2983,7 +3398,7 @@ The authors describe only a slight increase in uptake by monocytes and immature 
 
 Related questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="isolated-c1q"></a>
 ### What changes when the rest of the serum is absent?
@@ -3012,7 +3427,7 @@ C1q alone produced a small increase in monocyte uptake. Macrophages and immature
 
 Related questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="cr3-uptake"></a>
 ### Does receptor blockade change uptake in serum?
@@ -3040,7 +3455,7 @@ Blocking either CR3 or CR4 reduced the phagocytic index by more than 50% relativ
 
 Related questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="complex-outputs"></a>
 ### Complement deposition and Fc receptor binding can diverge
@@ -3077,7 +3492,7 @@ Several antibodies increased receptor binding by 20% to 60%. Two with particular
 - **Response measured** · [Fc region · IgG Fc binds · Fcγ receptor](index.html#network/mol.fc~mol.fcg) · The receptor-binding measurement used a defined IgG surface and a receptor preparation. [complex-fc](EVIDENCE.md#complex-fc)
 - **Response measured** · [Fc region · engages · CD16](index.html#network/mol.fc~mol.cd16) · The particular receptor was FcγRIIIa, one form of CD16. Its binding alone does not establish a cell response. [complex-fc](EVIDENCE.md#complex-fc)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="serum-uptake"></a>
 ### Uptake with and without serum
@@ -3102,7 +3517,34 @@ The reported phagocytic index increased three- to fivefold in the normal serum c
 - **Response measured** · [Macrophage · performs · Efferocytosis](index.html#network/cell.macrophage~fn.efferocytosis) · The assay measured uptake of dying cells by human macrophages. The active components of serum were not isolated in this panel. [dying-uptake](EVIDENCE.md#dying-uptake)
 - **Related readout** · [Opsonization · promotes · Engulfment](index.html#network/fn.coat~fn.engulf) · The serum mixture changed, so the increase cannot be attributed to one surface fragment. [dying-uptake](EVIDENCE.md#dying-uptake)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-uptake"></a>
+### Attachment and internalization have different denominators
+
+[Open on the network](index.html#network/experiment/skin-uptake) · Human samples · Group comparison · Donor groups
+
+**Condition** · Phagocytes from older donors
+
+**Reference** · Phagocytes from younger donors
+
+[De Maeyer 2020](SOURCES.md#32251403) · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/)
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
+
+**Mixed** · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
+
+About 60% of phagocytes from younger donors and 20% from older donors showed attachment or ingestion. Among associated cells, about 80% in each group showed internalization. Descriptive result. No interval was extracted.
+
+- Healthy volunteers aged 18–40 and over 65 years · Skin-derived cells
+- Phagocytes from the 24-hour experimental skin sample. The participant count differs by panel. · Ex vivo analysis of the 24-hour sample
+- The 80% refers to the cells that already interacted with a target. The assay separates attachment from ingestion and cannot quantify clearance in the intact tissue.
+- Article and tables · Figure 3C–G and accompanying results
+
+- **Response measured** · [Phagocyte · can perform · Efferocytosis](index.html#network/cell.phagocyte~fn.efferocytosis) · The difference concerned association with dying neutrophils. Internalization among cells that had already associated was similar. [skin-age-uptake](EVIDENCE.md#skin-age-uptake)
+- **Related readout** · [Efferocytosis · supports · Resolution](index.html#network/fn.efferocytosis~fn.resolve-inflammation) · The age contrast followed a common skin challenge. It cannot separate aging from all other differences between donors. [skin-age-uptake](EVIDENCE.md#skin-age-uptake)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="spleen-rhd"></a>
 ### A similar total can hide a change of cell type
@@ -3137,11 +3579,11 @@ Monocytes made up 34% of the phagocytic fraction with anti-RhD versus 4% without
 
 - **Input varied** · [Opsonization · promotes · Engulfment](index.html#network/fn.coat~fn.engulf) · The coating was varied. The two outcomes describe the total number and the composition of cells with uptake. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total) · [spleen-rhd-share](EVIDENCE.md#spleen-rhd-share)
 - **Response measured** · [Spleen · contains · Phagocyte](index.html#network/site.spleen~cell.phagocyte) · The investigators identified cells that ingested red cells in human spleen samples. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total) · [spleen-rhd-share](EVIDENCE.md#spleen-rhd-share)
-- **Response measured** · [Red blood cell · can carry IgG · Opsonization](index.html#network/cell.red~fn.coat) · The red cell was the material being taken up. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total) · [spleen-rhd-share](EVIDENCE.md#spleen-rhd-share)
+- **Related readout** · [Red blood cell · can carry IgG · Opsonization](index.html#network/cell.red~fn.coat) · Red cells supplied the substrate. The investigators set the coating conditions and measured uptake, without quantifying a change in coating on each cell. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total) · [spleen-rhd-share](EVIDENCE.md#spleen-rhd-share)
 - **Input varied** · [IgG · can mark cells · Opsonization](index.html#network/mol.igg~fn.coat) · A specific IgG coating was compared with its absence. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total) · [spleen-rhd-share](EVIDENCE.md#spleen-rhd-share)
 - **Related readout** · [Blood filtration · can precede · Engulfment](index.html#network/fn.filter~fn.engulf) · A cell suspension does not measure filtration in a functioning spleen. [spleen-rhd-total](EVIDENCE.md#spleen-rhd-total)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="spleen-gpa"></a>
 ### A different antibody coating in the spleen assay
@@ -3180,7 +3622,7 @@ Neutrophils accounted for up to 65.7% of phagocytic cells with this coating. The
 - **Response measured** · [Neutrophil · is a · Phagocyte](index.html#network/cell.neutrophil~cell.phagocyte) · Neutrophils were identified among the phagocytes containing red cells. [spleen-gpa-share](EVIDENCE.md#spleen-gpa-share)
 - **Related readout** · [Fcγ receptor · can occur on · Phagocyte](index.html#network/mol.fcg~cell.phagocyte) · The coating contrast did not isolate individual Fc receptors. [spleen-gpa-total](EVIDENCE.md#spleen-gpa-total)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 <a id="particle-ph"></a>
 ### After a particle has entered a macrophage
@@ -3210,7 +3652,162 @@ M2 compartments reached a stable pH near 4.99 within 10 minutes. M1 compartments
 - **Related readout** · [Engulfment · forms · Phagosome](index.html#network/fn.engulf~site.phagosome) · The study selected compartments after they had formed. It did not compare the rate of compartment formation. [particle-ph](EVIDENCE.md#particle-ph)
 - **Response measured** · [Phagosome · site of processing · Cargo processing](index.html#network/site.phagosome~fn.after-uptake) · The measured quantity was the pH inside particle-containing vesicles. [particle-ph](EVIDENCE.md#particle-ph)
 
-[Back to Extracellular clearance](#f07) · [All experiments](EXPERIMENTS.md)
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="cad-activity"></a>
+### Activity falls as a component rises
+
+[Open on the network](index.html#network/experiment/cad-activity) · People · Controlled · Randomized groups
+
+**Condition** · C1s inhibition with sutimlimab
+
+**Reference** · Placebo
+
+[Röth 2022](SOURCES.md#35687757) · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/) · [DOI](https://doi.org/10.1182/blood.2021014955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9437710/)
+
+**Lower** · [Classical complement pathway activity](EVIDENCE.md#cadenza-path)
+
+Mean activity changed from 22.4% to 3.2% with treatment and from 32.8% to 29.3% with placebo. Week 26 SEs 0.5 and 7.0 percentage points.
+
+- Adults with primary cold agglutinin disease without recent transfusion · Serum
+- 22 and 20 randomized. Time-specific sample counts are not given in the results paragraph. · Baseline and week 26
+- Baseline activity was low in both groups. The percentages refer to a functional test, not patients responding.
+- Article and tables · Pharmacodynamics and Figure 5A
+
+**Higher** · [Total C4 concentration](EVIDENCE.md#cadenza-c4)
+
+Mean C4 rose from 0.06 to 0.31 g/L with treatment. The placebo mean was 0.07 g/L at both visits. Week 26 SE 0.02 g/L in each group.
+
+- Adults with primary cold agglutinin disease without recent transfusion · Serum
+- 22 and 20 randomized. Time-specific sample counts are not given in the results paragraph. · Baseline and week 26
+- A larger circulating pool is compatible with reduced consumption. Turnover was not directly measured.
+- Article and tables · Pharmacodynamics and Figure 5B
+
+- **Input varied** · [C1s · helps initiate · Complement activation](index.html#network/mol.c1s~fn.activate-complement) · The classical pathway assay showed lower mean activity at week 26. The assay reports pathway function under its test conditions. [cadenza-path](EVIDENCE.md#cadenza-path)
+- **Related readout** · [C1s · cleaves · C4](index.html#network/mol.c1s~mol.c4) · Mean circulating C4 was higher. Protein abundance and the rate of C4 cleavage are different quantities. [cadenza-c4](EVIDENCE.md#cadenza-c4)
+
+Related questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="splenic-retention"></a>
+### Which red cells remained in the spleen?
+
+[Open on the network](index.html#network/experiment/splenic-retention) · Human tissue · Controlled · Parallel conditions
+
+**Condition** · Red cells with greater relative surface loss
+
+**Reference** · Cells with less surface loss in the organ comparison
+
+[Safeukui 2012](SOURCES.md#22510876) · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](https://doi.org/10.1182/blood-2012-01-404103) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3398764/)
+
+**Higher** · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter)
+
+Greater red cell surface area loss accompanied higher splenic retention. Observed retention spanned 18% to 96%. Reported correlation between surface loss and retention r = .95, P &lt; .0001. No interval extracted.
+
+- Donated human spleens and red cells · Spleen
+- Nine adult surgical donors aged 47–72. Figure 3B summarizes nine independent experiments. · Retention during passage through the organ
+- The organ preparations allow several measurements from one donor. These observations address mechanical selection. They do not measure immune complex turnover or clinical resistance to disease.
+- Article results and figures · Donor description and Results accompanying Figure 3 and supplemental Figure 2
+
+- **Response measured** · [Spleen · performs · Blood filtration](index.html#network/site.spleen~fn.filter) · Retention correlated with the degree of surface loss across graded red cell conditions. This is a gradient within an ex vivo organ study, with repeated measurements per organ. [spleen-filter](EVIDENCE.md#spleen-filter)
+- **Related readout** · [Blood filtration · can precede · Engulfment](index.html#network/fn.filter~fn.engulf) · Physical retention alone cannot show whether a cell was ingested. [spleen-filter](EVIDENCE.md#spleen-filter)
+
+Related questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="terminal-residual"></a>
+### How did LDH differ between groups of blood samples?
+
+[Open on the network](index.html#network/experiment/terminal-residual) · Human samples · Group comparison · Sample groups
+
+**Condition** · Samples below the terminal activity criterion
+
+**Reference** · Samples with detectable residual activity during the same treatment
+
+[Peffault de Latour 2015](SOURCES.md#25477495) · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](https://doi.org/10.1182/blood-2014-03-560540) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/125/5/775/1388132/775.pdf#page=4)
+
+> Catalog note · The primary report follows 22 treated adults aged 21–72 years. The blood analyses use repeated measurements after at least six months of therapy. The paper separately reports the number of people with an upper respiratory illness and a comparison of infections between visits.
+
+> Checked against · [Full article, Patients and Results, pp. 776 and 778](https://www.researchgate.net/publication/269172056_Assessing_complement_blockade_in_patients_with_paroxysmal_nocturnal_hemoglobinuria_receiving_eculizumab)
+
+**Lower** · [LDH by residual hemolytic activity during treatment](EVIDENCE.md#pnh-activity)
+
+184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH. P = .002 for lower LDH with low activity. In the longitudinal model, CH50 increased by 1.4% per 100 IU/L increase in LDH (95% CI 0.03–2.7).
+
+- People with hemolytic paroxysmal nocturnal hemoglobinuria receiving eculizumab · Serum and blood markers
+- 364 samples from 22 people. Median 18 per participant, range 1–31. The median follow-up from the first sample was 13 months, IQR 10–15. · October 2010 to February 2012. Analysis after at least six months of treatment.
+- Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.
+- Article and tables · Study design and Statistical analysis. Results, p. 778, Figure 2A and accompanying text. The longitudinal model accounts for repeat measurements and the lower measurement limit.
+
+- **Response measured** · [C5 · C5b initiates · Terminal pathway](index.html#network/mol.c5~fn.terminal-complement) · Samples below the activity criterion had lower LDH. The direction refers to LDH. Sorting 364 samples from 22 people by activity does not define independent patient groups or a comparison over time. [pnh-activity](EVIDENCE.md#pnh-activity)
+
+Related questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="complex-distribution"></a>
+### Does rapid disappearance from blood mean greater splenic uptake?
+
+[Open on the network](index.html#network/experiment/complex-distribution) · People · Group comparison · Donor groups
+
+**Condition** · Adults with systemic lupus erythematosus
+
+**Reference** · Healthy adult controls
+
+[Davies 1992](SOURCES.md#1430231) · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/) · [Reviewed copy](https://content-assets.jci.org/manuscripts/116000/116090/JCI92116090.pdf)
+
+**Lower** · [Initial half-time of circulating model immune complexes](EVIDENCE.md#complex-blood)
+
+Median blood half-time was 2.15 vs 5.15 minutes. Median time to 90% of maximal liver uptake was 9.0 vs 16.0 minutes. Blood half-time ranges 1.3–6.6 vs 3.6–14 minutes. P &lt; .002 for each group comparison.
+
+- People with lupus and healthy comparison participants · Blood and abdominal organs
+- 10 adults with lupus and 12 adult controls. Two patients also had repeat studies. · First minutes after the tracer
+- The early decline in blood coincided with liver uptake. Transfer to a second compartment does not establish destruction of the material.
+- Article results and figures · Results and Figures 1–2, initial clearance and hepatic uptake
+
+**Lower** · [Splenic uptake and retention of model complexes](EVIDENCE.md#complex-spleen)
+
+Median uptake represented 9.03% vs 23.9% of injected tracer. At 24 hours the spleen retained 39% vs 65.5% of its own peak signal. P &lt; .02 for initial uptake and P &lt; .002 for retention. Retention ranges 24–52% vs 58–73%.
+
+- People with lupus and healthy comparison participants · Blood and abdominal organs
+- 10 adults with lupus and 12 adult controls in the main comparison. · First-hour uptake and retention after 24 hours
+- The first percentage uses injected tracer. The second uses each organ’s earlier maximum. Neither measures total-body degradation.
+- Article results and figures · Results, splenic uptake and retention, Figure 7A–B
+
+- **Response measured** · [Blood · disappearance · Complex clearance](index.html#network/site.blood~fn.complex-disposal) · Blood half-time was shorter in the lupus group. This initial slope does not measure destruction of complexes. [complex-blood](EVIDENCE.md#complex-blood)
+- **Response measured** · [Spleen · uptake, retention · Complex clearance](index.html#network/site.spleen~fn.complex-disposal) · Both splenic uptake and retention were lower. The two results describe one comparison of ten people with twelve controls, without identifying the responsible cell type. [complex-spleen](EVIDENCE.md#complex-spleen)
+
+Related questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="alveolar-clearance"></a>
+### Uptake of dying cells by alveolar macrophages
+
+[Open on the network](index.html#network/experiment/alveolar-clearance) · Cell assays · Group comparison · Donor groups
+
+**Condition** · Sepsis with acute respiratory distress syndrome at enrollment
+
+**Reference** · Sepsis without the syndrome at enrollment
+
+[Mahida 2021](SOURCES.md#34112730) · [PMID 34112730](https://pubmed.ncbi.nlm.nih.gov/34112730/) · [DOI](https://doi.org/10.1183/13993003.00829-2021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754102/)
+
+**Lower** · [Macrophages taking up material from dying neutrophils](EVIDENCE.md#am-uptake)
+
+Mean uptake index 7.6% with ARDS versus 22.7% without. P = 0.003. No interval for the difference in the text.
+
+- Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Alveolar macrophages recovered by lavage
+- 38 enrolled, 31 with lavage, 22 with sufficient macrophages, 11 per group · Lavage within 48 hours of starting invasive ventilation
+- The assay used neutrophils from a different donor. Four initial controls developed ARDS during the admission. The group means concern the assay subset.
+- Article results and figures · Sample flow in results and Figure 1A
+
+- **Response measured** · [Alveolar macrophage · carries out · Efferocytosis](index.html#network/cell.alveolar~fn.efferocytosis) · Sufficient macrophages were available from 11 people per group. The assay measured uptake of cells from a separate donor. It cannot give a whole-lung clearance rate. [am-uptake](EVIDENCE.md#am-uptake)
+
+Related questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
 
 <a id="f08"></a>
@@ -3601,6 +4198,34 @@ Related questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 [Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
 
+<a id="nk-recovery-release"></a>
+### Does degranulation recover similarly across graft groups?
+
+[Open on the network](index.html#network/experiment/nk-recovery-release) · Cell assays · Group comparison · Donor groups
+
+**Condition** · Recipients of different graft types at three months
+
+**Reference** · Healthy donors
+
+[Foley 2011](SOURCES.md#21757615) · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](https://doi.org/10.1182/blood-2011-04-347070) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3172795/)
+
+**Mixed** · [Release of cytotoxic granules after transplantation](EVIDENCE.md#nk-release)
+
+Mean percentages expressing CD107a were 24% after T-cell-depleted grafts and 54% after cord blood grafts versus 40% in healthy donors. Results after T-cell-replete grafts were similar to donors. SEM 3, 3 and 2 percentage points, respectively. P = .0009 and P = .004 for the two contrasts with donors.
+
+- Allogeneic transplant recipients across adult donor and cord blood graft settings · Blood natural killer cells
+- 46 adult-donor pairs (32 T-cell-replete and 14 T-cell-depleted grafts) and 10 cord blood recipients. Numbers tested at this visit were not extracted. · Three months after transplantation, within serial follow-up to six months
+- Graft characteristics and accompanying therapy varied together. Granule release is an intermediate measure of cell activity.
+- Article results and figures · Methods and Figure 2, top panels
+
+- **Response measured** · [NK cell · performs · Degranulation](index.html#network/cell.nk~fn.release-granule) · The CD107a-positive NK fraction was lower after one graft type and higher after another. The groups also differed in treatment. [nk-release](EVIDENCE.md#nk-release)
+- **Response measured** · [Degranulation · read out by · CD107a](index.html#network/fn.release-granule~mol.cd107) · Surface CD107a was measured as a marker of granule release. [nk-release](EVIDENCE.md#nk-release)
+- **Related readout** · [Degranulation · can precede · Target cell killing](index.html#network/fn.release-granule~fn.kill-cell) · Target death is a separate measurement. [nk-release](EVIDENCE.md#nk-release)
+
+Related questions · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Delivery and target loss](ATLAS.md#granule-release)
+
+[Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f09"></a>
 ## F09 · Antibodies
@@ -3985,6 +4610,170 @@ Related questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 - **Related readout** · [Human milk · route for · Maternal transfer](index.html#network/site.milk~fn.transfer) · Maternal milk was sampled. The amount received by an infant was not measured. [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity)
 
 Related questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="cd40-output"></a>
+### Did antibody output follow the change in cell phenotype?
+
+[Open on the network](index.html#network/experiment/cd40-output) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · More CD40 ligand in the later culture
+
+**Reference** · Lower availability in the same starting population
+
+[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
+
+> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
+
+**Lower** · [Combined IgG, IgA and IgM output](EVIDENCE.md#cd40-ig)
+
+Greater ligand availability was associated with lower total immunoglobulin output in the later cultures. Figure 4A shows individual values and SD bars. The text gives no interval for a gradient in secretion.
+
+- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
+- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
+- The secretion measurement uses a different scale from the fraction of cells with plasma cell markers. These cultures do not measure serum concentrations.
+- Article results and figures · Figure 4A and Results on total immunoglobulins
+
+- **Input varied** · [CD40 ligand · context matters · Antibody secretion](index.html#network/mol.cd40l~fn.secrete) · The investigators varied availability of the ligand after initial activation and measured total immunoglobulin. [cd40-ig](EVIDENCE.md#cd40-ig)
+- **Response measured** · [Antibody secretion · releases · Antibody](index.html#network/fn.secrete~mol.antibody) · The amount represents three classes combined. [cd40-ig](EVIDENCE.md#cd40-ig)
+- **Related readout** · [Memory B cell · can yield · Antibody-secreting cell](index.html#network/cell.memory-b~cell.asc) · Secreted antibody alone cannot enumerate the secreting descendants of memory cells. [cd40-ig](EVIDENCE.md#cd40-ig)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="cd40-classes"></a>
+### Which antibody classes differed by starting cell?
+
+[Open on the network](index.html#network/experiment/cd40-classes) · Cell assays · Group comparison · Cell subsets
+
+**Condition** · Cultures started from memory B cells
+
+**Reference** · Cultures started from naive B cells at corresponding signal levels
+
+[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
+
+> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
+
+**Higher** · [IgA output by B-cell origin](EVIDENCE.md#origin-iga)
+
+IgA output was higher in cultures started from memory cells. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
+
+- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
+- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
+- The cells may have switched class before collection. The experiment does not date a switching event.
+- Article results and figures · Figure 4B and Results on secreted isotypes
+
+**Higher** · [IgG output by B-cell origin](EVIDENCE.md#origin-igg)
+
+IgG output was higher in cultures started from memory cells. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
+
+- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
+- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
+- The amount sums over cells. It does not establish secretion by a single cell or affinity for an antigen.
+- Article results and figures · Figure 4C and Results on secreted isotypes
+
+**No clear difference** · [IgM output by B-cell origin](EVIDENCE.md#origin-igm)
+
+The two populations produced comparable amounts of IgM in the reported comparison. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
+
+- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
+- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
+- A descriptive similarity cannot establish equivalence. Total antibody output can differ even with similar IgM.
+- Article results and figures · Figure 4D and Results on secreted isotypes
+
+- **Response measured** · [Antibody secretion · releases · Antibody](index.html#network/fn.secrete~mol.antibody) · Each outcome is protein in culture fluid. The classes also contribute to the total in the companion comparison. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
+- **Related readout** · [Memory B cell · can yield · Antibody-secreting cell](index.html#network/cell.memory-b~cell.asc) · The cultures of defined origin produced antibody. Cell numbers and individual secretion rates remain unresolved. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
+- **Related readout** · [Memory B cell · supports · B-cell recall](index.html#network/cell.memory-b~fn.recall-b) · These are differences by starting cell type. There was no antigen-specific recall test. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
+- **Related readout** · [CD40 ligand · supports · Class switching](index.html#network/mol.cd40l~fn.switch-class) · The assay cannot establish class switching during the observation period. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="supplied-igg"></a>
+### How much IgG circulates after replacement?
+
+[Open on the network](index.html#network/experiment/supplied-igg) · People · Over time · Before and after
+
+**Condition** · After the first replacement treatment
+
+**Reference** · Before treatment in the same 96 recipients with paired measurements
+
+[Soumerai 2024](SOURCES.md#38904477) · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11372570/)
+
+**Higher** · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum)
+
+Median IgG rose from 342.5 to 494.0 mg/dL. Values below 500 mg/dL occurred in 82/96 before and 63/96 after. IQR 214.0–409.5 before and 385.0–586.0 after. Both comparisons P &lt; .0001.
+
+- Adults with chronic lymphocytic leukemia in a Massachusetts health system · Serum
+- 96 with testing on both sides of initiation, among 259 recipients with chronic lymphocytic leukemia · Three-month periods around initiation
+- Testing was selective. The post-treatment measurement includes donor antibody and does not isolate the patient’s own production.
+- Article and tables · Table 4, chronic lymphocytic leukemia, three-month column
+
+- **Response measured** · [Passive supply · can raise · IgG](index.html#network/fn.supplement~mol.igg) · The same people had measurements before and after treatment. Selection for testing and treatment limits interpretation. The comparison cannot identify endogenous synthesis. [cll-serum](EVIDENCE.md#cll-serum)
+
+Related questions · [Starting and continuing replacement](ATLAS.md#cll-cycles) · [Replacement antibodies](ATLAS.md#replacement)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="maternal-ratio"></a>
+### Can the antibody concentration rise while the transfer ratio falls?
+
+[Open on the network](index.html#network/experiment/maternal-ratio) · People · Controlled · Randomized groups
+
+**Condition** · Eligible term infants of maternal vaccine recipients in the PREPARE per-protocol analysis
+
+**Reference** · Eligible term infants of placebo recipients in the same analysis
+
+[Madhi 2020](SOURCES.md#32726529) · [PMID 32726529](https://pubmed.ncbi.nlm.nih.gov/32726529/) · [DOI](https://doi.org/10.1056/NEJMoa1908380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299433/)
+
+> Catalog note · PREPARE randomized 4,636 pregnant participants. The antibody and infant efficacy analyses have separate eligibility rules. The primary per-protocol analysis used centrally confirmed results. The expanded analysis also used records from hospital admissions. The subsequent South African analysis in PMID 36655191 reuses participants in this study.
+
+> Checked against · [PREPARE registration and publication link](https://clinicaltrials.gov/study/NCT02624947)
+
+**Mixed** · [Newborn to maternal ratio of binding IgG around delivery](EVIDENCE.md#prepare-transfer)
+
+Newborn to maternal ratios were 1.17 vs 1.43. Corresponding newborn geometric means were 9,501 vs 752 in assay units. 95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the newborn means, 9,224–9,787 and 719–785.
+
+- The PREPARE per-protocol infant immunogenicity subset. Eligibility included birth at 37 weeks or later and maternal receipt of the assigned injection at least two weeks before delivery. Further exclusions applied. · Maternal and newborn sera
+- 2,517 vs 1,322 pairs with anti-F IgG ratios, from 2,557 vs 1,343 infant measurements · Delivery or up to 72 hours afterwards. The study allowed a newborn blood sample within that window if cord blood was unavailable.
+- The vaccinated group had a lower ratio alongside a higher absolute newborn concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.
+- Author manuscript · Madhi et al., Table 3, anti-F IgG at delivery, infant results, paired ratios and per-protocol immunogenicity footnote.
+
+- **Response measured** · [IgG · cargo for · Maternal transfer](index.html#network/mol.igg~fn.transfer) · Binding IgG was higher in newborns despite a lower newborn to maternal ratio. Cord blood or a newborn sample within 72 hours was eligible. A concentration ratio cannot identify the transport rate. [prepare-transfer](EVIDENCE.md#prepare-transfer)
+
+Related questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="marrow-cells"></a>
+### Which plasma cells remained detectable?
+
+[Open on the network](index.html#network/experiment/marrow-cells) · People · Over time · Repeated sampling
+
+**Condition** · Marrow during daratumumab treatment and at progression
+
+**Reference** · Pretreatment marrow in the serial sample
+
+[Frerichs 2020](SOURCES.md#31558675) · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/) · [DOI](https://doi.org/10.3324/haematol.2019.231860) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7271608/) · [Reviewed copy](https://haematologica.org/article/view/9461)
+
+> Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
+
+**Lower** · [Frequency of nonmalignant plasma cells](EVIDENCE.md#dara-plasma)
+
+The frequency of normal plasma cells fell at both assessments. Cells remaining during treatment expressed less surface CD38 and CD19. P = 0.0078 and 0.002 for the frequency changes.
+
+- A marrow substudy of GEN501 participants with relapsed or refractory myeloma · Bone marrow
+- 17 of 25 patients in the baseline comparison contributed serial samples · Three months and disease progression
+- This is a marrow subset of GEN501. The vaccination series in this paper was drawn from another study.
+- Article results and figures · Results and Figure 1B–C
+
+- **Response measured** · [Plasma cell · can express · CD38](index.html#network/cell.plasma~mol.cd38) · Normal plasma cell frequency fell. Residual cells had lower surface CD38. The serial marrow analysis included 17 people and was separate from the vaccination series. [dara-plasma](EVIDENCE.md#dara-plasma)
+- **Related readout** · [Antibody production · includes · Antibody secretion](index.html#network/fn.produce-and-deploy-antibodies~fn.secrete) · Fewer plasma cells in a marrow sample do not establish their secretion rate or the antibody concentration in blood. [dara-plasma](EVIDENCE.md#dara-plasma)
+
+Related questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
 [Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
 
@@ -4373,120 +5162,6 @@ The study found no clear difference in pre-existing plasma antibody between resp
 
 [Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
 
-<a id="cd40-late"></a>
-### Does continuing a signal change the fate of activated B cells?
-
-[Open on the network](index.html#network/experiment/cd40-late) · Cell assays · Controlled · Parallel conditions
-
-**Condition** · Continued CD40 ligand in the later culture
-
-**Reference** · Matched stage with residual CD40 ligand blocked
-
-[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
-
-> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
-
-**Lower** · [Plasma cell phenotype among descendants of memory B cells](EVIDENCE.md#late-cd40-memory)
-
-Cells with low or absent CD20 and high CD38 averaged 23.8% versus 62.4%. SDs were 7.8 and 11.9 percentage points. No paired interval was given.
-
-- Tonsil cells from children undergoing tonsillectomy · Human tonsil B cells cultured with supporting cells
-- Four experiments with memory cells. A separate number of donors was not specified for these means. · End of the four-day second phase, after initial activation
-- Both groups had earlier activation. The later conditions differ in supporting cells and ligand blockade. The markers do not give a secretion rate.
-- Article results and figures · Table 1, memory cells, and Figure 1C and D
-
-**Lower** · [Plasma cell phenotype among descendants of naive B cells](EVIDENCE.md#late-cd40-naive)
-
-Cells with low or absent CD20 and high CD38 averaged 3.7% versus 16.4%. SDs were 1.8 and 6.6 percentage points. No paired interval was given.
-
-- Tonsil cells from children undergoing tonsillectomy · Human tonsil B cells cultured with supporting cells
-- Seven experiments with naive cells. A separate number of donors was not specified for these means. · End of the four-day second phase, after initial activation
-- Both groups had earlier activation. The later conditions differ in supporting cells and ligand blockade. The markers do not give a secretion rate.
-- Article results and figures · Table 1, naive cells, and Figure 1A and B
-
-- **Input varied** · [CD40 ligand · can shape fate · Differentiation](index.html#network/mol.cd40l~fn.differentiate) · A late signal differed after a shared activation phase. The result does not describe the effect of removing that early signal. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
-- **Response measured** · [Memory B cell · can produce · Plasma cell](index.html#network/cell.memory-b~cell.plasma) · This subset started with memory cells. The measured endpoint was a plasma cell phenotype. [late-cd40-memory](EVIDENCE.md#late-cd40-memory)
-- **Response measured** · [Differentiation · can yield · Plasma cell](index.html#network/fn.differentiate~cell.plasma) · The authors used the same phenotype for descendants of both cell populations. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
-- **Response measured** · [Plasma cell · can express · CD38](index.html#network/cell.plasma~mol.cd38) · High CD38 was one component of a two-marker definition. [late-cd40-memory](EVIDENCE.md#late-cd40-memory) · [late-cd40-naive](EVIDENCE.md#late-cd40-naive)
-- **Related readout** · [Memory B cell · supports · B-cell recall](index.html#network/cell.memory-b~fn.recall-b) · Memory cell origin does not establish a response to renewed exposure to a specific antigen. [late-cd40-memory](EVIDENCE.md#late-cd40-memory)
-
-[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
-
-<a id="cd40-output"></a>
-### Did antibody output follow the change in cell phenotype?
-
-[Open on the network](index.html#network/experiment/cd40-output) · Cell assays · Controlled · Parallel conditions
-
-**Condition** · More CD40 ligand in the later culture
-
-**Reference** · Lower availability in the same starting population
-
-[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
-
-> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
-
-**Lower** · [Combined IgG, IgA and IgM output](EVIDENCE.md#cd40-ig)
-
-Greater ligand availability was associated with lower total immunoglobulin output in the later cultures. Figure 4A shows individual values and SD bars. The text gives no interval for a gradient in secretion.
-
-- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
-- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
-- The secretion measurement uses a different scale from the fraction of cells with plasma cell markers. These cultures do not measure serum concentrations.
-- Article results and figures · Figure 4A and Results on total immunoglobulins
-
-- **Input varied** · [CD40 ligand · context matters · Antibody secretion](index.html#network/mol.cd40l~fn.secrete) · The investigators varied availability of the ligand after initial activation and measured total immunoglobulin. [cd40-ig](EVIDENCE.md#cd40-ig)
-- **Response measured** · [Antibody secretion · releases · Antibody](index.html#network/fn.secrete~mol.antibody) · The amount represents three classes combined. [cd40-ig](EVIDENCE.md#cd40-ig)
-- **Related readout** · [Memory B cell · can yield · Antibody-secreting cell](index.html#network/cell.memory-b~cell.asc) · Secreted antibody alone cannot enumerate the secreting descendants of memory cells. [cd40-ig](EVIDENCE.md#cd40-ig)
-
-[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
-
-<a id="cd40-classes"></a>
-### Which antibody classes differed by starting cell?
-
-[Open on the network](index.html#network/experiment/cd40-classes) · Cell assays · Group comparison · Cell subsets
-
-**Condition** · Cultures started from memory B cells
-
-**Reference** · Cultures started from naive B cells at corresponding signal levels
-
-[Arpin 1997](SOURCES.md#9294147) · [PMID 9294147](https://pubmed.ncbi.nlm.nih.gov/9294147/) · [DOI](https://doi.org/10.1084/jem.186.6.931) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2199043/)
-
-> Catalog note · Human B cells came from pediatric tonsil tissue. Table 1 gives experiment counts by subset. The figures for cell markers and secreted immunoglobulins examine related cultures.
-
-**Higher** · [IgA output by B-cell origin](EVIDENCE.md#origin-iga)
-
-IgA output was higher in cultures started from memory cells. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
-
-- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
-- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
-- The cells may have switched class before collection. The experiment does not date a switching event.
-- Article results and figures · Figure 4B and Results on secreted isotypes
-
-**Higher** · [IgG output by B-cell origin](EVIDENCE.md#origin-igg)
-
-IgG output was higher in cultures started from memory cells. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
-
-- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
-- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
-- The amount sums over cells. It does not establish secretion by a single cell or affinity for an antigen.
-- Article results and figures · Figure 4C and Results on secreted isotypes
-
-**No clear difference** · [IgM output by B-cell origin](EVIDENCE.md#origin-igm)
-
-The two populations produced comparable amounts of IgM in the reported comparison. Figure 4 shows SD bars without a contrast interval. The comparison is descriptive.
-
-- Tonsil cells from children undergoing tonsillectomy · Immunoglobulin in tonsil B-cell culture fluid
-- The figure reports cultures normalized to a million cells. No separate donor count is given in the caption. · During the second culture phase after activation
-- A descriptive similarity cannot establish equivalence. Total antibody output can differ even with similar IgM.
-- Article results and figures · Figure 4D and Results on secreted isotypes
-
-- **Response measured** · [Antibody secretion · releases · Antibody](index.html#network/fn.secrete~mol.antibody) · Each outcome is protein in culture fluid. The classes also contribute to the total in the companion comparison. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
-- **Related readout** · [Memory B cell · can yield · Antibody-secreting cell](index.html#network/cell.memory-b~cell.asc) · The cultures of defined origin produced antibody. Cell numbers and individual secretion rates remain unresolved. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
-- **Related readout** · [Memory B cell · supports · B-cell recall](index.html#network/cell.memory-b~fn.recall-b) · These are differences by starting cell type. There was no antigen-specific recall test. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
-- **Related readout** · [CD40 ligand · supports · Class switching](index.html#network/mol.cd40l~fn.switch-class) · The assay cannot establish class switching during the observation period. [origin-iga](EVIDENCE.md#origin-iga) · [origin-igg](EVIDENCE.md#origin-igg) · [origin-igm](EVIDENCE.md#origin-igm)
-
-[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
-
 <a id="menc-six-day"></a>
 ### Did the early memory response differ after priming?
 
@@ -4611,9 +5286,119 @@ Related questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-re
 
 [Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
 
+<a id="pertussis-tonsil"></a>
+### Recall in tonsil after childhood priming
+
+[Open on the network](index.html#network/experiment/pertussis-tonsil) · Human samples · Group comparison · Donor groups
+
+**Condition** · Earlier whole-cell priming
+
+**Reference** · Earlier acellular priming
+
+[McCarthy 2024](SOURCES.md#38290045) · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/)
+
+> Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
+
+**Higher** · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md#pertussis-tonsil)
+
+Tonsil contained more CD4 cells with a resident phenotype than blood. Within tonsil the whole-cell primed group had higher frequencies of responders producing IFN-γ or IL-17. Descriptive result. No interval was extracted.
+
+- Adults undergoing elective tonsillectomy with documented childhood priming histories · Tonsil and blood
+- 20 adult surgical patients, 10 in each childhood vaccination group · Adult tissue sampling long after childhood vaccination
+- The tissue comparison and the historical vaccine contrast have different designs. Tissue sampling at surgery selects a clinical population.
+- Article and tables · Figure 2A–B and tonsil results
+
+- **Response measured** · [Resident memory T cell · supports · Local memory](index.html#network/cell.trm~fn.tissue-memory) · The study compared local antigen responses between historical vaccination groups. The two tissue comparisons use different donors. A resident phenotype cannot establish uninterrupted residence since childhood. [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil)
+- **Related readout** · [Local retention · supports · Resident memory T cell](index.html#network/fn.retain-and-organize-cells-at-a-site~cell.trm) · A cross-sectional sample cannot determine how long the responding cells have been present. [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil)
+
+Related questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall) · [Persistence in skin](ATLAS.md#resident-cells)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="pertussis-nasal"></a>
+### Recall in nasal tissue after childhood priming
+
+[Open on the network](index.html#network/experiment/pertussis-nasal) · Human samples · Group comparison · Donor groups
+
+**Condition** · Earlier whole-cell priming
+
+**Reference** · Earlier acellular priming
+
+[McCarthy 2024](SOURCES.md#38290045) · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/)
+
+> Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
+
+**Higher** · [Nasal CD4 memory responses to pertussis antigens](EVIDENCE.md#pertussis-nasal)
+
+Responsive cells were detected in 80–90% of donors depending on the antigen. Frequencies producing IFN-γ or IL-17 were higher in the whole-cell primed group. Descriptive result. No interval was extracted.
+
+- Healthy adults with childhood vaccination histories · Nasal mucosa
+- 20 adult nasal sample donors · 20–30 years after childhood vaccination
+- This is a separate sample of healthy donors. Intervening exposures and age could affect results. No subsequent illness was ascertained here.
+- Article and tables · Figure 2C–D and nasal tissue results
+
+- **Response measured** · [Resident memory T cell · supports · Local memory](index.html#network/cell.trm~fn.tissue-memory) · The study compared local antigen responses between historical vaccination groups. The two tissue comparisons use different donors. A resident phenotype cannot establish uninterrupted residence since childhood. [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
+- **Related readout** · [Local retention · supports · Resident memory T cell](index.html#network/fn.retain-and-organize-cells-at-a-site~cell.trm) · A cross-sectional sample cannot determine how long the responding cells have been present. [pertussis-nasal](EVIDENCE.md#pertussis-nasal)
+
+Related questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall) · [Persistence in skin](ATLAS.md#resident-cells)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="zoster-recall-response"></a>
+### How long did the measured boost last?
+
+[Open on the network](index.html#network/experiment/zoster-recall-response) · People · Controlled · Randomized groups
+
+**Condition** · Zoster vaccine
+
+**Reference** · Placebo at the same follow-up visits
+
+[Levin 2008](SOURCES.md#18419349) · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [DOI](https://doi.org/10.1086/528696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014857/)
+
+**Higher** · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
+
+At six weeks and one year, estimated increases over placebo were 85% and 42% for responder cell frequency, 120% and 60% for ELISpot and 78% and 20% for antibody. Cellular responses remained elevated at year three. At six weeks both cellular responses were lower at age 70 or above than at 60–69 years (both P &lt; .001). Figure 3 shows 95% intervals.
+
+- Adults aged 60 or older in the two-site immunology substudy of the Shingles Prevention Study · Blood
+- 1,395 at baseline in the immune substudy. Usable specimens varied by assay and visit. · Baseline, six weeks and years 1, 2 and 3
+- These are adjusted increases over contemporaneous placebo, not percentages of people responding. Placebo ELISpot values drifted over time. Group patterns cannot assign protection to individual markers.
+- Article and tables · Table 2 and Figures 2–4, responses over time and by age
+
+- **Response measured** · [Antigen recall · includes · T-cell recall](index.html#network/fn.recall-antigen~fn.recall-t) · The trial compared cellular response measures across visits. Relative increases describe group responses, not the proportion protected. [sps-recall](EVIDENCE.md#sps-recall)
+
+Related questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="titer-duration"></a>
+### Does the early antibody difference last for a year?
+
+[Open on the network](index.html#network/experiment/titer-duration) · People · Controlled · Randomized groups
+
+**Condition** · Higher-antigen influenza vaccine in adults aged 65 or older
+
+**Reference** · Standard formulation
+
+[Kim 2016](SOURCES.md#27473306) · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.07.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4996724/)
+
+**Mixed** · [Serum antibody responses at four weeks and one year](EVIDENCE.md#flu-age-persist)
+
+The higher-antigen formulation produced larger antibody responses at day 28. The groups had similar responses at day 365. Figure 1 displays 95% confidence intervals. Exact limits were not extracted.
+
+- Community adults 65 and over in Nashville enrolled before the 2010–11 season · Blood and serum
+- 105 randomized, 53 versus 52. Figure 1 reports serum samples from 51 vs 52 at baseline and 49 vs 51 at each later visit. Separate cellular analyses included subsets of 12–26 per group. · Days 28 and 365
+- Later responses may also reflect intervening exposures. A failure to detect separation in this study is not a test of equivalence.
+- Article and tables · Figure 1A–B, sample counts, antibody ratios and results on serum titers
+
+- **Response measured** · [Persistence · titers over time · Blood](index.html#network/fn.persist~site.blood) · A larger response at day 28 gave way to similar serum titers at day 365. Later exposures were possible. Similar titers cannot establish equivalence or identify which cells made the antibody. [flu-age-persist](EVIDENCE.md#flu-age-persist)
+
+Related questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f11"></a>
-## F11 · Regulation
+## F11 · Regulation and tolerance
 
 <a id="regulator-division"></a>
 ### Can a selected CD4 population restrain division?
@@ -4644,7 +5429,7 @@ The selected population suppressed proliferation. The reported response approach
 
 Related questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="regulator-contact"></a>
 ### Separating regulatory cells from the responders
@@ -4673,7 +5458,7 @@ Suppression was nearly lost when the cells were separated. The direct coculture 
 
 Related questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="il2-blood"></a>
 ### A change within a subset can be missed in the parent population
@@ -4724,7 +5509,7 @@ The authors describe no clear change in the total CD4 percentage. Figure 3A give
 
 Related questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="follicular-regulation"></a>
 ### Antibody output with follicular regulatory cells
@@ -4749,7 +5534,7 @@ The addition of follicular regulatory cells lowered total IgG secretion in the h
 - **Input varied** · [Follicular regulatory T cell · can limit output · Antibody secretion](index.html#network/cell.tfr~fn.secrete) · The intervention varied the regulatory population. The readout was total IgG in a human cell mixture. [tfr-igg](EVIDENCE.md#tfr-igg)
 - **Input varied** · [Follicular regulatory T cell · mediates · Immune restraint](index.html#network/cell.tfr~fn.regulatory) · The cell mixture provides a net effect. The route through particular responding cells remains unresolved. [tfr-igg](EVIDENCE.md#tfr-igg)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="responder-origin"></a>
 ### Does suppression depend on the responder?
@@ -4774,7 +5559,7 @@ Two siblings retained some suppression of donor responder cells. Neither suppres
 - **Response measured** · [Regulatory T cell · mediates · Immune restraint](index.html#network/cell.treg~fn.regulatory) · The investigators changed the source of the responding cells. The two siblings and the third child had different patterns. [ipex-suppression](EVIDENCE.md#ipex-suppression)
 - **Related readout** · [FOXP3 · programs · Regulatory T cell](index.html#network/mol.foxp3~cell.treg) · The cells came from children with IPEX. The investigators did not assign a change in FOXP3 to the cells. [ipex-suppression](EVIDENCE.md#ipex-suppression)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="regulatory-removal"></a>
 ### Removing a marker-defined population
@@ -4801,7 +5586,7 @@ The broader cell fraction suppressed proliferation in the reported functional co
 - **Input varied** · [Regulatory T cell · can limit division · Clonal expansion](index.html#network/cell.treg~fn.expand) · The broader fraction was removed. A narrower regulatory population cannot be given sole credit for the observed effect. [il2-functional](EVIDENCE.md#il2-functional)
 - **Related readout** · [CD25 · helps identify · Regulatory T cell](index.html#network/mol.il2ra~cell.treg) · CD25 identifies the cells removed in this assay. It does not specify a unique regulatory lineage. [il2-functional](EVIDENCE.md#il2-functional)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="grass-eye"></a>
 ### Which participants needed more allergen to react?
@@ -4830,7 +5615,7 @@ In order of increasing assignment, 38.6%, 51.2% and 46.3% improved versus 25.6% 
 
 Related questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="foxp3-high"></a>
 ### Does the RNA change have a protein counterpart?
@@ -4870,7 +5655,7 @@ The FOXP3 band was stronger with IL-2. Qualitative blot comparison. No numerical
 
 Related questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="foxp3-negative"></a>
 ### What about the CD25-negative fraction?
@@ -4906,7 +5691,7 @@ The authors did not detect an increase in FOXP3 protein in this fraction. The pa
 - **Input varied** · [IL-2 · can increase · FOXP3](index.html#network/mol.il2~mol.foxp3) · The authors used a different CD4 subset from the same study. The two subset comparisons are not independent replications. [foxp3-neg-rna](EVIDENCE.md#foxp3-neg-rna) · [foxp3-neg-blot](EVIDENCE.md#foxp3-neg-blot)
 - **Related readout** · [FOXP3 · programs · Regulatory T cell](index.html#network/mol.foxp3~cell.treg) · This subset serves as a contrast to the regulatory population. Its function was not tested. [foxp3-neg-rna](EVIDENCE.md#foxp3-neg-rna) · [foxp3-neg-blot](EVIDENCE.md#foxp3-neg-blot)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="df-il2-share"></a>
 ### Regulatory cells as a share of CD4 cells
@@ -4936,7 +5721,7 @@ The reported mean increases were 2.8%, 3.9% and 4.8% across IL-2 groups in order
 
 Related questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="df-il2-count"></a>
 ### Did the circulating count also rise?
@@ -4966,7 +5751,7 @@ The absolute regulatory cell counts rose alongside the increase in the regulator
 
 Related questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 <a id="joint-feedback"></a>
 ### Which joint signals changed when a restraint was removed?
@@ -5017,11 +5802,178 @@ Mean IL-6 was 160 versus 142 ng/mL. The authors found no clear effect on IL-6. S
 - **Response measured** · [Mediator release · can include · TNF](index.html#network/fn.release-mediators~mol.tnf) · TNF in culture fluid was one response to blocking the regulatory signal. [joint-tnf](EVIDENCE.md#joint-tnf)
 - **Response measured** · [Mediator release · can include · IL-1β](index.html#network/fn.release-mediators~mol.il1b) · The reported protein concentration does not identify a processing mechanism. [joint-il1](EVIDENCE.md#joint-il1)
 
-[Back to Regulation](#f11) · [All experiments](EXPERIMENTS.md)
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="leap-negative"></a>
+### Peanut allergy at age five
+
+[Open on the network](index.html#network/experiment/leap-negative) · People · Controlled · Randomized groups
+
+**Condition** · Early peanut consumption
+
+**Reference** · Original avoidance assignment
+
+[Du Toit 2015](SOURCES.md#25705822) · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/)
+
+> [Source notice](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
+
+> Catalog note · Table S8 compares avoidance with consumption, in that order, across baseline strata. The US registry displays nonserious and serious events separately. The same child can enter both categories.
+
+> Checked against · [LEAP appendix, Table S7 for serious events and S8 for participant and event comparisons](https://www.nejm.org/doi/suppl/10.1056/NEJMoa1414850/suppl_file/nejmoa1414850_appendix.pdf#page=21)
+
+**Lower** · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative)
+
+5 of 267 (1.9%) versus 36 of 263 (13.7%). Absolute difference 11.8 percentage points in favor of the consumption group. 95% CI 3.4–20.3 percentage points.
+
+- Infants with severe eczema, egg allergy or both enrolled in the UK LEAP trial · Clinical allergy assessment
+- 530 evaluated of 542 in the initially negative stratum · Age 60 months
+- The protocol used supervised food challenges for most participants and an algorithm for others. The analysis concerns infants meeting trial eligibility criteria.
+- Article and tables · Figure 2 and Results, negative stratum. Counts checked against NCT00329784 outcome 1.
+
+- **Response measured** · [Allergen sensing · can coexist with · Allergen tolerance](index.html#network/fn.recognize-allergen~fn.allergen) · At five years, among initially skin-test-negative children, allergy was less frequent by the trial definition. Clinical challenge or adjudication addresses reactivity. It cannot identify the cellular mechanism of tolerance. [leap-negative](EVIDENCE.md#leap-negative)
+- **Related readout** · [IgE competition · studied alongside · Allergen tolerance](index.html#network/fn.block-ige~fn.allergen) · An allergy endpoint cannot establish the extent of antibody competition. The two reports reuse participants and have different analysis sets. [leap-negative](EVIDENCE.md#leap-negative)
+
+Related questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="leap-avoidance"></a>
+### After a year of avoidance
+
+[Open on the network](index.html#network/experiment/leap-avoidance) · People · Controlled · Randomized groups
+
+**Condition** · Early peanut consumption
+
+**Reference** · Original avoidance assignment
+
+[Du Toit 2016](SOURCES.md#26942922) · [PMID 26942922](https://pubmed.ncbi.nlm.nih.gov/26942922/) · [DOI](https://doi.org/10.1056/nejmoa1514209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12333932/)
+
+**Lower** · [Peanut allergy after the avoidance year](EVIDENCE.md#leap-avoidance)
+
+13 of 270 (4.8%) versus 52 of 280 (18.6%). P &lt; 0.001.
+
+- Children returning from LEAP for LEAP-On · Clinical allergy assessment
+- 550 participants with known outcome, 515 assessed by challenge · Age 72 months after a year of planned avoidance
+- The two groups differed in adherence to avoidance. This is follow-up of the original trial with a new protocol, not a second independent randomization.
+- Article and tables · Figure 1 and outcome ascertainment. Counts checked against NCT01366846 outcome 2.
+
+- **Response measured** · [Allergen sensing · can coexist with · Allergen tolerance](index.html#network/fn.recognize-allergen~fn.allergen) · After a common year of planned avoidance in the follow-up cohort, allergy was less frequent by the trial definition. Clinical challenge or adjudication addresses reactivity. It cannot identify the cellular mechanism of tolerance. [leap-avoidance](EVIDENCE.md#leap-avoidance)
+- **Related readout** · [IgE competition · studied alongside · Allergen tolerance](index.html#network/fn.block-ige~fn.allergen) · An allergy endpoint cannot establish the extent of antibody competition. The two reports reuse participants and have different analysis sets. [leap-avoidance](EVIDENCE.md#leap-avoidance)
+
+Related questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="inhibitor-replacement"></a>
+### Activity and swelling during C1 inhibitor replacement
+
+[Open on the network](index.html#network/experiment/inhibitor-replacement) · People · Controlled · Randomized crossover
+
+**Condition** · C1 inhibitor replacement during the prevention period
+
+**Reference** · Placebo period in the same six people
+
+[Waytes 1996](SOURCES.md#8628358) · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI](https://doi.org/10.1056/nejm199606203342503) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/nejm199606203342503)
+
+**Mixed** · [Functional C1 inhibitor, C4 and swelling scores](EVIDENCE.md#hae-protein)
+
+Functional C1 inhibitor rose promptly after replacement. C4 reached the normal range by 24 hours. Mean total daily swelling scores were 0.191 during replacement vs 0.500 during placebo. Standard errors for the daily scores were 0.044 and 0.089, P &lt; .001 by analysis of variance.
+
+- Patients with hereditary angioedema and reduced functional C1 inhibitor · Plasma and swelling symptoms
+- Six participants in a crossover comparison, with 90 daily observations per period. Four participants continued androgen therapy. · Two 17-day prevention periods separated by at least three weeks
+- The 90 measurements per period came from six people. Separate analyses of acute attacks counted individual treatments. The crossover comparison does not establish mediation by the measured proteins.
+- Article and tables · Methods and results of the prophylaxis study, Figure 1 and Table 1, total daily symptom score
+
+- **Input varied** · [C1 inhibitor · supports · Protease control](index.html#network/mol.c1inh~fn.protease-control) · Functional inhibitor activity rose and swelling scores fell. Ninety daily observations per period came from six people. C4 also changed, but the comparison cannot identify which cascade mediated symptom relief. [hae-protein](EVIDENCE.md#hae-protein)
+
+Related questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="myeloid-suppression"></a>
+### Do myeloid cells differ in their suppression of T-cell division?
+
+[Open on the network](index.html#network/experiment/myeloid-suppression) · Cell assays · Group comparison · Donor groups
+
+**Condition** · Myeloid cells from people with severe sepsis or septic shock
+
+**Reference** · Myeloid cells from healthy participants
+
+[Mathias 2017](SOURCES.md#27163951) · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/) · [DOI](https://doi.org/10.1097/sla.0000000000001783) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5102824/)
+
+**No clear difference** · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay)
+
+Both sources of myeloid cells reduced T-cell division. The authors found no clear difference in the extent of suppression between sources. No confidence interval for the between-group comparison was extracted.
+
+- Adults in surgical intensive care with severe sepsis or septic shock at the University of Florida · Human blood cell comparison
+- Cells from four patients and four controls in Figure 2B. The responding T cells were from healthy donors. · Laboratory comparison on a small subset
+- The larger study sampled 74 patients and included 67 in its longitudinal analysis. The cell comparison used four patients and four controls. A higher blood frequency need not mean greater suppression per cell.
+- Article and tables · Figure 2A–B, including its sample counts
+
+- **Response measured** · [Suppressor myeloid cells · tested for · Immune restraint](index.html#network/cell.mdsc~fn.regulatory) · Both groups reduced division of healthy donor T cells. The comparison between four donors per group was inconclusive. Cell frequencies in the larger cohort answer another question. [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay)
+
+Related questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="regulatory-frequency"></a>
+### Does a change in regulatory cell frequency establish tolerance?
+
+[Open on the network](index.html#network/experiment/regulatory-frequency) · People · Controlled · Randomized groups
+
+**Condition** · Abatacept in stage 1 type 1 diabetes
+
+**Reference** · Placebo
+
+[Russell 2023](SOURCES.md#36920087) · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [DOI](https://doi.org/10.2337/dc22-2200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10154649/)
+
+> Source note · The methods describe complete samples for 46 and 48 participants. The limitations section gives 42 and 47 for the mechanistic substudy. The clinical endpoint used the randomized groups.
+
+**Mixed** · [Activated follicular helper, naive and regulatory CD4 T cells](EVIDENCE.md#stage1-regulators)
+
+Activated follicular helper and regulatory cell frequencies declined during treatment. The naive fraction increased. Frequencies returned toward baseline a year after stopping. P = 0.0067 for the reported regulatory cell change from baseline.
+
+- Children and adults at stage 1 of type 1 diabetes with islet autoantibodies · Peripheral blood
+- Immune subset with complete sampling. Methods report 46 versus 48. Discussion reports 42 versus 47. · During one year of therapy and one year after withdrawal
+- The paper gives different subset counts in the methods and discussion. Fractions do not establish cell loss or the net effect on regulation within pancreatic tissue.
+- Article and tables · Figure 3, immune analyses and limitations
+
+- **Related readout** · [Regulatory T cell · supports · Self-tolerance](index.html#network/cell.treg~fn.self-tolerance) · The blood cell fractions changed in different directions. None directly tests suppression of a self-reactive response. The paper gives two counts for the sampled subset. The reported P value concerns change from baseline. [stage1-regulators](EVIDENCE.md#stage1-regulators)
+
+Related questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="checkpoint-marker"></a>
+### An activation marker after CTLA-4 blockade
+
+[Open on the network](index.html#network/experiment/checkpoint-marker) · People · Over time · Before and after
+
+**Condition** · Blood after ipilimumab in the six-person presurgical comparison
+
+**Reference** · Pretreatment blood from the same cohort
+
+[Carthon 2010](SOURCES.md#20460488) · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-10-0569) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2919850/)
+
+**Higher** · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos)
+
+The frequency of ICOS-high CD4 cells rose in blood at both visits. In a separate comparison, it was higher in treated than untreated tumor tissue. Blood, P = 0.036 at each visit versus pretreatment. Tumor tissue, P = 0.004 between groups. No intervals were extracted.
+
+- Adults with localized bladder cancer receiving preoperative ipilimumab · Blood and tumor tissue
+- 12 participants across two treatment cohorts. Figure 3B follows six patients in blood. Figure 1B compares five treated and ten untreated tumor samples. · Preoperative treatment and surgery. Figure 3 compares blood at weeks three and seven with pretreatment.
+- The two small cohorts differed in exposure. The separate retrospective melanoma analysis in the paper is excluded here. This study did not examine the gut immune response.
+- Article and tables · Results and Figures 3B (serial blood) and 1B (tumor tissue), CD4 analyses in the presurgical study.
+
+- **Response measured** · [Checkpoint control · activation marker · ICOS](index.html#network/fn.checkpoint~mol.icos) · The frequency of CD4 cells with high ICOS expression increased. This link uses the serial blood results in Figure 3B. Tumor samples and a separate melanoma analysis answer other questions. [ipi-icos](EVIDENCE.md#ipi-icos)
+- **Related readout** · [CTLA-4 · example of · Checkpoint control](index.html#network/mol.ctla4~fn.checkpoint) · The treatment targeted CTLA-4. The readout was ICOS expression, without a direct measure of receptor occupancy or inhibitory signaling. [ipi-icos](EVIDENCE.md#ipi-icos)
+
+Related questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
 
 <a id="f12"></a>
-## F12 · Tissue repair
+## F12 · Repair and recovery
 
 <a id="keratinocyte-contact"></a>
 ### Skin cell growth and movement in neighboring cultures
@@ -5060,7 +6012,7 @@ More keratinocytes moved beyond the starting area in direct contact than in eith
 
 Related questions · [Wound repair](ATLAS.md#wound-repair)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="migration-hbegf"></a>
 ### Keratinocyte movement during HB-EGF neutralization
@@ -5089,7 +6041,7 @@ Fewer keratinocytes moved when the antibody against HB-EGF was present. P &lt; .
 
 Related questions · [Wound repair](ATLAS.md#wound-repair)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="migration-tgfb1"></a>
 ### Keratinocyte movement during TGF-β1 neutralization
@@ -5118,7 +6070,7 @@ Fewer keratinocytes moved when the antibody against TGF-β1 was present. P &lt; 
 
 Related questions · [Wound repair](ATLAS.md#wound-repair)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="fibro-shared"></a>
 ### Signals from nearby marrow cells
@@ -5145,7 +6097,7 @@ Mean fibroblast counts were 66,500 versus 36,600. Standard errors were 8000 and 
 - **Input varied** · [Bone marrow · cells supply cues · Fibroblast](index.html#network/site.marrow~cell.fibroblast) · The comparison exposed human fibroblasts to soluble products of a mixed marrow population. The responsible molecule was not isolated. [fibro-shared](EVIDENCE.md#fibro-shared)
 - **Related readout** · [Fibroblast · supports · Tissue replacement](index.html#network/cell.fibroblast~fn.replace-loss) · An increase in cultured fibroblasts cannot measure replacement of damaged tissue. [fibro-shared](EVIDENCE.md#fibro-shared)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="fibro-fluid"></a>
 ### Signals in transferred culture fluid
@@ -5172,7 +6124,7 @@ Mean fibroblast counts were 56,500 versus 34,300. Standard errors were 6200 and 
 - **Input varied** · [Bone marrow · cells supply cues · Fibroblast](index.html#network/site.marrow~cell.fibroblast) · The comparison exposed human fibroblasts to soluble products of a mixed marrow population. The responsible molecule was not isolated. [fibro-fluid](EVIDENCE.md#fibro-fluid)
 - **Related readout** · [Fibroblast · supports · Tissue replacement](index.html#network/cell.fibroblast~fn.replace-loss) · An increase in cultured fibroblasts cannot measure replacement of damaged tissue. [fibro-fluid](EVIDENCE.md#fibro-fluid)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="uptake-state"></a>
 ### What changes inside a macrophage after uptake?
@@ -5211,65 +6163,7 @@ Microscopy and immunoblotting both supported an increase in humanin-associated p
 
 Related questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
-
-<a id="skin-acidity"></a>
-### Surface conditions and the return of barrier function
-
-[Open on the network](index.html#network/experiment/skin-acidity) · People · Controlled · Paired site controls
-
-**Condition** · Acidified forearm sites
-
-**Reference** · Vehicle or neutralized comparison sites
-
-[Gunathilake 2009](SOURCES.md#19177137) · [PMID 19177137](https://pubmed.ncbi.nlm.nih.gov/19177137/) · [DOI](https://doi.org/10.1038/jid.2008.442) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2695842/)
-
-> Catalog note · The text and Figure 7d report different times for the barrier measurements. This record preserves the agreement on direction and records the timing discrepancy. It does not compare people by pigmentation.
-
-**Faster** · [Recovery of water retention after superficial barrier disruption](EVIDENCE.md#skin-acidity)
-
-The authors describe faster recovery by water loss measurements with either acidifying preparation. Significant in the report. No common numerical estimate was extracted across preparations and times.
-
-- Sixteen volunteers in a human forearm comparison · Forearm skin
-- 16 volunteers in the surface comparison · Early recovery. The Results report 1, 6 and 24 hours, while the Figure 7d legend lists 0, 3, 24 and 48 hours.
-- The source gives conflicting times, so no precise onset is assigned. A change in water loss does not measure closure of a deeper wound.
-- Article results and figures · Results, surface acidification and Figure 7d
-
-- **Response measured** · [Epidermis · provides · Skin barrier](index.html#network/site.epidermis~fn.maintain-skin-barrier) · The functional measurement was recovery of water retention at a disrupted site. The text and caption disagree on the timing. [skin-acidity](EVIDENCE.md#skin-acidity)
-- **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · The study tested barrier function after superficial disruption. The closure of an open wound was not timed. [skin-acidity](EVIDENCE.md#skin-acidity)
-
-Related questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
-
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
-
-<a id="skin-environment"></a>
-### A randomized test of early barrier recovery
-
-[Open on the network](index.html#network/experiment/skin-environment) · People · Controlled · Randomized groups
-
-**Condition** · Three sensory environments during recovery
-
-**Reference** · A common comparison period with magazines
-
-[Law 2020](SOURCES.md#32555211) · [PMID 32555211](https://pubmed.ncbi.nlm.nih.gov/32555211/) · [DOI](https://doi.org/10.1038/s41598-020-66687-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7299948/)
-
-> Catalog note · The environmental comparison concerns short-term barrier function following superficial disruption. The arm-specific numbers used in the analysis differ from the randomized allocation.
-
-**No clear difference** · [Percent recovery of water retention under different conditions](EVIDENCE.md#skin-environment)
-
-The adjusted differences were 1.24, 1.78 and 2.70 percentage points for the comfort, audio and interactive comparisons. No clear group difference was detected. 95% intervals were −5.94 to 8.42, −5.42 to 8.97 and −4.30 to 9.70 points. The overall added group term had P = .895.
-
-- Adult volunteers in a study of early skin barrier recovery · Forearm skin
-- 120 randomized, 30 per arm. The analysis retained 27 controls, 26 in the comfort group, 27 in the audio group and 29 in the interactive group. · 30-minute recovery period
-- The analysis excluded unreliable measurements and used a short recovery window. The intervals allow effects in both directions.
-- Article results and figures · Methods, water loss analysis, Results, skin barrier recovery and Table 3
-
-- **Response measured** · [Epidermis · provides · Skin barrier](index.html#network/site.epidermis~fn.maintain-skin-barrier) · The study used water loss as an epidermal function measurement. The intervention varied the environment during recovery. [skin-environment](EVIDENCE.md#skin-environment)
-- **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · This short assay did not measure re-epithelialization or deeper wound repair. [skin-environment](EVIDENCE.md#skin-environment)
-
-Related questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
-
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="skin-return"></a>
 ### Does a covered wound already have a normal barrier?
@@ -5298,7 +6192,7 @@ Epidermal coverage was nearly complete at eight days. Barrier recovery took abou
 - **Response measured** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · The study compared the timing of coverage and water retention. Coverage returned first. The available reading is an abstract and a thesis. [epidermal-recovery](EVIDENCE.md#epidermal-recovery)
 - **Related readout** · [Fibroblast · supports · Wound closure](index.html#network/cell.fibroblast~fn.close) · The time course did not isolate fibroblast activity. [epidermal-recovery](EVIDENCE.md#epidermal-recovery)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="wound-sites"></a>
 ### Coverage of oral and skin wounds
@@ -5326,34 +6220,7 @@ Oral epithelium already covered nearly all of the wound surface at day 3. The un
 - **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · Histology described coverage. The barrier to water loss was not the outcome here. [wound-cover](EVIDENCE.md#wound-cover)
 - **Related readout** · [Fibroblast · supports · Wound closure](index.html#network/cell.fibroblast~fn.close) · The study did not independently vary the activity of fibroblasts. [wound-cover](EVIDENCE.md#wound-cover)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
-
-<a id="skin-uptake"></a>
-### Attachment and internalization have different denominators
-
-[Open on the network](index.html#network/experiment/skin-uptake) · Human samples · Group comparison · Donor groups
-
-**Condition** · Phagocytes from older donors
-
-**Reference** · Phagocytes from younger donors
-
-[De Maeyer 2020](SOURCES.md#32251403) · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/)
-
-> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
-
-**Mixed** · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
-
-About 60% of phagocytes from younger donors and 20% from older donors showed attachment or ingestion. Among associated cells, about 80% in each group showed internalization. Descriptive result. No interval was extracted.
-
-- Healthy volunteers aged 18–40 and over 65 years · Skin-derived cells
-- Phagocytes from the 24-hour experimental skin sample. The participant count differs by panel. · Ex vivo analysis of the 24-hour sample
-- The 80% refers to the cells that already interacted with a target. The assay separates attachment from ingestion and cannot quantify clearance in the intact tissue.
-- Article and tables · Figure 3C–G and accompanying results
-
-- **Response measured** · [Phagocyte · can perform · Efferocytosis](index.html#network/cell.phagocyte~fn.efferocytosis) · The difference concerned association with dying neutrophils. Internalization among cells that had already associated was similar. [skin-age-uptake](EVIDENCE.md#skin-age-uptake)
-- **Related readout** · [Efferocytosis · supports · Resolution](index.html#network/fn.efferocytosis~fn.resolve-inflammation) · The age contrast followed a common skin challenge. It cannot separate aging from all other differences between donors. [skin-age-uptake](EVIDENCE.md#skin-age-uptake)
-
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="burn-cover"></a>
 ### Closure and water loss after a burn
@@ -5393,7 +6260,7 @@ No clear difference between dressings was reported. Water loss through the affec
 
 Related questions · [Wound repair](ATLAS.md#wound-repair) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="paired-wounds"></a>
 ### Can early wound area and water loss diverge?
@@ -5433,7 +6300,7 @@ The investigators found no clear difference in mean water loss between forearms.
 
 Related questions · [Wound repair](ATLAS.md#wound-repair) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="foot-division"></a>
 ### More dividing epidermal cells in an intact skin model
@@ -5460,7 +6327,7 @@ The proportion with labeling in the ulcer-derived condition was 44% higher than 
 - **Input varied** · [Fibroblast · can influence · Keratinocyte](index.html#network/cell.fibroblast~cell.keratinocyte) · The support cells were varied and proliferation of the keratinocytes was measured. The strain and donor origin changed together. [foot-division](EVIDENCE.md#foot-division)
 - **Related readout** · [Fibroblast · supports · Wound closure](index.html#network/cell.fibroblast~fn.close) · This panel assessed intact tissue. The paper used separate constructs to measure wound coverage. [foot-division](EVIDENCE.md#foot-division)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="foot-closure"></a>
 ### How much of the same starting gap was covered?
@@ -5489,7 +6356,7 @@ Mean closure was 36% on the ulcer-derived support. The wounds on both reference 
 - **Response measured** · [Keratinocyte · moves across gaps · Wound closure](index.html#network/cell.keratinocyte~fn.close) · The endpoint was epithelial advance. The separate proliferation experiment used different constructs. [foot-closure](EVIDENCE.md#foot-closure)
 - **Related readout** · [Wound closure · helps restore · Skin barrier](index.html#network/fn.close~fn.maintain-skin-barrier) · The coverage result contains no water-loss measurement. [foot-closure](EVIDENCE.md#foot-closure)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="airway-signals"></a>
 ### Which airway cells carried the signal?
@@ -5527,7 +6394,7 @@ TGF-β1 concentration decreased relative to placebo. P = 0.042. The text provide
 - **Related readout** · [TGF-β1 · studied alongside · Airway matrix](index.html#network/mol.tgfb1~site.airway-matrix) · Neither measurement directly perturbed TGF-β1 or quantified matrix deposition. [airway-tgfb-rna](EVIDENCE.md#airway-tgfb-rna) · [airway-tgfb-protein](EVIDENCE.md#airway-tgfb-protein)
 - **Response measured** · [Eosinophil · can accumulate in · Bronchial lining](index.html#network/cell.eosinophil~site.bronchial) · The denominator was eosinophils in bronchial tissue, taken from the same study as the earlier counts. [airway-tgfb-rna](EVIDENCE.md#airway-tgfb-rna)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="airway-matrix"></a>
 ### Which bronchial matrix measurements changed?
@@ -5572,7 +6439,7 @@ The change in total procollagen III staining was lower with treatment than with 
 - **Response measured** · [Bronchial lining · includes · Airway matrix](index.html#network/site.bronchial~site.airway-matrix) · Biopsies sampled a specific layer. The protein measures do not establish a change in lung function. [matrix-tenascin](EVIDENCE.md#matrix-tenascin) · [matrix-lumican](EVIDENCE.md#matrix-lumican) · [matrix-procollagen](EVIDENCE.md#matrix-procollagen)
 - **Related readout** · [TGF-β1 · studied alongside · Airway matrix](index.html#network/mol.tgfb1~site.airway-matrix) · Association with TGF-β1 in the same trial leaves its role in producing these changes open. [matrix-tenascin](EVIDENCE.md#matrix-tenascin) · [matrix-lumican](EVIDENCE.md#matrix-lumican) · [matrix-procollagen](EVIDENCE.md#matrix-procollagen)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="skin-response-24"></a>
 ### What did the blister show at 24 hours?
@@ -5611,7 +6478,7 @@ The groups showed no clear difference in the change in neutrophil share. Panel B
 - **Related readout** · [Wound closure · can overlap · Resolution](index.html#network/fn.close~fn.resolve-inflammation) · No direct measure of epithelial closure was used here. [blister-dry-24](EVIDENCE.md#blister-dry-24)
 - **Related readout** · [Efferocytosis · supports · Resolution](index.html#network/fn.efferocytosis~fn.resolve-inflammation) · The cell fraction does not show that a macrophage engulfed a dying cell. [blister-share-24](EVIDENCE.md#blister-share-24)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
 <a id="skin-response-72"></a>
 ### What did the blister show at 72 hours?
@@ -5650,4 +6517,569 @@ The change in neutrophil share was lower in the nitrate group. Panel J reports P
 - **Related readout** · [Wound closure · can overlap · Resolution](index.html#network/fn.close~fn.resolve-inflammation) · No direct measure of epithelial closure was used here. [blister-dry-72](EVIDENCE.md#blister-dry-72)
 - **Related readout** · [Efferocytosis · supports · Resolution](index.html#network/fn.efferocytosis~fn.resolve-inflammation) · The cell fraction does not show that a macrophage engulfed a dying cell. [blister-share-72](EVIDENCE.md#blister-share-72)
 
-[Back to Tissue repair](#f12) · [All experiments](EXPERIMENTS.md)
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="graft-late-health"></a>
+### Recovery as described by five-year survivors
+
+[Open on the network](index.html#network/experiment/graft-late-health) · People · Controlled · Randomized groups
+
+**Condition** · Assigned to a marrow graft, among responding survivors
+
+**Reference** · Assigned to a peripheral blood graft, among responding survivors
+
+[Lee 2016](SOURCES.md#27532508) · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/) · [DOI](https://doi.org/10.1001/jamaoncol.2016.2520) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5145732/)
+
+**Lower** · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms)
+
+Weighted means were 13.1 with marrow and 19.3 with peripheral blood. Lower scores describe fewer symptoms. The reported adjusted difference was −6.3 points. 95% CI −10.5 to −2.0. P = 0.004. The study used 7.1 points for a clinically important difference.
+
+- People receiving a transplant for a hematologic malignancy in the United States or Canada · Survivor interviews
+- 195 eligible five-year survivors, 102 and 93 by assignment. Responses for this scale came from 80 and 72. · Five years after transplantation
+- Survival and response determined inclusion. The weighted estimate was smaller in magnitude than the benchmark. Multiple imputation gave −8.4 points, showing sensitivity to assumptions about missing data.
+- Article and tables · Tables 1 and 3, chronic symptom row and missing-data analyses
+
+**Higher** · [Mental Health Inventory psychological well-being](EVIDENCE.md#bmt0201-wellbeing)
+
+Adjusted means were 78.9 and 72.2. Higher scores describe better well-being. The reported difference was 6.7 points. 95% CI 1.6–11.8. P = 0.011. The study benchmark was 8.4 points.
+
+- People receiving a transplant for a hematologic malignancy in the United States or Canada · Survivor interviews
+- 195 eligible five-year survivors, 102 and 93 by assignment. Responses for this scale came from 80 and 72. · Five years after transplantation
+- The interval includes differences below and above the benchmark. Younger age and higher disease risk were associated with missing data.
+- Article and tables · Tables 1 and 3, adjusted psychological well-being scores
+
+- **Related readout** · [Tissue protection · may support · Functional recovery](index.html#network/fn.limit-damage~fn.regain) · Fewer symptoms and higher reported well-being both favored marrow among respondents. Survivor scores cannot measure how much tissue damage was prevented or how far everyone returned to baseline. [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [bmt0201-wellbeing](EVIDENCE.md#bmt0201-wellbeing)
+
+Related questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="smell-return"></a>
+### Smell identification and the threshold for loss of smell
+
+[Open on the network](index.html#network/experiment/smell-return) · People · Controlled · Randomized groups
+
+**Condition** · Tezepelumab in people with nasal polyps
+
+**Reference** · Placebo
+
+[Mullol 2026](SOURCES.md#41493192) · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/) · [DOI](https://doi.org/10.1002/alr.70090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13147228/)
+
+**Higher** · [Odor identification on the 40-point UPSIT](EVIDENCE.md#waypoint-identify)
+
+Adjusted differences 6.03 and 9.50 points in favor of treatment at weeks 4 and 52. 95% CIs 4.72–7.34 and 7.84–11.16 points.
+
+- Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Standardized smell assessment
+- 203 vs 205 assigned. Observed scores in 197 vs 204 at baseline, 190 vs 198 at week 4 and 177 vs 148 at week 52. · Changes at weeks 4 and 52
+- This prespecified secondary analysis used a longitudinal model. Higher scores indicate more correct identifications. A gain in the average score does not imply that everyone left the anosmia category.
+- Article results and figures · Results, UPSIT, Figure 2 and statistical analysis.
+
+**Lower** · [Participants meeting the anosmia cutoff of 18 or less on UPSIT](EVIDENCE.md#waypoint-anosmia)
+
+126/149 (84.6%) vs 117/132 (88.6%) met the criterion at baseline and 47/149 (31.5%) vs 100/132 (75.8%) did so at week 52. Observed subset proportions. The report gives no interval for this contrast in the text.
+
+- Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Standardized smell assessment
+- 149 vs 132 with complete longitudinal data from groups of 203 and 205 · Baseline and week 52
+- This post hoc analysis excludes participants missing a required score. A difference in prevalence does not supply individual transition counts.
+- Article results and figures · Results, anosmia paragraph and Figure 3.
+
+- **Response measured** · [Nasal mucosa · sense of smell · Organ recovery](index.html#network/site.nasal~fn.restore-organ) · Of 203 vs 205 assigned, 177 vs 148 had week 52 scores. The separate post hoc analysis of anosmia required complete data across visits in 149 vs 132 people. These analyses overlap. [waypoint-identify](EVIDENCE.md#waypoint-identify) · [waypoint-anosmia](EVIDENCE.md#waypoint-anosmia)
+
+Related questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="walking-recovery"></a>
+### Mobility and symptoms after rehabilitation
+
+[Open on the network](index.html#network/experiment/walking-recovery) · People · Controlled · Randomized groups
+
+**Condition** · Pulmonary rehabilitation after treated lung disease
+
+**Reference** · Usual care
+
+[Katagira 2026](SOURCES.md#41796938) · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](https://doi.org/10.1016/j.chest.2025.12.057) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13494459/)
+
+**Higher** · [Change in incremental shuttle walk distance](EVIDENCE.md#uganda-walk)
+
+Mean changes were +49.3 m and −1.4 m. Adjusted between-group difference 54.36 m. 95% CI 17.22–91.51 m.
+
+- Adults in Uganda with post-tuberculosis lung disease · Exercise testing
+- 114 randomized, 57 per group in the intention-to-treat comparison · At baseline and six weeks
+- The adjusted model differs from simple subtraction of the two changes. The test measures whole-person capacity and follow-up was short.
+- Article and tables · Figure 2 and primary outcome table
+
+**Lower** · [Change in respiratory health score on the COPD Assessment Test](EVIDENCE.md#uganda-symptoms)
+
+Adjusted between-group difference −3.6 points, favoring rehabilitation. 95% CI −6.7 to −0.39.
+
+- Adults in Uganda with post-tuberculosis lung disease · Patient questionnaire
+- Of 114 randomized, 92 had both walk assessments and entered the modified analysis, 48 in rehabilitation and 44 in usual care. The number with complete questionnaire items was not separately extracted. · At baseline and six weeks
+- Lower scores indicate less impact. This modified intention-to-treat secondary analysis differs from the primary walk test and includes a questionnaire originally developed for another respiratory disease.
+- Article and tables · Secondary outcome table, CAT row
+
+- **Response measured** · [Lung · after lung illness · Functional recovery](index.html#network/site.lung~fn.regain) · The walk analysis included 114 randomized participants. The secondary symptom analysis used the modified group of 92 with both walk tests. Lower symptom scores indicate less impact. Neither outcome establishes normal lung physiology. [uganda-walk](EVIDENCE.md#uganda-walk) · [uganda-symptoms](EVIDENCE.md#uganda-symptoms)
+
+Related questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+
+<a id="f13"></a>
+## F13 · Signal exchange
+
+<a id="ifnb-programs"></a>
+### Shared and cell-specific responses to interferon
+
+[Open on the network](index.html#network/experiment/ifnb-programs) · Cell assays · Controlled · Paired samples
+
+**Condition** · Interferon-β in blood cells from eight donors
+
+**Reference** · Unstimulated cells from the same donors
+
+[Kang 2018](SOURCES.md#29227470) · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/)
+
+> [Source notice](https://www.nature.com/articles/s41587-020-0715-9) · An author correction addresses three equations describing donor assignment. The authors state that these changes concern the written method and leave its implementation unchanged. The original text still contains the errors.
+
+**Higher** · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared)
+
+The investigators reported a cluster of 401 genes with increased expression across the leukocyte groups. Thresholded gene counts. No per-gene intervals transcribed.
+
+- Eight people with lupus contributing blood cells · Peripheral blood mononuclear cells
+- 8 donors in each condition. Eight assigned cell types. · One six-hour time point
+- A cell contributes a measurement nested in its donor. Pooling was linked to condition. A shared RNA response cannot establish secretion of a protein.
+- Article results and figures · Results, cell-type response analysis and figure 3b
+
+**Higher** · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted)
+
+A different cluster of 767 genes increased only in the assigned myeloid cell groups. Thresholded counts depend on the expression and significance criteria.
+
+- Eight people with lupus contributing blood cells · Peripheral blood mononuclear cells
+- 8 donors in both conditions. Eight assigned cell types. · One six-hour time point
+- The clusters come from one set of donors. Computational cell labels and unequal detection across cell types affect the apparent restriction.
+- Article results and figures · Results, cell-type response analysis and figure 3b
+
+- **Input varied** · [IFN-β · triggers · Type I IFN response](index.html#network/mol.ifnb~fn.respond-to-type-i-interferon) · Both patterns came from the same samples. The cell types and genes are not additional donor replicates. [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+- **Response measured** · [Signal reception · includes · Type I IFN response](index.html#network/fn.receive-signal~fn.respond-to-type-i-interferon) · Recipient RNA responses were measured in the same eight donors. They do not quantify binding, receptor occupancy or a transfer of signal between two cells. [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="local-il13"></a>
+### How much IL-13 appeared in nasal secretions?
+
+[Open on the network](index.html#network/experiment/local-il13) · People · Controlled · Paired samples
+
+**Condition** · Local allergen visit
+
+**Reference** · Diluent control visit in the same volunteers
+
+[Baumann 2012](SOURCES.md#22853438) · [PMID 22853438](https://pubmed.ncbi.nlm.nih.gov/22853438/) · [DOI](https://doi.org/10.1186/2045-7022-2-13) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3509028/)
+
+> Catalog note · Seven of eleven adults were analyzed. Two had nasal bleeding, one did not comply and one lacked a positive symptom response. Control visits took place on a different day. The tests in the Results concern time profiles, so the atlas keeps them separate from a direct comparison of visits.
+
+**Higher** · [Nasal IL-13 concentration at five hours](EVIDENCE.md#local-il13-concentration)
+
+The allergen visit yielded 2,482 ± 1,629 pg/mL (mean ± SEM). The diluent visit showed no clear change over time. Friedman test for the allergen time profile, P = 0.006. The test does not estimate a difference between visits at five hours.
+
+- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
+- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
+- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
+- Article results and figures · Results on nasal IL-13 and Figure 2A–B, plots of concentration and content
+
+**Higher** · [Nasal IL-13 amount at five hours](EVIDENCE.md#local-il13-amount)
+
+The allergen visit yielded 141 ± 108.9 pg (mean ± SEM). The diluent visit showed no clear change over time. Friedman test for the allergen time profile, P = 0.031. The test does not estimate a difference between visits at five hours.
+
+- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
+- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
+- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
+- Article results and figures · Results on nasal IL-13 and Figure 2A–B, plots of concentration and content
+
+- **Response measured** · [Mediator release · can include · IL-13](index.html#network/fn.release-mediators~mol.il13) · Both measures describe IL-13 in the same fluid samples. The authors present time profiles separately for the two visits. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
+- **Response measured** · [Nasal mucosa · local secretions · Mediator release](index.html#network/site.nasal~fn.release-mediators) · Sampling distinguished the exposed side from the other side of the nose. This pair concerns the exposed side only. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
+- **Response measured** · [Inflammation · promotes · Mediator release](index.html#network/fn.trigger-inflammation~fn.release-mediators) · These local protein measurements describe the response to allergen and diluent. Neither directly measures secretion per cell. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
+- **Response measured** · [Nasal mucosa · local response · Inflammation](index.html#network/site.nasal~fn.trigger-inflammation) · The local response on the allergen visit was compared with a separate control visit. Excluding a symptom nonresponder limits generalization. [local-il13-concentration](EVIDENCE.md#local-il13-concentration) · [local-il13-amount](EVIDENCE.md#local-il13-amount)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="local-il31"></a>
+### How much IL-31 appeared in nasal secretions?
+
+[Open on the network](index.html#network/experiment/local-il31) · People · Controlled · Paired samples
+
+**Condition** · Local allergen visit
+
+**Reference** · Diluent control visit in the same volunteers
+
+[Baumann 2012](SOURCES.md#22853438) · [PMID 22853438](https://pubmed.ncbi.nlm.nih.gov/22853438/) · [DOI](https://doi.org/10.1186/2045-7022-2-13) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3509028/)
+
+> Catalog note · Seven of eleven adults were analyzed. Two had nasal bleeding, one did not comply and one lacked a positive symptom response. Control visits took place on a different day. The tests in the Results concern time profiles, so the atlas keeps them separate from a direct comparison of visits.
+
+**Higher** · [Nasal IL-31 concentration at five hours](EVIDENCE.md#local-il31-concentration)
+
+The allergen visit yielded 786 ± 522 pg/mL (mean ± SEM). Four of seven showed a rise at five hours. No IL-31 was detected on the control visit. Friedman test for the allergen time profile, P &lt; 0.001. The test does not estimate a difference between visits at five hours.
+
+- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
+- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
+- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
+- Article results and figures · Results on nasal IL-31 and Figure 2C–D, plots of concentration and content
+
+**Higher** · [Nasal IL-31 amount at five hours](EVIDENCE.md#local-il31-amount)
+
+The allergen visit yielded 44 ± 35.4 pg (mean ± SEM). Four of seven showed a rise at five hours. No IL-31 was detected on the control visit. Friedman test for the allergen time profile, P &lt; 0.001. The test does not estimate a difference between visits at five hours.
+
+- Seven adults aged 19–53 with seasonal allergic rhinitis, studied outside the pollen season · Nasal secretions on the exposed side
+- Seven of eleven adults analyzed. The two measurements use the same nasal samples. · Five-hour estimate within a 24-hour series
+- One participant was excluded for a lack of symptoms. The amount recovered depends on the sample, and a concentration also depends on fluid volume.
+- Article results and figures · Results on nasal IL-31 and Figure 2C–D, plots of concentration and content
+
+- **Response measured** · [Mediator release · can include · IL-31](index.html#network/fn.release-mediators~mol.il31) · Both measures describe IL-31 in the same fluid samples. The authors present time profiles separately for the two visits. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
+- **Response measured** · [Nasal mucosa · local secretions · Mediator release](index.html#network/site.nasal~fn.release-mediators) · Sampling distinguished the exposed side from the other side of the nose. This pair concerns the exposed side only. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
+- **Response measured** · [Inflammation · promotes · Mediator release](index.html#network/fn.trigger-inflammation~fn.release-mediators) · These local protein measurements describe the response to allergen and diluent. Neither directly measures secretion per cell. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
+- **Response measured** · [Nasal mucosa · local response · Inflammation](index.html#network/site.nasal~fn.trigger-inflammation) · The local response on the allergen visit was compared with a separate control visit. Excluding a symptom nonresponder limits generalization. [local-il31-concentration](EVIDENCE.md#local-il31-concentration) · [local-il31-amount](EVIDENCE.md#local-il31-amount)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="bypass-output"></a>
+### Was the difference present before surgery?
+
+[Open on the network](index.html#network/experiment/bypass-output) · Human samples · Group comparison · Donor groups
+
+**Condition** · Children later meeting the postoperative infection definition
+
+**Reference** · Children without that recorded outcome
+
+[Cornell 2012](SOURCES.md#21996297) · [PMID 21996297](https://pubmed.ncbi.nlm.nih.gov/21996297/) · [DOI](https://doi.org/10.1016/j.jtcvs.2011.09.011) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3262077/)
+
+> Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+**Lower** · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output)
+
+The infection group had lower stimulated TNF production in the pre-bypass sample and at the day-one visit. P = 0.045 before bypass and P = 0.004 at day one. The plot includes available samples at each visit.
+
+- Children undergoing cardiac surgery with cardiopulmonary bypass at a US children’s hospital in 2005–2009 · Peripheral blood
+- 92 children in the clinical cohort. Samples were missing at some visits. · Before bypass and on the first postoperative day
+- The pre-bypass difference preceded surgery. Day-one classification totals differ within the report. A group contrast cannot be attributed to bypass alone.
+- Article and tables · Table 1, Figures 1 and 2, results on the timing of whole-blood assays
+
+- **Response measured** · [Mediator release · can include · TNF](index.html#network/fn.release-mediators~mol.tnf) · Stimulated output was lower in the later case group even before bypass. The response measurement and the later classification are linked, without random assignment to outcome. [mott-output](EVIDENCE.md#mott-output)
+
+Related questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="interferon-skin"></a>
+### How often did elevated lesion MxA normalize?
+
+[Open on the network](index.html#network/experiment/interferon-skin) · People · Controlled · Randomized groups
+
+**Condition** · Litifilimab in participants with elevated baseline lesion MxA
+
+**Reference** · Placebo in participants with elevated baseline lesion MxA
+
+[Furie 2019](SOURCES.md#30645203) · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/)
+
+> Catalog note · Part 2 included 12 adults with lupus. Table 2 gives their mean age as 41.8 years (SD 12.3). Only 11 had evaluable skin assessments. The volunteers described in Table 1 are a different population.
+
+> Checked against · [Trial report and Tables 1–2](https://www.jci.org/articles/view/124466/files/pdf)
+
+**Higher** · [Normalization of raised MxA staining in skin lesions](EVIDENCE.md#lilac-skin)
+
+Baseline lesional MxA was elevated in 6/7 treated participants and 3/4 controls. By week four, MxA had normalized in all but one of the six and none of the three. Blood response genes and lesional inflammation also declined. Descriptive comparison in the baseline-high subset. No between-group interval extracted.
+
+- Participants with systemic lupus and active skin involvement in an early trial also enrolling healthy volunteers · Blood and lesional skin
+- 11/12 participants with lupus had skin assessments, seven treated and four on placebo. Eight healthy volunteers contributed the skin reference range. · Baseline and week four in skin, separate blood assessments
+- The cutaneous measure concerns a small subset. Blood expression, skin protein, leukocyte infiltration and clinical response have different denominators. Local staining cannot identify the only source of interferon.
+- Article results and figures · Results and Figures 5–6, lupus cohort and skin comparisons
+
+- **Related readout** · [Plasmacytoid DC · expresses · BDCA2](index.html#network/cell.pdc~mol.bdca2) · More elevated skin MxA values normalized with treatment. The comparison concerns five of six versus none of three, not the number of BDCA2-positive cells. [lilac-skin](EVIDENCE.md#lilac-skin)
+- **Related readout** · [IFN-α · triggers · Type I IFN response](index.html#network/mol.ifna~fn.respond-to-type-i-interferon) · The tissue marker can reflect interferon activity without identifying the ligand or measuring the response to a specified amount. [lilac-skin](EVIDENCE.md#lilac-skin)
+
+Related questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="interferon-blood"></a>
+### A circulating protein and a gene score
+
+[Open on the network](index.html#network/experiment/interferon-blood) · People · Controlled · Randomized groups
+
+**Condition** · Principal litifilimab group with a high baseline signature
+
+**Reference** · Placebo group with a high baseline signature
+
+[Furie 2025](SOURCES.md#40488251) · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/) · [DOI](https://doi.org/10.1002/art.43271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750138/)
+
+**Lower** · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna)
+
+The ratio of geometric mean fold changes was 0.66 for the score and 0.22 for the protein. Respective 95% CIs 0.48 to 0.89 and 0.11 to 0.44.
+
+- Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples · Blood RNA and serum proteins
+- 94 with a high signature for the RNA comparison (49 versus 45) and 89 for serum interferon (48 versus 41) · Week 24
+- These two ratios characterize different quantities. Results apply to the selected high-signature group. The article includes other biomarkers and a separate cutaneous lupus group.
+- Article and tables · Table 1, part A, week 24
+
+- **Response measured** · [IFN-α · triggers · Type I IFN response](index.html#network/mol.ifna~fn.respond-to-type-i-interferon) · Both the serum interferon alpha and RNA score contrasts favored a lower value at week 24. The analysis sets differ and the trial changed the upstream target, so the two outcomes cannot establish mediation. [lilac-rna](EVIDENCE.md#lilac-rna)
+- **Related readout** · [Mediator release · can include · IFN-α](index.html#network/fn.release-mediators~mol.ifna) · The circulating concentration cannot isolate the rate of secretion. [lilac-rna](EVIDENCE.md#lilac-rna)
+- **Related readout** · [Plasmacytoid DC · releases · IFN-α](index.html#network/cell.pdc~mol.ifna) · These changes do not assign all circulating interferon to one source cell. [lilac-rna](EVIDENCE.md#lilac-rna)
+
+Related questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source) · [Cell-specific signal reception](ATLAS.md#interferon-response)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="receptor-hepcidin"></a>
+### What followed receptor blockade?
+
+[Open on the network](index.html#network/experiment/receptor-hepcidin) · People · Group comparison · Groups as treated
+
+**Condition** · Received tocilizumab with methotrexate
+
+**Reference** · Received placebo with methotrexate
+
+[Isaacs 2013](SOURCES.md#24295403) · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/) · [DOI](https://doi.org/10.1186/ar4397) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3978585/)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+**Lower** · [Early serum hepcidin change](EVIDENCE.md#measure-hepcidin)
+
+Hepcidin declined more in the tocilizumab group. The authors describe a difference by the first day. P &lt; .001 versus placebo. No between-group magnitude or confidence interval was extracted.
+
+- Adults with active rheumatoid arthritis, median age 57 in both groups · Serum
+- 132 randomized, 69 versus 63. One participant assigned placebo received tocilizumab from the start. The analysis used 70 versus 62. No day-one assay count was extracted. · Day 1 relative to baseline
+- The published grouping differs from random allocation. The plotted time series shows only the active group. A later rise in hemoglobin does not establish mediation by hepcidin.
+- Article results and figures · Results, baseline allocation and first paragraph on change over time, immediately before Figure 1
+
+- **Response measured** · [IL-6 receptor α · can induce · Hepcidin](index.html#network/mol.il6r~mol.hepcidin) · The comparison targets the IL-6 receptor and measures a day-one hepcidin response. One participant changed groups for the analysis. [measure-hepcidin](EVIDENCE.md#measure-hepcidin)
+- **Related readout** · [IL-6 receptor α · participates in · Signal reception](index.html#network/mol.il6r~fn.receive-signal) · Serum hepcidin is a downstream measurement. Receptor occupancy and individual cellular responses were not quantified by this comparison. [measure-hepcidin](EVIDENCE.md#measure-hepcidin)
+
+Related questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+
+<a id="f14"></a>
+## F14 · Systemic responses
+
+<a id="il6-iron"></a>
+### A hormone rises as circulating iron falls
+
+[Open on the network](index.html#network/experiment/il6-iron) · People · Over time · Before and after
+
+**Condition** · After an IL-6 infusion
+
+**Reference** · Before infusion in the same six people
+
+[Nemeth 2004](SOURCES.md#15124018) · [PMID 15124018](https://pubmed.ncbi.nlm.nih.gov/15124018/) · [DOI](https://doi.org/10.1172/JCI20945) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC398432/)
+
+> Catalog note · The human comparison in Figure 4 follows six volunteers over time. The separate oral iron series, liver experiments and animal comparisons are outside this selection.
+
+**Higher** · [Urinary hepcidin after IL-6](EVIDENCE.md#il6-hepcidin)
+
+Urinary hepcidin rose to 7.5 times baseline on average and later moved back toward baseline. Figure 4B shows the geometric mean. P &lt; .001 in the repeated-measures analysis.
+
+- Six healthy volunteers · Urine
+- Six volunteers · Two hours after the end of the infusion, with a later urine sample at 24 hours
+- Excretion is an indirect measure of hormone production. There was no concurrent placebo group.
+- Article results and figures · Results, human IL-6 study, Figure 4A–B
+
+**Lower** · [Serum iron and transferrin saturation after IL-6](EVIDENCE.md#il6-iron)
+
+Mean serum iron fell by 34% and transferrin saturation by 33% from baseline. Both P &lt; .001 in repeated-measures analyses. Figure 4C–D shows arithmetic means.
+
+- Six healthy volunteers · Serum
+- The same six volunteers · Two hours after the end of the infusion
+- Hepcidin was not independently varied. Concurrent changes do not identify mediation or predict a later hemoglobin value.
+- Article results and figures · Results, human IL-6 study, Figure 4C–D
+
+- **Input varied** · [IL-6 · can induce · Hepcidin](index.html#network/mol.il6~mol.hepcidin) · IL-6 was given and hepcidin was measured in urine. The comparison is with the person’s own baseline. [il6-hepcidin](EVIDENCE.md#il6-hepcidin)
+- **Response measured** · [Iron availability · affects load · Transferrin](index.html#network/fn.redistribute-iron~mol.transferrin) · Serum iron and transferrin saturation fell in the same six volunteers. The carrier concentration and its fractional saturation are distinct. [il6-iron](EVIDENCE.md#il6-iron)
+- **Related readout** · [Hepcidin · redistributes · Iron availability](index.html#network/mol.hepcidin~fn.redistribute-iron) · The intervention changed IL-6. Urinary hepcidin and serum iron changed together. This comparison did not vary hepcidin independently. [il6-iron](EVIDENCE.md#il6-iron)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="step-blood"></a>
+### Different responses over a series of blood draws
+
+[Open on the network](index.html#network/experiment/step-blood) · People · Controlled · Randomized groups
+
+**Condition** · Prednisone during pneumonia
+
+**Reference** · Placebo during pneumonia
+
+[Raess 2021](SOURCES.md#34031890) · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) · [DOI](https://doi.org/10.1002/jcph.1914) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242868/)
+
+**Mixed** · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins)
+
+Mean CRP was 46% lower across days 3, 5 and 7. The difference was no longer clear at discharge after day 7. Procalcitonin did not show a consistent group difference. P&lt;0.001 on each of days 3, 5 and 7 for CRP. P=0.548 at discharge.
+
+- Adults hospitalized with community-acquired pneumonia at seven Swiss hospitals · Blood
+- 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied. · Days 3, 5 and 7 and at discharge
+- The day 7 procalcitonin comparison depended on the statistical test. The two proteins have different responses to treatment.
+- Article and tables · Table 2 and Figure 2A,D
+
+**Higher** · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells)
+
+Counts were 33% higher on average across the post-baseline measurements. P&lt;0.001 at each visit.
+
+- Adults hospitalized with community-acquired pneumonia at seven Swiss hospitals · Blood
+- 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied. · Days 3, 5 and 7 and at discharge
+- An increase in circulating counts does not determine how many cells entered lung tissue or how well they functioned.
+- Article and tables · Table 2 and Figure 2C
+
+- **Response measured** · [Acute-phase response · can increase · CRP](index.html#network/fn.acute-phase~mol.crp) · Mean CRP was lower across days 3, 5 and 7. The contrast was unclear at later discharge. Treatment can alter a circulating marker independently of recovery. [step-proteins](EVIDENCE.md#step-proteins)
+- **Response measured** · [CRP · compared to · Procalcitonin](index.html#network/mol.crp~mol.pct) · The analyses compared both proteins. Unlike CRP, procalcitonin showed no consistent difference. The day-seven result depended on the analysis. [step-proteins](EVIDENCE.md#step-proteins)
+- **Response measured** · [Blood · sampled for · Neutrophil](index.html#network/site.blood~cell.neutrophil) · Higher neutrophil counts in blood do not measure cell recruitment into lung. [step-cells](EVIDENCE.md#step-cells)
+
+Related questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="iron-timing"></a>
+### When was the tracer given?
+
+[Open on the network](index.html#network/experiment/iron-timing) · People · Controlled · Randomized groups
+
+**Condition** · Delayed iron at day 28
+
+**Reference** · Immediate iron at day 0
+
+[Cusick 2016](SOURCES.md#27358418) · [PMID 27358418](https://pubmed.ncbi.nlm.nih.gov/27358418/) · [DOI](https://doi.org/10.3945/jn.116.233239) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4997284/)
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31263880/) · The published correction revises the method for calculating growth indices, two entries in Table 1 and wording in a later results paragraph. The estimates used here concern group summaries of incorporation and blood results in Figures 1–2 and the accompanying text. No corrected growth values or later associations are used.
+
+> Catalog note · The full Results and Figures 1–2 distinguish the assessment at each group’s start from the same-day comparison. Day 28 hemoglobin is reported in g/L in the abstract. The Results sentence labels the same numbers g/dL, inconsistent with the g/L threshold immediately afterward. This record uses the abstract unit and flags the conflict.
+
+> Checked against · [Publisher article, Results and Figures 1–2](https://www.sciencedirect.com/science/article/pii/S0022316623007058)
+
+**Higher** · [Iron incorporated into red cells near the start of supplementation](EVIDENCE.md#iron-tracer)
+
+Mean incorporation was 16.5% vs 7.9%. SE 1.7 and 0.5 percentage points, respectively. P &lt; .001.
+
+- Children aged 6–59 months in Kampala with malaria, anemia and elevated zinc protoporphyrin · Circulating red cells
+- 50 assigned to each group, 41 delayed and 46 immediate with the primary assessment · Each group assessed for incorporation of the label given at its own starting point
+- These means describe incorporation at each group’s own start. At the same study visit on day 28, the immediate group’s mean was 6.2% (SE 0.9), compared with 16.5% (SE 1.7) in the delayed group. Neither contrast measures illness.
+- Article results and figures · Results, flow paragraph and Figure 1. Results, Iron incorporation, comparisons at each start and at day 28.
+
+- **Response measured** · [Iron incorporation · seen later in · Red blood cell](index.html#network/fn.incorporate-iron~cell.red) · The study measured labeled iron in red cells. Each group contributed its own starting interval. Both absorption and incorporation affect this fraction. [iron-tracer](EVIDENCE.md#iron-tracer)
+- **Related readout** · [Transferrin · supplies iron · Iron incorporation](index.html#network/mol.transferrin~fn.incorporate-iron) · The tracer fraction does not distinguish transfer by the carrier from the other steps in absorption and use. [iron-tracer](EVIDENCE.md#iron-tracer)
+
+Related questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake) · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hepcidin-iron"></a>
+### When did the direction of the iron contrast change?
+
+[Open on the network](index.html#network/experiment/hepcidin-iron) · People · Controlled · Randomized groups
+
+**Condition** · Hepcidin antagonist during a shared inflammatory challenge
+
+**Reference** · Placebo during the same challenge
+
+[van Eijk 2014](SOURCES.md#25163699) · [PMID 25163699](https://pubmed.ncbi.nlm.nih.gov/25163699/) · [DOI](https://doi.org/10.1182/blood-2014-03-559484) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4208279/)
+
+> Catalog note · The main article supplies the prespecified nine-hour change and the later direction. The earlier meeting report tabulates the concentrations. Treat the two accounts as one trial.
+
+> Checked against · [Earlier meeting report, table of serum iron concentrations](https://ashpublications.org/blood/article/120/21/3452/84465/Randomized-Double-Blind-Placebo-Controlled-PK-PD)
+
+**Higher** · [Change in serum iron](EVIDENCE.md#lex-iron)
+
+The mean change from baseline was +15.9 µmol/L with lexaptepid and −8.3 µmol/L with placebo. SD 9.8 and 9.0 µmol/L, respectively. P &lt; .0001 for the group contrast.
+
+- Healthy young adult men in the Netherlands · Serum
+- 24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately. · Nine hours after the start of the challenge
+- The antagonist binds hepcidin. Total hormone measured in its presence need not reflect active hormone. This short physiological comparison cannot establish a lasting change in red cell production.
+- Article results and figures · Results, prespecified nine-hour comparison and Figure 1C
+
+**Lower** · [Serum iron at later visits](EVIDENCE.md#lex-late)
+
+Serum iron was lower with lexaptepid at both later visits. The earlier report gives means of 9.3 versus 13.7 µmol/L at 24 hours and 10.1 versus 17.4 µmol/L at 48 hours. Respective SDs were 5.83 versus 5.96 and 4.17 versus 3.96 µmol/L in the meeting report. No visit-specific interval for the treatment difference was extracted.
+
+- Healthy young adult men in the Netherlands · Serum
+- 24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately. · 24 and 48 hours after the start of the challenge
+- These are descriptive concentrations at later visits. The primary contrast used the change from baseline at nine hours. The same volunteers contributed to both reports.
+- Article results and figures · Results, late direction after Figure 1C. Earlier meeting report, table rows at 24 and 48 hours
+
+- **Input varied** · [Hepcidin · redistributes · Iron availability](index.html#network/mol.hepcidin~fn.redistribute-iron) · Hepcidin activity was antagonized. Iron rose relative to placebo at nine hours. Concentrations were lower in the treated group at 24 and 48 hours. This tests circulating availability over hours. [lex-iron](EVIDENCE.md#lex-iron) · [lex-late](EVIDENCE.md#lex-late)
+- **Related readout** · [Hepcidin · limits export · Ferroportin](index.html#network/mol.hepcidin~mol.ferroportin) · The study contrast did not quantify ferroportin on the cell surface. [lex-iron](EVIDENCE.md#lex-iron)
+
+Related questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake) · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="measure-times"></a>
+### Which changes were visible first?
+
+[Open on the network](index.html#network/experiment/measure-times) · People · Over time · Within a trial arm
+
+**Condition** · After tocilizumab with methotrexate
+
+**Reference** · Baseline in the active group as treated
+
+[Isaacs 2013](SOURCES.md#24295403) · [PMID 24295403](https://pubmed.ncbi.nlm.nih.gov/24295403/) · [DOI](https://doi.org/10.1186/ar4397) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3978585/)
+
+> Catalog note · MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only.
+
+**Lower** · [C-reactive protein and haptoglobin](EVIDENCE.md#measure-crp)
+
+Median changes in CRP and haptoglobin were downward by the first week. The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- 70 in the active group as analyzed. Counts for each marker at each visit were not extracted. · From baseline through week 1
+- These proteins have different functions. A fall in both does not show that all circulating proteins changed together.
+- Article results and figures · Results, changes over time and Figure 1, active group only
+
+**Higher** · [Blood hemoglobin](EVIDENCE.md#measure-hgb)
+
+Hemoglobin rose by week 4 and increased further through week 12. The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- 70 in the active group as analyzed. Counts for each marker at each visit were not extracted. · Weeks 4 and 12 relative to baseline
+- A hemoglobin concentration cannot determine how much iron entered developing red cells. The time course alone cannot identify mediation.
+- Article results and figures · Results, changes over time and Figure 1, active group only
+
+**Mixed** · [Ferritin and total iron-binding capacity](EVIDENCE.md#measure-ferritin)
+
+Ferritin fell while total iron-binding capacity increased during treatment. The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.
+
+- Adults with active rheumatoid arthritis, median age 57 in both groups · Blood
+- 70 in the active group as analyzed. Counts for each marker at each visit were not extracted. · Baseline through the first 12 weeks
+- These are different properties of blood. An acute-phase protein level cannot identify iron stores, and binding capacity differs from fractional saturation.
+- Article results and figures · Results, changes over time and Figure 1, active group only
+
+- **Response measured** · [Acute-phase response · can increase · CRP](index.html#network/fn.acute-phase~mol.crp) · The active group had a decline by week 1. This is a within-group trajectory. [measure-crp](EVIDENCE.md#measure-crp)
+- **Response measured** · [Acute-phase response · can increase · Haptoglobin](index.html#network/fn.acute-phase~mol.haptoglobin) · Haptoglobin also fell. The same treatment arm supplied both markers. Individual overlap at each visit is unclear. [measure-crp](EVIDENCE.md#measure-crp)
+- **Response measured** · [Acute-phase response · can increase · Ferritin](index.html#network/fn.acute-phase~mol.ferritin) · Ferritin fell while binding capacity rose. The assay cannot separate changes in iron stores from acute-phase effects. [measure-ferritin](EVIDENCE.md#measure-ferritin)
+- **Related readout** · [Iron incorporation · seen later in · Red blood cell](index.html#network/fn.incorporate-iron~cell.red) · The later hemoglobin rise is compatible with several processes. This study did not trace iron into red cells. [measure-hgb](EVIDENCE.md#measure-hgb)
+
+Related questions · [Early stability and later illness](ATLAS.md#pneumonia-course) · [Iron status and malaria during recovery](ATLAS.md#iron-long)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="post-vaccine-temperature"></a>
+### How many infants crossed the temperature threshold?
+
+[Open on the network](index.html#network/experiment/post-vaccine-temperature) · People · Controlled · Randomized groups
+
+**Condition** · Acetaminophen around vaccination
+
+**Reference** · Placebo around vaccination
+
+[Jackson 2011](SOURCES.md#21698100) · [PMID 21698100](https://pubmed.ncbi.nlm.nih.gov/21698100/) · [DOI](https://doi.org/10.1371/journal.pone.0020102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3117800/)
+
+> Catalog note · The main table, its footnote and the abstract disagree about the primary estimate and denominator. The table is used for the comparison. The abstract is reported alongside it.
+
+> Checked against · [AVIS registry results, analyzed temperature denominators](https://clinicaltrials.gov/study/NCT00325819?tab=results)
+
+**No clear difference** · [Temperature of at least 38 °C after immunization](EVIDENCE.md#avis-fever)
+
+Table 2 reports 14% versus 22%, relative risk 0.66. The abstract gives 25/176 versus 37/176 and a relative risk of 0.63. Table 2 gives 95% CI 0.41–1.01 and P = .053. The abstract gives 95% CI 0.40–1.01. Both intervals include 1.
+
+- Infants aged 16–42 weeks in the primary study analysis · Rectal temperature recorded in diaries
+- 374 randomized. The report analyzed 352 who received study product and returned a diary, 176 per group. Table 2 excludes one and two missing temperatures, leaving 175 versus 174. · First 32 hours after vaccination
+- The counts, denominators and estimated ratios are inconsistent across the report. The table and footnote anchor this comparison. The observation does not measure the hypothalamic response or vaccine effectiveness.
+- Article and tables · Figure 1, Table 2 primary row and missing-temperature footnote, compared with the abstract
+
+- **Related readout** · [Hypothalamus · coordinates · Fever generation](index.html#network/site.hypothalamus~fn.fever) · The temperature comparison was inconclusive. It does not localize a neural change. The abstract and primary table disagree about the estimate and denominator. [avis-fever](EVIDENCE.md#avis-fever)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)

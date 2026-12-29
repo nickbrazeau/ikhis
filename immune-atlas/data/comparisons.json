@@ -175,6 +175,13 @@
     "change": "A comparison of new events after lineage assessment could address durable recovery. It could not explain the infections already recorded at entry."
   },
   {
+    "id": "thymic-selection",
+    "host": "neonate-thymus-count",
+    "clinical": "neonate-thymus-illness",
+    "reading": "Only 46 of 105 children had paired counts. The six-month test falls inside the day 90 to month 12 infection window. Surgical complexity and earlier illness may influence the result.",
+    "change": "A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85."
+  },
+  {
     "id": "skin-barrier",
     "host": "P03-H1",
     "clinical": "P03-P8",
@@ -399,20 +406,6 @@
     "change": "A similar result for independently documented episodes within comparable household exposure histories would reduce those explanations."
   },
   {
-    "id": "early-signals",
-    "host": "P06-H2",
-    "clinical": "P06-P1",
-    "reading": "The blood test compares later symptoms among infected volunteers. Finnish surveillance counts laboratory diagnoses among kidney recipients and the wider population. Testing and admission thresholds can affect the latter comparison.",
-    "change": "Recorded symptoms among routinely tested people with positive results would align the clinical denominator more closely with the volunteer comparison."
-  },
-  {
-    "id": "airway-timing",
-    "host": "flu27-fluid",
-    "clinical": "fi-kt-admission",
-    "reading": "The nasal profiles follow a known starting time. Admission records start much later and can include influenza recorded as a secondary diagnosis. Admission dates cannot locate the first nasal change.",
-    "change": "Paired nasal and blood measurements aligned to symptom onset, including people never admitted, would indicate how much timing depends on severity."
-  },
-  {
     "id": "cell-recruitment",
     "host": "skin-neutrophils",
     "clinical": "lad-skin",
@@ -432,27 +425,6 @@
     "clinical": "lad-admissions",
     "reading": "The study measured surface protein after treatment and compared admissions with prior experience. Changed reporting and omission of early follow-up could make the admission rate appear lower.",
     "change": "A reduction sustained with the early period included and with the same admission definition before and after treatment would reduce those concerns."
-  },
-  {
-    "id": "interferon-response",
-    "host": "interferon-restricted",
-    "clinical": "lupus-adjustment",
-    "reading": "The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.",
-    "change": "Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed."
-  },
-  {
-    "id": "response-spread",
-    "host": "sepsis-output",
-    "clinical": "sepsis-secondary",
-    "reading": "Only 72 of 83 patients contributed to the early response comparison. Variation in production was visible without clear separation by later infection, and follow-up ended sooner for some patients.",
-    "change": "Stable separation among patients with comparable initial severity and time in care would strengthen the interpretation beyond variation alone."
-  },
-  {
-    "id": "signals-surgery",
-    "host": "mott-output",
-    "clinical": "mott-illness",
-    "reading": "The pre-bypass result comes before postoperative illness. A child’s underlying cardiac condition could affect both the response and the complexity of surgery.",
-    "change": "A similar difference within surgical complexity groups and among children with complete paired samples would weaken that explanation."
   },
   {
     "id": "synovial-cellularity",
@@ -502,13 +474,6 @@
     "clinical": "tonsil-episodes",
     "reading": "Effects on antibody secretion were measured in a laboratory comparison. Children selected for surgery because of recurrent episodes differ from those selected because of sleep apnea.",
     "change": "Functional measurements in the same tonsils, interpreted with age and surgical indication, would clarify whether the observed tissue architecture predicts secretion."
-  },
-  {
-    "id": "interferon-source",
-    "host": "lilac-rna",
-    "clinical": "lilac-registry",
-    "reading": "The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.",
-    "change": "Separate measures of cell abundance and signal production in the same participants would help localize the change."
   },
   {
     "id": "airway-inflammation",
@@ -707,13 +672,6 @@
     "change": "A cross-tabulation restricted to those with paired results would reveal whether missing functional tests account for the apparent discrepancy."
   },
   {
-    "id": "thymic-selection",
-    "host": "neonate-thymus-count",
-    "clinical": "neonate-thymus-illness",
-    "reading": "Only 46 of 105 children had paired counts. The six-month test falls inside the day 90 to month 12 infection window. Surgical complexity and earlier illness may influence the result.",
-    "change": "A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85."
-  },
-  {
     "id": "effector-memory",
     "host": "pandemic-cells",
     "clinical": "pandemic-illness",
@@ -726,13 +684,6 @@
     "clinical": "nkr-breakthrough",
     "reading": "Norwegian recipients changed response categories as results became available. The registry comparison concerns subsequent detection. It contains no measurements from the separate lymph node studies.",
     "change": "An association with detection under comparable testing schedules would reduce ascertainment concerns. Attributing it to a nodal response would still require paired tissue data."
-  },
-  {
-    "id": "recalled-secretion",
-    "host": "aiid-rbd",
-    "clinical": "aiid-entry",
-    "reading": "The cellular groups already differed before dose three. Previous illness and reporting behavior could contribute to their different follow-up even after adjustment for baseline antibody.",
-    "change": "A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself."
   },
   {
     "id": "older-influenza",
@@ -1236,7 +1187,7 @@
     "host": "matisse-transfer",
     "clinical": "matisse-primary-severe",
     "reading": "Transfer ratios use maternal and newborn samples at birth. The severe illness comparison uses randomized groups. Differences by interval to delivery also reflect which pregnancies ended earlier.",
-    "change": "Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed cord results after a different vaccine."
+    "change": "Earlier cord results and later illness in the same MATISSE infants at comparable gestational ages would clarify the role of transfer. PREPARE assessed newborn antibody after a different vaccine."
   },
   {
     "id": "placental-influenza",
@@ -1314,6 +1265,13 @@
     "clinical": "influenza-illness-time",
     "reading": "Marrow samples track changes after vaccination. The symptom analysis starts with confirmed infection and uses antibody around enrollment, sometimes after onset. It addresses duration among cases.",
     "change": "Earlier antibody results from the same compartment with consistent symptom follow-up would reduce concern that illness itself influenced the measured level."
+  },
+  {
+    "id": "recalled-secretion",
+    "host": "aiid-rbd",
+    "clinical": "aiid-entry",
+    "reading": "The cellular groups already differed before dose three. Previous illness and reporting behavior could contribute to their different follow-up even after adjustment for baseline antibody.",
+    "change": "A relationship with the individual change after boosting among people with comparable baseline responses would support a contribution from the booster response itself."
   },
   {
     "id": "zoster-recall",
@@ -1575,6 +1533,34 @@
     "change": "An independent series with samples predating the outbreak and the cutoff specified in advance would test whether the separation persists."
   },
   {
+    "id": "screening-context",
+    "host": "tb-pair",
+    "clinical": "tb-incident",
+    "reading": "Twenty-four of 94 definitive pairs disagreed. Clinical follow-up averaged 72.2 months with single testing and 38.7 with dual testing for the 9 of 121 versus 1 of 96 cases. Preventive care could also differ.",
+    "change": "Outcomes over a common interval with subsequent care documented would help distinguish longer observation from differences in management."
+  },
+  {
+    "id": "tb-retesting",
+    "host": "kim-change",
+    "clinical": "kim-disease",
+    "reading": "Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.",
+    "change": "Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event."
+  },
+  {
+    "id": "mycobacterial-records",
+    "host": "athens-positive",
+    "clinical": "kp-ntm-validation",
+    "reading": "The repeat screening study measures changing immune reactivity. In a separate review of nontuberculous disease, codes captured half of 18 confirmed cases. Neither proportion measures the other test’s accuracy.",
+    "change": "Independent clinical review of people with and without a code for the same disease would clarify how often ascertainment misses cases."
+  },
+  {
+    "id": "tb-ascertainment",
+    "host": "cortis-response",
+    "clinical": "stamp-survival",
+    "reading": "An entry immune test in one cohort and additional diagnostic testing during admission in another answer different questions. More diagnoses in the hospital trial accompanied an inconclusive difference in all-cause mortality.",
+    "change": "Cause-specific follow-up and the timing of care after diagnosis would clarify how additional detection might affect survival."
+  },
+  {
     "id": "gut-regulation",
     "host": "P02-H2",
     "clinical": "P02-P3",
@@ -1771,34 +1757,6 @@
     "change": "Remission measured before a common follow-up period, with subsequent infections linked to the same people, would help separate timing from treatment assignment."
   },
   {
-    "id": "screening-context",
-    "host": "tb-pair",
-    "clinical": "tb-incident",
-    "reading": "Twenty-four of 94 definitive pairs disagreed. Clinical follow-up averaged 72.2 months with single testing and 38.7 with dual testing for the 9 of 121 versus 1 of 96 cases. Preventive care could also differ.",
-    "change": "Outcomes over a common interval with subsequent care documented would help distinguish longer observation from differences in management."
-  },
-  {
-    "id": "tb-retesting",
-    "host": "kim-change",
-    "clinical": "kim-disease",
-    "reading": "Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.",
-    "change": "Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event."
-  },
-  {
-    "id": "mycobacterial-records",
-    "host": "athens-positive",
-    "clinical": "kp-ntm-validation",
-    "reading": "The repeat screening study measures changing immune reactivity. In a separate review of nontuberculous disease, codes captured half of 18 confirmed cases. Neither proportion measures the other test’s accuracy.",
-    "change": "Independent clinical review of people with and without a code for the same disease would clarify how often ascertainment misses cases."
-  },
-  {
-    "id": "tb-ascertainment",
-    "host": "cortis-response",
-    "clinical": "stamp-survival",
-    "reading": "An entry immune test in one cohort and additional diagnostic testing during admission in another answer different questions. More diagnoses in the hospital trial accompanied an inconclusive difference in all-cause mortality.",
-    "change": "Cause-specific follow-up and the timing of care after diagnosis would clarify how additional detection might affect survival."
-  },
-  {
     "id": "checkpoint-colitis",
     "host": "ipi-icos",
     "clinical": "checkpoint-overlap",
@@ -1863,10 +1821,10 @@
   },
   {
     "id": "graft-survivors",
-    "host": "bmt0201-count",
+    "host": "bmt0201-symptoms",
     "clinical": "bmt0201-first",
-    "reading": "Neutrophil recovery was five days earlier with peripheral blood. Infection follow-up covered 499 audited recipients. Among 152 of 195 eligible five-year survivors who responded, marrow recipients reported fewer symptoms and better well-being.",
-    "change": "Recovery dates and intervening illness linked to later function with losses documented would show how much survivor selection affects this contrast."
+    "reading": "Five years after assignment, marrow recipients who returned the survey reported fewer symptoms. The survey reached 152 of 195 eligible survivors from 551 randomized participants. First infections were assessed earlier in 499 audited recipients. The two estimates describe different populations.",
+    "change": "Individual event histories, later symptom scores and the reasons for missing follow-up would help separate recovery from selection of survivors."
   },
   {
     "id": "skin-resolution",
@@ -1904,13 +1862,6 @@
     "change": "An account of early deaths and missing specimens followed by outcomes after the measurement would clarify selection in the laboratory subgroup."
   },
   {
-    "id": "pneumonia-course",
-    "host": "step-proteins",
-    "clinical": "step-later",
-    "reading": "Mean CRP was 46% lower with prednisone across days 3, 5 and 7. More people in that group reported secondary infections by day 180. Treatment can affect CRP directly. The later endpoint spans several sites.",
-    "change": "Confirmed, dated episodes related to each person’s earlier marker change would distinguish an individual association from the group treatment contrast."
-  },
-  {
     "id": "sepsis-recovery",
     "host": "sepsis-reported",
     "clinical": "sepsis-rehab-death",
@@ -1944,20 +1895,6 @@
     "clinical": "pdmc-events",
     "reading": "Both groups had a reported mean of 11.0 g/dL at week 26. The earlier readmission and death comparison includes recurrent events and children who could never provide the final sample.",
     "change": "Serial concentrations before each admission and the number contributing final samples would clarify how similar end values arose after different courses."
-  },
-  {
-    "id": "iron-long",
-    "host": "iron-year-status",
-    "clinical": "iron-malaria-sma",
-    "reading": "The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.",
-    "change": "Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness."
-  },
-  {
-    "id": "iron-uptake",
-    "host": "iron-tracer",
-    "clinical": "iron-visits",
-    "reading": "The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.",
-    "change": "Common-day measures of hemoglobin and incorporation alongside illness recorded independently of visits would clarify these differences."
   },
   {
     "id": "enteric-growth",
@@ -2000,5 +1937,68 @@
     "clinical": "ulcer-amputation",
     "reading": "Among 52 people with amputations, 12 also had documented healing of the index ulcer. The procedures concerned other ulcers on the foot. Ten preceded and two followed index healing. The blood assay came from another study.",
     "change": "Repeated local measurements linked to each lesion and its perfusion would help distinguish wound-specific changes from overall health."
+  },
+  {
+    "id": "early-signals",
+    "host": "P06-H2",
+    "clinical": "P06-P1",
+    "reading": "The blood test compares later symptoms among infected volunteers. Finnish surveillance counts laboratory diagnoses among kidney recipients and the wider population. Testing and admission thresholds can affect the latter comparison.",
+    "change": "Recorded symptoms among routinely tested people with positive results would align the clinical denominator more closely with the volunteer comparison."
+  },
+  {
+    "id": "airway-timing",
+    "host": "flu27-fluid",
+    "clinical": "fi-kt-admission",
+    "reading": "The nasal profiles follow a known starting time. Admission records start much later and can include influenza recorded as a secondary diagnosis. Admission dates cannot locate the first nasal change.",
+    "change": "Paired nasal and blood measurements aligned to symptom onset, including people never admitted, would indicate how much timing depends on severity."
+  },
+  {
+    "id": "interferon-response",
+    "host": "interferon-restricted",
+    "clinical": "lupus-adjustment",
+    "reading": "The expression pattern concerns cell populations from eight donors. The clinical comparison concerns people with lupus whose other illnesses and care histories alter admission estimates.",
+    "change": "Persistence of the cell-specific pattern across independent donors would support the cellular finding. A clinical link would still require measurements in the people followed."
+  },
+  {
+    "id": "response-spread",
+    "host": "sepsis-output",
+    "clinical": "sepsis-secondary",
+    "reading": "Only 72 of 83 patients contributed to the early response comparison. Variation in production was visible without clear separation by later infection, and follow-up ended sooner for some patients.",
+    "change": "Stable separation among patients with comparable initial severity and time in care would strengthen the interpretation beyond variation alone."
+  },
+  {
+    "id": "signals-surgery",
+    "host": "mott-output",
+    "clinical": "mott-illness",
+    "reading": "The pre-bypass result comes before postoperative illness. A child’s underlying cardiac condition could affect both the response and the complexity of surgery.",
+    "change": "A similar difference within surgical complexity groups and among children with complete paired samples would weaken that explanation."
+  },
+  {
+    "id": "interferon-source",
+    "host": "lilac-rna",
+    "clinical": "lilac-registry",
+    "reading": "The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.",
+    "change": "Separate measures of cell abundance and signal production in the same participants would help localize the change."
+  },
+  {
+    "id": "pneumonia-course",
+    "host": "step-proteins",
+    "clinical": "step-later",
+    "reading": "Mean CRP was 46% lower with prednisone across days 3, 5 and 7. Secondary infections were recorded for more people in that group by day 180. Treatment can affect CRP directly. The later endpoint spans several sites.",
+    "change": "Confirmed, dated episodes related to each person’s earlier marker change would distinguish an individual association from the group treatment contrast."
+  },
+  {
+    "id": "iron-long",
+    "host": "iron-year-status",
+    "clinical": "iron-malaria-sma",
+    "reading": "The late marker comparison includes 66 of 77 children assigned after severe malarial anemia. The interval for the malaria rate ratio allows substantial differences in either direction. Some events preceded the marker.",
+    "change": "Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness."
+  },
+  {
+    "id": "iron-uptake",
+    "host": "iron-tracer",
+    "clinical": "iron-visits",
+    "reading": "The incorporation comparison lists the delayed group first. The iron label was given at day 28 versus day zero, at different stages of recovery. The visit table reverses group order and includes noninfectious problems.",
+    "change": "Common-day measures of hemoglobin and incorporation alongside illness recorded independently of visits would clarify these differences."
   }
 ]

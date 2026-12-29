@@ -1,12 +1,12 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 155 interventions. 135 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 157 interventions. 135 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -21,13 +21,13 @@ These labels describe the highlighted results only. Two results can come from di
 
 ## Coverage against a clinical reference
 
-The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 192 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
+The atlas has named entries matching **43 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 191 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
 
 [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) includes agent-specific assessments. The row links below identify names in the classification table. They carry no risk grade, recommendation or assertion about a particular route or indication.
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Targeted immunomodulatory drug](#tx-pt.targeted-immunomodulator) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab) · [Mepolizumab](#tx-pt.mepolizumab) · [Selnoflast](#tx-pt.selnoflast)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon beta-1a](#tx-drug.ifnb1a) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Targeted immunomodulatory drug](#tx-pt.targeted-immunomodulator) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Lexaptepid](#tx-drug.lexaptepid) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab) · [Mepolizumab](#tx-pt.mepolizumab) · [Selnoflast](#tx-pt.selnoflast)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Plerixafor](#tx-drug.plerixafor) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -38,7 +38,7 @@ The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1,
 - **Vaccines against bacterial disease** — [BCG vaccination](#tx-pt.bcg) · [Childhood pertussis vaccination](#tx-pt.pertussis) · [H4:IC31 vaccine candidate](#tx-pt.h4) · [Haemophilus influenzae type b conjugate vaccine](#tx-pt.hib) · [Meningococcal serogroup C immunization](#tx-pt.menc) · [Meningococcal vaccination](#tx-pt.meningococcal) · [Oral cholera vaccine](#tx-pt.oral-cholera-vaccine) · [Pneumococcal conjugate vaccine](#tx-pt.pneumococcal-conjugate-vaccine) · [Pneumococcal polysaccharide vaccine](#tx-pt.pneumococcal-polysaccharide-vaccine) · [Pneumococcal vaccine](#tx-pt.pneumococcal-vaccine) · [Tetanus toxoid vaccination](#tx-pt.tetanus) · [Toxoid immunization](#tx-pt.toxoid)
 - **Other vaccines** — [Childhood varicella vaccination](#tx-pt.varicella) · [Hepatitis B vaccine](#tx-pt.hepatitis-b-vaccine) · [Human papillomavirus vaccination](#tx-pt.hpv-vaccine) · [Inactivated varicella-zoster virus vaccine](#tx-pt.inactivated-vzv-vaccine) · [Live attenuated zoster vaccine](#tx-pt.live-zoster-vaccine) · [Measles, mumps and rubella vaccination](#tx-pt.mmr) · [Rabies vaccination as an immune probe](#tx-pt.rabies-vaccine) · [Recombinant zoster vaccine (adjuvanted gE subunit)](#tx-pt.recombinant-zoster-vaccine) · [RTS,S malaria vaccination](#tx-pt.rtss) · [Tick-borne encephalitis vaccine](#tx-pt.tick-borne-encephalitis-vaccine) · [Yellow fever vaccination](#tx-pt.yellow-fever-vaccine)
 - **Diagnostic and experimental probes** — [Additional vaccine dose](#tx-pt.booster) · [Diagnostic vaccine challenge](#tx-pt.diagnostic-vaccine-challenge) · [Ex vivo stimulation with a microbial preparation](#tx-pt.ex-vivo-microbial-stimulation) · [Ex vivo stimulation with interferon beta](#tx-pt.ex-vivo-interferon-beta) · [Non-infectious skin blister challenge (cantharidin)](#tx-pt.cantharidin-blister-challenge) · [Pilocarpine](#tx-drug.pilocarpine) · [Vaccination with a new antigen](#tx-pt.new-antigen-vaccination)
-- **Allergen exposure and nutrition** — [Child nutrition support](#tx-pt.nutrition) · [Early peanut exposure in a prevention trial](#tx-pt.peanut-early) · [Fucose supplementation](#tx-pt.fucose) · [Grass pollen immunotherapy](#tx-pt.grass) · [House dust mite allergen immunotherapy](#tx-pt.mite-allergen) · [Iron supplementation](#tx-pt.iron) · [Peanut oral immunotherapy](#tx-pt.peanut-oit) · [Zinc supplementation](#tx-pt.zinc)
+- **Allergen exposure and nutrition** — [Child nutrition support](#tx-pt.nutrition) · [Early peanut exposure in a prevention trial](#tx-pt.peanut-early) · [Fucose supplementation](#tx-pt.fucose) · [Grass pollen immunotherapy](#tx-pt.grass) · [House dust mite allergen immunotherapy](#tx-pt.mite-allergen) · [Iron supplementation](#tx-pt.iron) · [Dietary pectin supplementation](#tx-pt.pectin) · [Peanut oral immunotherapy](#tx-pt.peanut-oit) · [Zinc supplementation](#tx-pt.zinc)
 - **Supportive care, activity and environment** — [Acetaminophen](#tx-drug.acetaminophen) · [Aspirin](#tx-pt.aspirin) · [Exercise exposure](#tx-pt.exercise) · [Rehabilitation after illness](#tx-pt.rehab) · [Structured post-discharge care](#tx-pt.case-management) · [Water, sanitation and hygiene intervention](#tx-pt.wash)
 
 ## Signals between cells
@@ -286,7 +286,18 @@ The vaccine visit preceded a change in treatment. Over full follow-up both group
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 33 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 10 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 14 HOST · 8 PATHOGEN · 0 context
+
+<a id="tx-drug.lexaptepid"></a>
+### Lexaptepid
+
+A hepcidin antagonist changed serum iron in a short randomized comparison. The nine-hour change and the later levels have different directions.
+
+- **HOST** · Direct comparison · [Change in serum iron](EVIDENCE.md#lex-iron) · NCT01522794
+  - Healthy young adult men in the Netherlands · Lexaptepid versus placebo during the same inflammatory challenge
+- **PATHOGEN** · No directly indexed observation in this edition.
+
+[All indexed observations](DICTIONARY.md#drug.lexaptepid) · 2 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.tralokinumab"></a>
 ### Tralokinumab (anti-IL-13)
@@ -324,6 +335,7 @@ A randomized comparison in mild asthma measured cell numbers. A second report us
 - **HOST** · Direct comparison · [Airway tissue eosinophils](EVIDENCE.md#il5-airway) · FLOOD-PAGE-MILD
   - Participants with mild asthma in a 20-week trial · Mepolizumab versus placebo, comparing change from baseline
 - **PATHOGEN** · No directly indexed observation in this edition.
+- IDSA · Supplementary Table 2, row 24 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#pt.mepolizumab) · 12 HOST · 0 PATHOGEN · 0 context
 
@@ -444,7 +456,7 @@ The count fell early during treatment. Infection rates count repeated events ove
 A preoperative study measured activation during ipilimumab treatment. A separate clinical series started with diarrhea and testing among treated patients.
 
 - **HOST** · Treated series · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos) · PMID-20460488
-  - Adults with localized bladder cancer receiving preoperative ipilimumab · After therapy versus baseline or comparison tissue
+  - Adults with localized bladder cancer receiving preoperative ipilimumab · Blood after therapy versus pretreatment in the same cohort. Tumor tissue after therapy versus untreated tissue.
 - **PATHOGEN** · Shared background · [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi) · MSK-CHECKPOINT-DIARRHEA
   - Checkpoint-treated patients with new diarrhea who underwent stool testing at a US cancer center · Diagnostic results among symptomatic tested patients
 - Population · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
@@ -457,7 +469,7 @@ A preoperative study measured activation during ipilimumab treatment. A separate
 The blood and tissue study used ipilimumab in bladder cancer. Both melanoma treatment groups received it and only one group received nivolumab as well.
 
 - **HOST** · Treated series · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos) · PMID-20460488
-  - Adults with localized bladder cancer receiving preoperative ipilimumab · After therapy versus baseline or comparison tissue
+  - Adults with localized bladder cancer receiving preoperative ipilimumab · Blood after therapy versus pretreatment in the same cohort. Tumor tissue after therapy versus untreated tissue.
 - **PATHOGEN** · Shared background · [Urinary tract infection in the table of treatment-related events](EVIDENCE.md#ipi-urinary) · NCT02731729
   - Adults with advanced melanoma after progression on PD-1 blockade, studied at four US institutions. · Groups by treatment received among 20 randomized participants
 - Population · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
@@ -736,7 +748,7 @@ The trial assigned an interruption around vaccination. A rise in binding antibod
   - Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Assigned temporary interruption versus continuation of methotrexate
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-[All indexed observations](DICTIONARY.md#pt.methotrexate) · 43 HOST · 11 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.methotrexate) · 47 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-drug.mmf"></a>
 ### Mycophenolate mofetil
@@ -1995,6 +2007,17 @@ The larger Kampala study assessed iron markers and recorded malaria in the same 
 
 [All indexed observations](DICTIONARY.md#pt.iron) · 14 HOST · 7 PATHOGEN · 0 context
 
+<a id="tx-pt.pectin"></a>
+### Dietary pectin supplementation
+
+Two reports from the same dietary trial describe permeability, secretory antibodies and fecal profiles. They share participants.
+
+- **HOST** · Direct comparison · [Colonic and whole-gut permeability by timed urinary probe ratio](EVIDENCE.md#pectin-passage) · NCT02376270
+  - Healthy adults aged 18–40 and 65–75 · Pectin versus placebo, compared separately within each age stratum
+- **PATHOGEN** · No directly indexed observation in this edition.
+
+[All indexed observations](DICTIONARY.md#pt.pectin) · 3 HOST · 0 PATHOGEN · 0 context
+
 <a id="tx-pt.peanut-oit"></a>
 ### Peanut oral immunotherapy
 
@@ -2035,7 +2058,7 @@ The malaria trial measured average change in creatinine and newly developing inj
   - Malaysian patients aged 12–96 with knowlesi malaria of any severity · Acetaminophen versus no acetaminophen alongside antimalarial care
 - Population · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
 
-[All indexed observations](DICTIONARY.md#drug.acetaminophen) · 4 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.acetaminophen) · 5 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.aspirin"></a>
 ### Aspirin

@@ -65,26 +65,32 @@ Existing resources already describe [vaccine signatures](https://pubmed.ncbi.nlm
 
 The distinctive contribution worth testing is whether a reader can trace **where evidence for a response ends and evidence for a clinical consequence begins**. This includes finding a missing comparison, recognizing an invalid connection, or identifying nearly identical studies with genuinely different results. The [source review](SOURCE_REVIEW.md) describes nearby work and the limits of this novelty assessment.
 
-## The first function map
+<a id="the-first-function-map"></a>
+
+## The current function map
 
 **A function is a capability of a human system.** Give it a verb and an object. “Recruit cells into tissue” is a function. A chemokine is a possible contributor, a blood cell count is a measurement, a biopsy is a sample, and an infection is an event. The dictionary should let a reader navigate among them without making them interchangeable.
 
-The map asks what must be available before an immune response, how a response is organized, what it accomplishes and how the person recovers. These activities can occur concurrently and recur. The twelve families are proposed organizing categories. They are open to revision and carry no claim to exhaust human immunology.
+The map asks what must be available before an immune response, how a response is organized, what it accomplishes and how the person recovers. These activities can occur concurrently and recur. The [family review](../immune-atlas/FAMILIES.md) records how the first twelve families became fourteen in edition 0.6.0. They remain open to revision.
+
+Give a capability its own family when it answers a distinct physiological question, human comparisons can distinguish it from its neighbors and readers need more than one route into it. A new cell type, assay or disease can often use an existing branch. Keep examples that disagree and distinguish a missing experiment from a missing capability. Retain stable identifiers for continuing families and record moves, retired concepts and unresolved boundaries at each review.
 
 | Family | Capability | Examples of narrower questions | Distinction worth preserving |
 |---|---|---|---|
 | F01 · Renewal | Supply and maintain immune cells | Produce mature cells, replenish a depleted population, maintain a repertoire | Cell production, survival, movement and measured abundance |
 | F02 · Interfaces | Maintain physical and chemical barriers | Maintain skin permeability, preserve mucosal integrity, clear material from a surface | Physical integrity, local secretions, colonization and disease |
-| F03 · Sensing | Detect changes in the tissue environment | Distinguish a signal of tissue damage from one of microbial exposure | Presence of a sensor, evidence of recognition and the downstream response |
-| F04 · Coordination | Communicate and position immune responses | Release mediators, recruit cells, retain them locally, organize cell contact | RNA, secreted protein, recipient activity and movement between compartments |
+| F03 · Sensing and inflammation | Detect change and initiate inflammation | Recognize a stimulus, respond to injury, compare repeat exposures | Sensor abundance, recognition, inflammatory output and durable memory |
+| F04 · Cell traffic | Position cells in the body | Circulate, adhere, cross a vessel, remain in a tissue or form local contacts | A chemokine gradient, directed movement, local abundance and residence |
 | F05 · Presentation | Capture, process and present antigen | Present antigen at a cell surface, support recognition by a lymphocyte | Abundance of machinery, displayed material and functional recognition |
 | F06 · Selection | Select, expand and differentiate responding cells | Select a clone, expand a population, acquire an effector state | Relative frequency, absolute expansion, lineage and specificity |
-| F07 · Extracellular clearance | Mark, ingest and clear extracellular material | Activate complement, coat particles, engulf material, remove debris | Binding, deposition, uptake and completed clearance |
+| F07 · Complement and clearance | Mark, ingest and clear extracellular material | Activate complement, coat particles, engulf dying cells, filter material | Complement activity, deposition, uptake and completed clearance |
 | F08 · Cellular control | Recognize and remove abnormal cells | Recognize an altered cell, deliver an effector response, remove the target | Expression of effector molecules, measured activity and tissue outcome |
 | F09 · Antibody function | Produce and deploy antibodies | Generate antibodies, sustain secretion, bind, neutralize or recruit other effectors | Endogenous production, passive replacement, binding and measured function |
 | F10 · Memory | Maintain and recall a response | Retain recognition, mount a response on re-exposure, recover recall after treatment | A response at one visit, persistence, recall and clinical protection |
-| F11 · Regulation | Set limits on immune activation | Maintain tolerance to self, regulate mucosal inflammation, limit collateral injury | Control of inflammation, immune tolerance to an antigen and control of infection |
-| F12 · Recovery | Limit damage and restore tissue function | Resolve inflammation, preserve organ function during illness, repair injury | Falling inflammatory markers, reduced infection burden and functional recovery |
+| F11 · Regulation and tolerance | Set limits on immune activation | Restrain activation, maintain tolerance to self, change allergen reactivity | Broad restraint, antigen-specific tolerance and preserved tissue function |
+| F12 · Repair and recovery | Limit damage and restore tissue function | Resolve inflammation, preserve organ function during illness, repair injury | Falling inflammatory markers, reduced infection burden and functional recovery |
+| F13 · Signal exchange | Send and receive immune signals | Release a mediator, engage a receptor, change a recipient cell’s activity | RNA in the producer, secreted protein, receptor binding and recipient response |
+| F14 · Systemic responses | Adjust blood proteins, iron availability and body temperature | Mount an acute-phase response, redistribute iron, generate fever | Blood concentrations, subsequent use of iron, a temperature reading and recovery of function |
 
 This is a **human physiology index**. Link narrower concepts to the appropriate [Gene Ontology aspect](https://www.geneontology.org/docs/ontology-documentation/), [cell type](https://obofoundry.org/ontology/cl.html) and [anatomical site](https://obofoundry.org/ontology/uberon.html) where justified. A broad family need not have a single ontology code. The [cross-tissue immune atlas](https://pubmed.ncbi.nlm.nih.gov/35549406/) illustrates why cell identity and tissue context belong together.
 

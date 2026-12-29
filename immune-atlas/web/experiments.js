@@ -213,6 +213,28 @@ const hostEvidence=(()=>{
       <a class="ex-open" href="${familyLink(x.family)}">More from ${esc(regions.get(x.family).title)} ${icon("arrow")}</a>`;
     return {...summary,title:x.title,body,kind:x.group,family:x.family,experiment:x};
   }
+  function functionGuide(){
+    const levels=["Controlled input or response","Other designs only","Related measurements only","No experiment mapped"];
+    const groups=levels.map(()=>[]);
+    for(const f of families){
+      for(const k of f.branches.flatMap(b=>b.functions)){
+        const r=data.function_coverage[k];
+        groups[r.varied+r.response?0:r.other?1:r.related?2:3].push(k);
+      }
+    }
+    const earlier=new Set(followup.filter(r=>edition.earlier.includes(r.timing)&&O.get(r.measurement).arm==="HOST")
+      .flatMap(r=>r.questions.map(k=>Q.get(k).family)));
+    const missing=families.filter(f=>!earlier.has(f.id));
+    return `<h2>Where experiments meet the diagram</h2>
+      <p>${groups[0].length} of ${Object.keys(data.function_coverage).length} functions touch a link with a varied input or
+      measured response in a controlled comparison. A study may measure only the other end of a link.
+      Choose a function to check the evidence. An empty link can still have background reading.</p>
+      ${join(groups,(items,i)=>`<details class="function-coverage"><summary>${levels[i]} · ${items.length}</summary>
+        <div class="map-cloud">${join(items,k=>`<a class="map-chip" href="#network/${k}">${nodes.get(k).family} · ${esc(label(k))}</a>`)}</div></details>`)}
+      ${missing.length?`<p>In ${missing.map(f=>`<a href="#family/${f.id}">${esc(f.name)}</a>`).join(" and ")},
+        no question includes a HOST measurement classified as earlier, updated during follow-up or examined among later cases.
+        <a href="#followup">Check timing and participant linkage</a>.</p>`:""}`;
+  }
   function coverageTable(){
     const rows=data.experiment_coverage, stats=rows.at(-1);
     const nav=(n,state)=>n?`<a href="#network/experiments${esc(query(state))}">${n}</a>`:"0";
@@ -233,9 +255,9 @@ const hostEvidence=(()=>{
       <p>Controlled includes paired and parallel controls and assigned groups. Unclear counts comparisons with a null or
       inconclusive result. They can overlap. Marked links have a varied input or measured response in that selection.
       Source records include articles and trial registry results. Sources and links can appear in several families.</p>
-      <p>On the <a href="#network/paths">twelve reading paths</a>, ${pathEdges.filter(controlled).length} of ${pathEdges.length}
+      <p>On the <a href="#network/paths">${net.paths.length} reading paths</a>, ${pathEdges.filter(controlled).length} of ${pathEdges.length}
       distinct steps have a varied input or a measured response in a controlled comparison.
-      Each path includes two results to read together.</p>`;
+      Each path includes two results to read together.</p>${functionGuide()}`;
   }
   function csv(){
     const fields=["experiment_id","family","title","system","comparator_type","design","condition","reference",

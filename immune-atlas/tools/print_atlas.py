@@ -457,7 +457,7 @@ class Book:
         sections = (
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
-            ("families", "The twelve families", "Anatomy, physiology and a worked comparison in each chapter"),
+            ("families", f"The {len(self.F)} families", "Anatomy, physiology and a worked comparison in each chapter"),
             ("experiments", "Human experiments", f"{len(self.experiments)} HOST comparisons and the map links they inform"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
             ("events", "Infections and outcomes", f"{len(self.topics)} clinical topics and their roles in the studies"),
@@ -510,6 +510,7 @@ class Book:
                   "a different reading depth from their source.", SANS, 9.9, SUB)
         self.store(page)
         self.family_index()
+        self.function_guide()
 
     def citation_tokens(self, oids, long=False):
         for oid in oids:
@@ -575,13 +576,13 @@ class Book:
             overview.line("experiment-family." + fid,
                           f"{fid}    {f['name']}   ·   {len(xs)} comparisons   /   {n} results",
                           SANS, 10.2, GREEN, after=0)
-            overview.rule(pad=3.4)
+            overview.rule(pad=2.9)
         overview.gap(10)
         reports = {self.O[k]["source"] for k in self.experiment_for}
         overview.para(f"{len(self.experiments)} selected comparisons cover {len(self.experiment_for)} results "
                       f"from {len(reports)} source records. Multiple results can come from the same people. "
                       "A study reference can be reused across related links.", SANS, 9.65, SUB, after=8)
-        overview.line("path-examples", "Explore two results on each of the twelve paths", BOLD, 9.6, GREEN)
+        overview.line("path-examples", "Explore two results on each reading path", BOLD, 9.6, GREEN)
         self.store(overview)
         self.path_examples(section, net, names, verbs)
         for fid, f in self.F.items():
@@ -694,17 +695,16 @@ class Book:
 
     def family_index(self):
         p = Page("Part I   /   Functions", "Family index")
-        p.mark("families", "I. Twelve families", 0)
-        p.heading("Part I   /   Functions", "The twelve families",
-                  "Each chapter opens with an anatomical comparison. H and P count distinct HOST and "
-                  "PATHOGEN observations within the family. A common record can inform several questions.")
-        p.gap(12)
+        p.mark("families", f"I. The {len(self.F)} families", 0)
+        p.heading("Part I   /   Functions", f"The {len(self.F)} families",
+                  "H and P count distinct HOST and PATHOGEN observations within each family.")
+        p.line("function-guide", "How the functions fit together", BOLD, 9.6, GREEN, after=7)
         cols = [(0, "Family"), (367, "Questions"), (436, "H"), (463, "P"), (494, "Page")]
         for x, text in cols:
             p.at(x, p.h, text, BOLD, 8, SUB)
         p.gap(15)
         for k, f in self.F.items():
-            p.rule(pad=4.7)
+            p.rule(pad=3.1)
             qs = self.family_questions[k]
             arms = Counter(self.O[i]["arm"] for i in build.family_results(k, self.data))
             p.at(0, p.h + 1.6, k, BOLD, 8.7, GREEN, "f." + k)
@@ -714,13 +714,37 @@ class Book:
             p.ref(WIDTH, p.h + 1, "f." + k, 9.4)
             p.gap(17)
             p.para(build.tissue_section(self.C[k])["anatomy"]["place"], SANS, 9.35, SUB, x=31)
-        p.rule(pad=7)
-        p.gap(4)
-        p.para("Color is a reading aid. H denotes an imposed change or defined test. P denotes a clinical "
-               "observation with naturally encountered illness or follow-up. C identifies context such as "
-               "a tissue map. Evidence references beginning with E point to individual observations. "
-               "Worked comparisons explain the limits of selected contrasts. Formal pairwise review remains open.", SANS, 10, SUB)
+        p.rule(pad=6)
+        p.para("Families can share observations. Follow an E number to a single result or select a "
+               "chapter for its tissue guide and worked comparison.", SANS, 10, SUB)
         self.store(p)
+
+    def function_guide(self):
+        counts = self.data["function_coverage"]
+        names = {n["id"]: n["name"] for n in self.data["network"]["nodes"]}
+        items = []
+        for k, f in self.F.items():
+            panel = Panel()
+            panel.mark("branches." + k)
+            panel.rule(GREEN, 1, 2)
+            panel.gap(4)
+            panel.line("f." + k, k + "   /   " + f["name"], HEAVY, 12.3, GREEN, after=7)
+            for b in f["branches"]:
+                panel.para(b["title"], BOLD, 9.7, after=2)
+                panel.para(b["reading"], SANS, 9.5, after=3)
+                panel.tokens(((names[key], "t." + key, GREEN) for key in b["functions"]), 8.6, after=4)
+            items.append((k, panel))
+
+        def heading(page):
+            page.mark("function-guide", "How the functions fit together", 1)
+            touched = sum(bool(r["varied"] or r["response"]) for r in counts.values())
+            page.heading("Reading the network", "How the functions fit together",
+                         f"Select a family for its chapter or a function for its definition. "
+                         f"{touched} of {len(counts)} functions touch a link with a varied input or measured "
+                         "response in a controlled comparison. The measurement can concern the other endpoint. "
+                         "Each dictionary entry shows the coverage of its own links.")
+        self.pack("Part I   /   Functions", items, heading,
+                  lambda a, b: f"Functions   /   {a} to {b}", separation=11)
 
     def chapter(self, k):
         f, ch = self.F[k], self.C[k]
@@ -740,7 +764,8 @@ class Book:
             b.para(section["source_limit"], BOLD, 8.9, ORANGE, after=6)
         b.tokens(self.citation_tokens(section["observations"]), 8.2, after=0)
         p.shade(b, PALE, 15)
-        p.gap(16)
+        p.gap(9)
+        p.line("branches." + k, "Functions in this family", BOLD, 9, GREEN, after=12)
         p.at(0, p.h, "QUESTIONS IN THIS CHAPTER", BOLD, 8.3, GREEN)
         jump = "Read the evidence overview   →"
         p.at(WIDTH - width(jump, BOLD, 8.3), p.h, jump, BOLD, 8.3, GREEN, "summary." + k)
@@ -1244,6 +1269,14 @@ class Book:
                 b = Panel(WIDTH - 20)
                 b.para("Full question   /   " + q["link"], BOLD, size * .94, GREEN, after=3)
                 b.para(self.info["links"][q["link"]], SANS, size * .91)
+                if q.get("scope_note"):
+                    b.gap(4)
+                    b.para(q["scope_note"], SANS, size * .91, ORANGE)
+                if q.get("paired_with"):
+                    other = q["paired_with"]
+                    b.gap(4)
+                    b.line("q." + other, "Same two featured results   /   " + self.Q[other]["name"],
+                           BOLD, size * .88, GREEN)
                 if q["source_limit"]:
                     b.gap(4)
                     b.para(q["source_limit"], BOLD, size * .89, ORANGE)
@@ -1464,6 +1497,19 @@ class Book:
         p.para(t["label"], HEAVY, 11.35, leading=14, after=2)
         p.para("   /   ".join((t["type"].upper(), t["origin"], k)), BOLD, 7.75, GREEN, after=3)
         p.para(t["definition"], SANS, 9.75, after=3)
+        if k == "fn.limit-damage":
+            p.pair("Earlier entry", "Injury limitation also covered restraint of activation. "
+                   "The two need separate measurements.", link="t.fn.limit-activation", color=GREEN)
+        if k in self.data["function_coverage"]:
+            r = self.data["function_coverage"][k]
+            p.pair("Map links", f"{sum(r.values())} connected. A controlled comparison varied the input on "
+                   f"{r['varied']} and measured a response on {r['response']} more. "
+                   f"Other designs {r['other']}  ·  Related only {r['related']}  ·  Unmapped {r['unmapped']}.",
+                   link="branches." + t["parent"], color=GREEN)
+        if t.get("gap"):
+            use = t["gap"]["question"]
+            p.pair("Open question", t["gap"]["reason"], color=SUB)
+            p.line("q." + use, self.Q[use]["name"], BOLD, 9, GREEN)
         p.pair("Distinguish", t["apart"])
         p.pair("Also called", "  ·  ".join(t["aliases"]), color=SUB)
         parent = t.get("parent")
@@ -1627,7 +1673,7 @@ class Book:
         p.gap(15)
         for k in [*self.F, None]:
             reports = build.family_sources(k, self.data, self.O, self.S) if k else list(self.S.values())
-            p.rule(pad=4.3)
+            p.rule(pad=3.1)
             p.at(0, p.h, self.F[k]["name"] if k else "All distinct reports", BOLD, 9.25,
                  GREEN if k else INK, "f." + k if k else None)
             for pos, count in zip(xs, build.population_counts(reports)):
@@ -1671,7 +1717,7 @@ class Book:
         p.gap(15)
         for row in [*review["families"], dict(total=n, **counts)]:
             k = row.get("id")
-            p.rule(pad=4)
+            p.rule(pad=3.2)
             p.at(0, p.h, self.F[k]["name"] if k else "All distinct results", BOLD, 9.4,
                  GREEN if k else INK, "f." + k if k else None)
             for pos, label in zip(xs, ("total", "article", "additional", "abstract")):
@@ -1679,12 +1725,10 @@ class Book:
                 p.at(pos - width(val, face, 9.4), p.h, val, face, 9.4)
             p.gap(14)
         p.rule(pad=8)
-        p.para("Each family counts an observation once. One result can inform several families. "
+        p.para("Current families count each baseline observation once. A result can appear in several families. "
                "Additional material includes excerpts, tables, registry results, theses, meeting reports, "
-               "reviews and plain language summaries. A summary of the same study can check internal "
-               "consistency. It supplies no independent replication. Some estimates appear only in "
-               "the abstract. Group size alone cannot confirm an effect. These columns describe "
-               "access to evidence.", SANS, 9.9, SUB, after=13)
+               "reviews and summaries. Some estimates still appear only in an abstract. A summary of "
+               "the same study adds no independent replication.", SANS, 9.9, SUB, after=10)
         p.para("Reports under correction review", SERIF, 14.8, after=5)
         status = Counter(r["status"] for r in review["notices"])
         p.para(f"Among the earlier reports carrying a warning, the scope of the correction was checked "
@@ -1723,7 +1767,7 @@ class Book:
         p = Page("Scope and credits", "Review decisions")
         p.mark("notes", "Scope and credits", 0)
         p.heading("Review decisions", "What this edition covers",
-                  "The atlas covers selected human studies across twelve functional families. The "
+                  f"The atlas covers selected human studies across {len(self.F)} functional families. The "
                   "question list defines its scope. Coverage within each family is selective.")
         p.gap(7)
         p.para("Reading the two arms", SERIF, 15.6, after=5)

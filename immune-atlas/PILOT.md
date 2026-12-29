@@ -1,12 +1,12 @@
 # IKHIS · Six earlier research questions
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The [triangulation pilot](../research/pilot-v3/results/RESULTS.md) compared three reports for each of six prespecified questions. Its F codes identify pilot questions and do not correspond to the twelve atlas family numbers. These are links to current evidence, with no additional observations counted.
+The [triangulation pilot](../research/pilot-v3/results/RESULTS.md) compared three reports for each of six prespecified questions. Its F codes identify pilot questions and do not correspond to the atlas family numbers. These are links to current evidence, with no additional observations counted.
 
 Fit concerns the pilot’s specific comparison. Linkage concerns whether the measurement and event could be related in the original analysis. Individual data may still lack clear timing or follow-up. An unpaired report can still answer a different atlas question. See the [pilot rules](../research/pilot-v3/protocol/READING.md), [earlier extractions](../research/pilot-v3/inputs/final/results.tsv) and [original linkage decisions](../research/pilot-v3/inputs/final/links.tsv).
 

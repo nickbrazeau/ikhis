@@ -312,7 +312,7 @@ article,.page,.arm,summary > *,dd,td,th { overflow-wrap:anywhere; min-width:0; }
 .family-nav .siblings a[aria-current] { background:none; font-weight:650; color:var(--teal); }
 @media(max-height:810px) { .family-nav { position:static; } }
 
-/* The overview and the twelve chapters */
+/* The overview and the family chapters */
 .home { padding:clamp(26px,3.3vw,54px) 0 64px; }
 .intro,.begin,.passage,.cases,.chapter-grid,.stats { display:grid; align-items:start; }
 .intro { grid-template-columns:1.14fr 1fr; align-items:center; gap:clamp(32px,6vw,96px); padding-bottom:32px; }

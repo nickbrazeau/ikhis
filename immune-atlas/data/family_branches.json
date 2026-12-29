@@ -1,0 +1,328 @@
+{
+  "F01": [
+    {
+      "title": "Production and release",
+      "functions": [
+        "fn.renew-cells",
+        "fn.maintain-neutrophil-supply",
+        "fn.release-marrow"
+      ],
+      "reading": "A blood count can rise by release from marrow or by slower loss."
+    },
+    {
+      "title": "Development in the thymus",
+      "functions": [
+        "fn.select-thymus",
+        "fn.thymic-output"
+      ],
+      "reading": "Following new cells and testing which clones pass selection are different tasks."
+    },
+    {
+      "title": "Reconstitution",
+      "functions": [
+        "fn.rebuild-lymphocytes",
+        "fn.maintain-repertoire"
+      ],
+      "reading": "Cell numbers can recover before the repertoire does."
+    }
+  ],
+  "F02": [
+    {
+      "title": "Surface integrity",
+      "functions": [
+        "fn.maintain-skin-barrier",
+        "fn.maintain-intestinal-barrier"
+      ],
+      "reading": "Water loss through skin and intestinal probe passage depend on different barriers."
+    },
+    {
+      "title": "Secretions and transport",
+      "functions": [
+        "fn.hydrate",
+        "fn.clear-surfaces",
+        "fn.secrete-surface"
+      ],
+      "reading": "How much fluid is secreted and how far mucus moves can diverge."
+    },
+    {
+      "title": "Antibodies at surfaces",
+      "functions": [
+        "fn.local-antibody"
+      ],
+      "reading": "A secretory antibody concentration does not tell us which organisms it coats."
+    }
+  ],
+  "F03": [
+    {
+      "title": "What was detected?",
+      "functions": [
+        "fn.sense-microbial",
+        "fn.sense-injury",
+        "fn.recognize-allergen"
+      ],
+      "reading": "The stimulus, its recognition and the subsequent response can be measured separately."
+    },
+    {
+      "title": "First and later responses",
+      "functions": [
+        "fn.trigger-inflammation",
+        "fn.distinguish-repeated"
+      ],
+      "reading": "A changed response on repeat exposure has several possible explanations, including changes in cell mixture."
+    }
+  ],
+  "F04": [
+    {
+      "title": "Circulation and entry",
+      "functions": [
+        "fn.circulate",
+        "fn.respond-chemokine",
+        "fn.recruit-cells-into-tissue"
+      ],
+      "reading": "A chemokine can change cell behavior. Directed migration requires evidence about movement."
+    },
+    {
+      "title": "Residence and contact",
+      "functions": [
+        "fn.retain-and-organize-cells-at-a-site",
+        "fn.organize-contact"
+      ],
+      "reading": "A persisting population need not contain the same cells at every visit."
+    }
+  ],
+  "F05": [
+    {
+      "title": "Processing and display",
+      "functions": [
+        "fn.process",
+        "fn.display",
+        "fn.cross-present"
+      ],
+      "reading": "Surface machinery, displayed material and recognition of that material answer distinct questions."
+    },
+    {
+      "title": "Priming",
+      "functions": [
+        "fn.costimulate",
+        "fn.prime"
+      ],
+      "reading": "A response depends on more than the presence of antigen."
+    }
+  ],
+  "F06": [
+    {
+      "title": "Selection and cell number",
+      "functions": [
+        "fn.select-clones",
+        "fn.expand"
+      ],
+      "reading": "The share of a clone in a sample is not its absolute size."
+    },
+    {
+      "title": "Cell fate and antibody change",
+      "functions": [
+        "fn.differentiate",
+        "fn.switch-class",
+        "fn.affinity-maturation"
+      ],
+      "reading": "A change of class can occur without an increase in affinity."
+    }
+  ],
+  "F07": [
+    {
+      "title": "Complement",
+      "functions": [
+        "fn.activate-complement",
+        "fn.terminal-complement"
+      ],
+      "reading": "An initiating pathway, a component concentration and terminal activity can give different answers."
+    },
+    {
+      "title": "Marking and physical clearance",
+      "functions": [
+        "fn.coat",
+        "fn.filter",
+        "fn.complex-disposal"
+      ],
+      "reading": "Mechanical retention can occur without ingestion."
+    },
+    {
+      "title": "Uptake and disposal",
+      "functions": [
+        "fn.engulf",
+        "fn.efferocytosis",
+        "fn.after-uptake"
+      ],
+      "reading": "Engulfing a dying cell connects this family to the resolution of inflammation."
+    }
+  ],
+  "F08": [
+    {
+      "title": "Recognition",
+      "functions": [
+        "fn.monitor-cellular",
+        "fn.recognize-cell",
+        "fn.antibody-cell"
+      ],
+      "reading": "Recognition can involve antibody. A response to a test stimulus need not establish target removal."
+    },
+    {
+      "title": "Delivery and damage",
+      "functions": [
+        "fn.polarize-granules",
+        "fn.release-granule",
+        "fn.kill-cell"
+      ],
+      "reading": "Granule positioning, exposure at the cell surface and the death of a target require distinct observations."
+    }
+  ],
+  "F09": [
+    {
+      "title": "Production",
+      "functions": [
+        "fn.produce-and-deploy-antibodies",
+        "fn.secrete"
+      ],
+      "reading": "Serum antibody reflects supply and removal together."
+    },
+    {
+      "title": "External supply",
+      "functions": [
+        "fn.transfer",
+        "fn.supplement"
+      ],
+      "reading": "Transfer or replacement changes what is present without requiring the recipient to make it."
+    },
+    {
+      "title": "Binding and function",
+      "functions": [
+        "fn.bind",
+        "fn.neutralize"
+      ],
+      "reading": "A binding result alone cannot establish neutralization."
+    }
+  ],
+  "F10": [
+    {
+      "title": "Persistence and breadth",
+      "functions": [
+        "fn.persist",
+        "fn.memory-breadth",
+        "fn.tissue-memory"
+      ],
+      "reading": "Persistence, location and the diversity of targets recognized can change independently."
+    },
+    {
+      "title": "Adaptive recall",
+      "functions": [
+        "fn.recall-antigen",
+        "fn.recall-b",
+        "fn.recall-t"
+      ],
+      "reading": "A response after re-exposure differs from a positive test at a single visit."
+    },
+    {
+      "title": "Innate responses",
+      "functions": [
+        "fn.innate-recall"
+      ],
+      "reading": "A repeat response alone cannot establish a durable change in an innate cell."
+    }
+  ],
+  "F11": [
+    {
+      "title": "Restraint of activity",
+      "functions": [
+        "fn.regulatory",
+        "fn.limit-activation",
+        "fn.checkpoint",
+        "fn.protease-control",
+        "fn.regulate-intestinal-inflammation"
+      ],
+      "reading": "Counting regulatory cells, measuring suppression and observing tissue injury are different tests."
+    },
+    {
+      "title": "Tolerance to self",
+      "functions": [
+        "fn.self-tolerance"
+      ],
+      "reading": "Self-reactive cells may be removed during development or restrained later."
+    },
+    {
+      "title": "Allergen-specific responses",
+      "functions": [
+        "fn.allergen",
+        "fn.block-ige"
+      ],
+      "reading": "Inhibition of IgE binding in serum cannot establish sustained tolerance after treatment ends."
+    }
+  ],
+  "F12": [
+    {
+      "title": "Resolution and tissue repair",
+      "functions": [
+        "fn.resolve-inflammation",
+        "fn.close",
+        "fn.replace-loss"
+      ],
+      "reading": "Surface closure can precede recovery of barrier function."
+    },
+    {
+      "title": "Limiting injury during illness",
+      "functions": [
+        "fn.limit-damage",
+        "fn.disease-tolerance"
+      ],
+      "reading": "Disease tolerance concerns health at a given burden. It differs from tolerance of an antigen."
+    },
+    {
+      "title": "Recovery of function",
+      "functions": [
+        "fn.restore-organ",
+        "fn.regain"
+      ],
+      "reading": "An organ measurement and a person’s reported return to activity need separate follow-up."
+    }
+  ],
+  "F13": [
+    {
+      "title": "Production and release",
+      "functions": [
+        "fn.release-mediators"
+      ],
+      "reading": "A concentration in fluid can change through release, distribution or removal."
+    },
+    {
+      "title": "Response in another cell",
+      "functions": [
+        "fn.receive-signal",
+        "fn.respond-to-type-i-interferon"
+      ],
+      "reading": "Supplying a signal directly bypasses its production. Recipient cell types can differ in their responses."
+    }
+  ],
+  "F14": [
+    {
+      "title": "Acute-phase proteins",
+      "functions": [
+        "fn.acute-phase"
+      ],
+      "reading": "Blood proteins may change before function improves, and can move in opposite directions."
+    },
+    {
+      "title": "Iron availability and use",
+      "functions": [
+        "fn.redistribute-iron",
+        "fn.incorporate-iron"
+      ],
+      "reading": "An early change in serum iron differs from later incorporation in red cells."
+    },
+    {
+      "title": "Body temperature",
+      "functions": [
+        "fn.fever"
+      ],
+      "reading": "Thermometry records the outcome. The human comparison here did not measure the neural pathway."
+    }
+  ]
+}

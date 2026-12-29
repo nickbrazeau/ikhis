@@ -856,6 +856,43 @@
     ]
   },
   {
+    "id": "thymic-selection",
+    "family": "F01",
+    "name": "Thymic output after early surgery",
+    "question": "How does early removal of thymic tissue relate to later immune function?",
+    "link": "Shared cohort",
+    "observations": [
+      "infant-thymus-count",
+      "infant-thymus-antibody",
+      "infant-thymus-admission",
+      "neonate-thymus-count",
+      "neonate-thymus-any",
+      "neonate-thymus-illness",
+      "thymus-late",
+      "thymus-lineages",
+      "thymus-epithelium"
+    ],
+    "terms": [
+      "site.thymus",
+      "fn.select-thymus",
+      "read.trec",
+      "cell.naive",
+      "cell.cd4",
+      "fn.thymic-output"
+    ],
+    "host": "Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.",
+    "clinical": "In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.",
+    "reading": "The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.",
+    "boundary": "Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test. Cell counts after surgery cannot identify which developing clones passed selection.",
+    "related": [
+      "infant-reconstitution",
+      "tracking-clones",
+      "central-tolerance",
+      "regulatory-function",
+      "b-cell-selection"
+    ]
+  },
+  {
     "id": "skin-barrier",
     "family": "F02",
     "name": "Skin permeability",
@@ -1484,7 +1521,8 @@
       "mol.il1",
       "mol.il1b",
       "cell.monocyte",
-      "fn.trigger-inflammation"
+      "fn.trigger-inflammation",
+      "fn.fever"
     ],
     "host": "After cold exposure, people with familial cold autoinflammatory syndrome developed rash, fever and joint pain. Skin and blood gave different IL-1 signals. A separate monocyte assay distinguished early protein release from transcription.",
     "clinical": "An international treatment registry recorded a serious infection in one of 42 people with familial cold autoinflammatory syndrome. They form part of the wider CAPS cohort. The registry did not classify illness by response to cold.",
@@ -1944,76 +1982,6 @@
     ]
   },
   {
-    "id": "early-signals",
-    "family": "F04",
-    "name": "Early inflammatory signals",
-    "question": "Does a blood-cell response before illness distinguish who later has symptoms?",
-    "link": "Separate studies",
-    "observations": [
-      "flu27-groups",
-      "P06-H2",
-      "flu27-fluid",
-      "flu27-cell-markers",
-      "flu27-later",
-      "P06-P1",
-      "P06-P3",
-      "som-source-collection",
-      "P06-C2",
-      "adjuvant-signal"
-    ],
-    "terms": [
-      "v2.early-response",
-      "mol.il1b",
-      "event.influenza",
-      "fn.release-mediators"
-    ],
-    "host": "Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.",
-    "clinical": "Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.",
-    "reading": "The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.",
-    "boundary": "Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.",
-    "related": [
-      "cold-sensing",
-      "transplant-response",
-      "clinical-recovery",
-      "adjuvant-response",
-      "airway-timing",
-      "post-illness-selection"
-    ]
-  },
-  {
-    "id": "airway-timing",
-    "family": "F04",
-    "name": "Local and circulating responses",
-    "question": "When do changes in nasal samples and blood tell the same story?",
-    "link": "Separate studies",
-    "observations": [
-      "flu27-fluid",
-      "cold-nasal-time",
-      "rsv-baseline-selection",
-      "flu27-cell-markers",
-      "P06-P1",
-      "fi-kt-admission",
-      "som-source-collection"
-    ],
-    "terms": [
-      "fn.release-mediators",
-      "site.airway",
-      "site.blood",
-      "read.nasal-mediator",
-      "read.plasma-cytokine"
-    ],
-    "host": "In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.",
-    "clinical": "The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.",
-    "reading": "A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.",
-    "boundary": "The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.",
-    "related": [
-      "early-signals",
-      "airway-inflammation",
-      "respiratory-secretion",
-      "post-illness-selection"
-    ]
-  },
-  {
     "id": "cell-recruitment",
     "family": "F04",
     "name": "Recruitment into tissue",
@@ -2127,109 +2095,6 @@
     ]
   },
   {
-    "id": "interferon-response",
-    "family": "F04",
-    "name": "Cell-specific signal reception",
-    "question": "Which parts of a blood-cell response are shared across cell types?",
-    "link": "Related observations",
-    "observations": [
-      "ifnb-donors",
-      "ifnb-cells",
-      "interferon-shared",
-      "interferon-restricted",
-      "ifnb-variation",
-      "lupus-admission",
-      "lupus-adjustment"
-    ],
-    "terms": [
-      "fn.respond-to-type-i-interferon",
-      "pt.ex-vivo-interferon-beta",
-      "hm.single-cell-rna-expression",
-      "is.systemic-lupus-erythematosus"
-    ],
-    "host": "After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.",
-    "clinical": "The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.",
-    "reading": "A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.",
-    "boundary": "The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.",
-    "related": [
-      "early-signals",
-      "clearing-debris",
-      "interferon-source",
-      "response-spread"
-    ]
-  },
-  {
-    "id": "response-spread",
-    "family": "F04",
-    "name": "Variation across people",
-    "question": "Do large differences between donors tell us who will go on to develop illness?",
-    "link": "Shared cohort",
-    "observations": [
-      "ifnb-donors",
-      "ifnb-cells",
-      "ifnb-variation",
-      "hfgp-rounds",
-      "hfgp-spread",
-      "hfgp-groups",
-      "hfgp-counts",
-      "icu-output",
-      "icu-secondary",
-      "sepsis-output",
-      "sepsis-secondary"
-    ],
-    "terms": [
-      "fn.release-mediators",
-      "da.inter-individual-variability",
-      "hm.stimulated-cytokine-production",
-      "hm.single-cell-rna-expression"
-    ],
-    "host": "The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.",
-    "clinical": "Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.",
-    "reading": "Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.",
-    "boundary": "The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.",
-    "related": [
-      "interferon-response",
-      "blood-responsiveness",
-      "early-signals",
-      "signals-surgery"
-    ]
-  },
-  {
-    "id": "signals-surgery",
-    "family": "F04",
-    "name": "Blood signals around surgery",
-    "question": "Can a high circulating signal coexist with low production in a blood test?",
-    "link": "Individual follow-up",
-    "observations": [
-      "mott-output",
-      "mott-illness",
-      "mott-day",
-      "mott-serum",
-      "cardiac-reversing",
-      "periop-paired",
-      "periop-illness"
-    ],
-    "terms": [
-      "fn.release-mediators",
-      "mol.tnf",
-      "mol.il10",
-      "pt.cardiac-bypass",
-      "read.plasma-cytokine",
-      "hm.stimulated-cytokine-production",
-      "event.postoperative",
-      "read.serum-cytokine"
-    ],
-    "host": "In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.",
-    "clinical": "In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.",
-    "reading": "A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.",
-    "boundary": "The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.",
-    "related": [
-      "surgery-response",
-      "response-spread",
-      "blood-responsiveness"
-    ]
-  },
-  {
     "id": "synovial-cellularity",
     "family": "F04",
     "name": "Fewer cells in a joint lining",
@@ -2281,24 +2146,36 @@
       "dermal-lymphatic",
       "skin-late-proteins",
       "oulu-signals",
-      "oulu-local-course"
+      "oulu-local-course",
+      "track-speed",
+      "track-velocity",
+      "track-accuracy",
+      "motion-speed",
+      "motion-velocity",
+      "motion-accuracy"
     ],
     "terms": [
       "fn.respond-chemokine",
       "mol.chemokine",
       "cell.eosinophil",
       "cell.neutrophil",
-      "site.skin"
+      "site.skin",
+      "mol.cxcl8",
+      "read.cell-speed",
+      "read.directional-speed",
+      "read.chemotactic-index",
+      "fn.recruit-cells-into-tissue"
     ],
-    "host": "Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.",
+    "host": "Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers. Separate blood cell studies distinguished speed from direction in response to CXCL8.",
     "clinical": "During severe sepsis, investigators measured soluble signals in serum and fluid from skin and compared local values by subsequent survival. Those measurements do not identify which cells arrived or sensed a signal.",
     "reading": "The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.",
-    "boundary": "The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection.",
+    "boundary": "The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection. A count in tissue alone cannot establish directed movement toward a signal.",
     "related": [
       "cell-recruitment",
       "skin-barrier",
       "airway-inflammation",
-      "epidermal-restoration"
+      "epidermal-restoration",
+      "interferon-response"
     ]
   },
   {
@@ -2469,41 +2346,6 @@
       "node-immunization",
       "older-influenza",
       "tonsil-recurrence"
-    ]
-  },
-  {
-    "id": "interferon-source",
-    "family": "F04",
-    "name": "Sources of a tissue interferon response",
-    "question": "Does a change in an interferon-responsive gene score identify the cell that made the signal?",
-    "link": "Shared trial",
-    "observations": [
-      "lilac-skin",
-      "lilac-rna",
-      "lilac-correlation",
-      "lilac-joints",
-      "lilac-infections",
-      "lilac-registry",
-      "lupus-sources"
-    ],
-    "terms": [
-      "fn.release-mediators",
-      "fn.respond-to-type-i-interferon",
-      "cell.pdc",
-      "cell.keratinocyte",
-      "mol.ifna",
-      "read.ifngs",
-      "is.systemic-lupus-erythematosus",
-      "drug.litifilimab"
-    ],
-    "host": "Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.",
-    "clinical": "The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.",
-    "reading": "A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.",
-    "boundary": "The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.",
-    "related": [
-      "interferon-response",
-      "allergen-sensing",
-      "early-signals"
     ]
   },
   {
@@ -3041,7 +2883,8 @@
       "cell.tfh",
       "cell.plasmablast",
       "read.clone",
-      "fn.select-clones"
+      "fn.select-clones",
+      "fn.affinity-maturation"
     ],
     "host": "In three volunteers, 12% to 88% of vaccine-binding B-cell sequences from nodes were related to early blood plasmablasts. The same research group found shared helper T-cell sequences in blood and node in one volunteer and none in two others.",
     "clinical": "In common variable immunodeficiency the fraction of poorly defined centers tracked a blood B-cell fraction. Two of ten nodes had detectable Epstein–Barr viral RNA without evident clinical infection at excision. No study here links a sampled clone to subsequent illness.",
@@ -3053,7 +2896,8 @@
       "antigen-display",
       "follicular-contact",
       "tonsil-recurrence",
-      "node-output"
+      "node-output",
+      "thymic-selection"
     ]
   },
   {
@@ -3486,42 +3330,6 @@
     ]
   },
   {
-    "id": "thymic-selection",
-    "family": "F06",
-    "name": "Thymic output after early surgery",
-    "question": "How does early removal of thymic tissue relate to later immune function?",
-    "link": "Shared cohort",
-    "observations": [
-      "infant-thymus-count",
-      "infant-thymus-antibody",
-      "infant-thymus-admission",
-      "neonate-thymus-count",
-      "neonate-thymus-any",
-      "neonate-thymus-illness",
-      "thymus-late",
-      "thymus-lineages",
-      "thymus-epithelium"
-    ],
-    "terms": [
-      "site.thymus",
-      "fn.select-thymus",
-      "read.trec",
-      "cell.naive",
-      "cell.cd4",
-      "fn.thymic-output"
-    ],
-    "host": "Short studies reported differences in lymphocyte numbers and some vaccine responses. In the neonatal series with 105 eligible children, only 46 had paired counts. A separate late study measured markers of thymic output.",
-    "clinical": "In the three-year study, infection-related admissions were more frequent after complete removal than in the combined partial and no-removal group. In a separate series of 105 neonates, counting any infection gave a smaller difference than counting at least two. The adjusted comparison for multiple episodes was imprecise.",
-    "reading": "The natural experiment addresses the contribution of thymic tissue. The data distinguish output and function but cannot tell which developing T cells were retained or eliminated.",
-    "boundary": "Removal was not randomized. Early deaths, surgical complexity, bypass and subsequent care matter. Infections were counted from day 90 to 12 months, so some could precede the six-month blood test.",
-    "related": [
-      "infant-reconstitution",
-      "tracking-clones",
-      "central-tolerance",
-      "regulatory-function"
-    ]
-  },
-  {
     "id": "effector-memory",
     "family": "F06",
     "name": "Blood-cell phenotype before illness and separate tracking of clones",
@@ -3589,41 +3397,6 @@
       "follicular-contact",
       "treatment-antibodies",
       "recalled-secretion"
-    ]
-  },
-  {
-    "id": "recalled-secretion",
-    "family": "F06",
-    "name": "A changing fraction of responding B cells",
-    "question": "Did the groups who later reported infection already differ before the booster?",
-    "link": "Individual follow-up",
-    "observations": [
-      "aiid-rbd",
-      "aiid-spike",
-      "aiid-antibody",
-      "aiid-reports",
-      "aiid-titer-groups",
-      "aiid-cell-groups",
-      "aiid-entry",
-      "aiid-later",
-      "aiid-late-rbd"
-    ],
-    "terms": [
-      "fn.expand",
-      "cell.memory-b",
-      "read.recalled-secretion",
-      "mol.igg",
-      "pt.sars-cov-2-mrna-vaccine",
-      "event.reported-test"
-    ],
-    "host": "The share of recalled IgG secretion specific for two antigens rose in the blood substudy. The same people contributed to both time points. The denominator was the assay’s set of IgG-secreting cells.",
-    "clinical": "Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.",
-    "reading": "A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.",
-    "boundary": "The study used a selected cellular subset. Reported counts conflict between the text, table and figures. Neither the circulating antibody comparison nor the cellular association establishes the superiority of a test or a causal effect.",
-    "related": [
-      "node-immunization",
-      "b-cell-memory",
-      "surface-antibodies"
     ]
   },
   {
@@ -4574,12 +4347,13 @@
       "mol.perforin",
       "mol.cd107",
       "cell.nk",
-      "read.lysis"
+      "read.lysis",
+      "fn.polarize-granules"
     ],
     "host": "Granule release differed across familial HLH groups. A second study compared release, stored protein and overall target-cell cytotoxicity against genetic findings.",
     "clinical": "In an early series, 13 of 16 children with an affected sibling had evidence of infection at diagnosis. Another series recorded illness during treatment. Finding an infection at presentation did not exclude familial HLH.",
     "reading": "Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.",
-    "boundary": "Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.",
+    "boundary": "Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event. Neither surface exposure nor target lysis measures the preceding orientation of granules toward a contact.",
     "related": [
       "nk-recovery",
       "after-engulfment",
@@ -5116,7 +4890,7 @@
       "cll-event-free"
     ],
     "terms": [
-      "fn.produce-and-deploy-antibodies",
+      "fn.supplement",
       "pt.immunoglobulin-replacement",
       "mol.igg"
     ],
@@ -5132,7 +4906,8 @@
       "xla-followup",
       "cll-cycles",
       "replacement-endpoints"
-    ]
+    ],
+    "paired_with": "replacement-endpoints"
   },
   {
     "id": "cll-cycles",
@@ -5237,7 +5012,8 @@
       "cll-cycles",
       "replacement",
       "myeloma-replacement"
-    ]
+    ],
+    "paired_with": "replacement"
   },
   {
     "id": "antibody-response",
@@ -5464,7 +5240,7 @@
     "terms": [
       "fn.produce-and-deploy-antibodies",
       "fn.persist",
-      "fn.memory-breadth",
+      "read.breadth",
       "mol.baff",
       "drug.belimumab",
       "is.systemic-lupus-erythematosus",
@@ -6110,7 +5886,7 @@
       "read.ratio",
       "hm.binding-antibody-concentration"
     ],
-    "host": "In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, cord binding IgG was higher after maternal vaccination despite a lower cord to maternal ratio.",
+    "host": "In MATISSE, newborn and maternal neutralizing titers were correlated. The ratio varied with time to delivery. In PREPARE, newborn binding IgG was higher after maternal vaccination despite a lower newborn to maternal ratio.",
     "clinical": "In MATISSE the severe illness endpoint met its interim criterion and the broader medically attended endpoint did not. PREPARE missed its primary efficacy criterion. Its South African substudy linked antibody results to infant outcomes through 90 days.",
     "reading": "In the PREPARE vaccine group in South Africa, a larger maternal antibody rise was associated with fewer severe infant cases. The estimate was sensitive to adjustment for multiple comparisons. The corresponding analysis of cord concentrations was imprecise.",
     "boundary": "The trials used different vaccines and endpoints. PREPARE analyses share participants and the severe cases also enter the broader outcome. Neither study establishes a protective titer or an optimum schedule.",
@@ -6507,6 +6283,42 @@
     ]
   },
   {
+    "id": "recalled-secretion",
+    "family": "F10",
+    "name": "A changing fraction of responding B cells",
+    "question": "Did the groups who later reported infection already differ before the booster?",
+    "link": "Individual follow-up",
+    "observations": [
+      "aiid-rbd",
+      "aiid-spike",
+      "aiid-antibody",
+      "aiid-reports",
+      "aiid-titer-groups",
+      "aiid-cell-groups",
+      "aiid-entry",
+      "aiid-later",
+      "aiid-late-rbd"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "cell.memory-b",
+      "read.recalled-secretion",
+      "mol.igg",
+      "pt.sars-cov-2-mrna-vaccine",
+      "event.reported-test",
+      "fn.secrete"
+    ],
+    "host": "The share of recalled IgG secretion specific for two antigens rose in the blood substudy. The same people contributed to both time points. The denominator was the assay’s set of IgG-secreting cells.",
+    "clinical": "Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.",
+    "reading": "A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.",
+    "boundary": "The study used a selected cellular subset. Reported counts conflict between the text, table and figures. Neither the circulating antibody comparison nor the cellular association establishes the superiority of a test or a causal effect.",
+    "related": [
+      "node-immunization",
+      "b-cell-memory",
+      "surface-antibodies"
+    ]
+  },
+  {
     "id": "zoster-recall",
     "family": "F10",
     "name": "Recall after transplantation",
@@ -6726,7 +6538,8 @@
       "pt.covid-vaccine",
       "drug.ibrutinib",
       "drug.acalabrutinib",
-      "design.gmt-ratio"
+      "design.gmt-ratio",
+      "fn.recall-t"
     ],
     "host": "In previously treated patients, the trial found no clear difference in binding antibody, neutralization or cellular response by assigned strategy. The baseline antibody concentrations differed even after randomization.",
     "clinical": "One COVID-19 death occurred during follow-up. The report does not compare all infections or connect the individual’s test results to that outcome.",
@@ -7567,7 +7380,8 @@
       "tb-retesting",
       "tb-diagnosis",
       "bcg-conversion"
-    ]
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
   },
   {
     "id": "tb-diagnosis",
@@ -7606,7 +7420,8 @@
       "tb-immune-followup",
       "tb-ascertainment",
       "screening-context"
-    ]
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
   },
   {
     "id": "recovered-recall",
@@ -7787,6 +7602,162 @@
       "influenza-recall",
       "secretion-persistence"
     ]
+  },
+  {
+    "id": "screening-context",
+    "family": "F10",
+    "name": "Interpreting immune tests during therapy",
+    "question": "How does background treatment affect the interpretation of a tuberculosis screening result?",
+    "link": "Shared cohort",
+    "observations": [
+      "tb-controls",
+      "tb-screens",
+      "tb-pair",
+      "tb-incident",
+      "tb-era"
+    ],
+    "terms": [
+      "read.igra",
+      "read.tst",
+      "pt.systemic-steroid",
+      "pt.anti-tnf-therapy",
+      "ev.tb-infection",
+      "ev.tb-disease",
+      "fn.recall-antigen"
+    ],
+    "host": "A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.",
+    "clinical": "In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.",
+    "reading": "A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.",
+    "boundary": "Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.",
+    "related": [
+      "interferon-response",
+      "synovial-regulation",
+      "gut-regulation",
+      "tb-retesting",
+      "bcg-conversion",
+      "tb-diagnosis"
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
+  },
+  {
+    "id": "tb-retesting",
+    "family": "F10",
+    "name": "Conversion and reversion during biologic therapy",
+    "question": "What follows a newly positive immune test in someone already receiving treatment?",
+    "link": "Shared cohort",
+    "observations": [
+      "athens-positive",
+      "athens-reverse",
+      "athens-disease",
+      "ibd-new-test",
+      "ibd-reverse",
+      "ibd-tb",
+      "lee-conversion",
+      "lee-course",
+      "kim-change",
+      "kim-disease",
+      "lee-ibd"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "read.igra",
+      "hm.tst-igra-conversion",
+      "read.tb-reversion",
+      "pt.anti-tnf-therapy",
+      "ev.tb-disease"
+    ],
+    "host": "Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.",
+    "clinical": "Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.",
+    "reading": "The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.",
+    "boundary": "Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.",
+    "related": [
+      "screening-context",
+      "bcg-conversion",
+      "mycobacterial-records",
+      "tb-immune-followup"
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
+  },
+  {
+    "id": "mycobacterial-records",
+    "family": "F10",
+    "name": "Which records count as mycobacterial disease?",
+    "question": "How often do screening, culture and diagnosis records describe the same clinical event?",
+    "link": "Related observations",
+    "observations": [
+      "tb-pair",
+      "athens-positive",
+      "kp-tb-validation",
+      "kp-ntm-validation",
+      "kp-ntm-culture",
+      "jun-ntm",
+      "kp-rate-tb",
+      "kp-rate-ntm",
+      "yoo-tb",
+      "yoo-ntm",
+      "nhis-index-tb"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "read.igra",
+      "pt.anti-tnf-therapy",
+      "ev.tb-disease",
+      "og.non-tuberculous-mycobacteria",
+      "ev.ntm-infection-or-disease",
+      "ev.organism-detection",
+      "design.case-validation"
+    ],
+    "host": "Blood and skin screening responses differed in some people. A test could also change at a repeat visit. Neither result counts cases of active disease.",
+    "clinical": "In one health system, codes captured only half the confirmed cases of nontuberculous disease. For tuberculosis, all confirmed cases had codes but some additional coded patients had no active disease. Other cohorts measured new disease or positive specimens.",
+    "reading": "The definition changes both who enters a numerator and who belongs in its denominator. A chart review can reject coded cases, while a patient with several detections can still represent just one person under observation.",
+    "boundary": "Health systems, case definitions and years differ. Positive predictive value depends on the population. Some validation and incidence records may refer to the same patients. No study here converts an immune-test result into an individual risk estimate.",
+    "related": [
+      "screening-context",
+      "tb-retesting",
+      "joint-targets",
+      "lung-after-tb",
+      "tb-ascertainment",
+      "tb-immune-followup"
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
+  },
+  {
+    "id": "tb-ascertainment",
+    "family": "F10",
+    "name": "Symptoms, diagnosis and survival in HIV care",
+    "question": "When more tuberculosis is diagnosed, which clinical outcomes change with it?",
+    "link": "Related observations",
+    "observations": [
+      "cortis-response",
+      "cortis-prevalent",
+      "xphactor-symptoms",
+      "xphactor-other",
+      "stamp-suspected",
+      "stamp-diagnosis",
+      "stamp-confirmed",
+      "stamp-clinical",
+      "stamp-survival"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.hiv",
+      "read.igra",
+      "ev.presumptive-tb",
+      "event.tb-differential",
+      "ev.tb-disease-confirmed",
+      "ev.tb-disease-clinically-diagnosed",
+      "ev.death-any-cause"
+    ],
+    "host": "Community blood testing measured a response to selected antigens. Some adults already had disease at that visit. In hospital, the trial compared diagnostic strategies without using that blood response to define benefit.",
+    "clinical": "Persistent symptoms had several explanations in an outpatient series. Among hospitalized adults, the added tests increased microbiological confirmation and reduced diagnoses without confirmation. The interval for 56-day mortality included no difference.",
+    "reading": "Finding more disease and improving survival require separate comparisons. The diagnostic strategy itself changed who entered the confirmed group, so comparing only diagnosed cases would discard the original randomized contrast.",
+    "boundary": "The trial concerned hospitalized adults and all-cause mortality. It cannot identify the contribution of immune regulation or describe the benefit of testing a community population without symptoms.",
+    "related": [
+      "tb-diagnosis",
+      "mycobacterial-records",
+      "sepsis-recovery"
+    ],
+    "scope_note": "Assay interpretation. Recognition on testing may reflect an earlier encounter. A positive test, a change in classification or a diagnosis alone cannot demonstrate memory, loss of regulation or clinical protection."
   },
   {
     "id": "gut-regulation",
@@ -8437,7 +8408,8 @@
       "read.ige-inhibition",
       "read.rhinitis-combined",
       "ev.respiratory-illness",
-      "event.nasopharyngitis"
+      "event.nasopharyngitis",
+      "fn.block-ige"
     ],
     "host": "MATIC found increases in mite-specific IgE and IgG4 alongside greater inhibition of IgE binding in a smaller sample. The full trial reported less combined symptom and medication burden. A smaller Brazilian trial used a different formulation and found no clear difference in antibody change.",
     "clinical": "In MATIC, more treated children had a report of nasopharyngitis and fewer had the separate label of upper respiratory tract infection. The same child could contribute to both categories. Two small observational studies reported fewer episodes with immunotherapy.",
@@ -8582,12 +8554,12 @@
       "drug.secukinumab",
       "mol.il17",
       "event.thrush",
-      "fn.limit-injury"
+      "fn.limit-activation"
     ],
     "host": "A biopsy study tracked lesion-associated RNA changes after treatment. A separate randomized trial compared complete clinical skin responses at week 16.",
     "clinical": "The head-to-head trial also recorded oral candidiasis. Longer-term safety data distinguished oral events from all serious infections. A clinic cohort counted treatment episodes.",
     "reading": "A single trial can capture improvement at one site and an adverse outcome at another. The measurements use different times and cannot be subtracted to estimate a patient’s net clinical benefit.",
-    "boundary": "Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment.",
+    "boundary": "Regimens, endpoints and denominators differ. Population-level contrasts cannot establish whether participants whose skin improved most were those with oral symptoms. Consult agent-specific guidance for clinical assessment. Lesion RNA describes a local response. It cannot demonstrate prevention of tissue injury.",
     "related": [
       "central-tolerance",
       "skin-barrier",
@@ -8781,156 +8753,6 @@
       "toci-arthritis",
       "synovial-regulation",
       "mycobacterial-records"
-    ]
-  },
-  {
-    "id": "screening-context",
-    "family": "F11",
-    "name": "Interpreting immune tests during therapy",
-    "question": "How does background treatment affect the interpretation of a tuberculosis screening result?",
-    "link": "Shared cohort",
-    "observations": [
-      "tb-controls",
-      "tb-screens",
-      "tb-pair",
-      "tb-incident",
-      "tb-era"
-    ],
-    "terms": [
-      "read.igra",
-      "read.tst",
-      "pt.systemic-steroid",
-      "pt.anti-tnf-therapy",
-      "ev.tb-infection",
-      "ev.tb-disease",
-      "fn.limit-activation"
-    ],
-    "host": "A pretreatment study distinguished indeterminate blood tests from negative results. In another cohort, paired blood and skin testing showed incomplete agreement.",
-    "clinical": "In Hong Kong, more tuberculosis was recorded after single testing. Mean follow-up was 72.2 months versus 38.7 months after dual testing. The time-to-event comparison was less conclusive. A Spanish registry compared prevention eras.",
-    "reading": "A screening test measures immune reactivity in a treatment context. It can also change subsequent care, which in turn affects how many cases will be observed.",
-    "boundary": "Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.",
-    "related": [
-      "interferon-response",
-      "synovial-regulation",
-      "gut-regulation",
-      "tb-retesting",
-      "bcg-conversion",
-      "tb-diagnosis"
-    ]
-  },
-  {
-    "id": "tb-retesting",
-    "family": "F11",
-    "name": "Conversion and reversion during biologic therapy",
-    "question": "What follows a newly positive immune test in someone already receiving treatment?",
-    "link": "Shared cohort",
-    "observations": [
-      "athens-positive",
-      "athens-reverse",
-      "athens-disease",
-      "ibd-new-test",
-      "ibd-reverse",
-      "ibd-tb",
-      "lee-conversion",
-      "lee-course",
-      "kim-change",
-      "kim-disease",
-      "lee-ibd"
-    ],
-    "terms": [
-      "fn.limit-activation",
-      "read.igra",
-      "hm.tst-igra-conversion",
-      "read.tb-reversion",
-      "pt.anti-tnf-therapy",
-      "ev.tb-disease"
-    ],
-    "host": "Both skin and blood results changed during follow-up. Some positive tests reverted, including in people who did not receive preventive treatment. The size of that group was small.",
-    "clinical": "Two retained cohorts reported no active disease. Another reported a case after persistent positivity. In a fourth, clinical proportions differed by conversion status, with the timing incompletely specified.",
-    "reading": "The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.",
-    "boundary": "Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.",
-    "related": [
-      "screening-context",
-      "bcg-conversion",
-      "mycobacterial-records"
-    ]
-  },
-  {
-    "id": "mycobacterial-records",
-    "family": "F11",
-    "name": "Which records count as mycobacterial disease?",
-    "question": "How often do screening, culture and diagnosis records describe the same clinical event?",
-    "link": "Related observations",
-    "observations": [
-      "tb-pair",
-      "athens-positive",
-      "kp-tb-validation",
-      "kp-ntm-validation",
-      "kp-ntm-culture",
-      "jun-ntm",
-      "kp-rate-tb",
-      "kp-rate-ntm",
-      "yoo-tb",
-      "yoo-ntm",
-      "nhis-index-tb"
-    ],
-    "terms": [
-      "fn.limit-activation",
-      "read.igra",
-      "pt.anti-tnf-therapy",
-      "ev.tb-disease",
-      "og.non-tuberculous-mycobacteria",
-      "ev.ntm-infection-or-disease",
-      "ev.organism-detection",
-      "design.case-validation"
-    ],
-    "host": "Blood and skin screening responses differed in some people. A test could also change at a repeat visit. Neither result counts cases of active disease.",
-    "clinical": "In one health system, codes captured only half the confirmed cases of nontuberculous disease. For tuberculosis, all confirmed cases had codes but some additional coded patients had no active disease. Other cohorts measured new disease or positive specimens.",
-    "reading": "The definition changes both who enters a numerator and who belongs in its denominator. A chart review can reject coded cases, while a patient with several detections can still represent just one person under observation.",
-    "boundary": "Health systems, case definitions and years differ. Positive predictive value depends on the population. Some validation and incidence records may refer to the same patients. No study here converts an immune-test result into an individual risk estimate.",
-    "related": [
-      "screening-context",
-      "tb-retesting",
-      "joint-targets",
-      "lung-after-tb",
-      "tb-ascertainment"
-    ]
-  },
-  {
-    "id": "tb-ascertainment",
-    "family": "F11",
-    "name": "Symptoms, diagnosis and survival in HIV care",
-    "question": "When more tuberculosis is diagnosed, which clinical outcomes change with it?",
-    "link": "Related observations",
-    "observations": [
-      "cortis-response",
-      "cortis-prevalent",
-      "xphactor-symptoms",
-      "xphactor-other",
-      "stamp-suspected",
-      "stamp-diagnosis",
-      "stamp-confirmed",
-      "stamp-clinical",
-      "stamp-survival"
-    ],
-    "terms": [
-      "fn.limit-injury",
-      "state.hiv",
-      "read.igra",
-      "ev.presumptive-tb",
-      "event.tb-differential",
-      "ev.tb-disease-confirmed",
-      "ev.tb-disease-clinically-diagnosed",
-      "ev.death-any-cause"
-    ],
-    "host": "Community blood testing measured a response to selected antigens. Some adults already had disease at that visit. In hospital, the trial compared diagnostic strategies without using that blood response to define benefit.",
-    "clinical": "Persistent symptoms had several explanations in an outpatient series. Among hospitalized adults, the added tests increased microbiological confirmation and reduced diagnoses without confirmation. The interval for 56-day mortality included no difference.",
-    "reading": "Finding more disease and improving survival require separate comparisons. The diagnostic strategy itself changed who entered the confirmed group, so comparing only diagnosed cases would discard the original randomized contrast.",
-    "boundary": "The trial concerned hospitalized adults and all-cause mortality. It cannot identify the contribution of immune regulation or describe the benefit of testing a community population without symptoms.",
-    "related": [
-      "tb-diagnosis",
-      "mycobacterial-records",
-      "sepsis-recovery"
     ]
   },
   {
@@ -9213,8 +9035,10 @@
       "transplant-response",
       "lung-after-tb",
       "covid-rehabilitation",
-      "post-illness-selection"
-    ]
+      "post-illness-selection",
+      "graft-survivors"
+    ],
+    "paired_with": "post-illness-selection"
   },
   {
     "id": "post-illness-selection",
@@ -9255,7 +9079,8 @@
       "transplant-response",
       "graft-survivors",
       "organ-flu"
-    ]
+    ],
+    "paired_with": "clinical-recovery"
   },
   {
     "id": "graft-survivors",
@@ -9289,7 +9114,8 @@
       "graft-source",
       "post-illness-selection",
       "sepsis-aftercare",
-      "chronic-gvhd"
+      "chronic-gvhd",
+      "clinical-recovery"
     ]
   },
   {
@@ -9462,39 +9288,6 @@
       "lung-after-tb",
       "pneumonia-course",
       "clinical-recovery"
-    ]
-  },
-  {
-    "id": "pneumonia-course",
-    "family": "F12",
-    "name": "Early stability and later illness",
-    "question": "Do a fall in C-reactive protein and earlier stable vital signs imply an easier six months after pneumonia?",
-    "link": "Shared trial",
-    "observations": [
-      "step-proteins",
-      "step-cells",
-      "step-stable",
-      "step-relapse",
-      "step-later",
-      "step-mortality"
-    ],
-    "terms": [
-      "fn.limit-damage",
-      "fn.regain",
-      "pt.systemic-steroid",
-      "og.pneumonia",
-      "read.stability",
-      "mol.crp"
-    ],
-    "host": "In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.",
-    "clinical": "Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.",
-    "reading": "The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.",
-    "boundary": "These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.",
-    "related": [
-      "acute-survival",
-      "sepsis-recovery",
-      "neutrophil-supply",
-      "inflammation-followup"
     ]
   },
   {
@@ -9677,79 +9470,6 @@
       "kidney-injury",
       "iron-long",
       "iron-uptake"
-    ]
-  },
-  {
-    "id": "iron-long",
-    "family": "F12",
-    "name": "Iron status and malaria during recovery",
-    "question": "When a marker improves at a later visit, does illness over the year also differ?",
-    "link": "Shared trial",
-    "observations": [
-      "iron-markers",
-      "iron-hgb",
-      "iron-six-status",
-      "iron-year-status",
-      "iron-year-receptor",
-      "iron-early-loss",
-      "iron-malaria-sma",
-      "iron-malaria-stay",
-      "iron-malaria-cm",
-      "iron-malaria-cc",
-      "iron-cognition-cm",
-      "iron-cognition-sma",
-      "iron-six-hgb",
-      "iron-mean-zpp"
-    ],
-    "terms": [
-      "fn.replace-loss",
-      "pt.iron",
-      "read.zpp",
-      "read.iron-status",
-      "read.cognition",
-      "ev.clinical-malaria"
-    ],
-    "host": "The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.",
-    "clinical": "The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.",
-    "reading": "The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.",
-    "boundary": "A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.",
-    "related": [
-      "iron-uptake",
-      "anemia-recovery",
-      "disease-tolerance"
-    ]
-  },
-  {
-    "id": "iron-uptake",
-    "family": "F12",
-    "name": "Iron incorporation and later illness",
-    "question": "How can greater red cell incorporation coexist with less hemoglobin at the interim visit?",
-    "link": "Shared trial",
-    "observations": [
-      "iron-tracer",
-      "iron-midpoint",
-      "iron-recovery",
-      "iron-visits",
-      "iron-fever",
-      "iron-severity",
-      "iron-recovery-zpp",
-      "iron-recovery-stfr"
-    ],
-    "terms": [
-      "fn.replace-loss",
-      "read.iron-incorporation",
-      "read.hgb",
-      "pt.iron",
-      "event.sick-visit",
-      "ev.uncomplicated-malaria"
-    ],
-    "host": "The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.",
-    "clinical": "A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.",
-    "reading": "Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.",
-    "boundary": "The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.",
-    "related": [
-      "iron-long",
-      "anemia-recovery"
     ]
   },
   {
@@ -9958,6 +9678,339 @@
       "skin-resolution",
       "wound-repair",
       "clearing-debris"
+    ]
+  },
+  {
+    "id": "early-signals",
+    "family": "F13",
+    "name": "Early inflammatory signals",
+    "question": "Does a blood-cell response before illness distinguish who later has symptoms?",
+    "link": "Separate studies",
+    "observations": [
+      "flu27-groups",
+      "P06-H2",
+      "flu27-fluid",
+      "flu27-cell-markers",
+      "flu27-later",
+      "P06-P1",
+      "P06-P3",
+      "som-source-collection",
+      "P06-C2",
+      "adjuvant-signal"
+    ],
+    "terms": [
+      "v2.early-response",
+      "mol.il1b",
+      "event.influenza",
+      "fn.release-mediators"
+    ],
+    "host": "Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.",
+    "clinical": "Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.",
+    "reading": "The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.",
+    "boundary": "Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.",
+    "related": [
+      "cold-sensing",
+      "transplant-response",
+      "clinical-recovery",
+      "adjuvant-response",
+      "airway-timing",
+      "post-illness-selection"
+    ]
+  },
+  {
+    "id": "airway-timing",
+    "family": "F13",
+    "name": "Local and circulating responses",
+    "question": "When do changes in nasal samples and blood tell the same story?",
+    "link": "Separate studies",
+    "observations": [
+      "flu27-fluid",
+      "cold-nasal-time",
+      "rsv-baseline-selection",
+      "flu27-cell-markers",
+      "P06-P1",
+      "fi-kt-admission",
+      "som-source-collection"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "site.airway",
+      "site.blood",
+      "read.nasal-mediator",
+      "read.plasma-cytokine"
+    ],
+    "host": "In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.",
+    "clinical": "The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.",
+    "reading": "A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.",
+    "boundary": "The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.",
+    "related": [
+      "early-signals",
+      "airway-inflammation",
+      "respiratory-secretion",
+      "post-illness-selection"
+    ]
+  },
+  {
+    "id": "interferon-response",
+    "family": "F13",
+    "name": "Cell-specific signal reception",
+    "question": "Which parts of a blood-cell response are shared across cell types?",
+    "link": "Related observations",
+    "observations": [
+      "ifnb-donors",
+      "ifnb-cells",
+      "interferon-shared",
+      "interferon-restricted",
+      "ifnb-variation",
+      "lupus-admission",
+      "lupus-adjustment"
+    ],
+    "terms": [
+      "fn.respond-to-type-i-interferon",
+      "pt.ex-vivo-interferon-beta",
+      "hm.single-cell-rna-expression",
+      "is.systemic-lupus-erythematosus",
+      "mol.ifnb",
+      "site.blood",
+      "fn.receive-signal"
+    ],
+    "host": "After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.",
+    "clinical": "The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.",
+    "reading": "A shared stimulus can produce both a common and a cell-specific transcriptional response. Patient-level outcomes have a different unit of analysis.",
+    "boundary": "The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.",
+    "related": [
+      "early-signals",
+      "clearing-debris",
+      "interferon-source",
+      "response-spread",
+      "local-signals"
+    ]
+  },
+  {
+    "id": "response-spread",
+    "family": "F13",
+    "name": "Variation across people",
+    "question": "Do large differences between donors tell us who will go on to develop illness?",
+    "link": "Shared cohort",
+    "observations": [
+      "ifnb-donors",
+      "ifnb-cells",
+      "ifnb-variation",
+      "hfgp-rounds",
+      "hfgp-spread",
+      "hfgp-groups",
+      "hfgp-counts",
+      "icu-output",
+      "icu-secondary",
+      "sepsis-output",
+      "sepsis-secondary"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "da.inter-individual-variability",
+      "hm.stimulated-cytokine-production",
+      "hm.single-cell-rna-expression"
+    ],
+    "host": "The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.",
+    "clinical": "Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.",
+    "reading": "Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.",
+    "boundary": "The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.",
+    "related": [
+      "interferon-response",
+      "blood-responsiveness",
+      "early-signals",
+      "signals-surgery"
+    ]
+  },
+  {
+    "id": "signals-surgery",
+    "family": "F13",
+    "name": "Blood signals around surgery",
+    "question": "Can a high circulating signal coexist with low production in a blood test?",
+    "link": "Individual follow-up",
+    "observations": [
+      "mott-output",
+      "mott-illness",
+      "mott-day",
+      "mott-serum",
+      "cardiac-reversing",
+      "periop-paired",
+      "periop-illness"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "mol.tnf",
+      "mol.il10",
+      "pt.cardiac-bypass",
+      "read.plasma-cytokine",
+      "hm.stimulated-cytokine-production",
+      "event.postoperative",
+      "read.serum-cytokine"
+    ],
+    "host": "In children having cardiac surgery, induced TNF production differed before bypass. After surgery, the group with low production had more IL-10 in serum. Other surgical series also distinguished circulating concentrations from activity in a test.",
+    "clinical": "In the pediatric study 16 children met a culture and treatment definition during admission. In the pooled studies, those with infection had higher circulating TNF on day one but lower induced TNF on day three.",
+    "reading": "A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.",
+    "boundary": "The pre-bypass sample precedes postoperative infection. Timing is less clear for the later tests. Days, age groups, procedures and observation periods differ. The day-one counts in the pediatric paper do not reconcile.",
+    "related": [
+      "surgery-response",
+      "response-spread",
+      "blood-responsiveness"
+    ]
+  },
+  {
+    "id": "interferon-source",
+    "family": "F13",
+    "name": "Sources of a tissue interferon response",
+    "question": "Does a change in an interferon-responsive gene score identify the cell that made the signal?",
+    "link": "Shared trial",
+    "observations": [
+      "lilac-skin",
+      "lilac-rna",
+      "lilac-correlation",
+      "lilac-joints",
+      "lilac-infections",
+      "lilac-registry",
+      "lupus-sources"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "fn.respond-to-type-i-interferon",
+      "cell.pdc",
+      "cell.keratinocyte",
+      "mol.ifna",
+      "read.ifngs",
+      "is.systemic-lupus-erythematosus",
+      "drug.litifilimab"
+    ],
+    "host": "Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.",
+    "clinical": "The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.",
+    "reading": "A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.",
+    "boundary": "The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.",
+    "related": [
+      "interferon-response",
+      "allergen-sensing",
+      "early-signals"
+    ]
+  },
+  {
+    "id": "pneumonia-course",
+    "family": "F14",
+    "name": "Early stability and later illness",
+    "question": "Do changes in circulating proteins track early stability and later illness?",
+    "link": "Shared trial",
+    "observations": [
+      "step-proteins",
+      "step-cells",
+      "step-stable",
+      "step-relapse",
+      "step-later",
+      "step-mortality"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "fn.regain",
+      "pt.systemic-steroid",
+      "og.pneumonia",
+      "read.stability",
+      "mol.crp",
+      "fn.acute-phase",
+      "mol.pct",
+      "site.blood"
+    ],
+    "host": "In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.",
+    "clinical": "Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.",
+    "reading": "The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.",
+    "boundary": "These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.",
+    "related": [
+      "acute-survival",
+      "sepsis-recovery",
+      "neutrophil-supply",
+      "inflammation-followup",
+      "iron-uptake"
+    ]
+  },
+  {
+    "id": "iron-long",
+    "family": "F14",
+    "name": "Iron status and malaria during recovery",
+    "question": "When a marker improves at a later visit, does illness over the year also differ?",
+    "link": "Shared trial",
+    "observations": [
+      "iron-markers",
+      "iron-hgb",
+      "iron-six-status",
+      "iron-year-status",
+      "iron-year-receptor",
+      "iron-early-loss",
+      "iron-malaria-sma",
+      "iron-malaria-stay",
+      "iron-malaria-cm",
+      "iron-malaria-cc",
+      "iron-cognition-cm",
+      "iron-cognition-sma",
+      "iron-six-hgb",
+      "iron-mean-zpp"
+    ],
+    "terms": [
+      "fn.replace-loss",
+      "pt.iron",
+      "read.zpp",
+      "read.iron-status",
+      "read.cognition",
+      "ev.clinical-malaria",
+      "fn.redistribute-iron",
+      "cell.red",
+      "site.blood",
+      "mol.hepcidin",
+      "mol.ferritin"
+    ],
+    "host": "The main iron measures did not clearly separate the groups at six months. After severe malarial anemia, fewer children in the delayed group met the zinc protoporphyrin criterion at twelve months. Other definitions gave a different answer.",
+    "clinical": "The malaria rate intervals included no difference within each enrollment group. Nine children with cerebral malaria died before study iron. Some survivors aged out of cognitive testing.",
+    "reading": "The zinc protoporphyrin threshold was assessed separately at six and twelve months. The models for average concentrations combine those visits. Neither analysis gives illness rates after a known change in an individual child.",
+    "boundary": "A later subgroup finding does not establish an effect on clinical malaria or cognitive recovery. The publications share children, use different denominators and sometimes reverse the order of groups.",
+    "related": [
+      "iron-uptake",
+      "anemia-recovery",
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "iron-uptake",
+    "family": "F14",
+    "name": "Iron incorporation and later illness",
+    "question": "How can greater red cell incorporation coexist with less hemoglobin at the interim visit?",
+    "link": "Shared trial",
+    "observations": [
+      "iron-tracer",
+      "iron-midpoint",
+      "iron-recovery",
+      "iron-visits",
+      "iron-fever",
+      "iron-severity",
+      "iron-recovery-zpp",
+      "iron-recovery-stfr"
+    ],
+    "terms": [
+      "fn.replace-loss",
+      "read.iron-incorporation",
+      "read.hgb",
+      "pt.iron",
+      "event.sick-visit",
+      "ev.uncomplicated-malaria",
+      "fn.redistribute-iron",
+      "cell.red",
+      "site.blood",
+      "mol.hepcidin",
+      "fn.incorporate-iron"
+    ],
+    "host": "The groups began supplementation at different stages of recovery. Incorporation was higher at the later start. On day 28 the delayed group had lower hemoglobin. By day 56, ferritin was similar but the soluble receptor comparison remained uncertain.",
+    "clinical": "A secondary analysis found more all-cause visits per week in the immediate group. The comparison limited to malaria visits was less precise. Repeat visits affected both measures.",
+    "reading": "Iron entering new red cells, hemoglobin already circulating, children who returned sick and the total number of visits have different denominators.",
+    "boundary": "The count of visits depends on care seeking and repeated illness. This secondary analysis cannot assign later symptoms to the tracer result. The other Kampala study used different eligibility criteria.",
+    "related": [
+      "iron-long",
+      "anemia-recovery",
+      "pneumonia-course"
     ]
   }
 ]

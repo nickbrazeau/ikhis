@@ -1,5 +1,13 @@
 function route(fragment=location.hash) {
-  const [address,...bits] = fragment.slice(1).split("?");
+  const [requested,...bits] = fragment.slice(1).split("?");
+  // Keep links saved from the earlier diagram. Both old edges now open
+  // the distinction between restraint in F11 and tissue protection in F12.
+  const address=new Map([
+    ["term/fn.limit-injury","term/fn.limit-damage"],
+    ["network/fn.limit-injury","network/fn.limit-damage"],
+    ["network/fn.limit-injury~fn.limit-activation","network/fn.limit-activation~fn.limit-damage"],
+    ["network/fn.limit-injury~fn.limit-damage","network/fn.limit-activation~fn.limit-damage"]
+  ]).get(requested)||requested;
   const [path,key=""] = (address||"network").split("/");
   const params = new URLSearchParams(bits.join("?"));
   if (path==="network") {

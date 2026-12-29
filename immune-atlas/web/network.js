@@ -68,6 +68,21 @@ const immuneMap = (() => {
   }
   const studyList=qs=>qs.length ? heading("Human comparisons",qs.length)+limited(qs,qLink) : "";
   const tagList=rows=>rows.length ? heading("Tagged results",rows.length)+limited(rows,oLink,4) : "";
+  function branchGuide(f){
+    return join(f.branches,branch=>`<section class="map-function-group">
+      <h4>${esc(branch.title)}</h4><p>${esc(branch.reading)}</p>
+      ${cloud(branch.functions)}</section>`);
+  }
+  function functionSupport(k){
+    const hits=data.function_coverage[k];
+    if(!hits)return "";
+    const {varied,response,other,related}=hits;
+    const text=varied+response ? total(varied+response,"connected link")+" with a varied input or measured response in a controlled comparison. Check which endpoint was measured." :
+      other ? "A connected link has a varied input or measured response under another design. No controlled comparison marks these links." :
+        related ? "Related measurements only. The experiments do not directly test this function." :
+        "No experiment is mapped to the links for this function yet.";
+    return `<p class="map-note map-support">${esc(text)}</p>`;
+  }
   function regionPanel(id){
     const f=F.get(id), r=regions.get(id), qs=questions.get(id), ns=byRegion.get(id);
     const across=net.links.filter(e=>(homeOf(e.source)===id)!==(homeOf(e.target)===id));
@@ -75,7 +90,7 @@ const immuneMap = (() => {
       ${detailLink("network/experiments?family="+id,"Explore experiments in this family")}
       ${heading("Follow a path")}${walkLink(walks.get(id))}
       ${heading("Start with a human comparison")}${qLink(Q.get(r.example))}
-      ${heading("Functions")}${cloud(ns.filter(n=>n.id.startsWith("fn.")).map(n=>n.id))}
+      ${heading("Functions",f.branches.flatMap(b=>b.functions).length)}${branchGuide(f)}
       ${heading("Between families",across.length)}${limited(across,edgeLink,4)}
       ${heading("Other concepts")}${cloud(ns.filter(n=>!n.id.startsWith("fn.")).map(n=>n.id))}
       ${studyList(qs)}${detailLink("family/"+id,"Read the full chapter")}`;
@@ -85,6 +100,7 @@ const immuneMap = (() => {
     return `<p class="map-intro">${esc(t.definition)}</p>
       ${!nodes.has(k)?`<p class="map-note">${qs.length?"This term appears in study records. On the full map, the highlights show the functions indexed in those questions.":"This dictionary entry has no study result in this edition."}</p>`:""}
       ${t.apart?`<p class="map-note">${esc(t.apart)}</p>`:""}
+      ${retirementNote(t)}${functionSupport(k)}${functionGap(t,true)}
       ${evidence.links(evidence.forTerm(k),"Experiments on these links",2)}
       ${near.length?heading("Connections",near.length)+join(near,edgeLink):""}
       ${studyList(qs)}${tagList(rows)}
@@ -140,7 +156,7 @@ const immuneMap = (() => {
       <p class="map-note">The comparison addresses part of this path. It does not test every step together.</p>`;
     return {title:p.title,kind:e?"Step "+step+" of "+seq.length:"Reading path",family:id,anchor:"",origin:"",
       points:e?[e.source,e.target]:p.points,lines:view.map(edgeKey),
-      body:tabs+(e?edgePanel(e,id+"/"+step):content)+detailLink("network/paths","All twelve paths")};
+      body:tabs+(e?edgePanel(e,id+"/"+step):content)+detailLink("network/paths","All "+walks.size+" paths")};
   }
 
   function resultPanel(o) {
@@ -176,6 +192,7 @@ const immuneMap = (() => {
     const r=q.focus, a=O.get(r.host), b=O.get(r.clinical);
     const others=members(q).filter(o=>o!==a&&o!==b);
     return `<p class="map-intro">${esc(q.question)}</p>
+      ${questionContext(q,true)}
       <div class="map-branch">
         ${chip(familyOf(q))}
         <div class="map-fork">${armNode(a)}${armNode(b)}</div>
@@ -221,7 +238,11 @@ const immuneMap = (() => {
     const names=[label,...aliases].map(fold);
     index.push({key,label,category,names,text:names.join(" ")+" "+(searchText.get(record)||"")});
   }
-  for(const r of net.regions) add(r.id,r.title,"Family",r,[r.id,F.get(r.id).name,r.examples]);
+  for(const r of net.regions) {
+    const f=F.get(r.id), prior=["F04","F13"].includes(r.id)?["Coordination"]:[];
+    add(r.id,r.title,"Family",r,[r.id,f.name,r.examples,...prior,...f.branches.map(b=>b.title)]);
+    index.at(-1).text+=" "+fold([f.capability,f.examples,...f.branches.map(b=>b.reading)].join(" "));
+  }
   for(const t of [...terms].sort((a,b)=>Number(nodes.has(b.id))-Number(nodes.has(a.id)))){
     const aliases=[netName(t.id),...termWords(t)];
     const plurals=t.type==="cell or cell state"?aliases.filter(a=>!a.endsWith("s") && a.length>4).map(a=>a+"s"):[];
@@ -275,8 +296,11 @@ const immuneMap = (() => {
   const sheet=()=>document.querySelector("#network-sheet").content.querySelector("svg");
   const logo=document.querySelector("header .logo").outerHTML;
   const grid=sheet().querySelector(".detailed").dataset;
-  const W=Number(grid.regionWidth),H=Number(grid.regionHeight),whole={x:0,y:0,w:W*4,h:H*3};
-  const mobileSize={x:0,y:0,w:390,h:594};
+  const W=Number(grid.regionWidth),H=Number(grid.regionHeight);
+  const whole={x:0,y:0,w:Number(grid.width),h:Number(grid.height)};
+  const rowSizes=grouped(net.regions,r=>[r.row]);
+  const place=r=>r.col+(whole.w/W-rowSizes.get(r.row).length)/2;
+  const mobileSize={x:0,y:0,w:rowSizes.size*130,h:whole.w/W*148+2};
   let shell,stage,svg,observer,session,layer="",current="",selection,frameId;
   let cx=0,cy=0,scale=1,w=1,h=1,transformed=false;
   let detail,overview,small,byNode,byEdge,byCaption,byHeader;
@@ -321,7 +345,7 @@ const immuneMap = (() => {
           </div>
           <div class="map-stage" tabindex="0" aria-label="Use arrow keys to pan, plus or minus to zoom, and slash to search.">
             <svg class="map-drawing" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-              role="group" aria-label="Map of twelve immune families"></svg>
+              role="group" aria-label="Map of ${regions.size} immune families"></svg>
           </div>
           <div id="map-pager" hidden></div>
           <div class="map-bottom">
@@ -411,7 +435,7 @@ const immuneMap = (() => {
     if(!k || k==="full") return s;
     if(k==="experiments") return {...s,...evidence.directory(params)};
     if(k.startsWith("experiment/")) return {...s,...evidence.detail(evidence.X.get(k.slice(11)),params,edges)};
-    if(k==="paths") return {...s,kind:"IKHIS",title:"Twelve paths through the network",body:pathIndex()};
+    if(k==="paths") return {...s,kind:"IKHIS",title:walks.size+" paths through the network",body:pathIndex()};
     if(k.startsWith("path/")) return pathSelection(k);
     if(k==="guide") return {...s,kind:"IKHIS",title:"Reading the network",body:guide()};
     if(regions.has(k)) return {...s,family:k,anchor:k};
@@ -471,7 +495,11 @@ const immuneMap = (() => {
     }
   }
   function highlight(){
-    const {points,lines,origin}=selection;
+    const {anchor,origin}=selection;
+    // A long route can cross a family without belonging to it.
+    const points=anchor?byRegion.get(anchor).map(n=>n.id):selection.points;
+    const lines=anchor?net.links.filter(e=>homeOf(e.source)===anchor||homeOf(e.target)===anchor)
+      .map(edgeKey):selection.lines;
     for(const el of all(".lit,.origin")) el.classList.remove("lit","origin");
     detail.classList.toggle("experiment-view",!!selection.markers);
     for(const el of all(".m-caption[data-evidence]")){
@@ -570,7 +598,7 @@ const immuneMap = (() => {
     if(selection.experiment)toggle.textContent=focused?"On map":"Comparison";
     shell.classList.toggle("map-focused",focused);
     if(!focused) $("#map-pager").hidden=true;
-    svg.setAttribute("aria-label",dense?"Detailed immune network":"Twelve immune families");
+    svg.setAttribute("aria-label",dense?"Detailed immune network":regions.size+" immune families");
     $("#map-key").hidden=!dense;
     $("#map-tip").textContent=dense?"Select a concept or line · Drag to move · Scroll or pinch to zoom":
       "Select a family to zoom in or a connection to see what it means";
@@ -601,11 +629,11 @@ const immuneMap = (() => {
     if(selection.counts && layer==="detail"){
       if(selection.family){
         const reg=regions.get(selection.family);
-        r={x:reg.col*W+67,y:reg.row*H+20,w:W-134,h:H-107};
+        r={x:place(reg)*W+67,y:reg.row*H+20,w:W-134,h:H-107};
       }else if(points.length && points.length<18) r=bounds(points.map(k=>byNode.get(k)),65);
     }else if(anchor){
       const reg=regions.get(anchor);
-      r={x:reg.col*W+67,y:reg.row*H+20,w:W-134,h:H-107};
+      r={x:place(reg)*W+67,y:reg.row*H+20,w:W-134,h:H-107};
       if(!wholeRegion && w<720){
         const pick=familyOf(Q.get(reg.example));
         const start=homeOf(pick)===anchor?pick:byRegion.get(anchor).find(n=>n.id.startsWith("fn.")).id;
@@ -851,11 +879,11 @@ const immuneMap = (() => {
     group.setAttribute("class","portrait");
     const center=id=>{
       const r=regions.get(id);
-      return [65+r.row*130,54+r.col*148];
+      return [65+r.row*130,54+place(r)*148];
     };
     const short={F01:["Cell","renewal"],F05:["Antigen","presentation"],F06:["Clonal","selection"],
-      F07:["Extracellular","clearance"],F08:["Cellular","control"],F09:["Antibodies"],F10:["Immune","memory"],
-      F12:["Tissue repair"]};
+      F07:["Complement","and clearance"],F08:["Cellular","control"],F09:["Antibodies"],F10:["Immune","memory"],
+      F11:["Regulation","and tolerance"],F12:["Repair and","recovery"],F13:["Signal","exchange"],F14:["Systemic","responses"]};
     const marks=join(net.overview,e=>{
       const a=homeOf(e.source),b=homeOf(e.target);
       const [x,y]=center(a),[u,v]=center(b);

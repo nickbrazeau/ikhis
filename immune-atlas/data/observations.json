@@ -70,7 +70,7 @@
     "contrast": "Counts over time compared with pre-challenge blood",
     "denominator": "Three volunteers in the serial count comparison. A separate steady-state tracer comparison used four volunteers.",
     "window": "Acute response with serial counts beginning within hours.",
-    "estimate": "Classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later.",
+    "estimate": "After the initial fall in circulating counts, classical monocytes started to reappear by four hours. Intermediate and nonclassical cells returned later.",
     "uncertainty": "Figure 2C displays group means and standard errors. Three people contributed the post-challenge series.",
     "qualification": "Movement and maturation both affect counts. The separate animal lineage experiment is outside this record.",
     "locator": "Figure 2B–D and human results on sequential repopulation."
@@ -161,7 +161,8 @@
       "state.fcas",
       "state.caps",
       "site.skin",
-      "read.trigger-time"
+      "read.trigger-time",
+      "fn.fever"
     ],
     "study": "PMID-15541451",
     "id": "cold-symptoms",
@@ -530,7 +531,8 @@
       "cell.tfh",
       "site.gc",
       "pt.influenza-vaccine",
-      "read.cell-signal"
+      "read.cell-signal",
+      "mol.cd38"
     ],
     "study": "PMID-35028536",
     "id": "node-tfh",
@@ -902,7 +904,9 @@
       "cell.nk",
       "is.after-allogeneic-hsct",
       "read.degranulation",
-      "mol.ifng"
+      "mol.ifng",
+      "mol.cd107",
+      "fn.release-granule"
     ],
     "study": "PMID-21757615",
     "id": "nk-release",
@@ -1680,7 +1684,8 @@
       "site.blood",
       "mol.ifnb",
       "da.biological-replicate",
-      "fn.respond-to-type-i-interferon"
+      "fn.respond-to-type-i-interferon",
+      "fn.receive-signal"
     ],
     "study": "KANG2018-SLE-PBMC-IFNB",
     "id": "interferon-shared",
@@ -1710,7 +1715,8 @@
       "site.blood",
       "mol.ifnb",
       "da.biological-replicate",
-      "fn.respond-to-type-i-interferon"
+      "fn.respond-to-type-i-interferon",
+      "fn.receive-signal"
     ],
     "study": "KANG2018-SLE-PBMC-IFNB",
     "id": "interferon-restricted",
@@ -3195,7 +3201,8 @@
       "read.adjuvant",
       "mol.il6",
       "mol.tnf",
-      "read.serum-cytokine"
+      "read.serum-cytokine",
+      "fn.trigger-inflammation"
     ],
     "id": "adjuvant-signal",
     "arm": "HOST",
@@ -3450,7 +3457,7 @@
     "population": "Allergic and nonallergic participants",
     "design": "Local challenge with biopsies at three times",
     "compartment": "Skin",
-    "denominator": "Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison.",
+    "denominator": "Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison. Figure 1B reports n = 4–7 for the time course without a separate count for each group at each visit.",
     "contrast": "Nonallergic versus allergic participants after a local CCL5 signal",
     "window": "30 minutes, 6 hours and 24 hours",
     "terms": [
@@ -3458,7 +3465,8 @@
       "mol.chemokine",
       "cell.eosinophil",
       "fn.respond-chemokine",
-      "read.tissue-cell-density"
+      "read.tissue-cell-density",
+      "fn.recruit-cells-into-tissue"
     ],
     "id": "skin-ccl5",
     "arm": "HOST",
@@ -3467,7 +3475,7 @@
     "estimate": "Among those six, three showed an increase at 30 minutes and all six by six hours. Early tissue counts remained near zero in the nonallergic group. At 24 hours the means were 110 and 113 eosinophils per mm², respectively for nonallergic and allergic participants.",
     "uncertainty": "Standard errors at 24 hours were 24 and 38 per mm², respectively. The six-hour comparison gave P < 0.01.",
     "qualification": "The enrollment totals cannot be assumed for every time point. Similar means at the final measurement obscured an earlier difference. The study did not assess a clinical infection outcome.",
-    "locator": "Table I, statistics, Results on leukocyte recruitment and Figure 1. Abstract for the exact 24-hour means.",
+    "locator": "Table I, statistics, Results on leukocyte recruitment and Figure 1B and legend. Abstract for the exact 24-hour means.",
     "access": "Article results and figures"
   },
   {
@@ -5143,13 +5151,14 @@
       "state.hct",
       "read.repertoire",
       "read.clonotype",
-      "fn.maintain-repertoire"
+      "fn.maintain-repertoire",
+      "site.blood"
     ],
     "id": "graft-repertoire",
     "arm": "HOST",
     "role": "Repertoire diversity",
     "outcome": "Early changes in T-cell receptor diversity",
-    "estimate": "CD8 repertoire complexity increased at one month in all four. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair.",
+    "estimate": "CD8 repertoire complexity increased at one month in all four, fell at the later assessment and increased again at nine months. Recovery was delayed in one infant. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair.",
     "uncertainty": "These are counts of clones from a selected receptor family. They do not give an interval for the frequency of this pattern across children.",
     "qualification": "The study tracked sampled sequences. Early expansion can include mature donor cells. A shared sequence does not establish antigen specificity.",
     "locator": "Results on complexity and sequence sharing, Figures 3 and 5"
@@ -6019,7 +6028,7 @@
     "id": "pnh-activity",
     "arm": "HOST",
     "role": "Serum activity",
-    "outcome": "Functional hemolytic activity during treatment",
+    "outcome": "LDH by residual hemolytic activity during treatment",
     "estimate": "184 of 364 samples (51%) met the study criterion for undetectable activity. These measurements tracked with lower LDH.",
     "uncertainty": "P = .002 for lower LDH with low activity. In the longitudinal model, CH50 increased by 1.4% per 100 IU/L increase in LDH (95% CI 0.03–2.7).",
     "qualification": "Sample counts differ by person. The same person can contribute to both activity groups. These 22 patients belong to a separate study from the randomized hemoglobin comparison.",
@@ -8902,8 +8911,7 @@
     "window": "Paired visits in early childhood",
     "terms": [
       "pt.mmr",
-      "read.breadth",
-      "fn.memory-breadth"
+      "read.breadth"
     ],
     "id": "mmr-breadth",
     "arm": "HOST",
@@ -9265,7 +9273,8 @@
       "fn.recall-t",
       "hm.cell-mediated-vaccine-response",
       "mol.antibody",
-      "hm.ifn-gamma-elispot"
+      "hm.ifn-gamma-elispot",
+      "fn.recall-antigen"
     ],
     "id": "sps-recall",
     "arm": "HOST",
@@ -9396,7 +9405,6 @@
     "terms": [
       "pt.pertussis",
       "fn.tissue-memory",
-      "site.tonsil",
       "cell.trm",
       "cell.cd4",
       "mol.ifng",
@@ -10002,7 +10010,8 @@
       "state.food-allergy",
       "fn.allergen",
       "read.allergy-test",
-      "read.ofc"
+      "read.ofc",
+      "fn.recognize-allergen"
     ],
     "id": "leap-negative",
     "arm": "HOST",
@@ -10080,7 +10089,8 @@
       "pt.peanut-early",
       "state.food-allergy",
       "read.ofc",
-      "fn.allergen"
+      "fn.allergen",
+      "fn.recognize-allergen"
     ],
     "id": "leap-avoidance",
     "arm": "HOST",
@@ -10634,7 +10644,6 @@
       "state.psoriasis",
       "drug.bimekizumab",
       "site.skin",
-      "fn.limit-injury",
       "hm.skin-biopsy-gene-expression"
     ],
     "id": "psoriasis-skin",
@@ -11164,9 +11173,9 @@
     "population": "Adults with localized bladder cancer receiving preoperative ipilimumab",
     "design": "Small clinical study with blood and surgical tissue monitoring",
     "compartment": "Blood and tumor tissue",
-    "denominator": "12 participants across two treatment cohorts. Surgical sample availability varied.",
-    "contrast": "After therapy versus baseline or comparison tissue",
-    "window": "Preoperative treatment and surgery",
+    "denominator": "12 participants across two treatment cohorts. Figure 3B follows six patients in blood. Figure 1B compares five treated and ten untreated tumor samples.",
+    "contrast": "Blood after therapy versus pretreatment in the same cohort. Tumor tissue after therapy versus untreated tissue.",
+    "window": "Preoperative treatment and surgery. Figure 3 compares blood at weeks three and seven with pretreatment.",
     "terms": [
       "pt.checkpoint",
       "drug.ipilimumab",
@@ -11181,10 +11190,10 @@
     "arm": "HOST",
     "role": "Cell activation",
     "outcome": "CD4 cells with high ICOS expression",
-    "estimate": "The investigators observed increases in circulating and tumor-associated ICOS-high CD4 cells after therapy.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
+    "estimate": "The frequency of ICOS-high CD4 cells rose in blood at both visits. In a separate comparison, it was higher in treated than untreated tumor tissue.",
+    "uncertainty": "Blood, P = 0.036 at each visit versus pretreatment. Tumor tissue, P = 0.004 between groups. No intervals were extracted.",
     "qualification": "The two small cohorts differed in exposure. The separate retrospective melanoma analysis in the paper is excluded here. This study did not examine the gut immune response.",
-    "locator": "Figures 1–3, presurgical population"
+    "locator": "Results and Figures 3B (serial blood) and 1B (tumor tissue), CD4 analyses in the presurgical study."
   },
   {
     "source": "36173679",
@@ -11927,7 +11936,7 @@
     "population": "Adults in Uganda with post-tuberculosis lung disease",
     "design": "Randomized single-center trial with blinded outcome assessment",
     "compartment": "Patient questionnaire",
-    "denominator": "Modified intention-to-treat secondary analysis from the trial of 114",
+    "denominator": "Of 114 randomized, 92 had both walk assessments and entered the modified analysis, 48 in rehabilitation and 44 in usual care. The number with complete questionnaire items was not separately extracted.",
     "contrast": "Pulmonary rehabilitation versus usual care",
     "window": "At baseline and six weeks",
     "terms": [
@@ -12342,7 +12351,8 @@
       "mol.crp",
       "mol.pct",
       "hm.systemic-inflammation-marker",
-      "read.circulating-protein"
+      "read.circulating-protein",
+      "fn.acute-phase"
     ],
     "id": "step-proteins",
     "arm": "HOST",
@@ -12416,7 +12426,7 @@
     "population": "Participants with follow-up in the Swiss STEP pneumonia trial",
     "design": "Preplanned longer follow-up of a randomized comparison",
     "compartment": "Telephone interviews with patients, relatives or primary care, supplemented by readmission records",
-    "denominator": "727 of 785 randomized participants available, 361 versus 366",
+    "denominator": "727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.",
     "contrast": "Prednisone versus placebo during the initial illness",
     "window": "Through day 180",
     "terms": [
@@ -12443,7 +12453,7 @@
     "population": "Participants with follow-up in the Swiss STEP pneumonia trial",
     "design": "Preplanned longer follow-up of a randomized comparison",
     "compartment": "Telephone interviews with patients, relatives or primary care, supplemented by readmission records",
-    "denominator": "727 of 785 randomized participants available, 361 versus 366",
+    "denominator": "727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.",
     "contrast": "Prednisone versus placebo during the initial illness",
     "window": "Through day 180",
     "terms": [
@@ -12471,7 +12481,7 @@
     "population": "Participants with follow-up in the Swiss STEP pneumonia trial",
     "design": "Preplanned longer follow-up of a randomized comparison",
     "compartment": "Telephone interviews with patients, relatives or primary care, supplemented by readmission records",
-    "denominator": "727 of 785 randomized participants available, 361 versus 366",
+    "denominator": "727 of the 785 in the original analysis, 361 versus 366. The parent trial randomized 802 and excluded 17 after eligibility review.",
     "contrast": "Prednisone versus placebo during the initial illness",
     "window": "Through day 180",
     "terms": [
@@ -14097,12 +14107,13 @@
       "site.skin",
       "site.blood",
       "fn.release-mediators",
-      "read.ifngs"
+      "read.ifngs",
+      "fn.respond-to-type-i-interferon"
     ],
     "id": "lilac-skin",
     "arm": "HOST",
-    "role": "Receptor and tissue response",
-    "outcome": "Receptor localization, blood response genes and tissue inflammation",
+    "role": "Proportion normalizing in skin",
+    "outcome": "Normalization of raised MxA staining in skin lesions",
     "estimate": "Baseline lesional MxA was elevated in 6/7 treated participants and 3/4 controls. By week four, MxA had normalized in all but one of the six and none of the three. Blood response genes and lesional inflammation also declined.",
     "uncertainty": "Descriptive comparison in the baseline-high subset. No between-group interval extracted.",
     "qualification": "The cutaneous measure concerns a small subset. Blood expression, skin protein, leukocyte infiltration and clinical response have different denominators. Local staining cannot identify the only source of interferon.",
@@ -14127,7 +14138,8 @@
       "fn.release-mediators",
       "mol.ifna",
       "read.ifngs",
-      "read.serum-cytokine"
+      "read.serum-cytokine",
+      "fn.respond-to-type-i-interferon"
     ],
     "id": "lilac-rna",
     "arm": "HOST",
@@ -15074,7 +15086,7 @@
     "population": "Community adults 65 and over in Nashville enrolled before the 2010–11 season",
     "design": "Randomized vaccination study with immune subgroups",
     "compartment": "Blood and serum",
-    "denominator": "105 randomized, 53 versus 52. Cellular analyses included subsets of 12–26 per group.",
+    "denominator": "105 randomized, 53 versus 52. Figure 1 reports serum samples from 51 vs 52 at baseline and 49 vs 51 at each later visit. Separate cellular analyses included subsets of 12–26 per group.",
     "contrast": "High-dose versus standard-dose inactivated influenza vaccine",
     "window": "Days 28 and 365",
     "terms": [
@@ -15089,9 +15101,9 @@
     "role": "Antibody persistence",
     "outcome": "Serum antibody responses at four weeks and one year",
     "estimate": "The higher-antigen formulation produced larger antibody responses at day 28. The groups had similar responses at day 365.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
+    "uncertainty": "Figure 1 displays 95% confidence intervals. Exact limits were not extracted.",
     "qualification": "Later responses may also reflect intervening exposures. A failure to detect separation in this study is not a test of equivalence.",
-    "locator": "Figure 1B and results on serum titers"
+    "locator": "Figure 1A–B, sample counts, antibody ratios and results on serum titers"
   },
   {
     "source": "34726156",
@@ -15208,7 +15220,7 @@
     "study": "PMID-8628358",
     "setting": "Inborn disorder",
     "population": "Patients with hereditary angioedema and reduced functional C1 inhibitor",
-    "design": "Placebo-controlled studies of prevention and acute attacks",
+    "design": "Randomized, double-blind crossover comparison of prophylaxis. The report also describes a separate acute-attack study.",
     "compartment": "Plasma and swelling symptoms",
     "denominator": "Six participants in a crossover comparison, with 90 daily observations per period. Four participants continued androgen therapy.",
     "contrast": "C1 inhibitor replacement versus placebo",
@@ -15228,7 +15240,7 @@
     "estimate": "Functional C1 inhibitor rose promptly after replacement. C4 reached the normal range by 24 hours. Mean total daily swelling scores were 0.191 during replacement vs 0.500 during placebo.",
     "uncertainty": "Standard errors for the daily scores were 0.044 and 0.089, P < .001 by analysis of variance.",
     "qualification": "The 90 measurements per period came from six people. Separate analyses of acute attacks counted individual treatments. The crossover comparison does not establish mediation by the measured proteins.",
-    "locator": "Prophylaxis study, Figure 1 and Table 1, total daily symptom score"
+    "locator": "Methods and results of the prophylaxis study, Figure 1 and Table 1, total daily symptom score"
   },
   {
     "source": "28328347",
@@ -22649,7 +22661,8 @@
       "da.change-from-baseline",
       "site.blood",
       "mol.igg",
-      "design.treatment-selection"
+      "design.treatment-selection",
+      "fn.supplement"
     ],
     "id": "cll-serum",
     "arm": "HOST",
@@ -25896,7 +25909,8 @@
       "pt.graft-source",
       "cell.cd4",
       "read.trec",
-      "fn.rebuild-lymphocytes"
+      "fn.rebuild-lymphocytes",
+      "fn.thymic-output"
     ],
     "id": "bmt0201-circles",
     "arm": "HOST",
@@ -26491,7 +26505,7 @@
     "outcome": "T-cell division in the presence of a myeloid population",
     "estimate": "Both sources of myeloid cells reduced T-cell division. The authors found no clear difference in the extent of suppression between sources.",
     "uncertainty": "No confidence interval for the between-group comparison was extracted.",
-    "qualification": "The cellular assay did not include all 67 patients. More cells of a given phenotype in the blood need not mean greater suppression per cell.",
+    "qualification": "The larger study sampled 74 patients and included 67 in its longitudinal analysis. The cell comparison used four patients and four controls. A higher blood frequency need not mean greater suppression per cell.",
     "locator": "Figure 2A–B, including its sample counts"
   },
   {
@@ -33944,7 +33958,7 @@
     "population": "Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT",
     "design": "Randomized placebo-controlled trial",
     "compartment": "Standardized smell assessment",
-    "denominator": "203 vs 205 assigned. Longitudinal analysis of the trial population.",
+    "denominator": "203 vs 205 assigned. Observed scores in 197 vs 204 at baseline, 190 vs 198 at week 4 and 177 vs 148 at week 52.",
     "contrast": "Tezepelumab versus placebo",
     "window": "Changes at weeks 4 and 52",
     "terms": [
@@ -33952,7 +33966,8 @@
       "mol.tslp",
       "state.crs",
       "fn.restore-organ",
-      "read.anosmia"
+      "read.anosmia",
+      "site.nasal"
     ],
     "id": "waypoint-identify",
     "arm": "HOST",
@@ -33960,7 +33975,7 @@
     "outcome": "Odor identification on the 40-point UPSIT",
     "estimate": "Adjusted differences 6.03 and 9.50 points in favor of treatment at weeks 4 and 52.",
     "uncertainty": "95% CIs 4.72–7.34 and 7.84–11.16 points.",
-    "qualification": "Higher scores indicate more correct identifications. A gain in the average score does not imply that all participants left the anosmia category.",
+    "qualification": "This prespecified secondary analysis used a longitudinal model. Higher scores indicate more correct identifications. A gain in the average score does not imply that everyone left the anosmia category.",
     "locator": "Results, UPSIT, Figure 2 and statistical analysis."
   },
   {
@@ -33978,7 +33993,8 @@
       "mol.tslp",
       "state.crs",
       "read.anosmia",
-      "fn.restore-organ"
+      "fn.restore-organ",
+      "site.nasal"
     ],
     "id": "waypoint-anosmia",
     "arm": "HOST",
@@ -33986,7 +34002,7 @@
     "outcome": "Participants meeting the anosmia cutoff of 18 or less on UPSIT",
     "estimate": "126/149 (84.6%) vs 117/132 (88.6%) met the criterion at baseline and 47/149 (31.5%) vs 100/132 (75.8%) did so at week 52.",
     "uncertainty": "Observed subset proportions. The report gives no interval for this contrast in the text.",
-    "qualification": "The analysis excludes participants missing any required score. A difference in prevalence does not supply individual transition counts.",
+    "qualification": "This post hoc analysis excludes participants missing a required score. A difference in prevalence does not supply individual transition counts.",
     "locator": "Results, anosmia paragraph and Figure 3."
   },
   {
@@ -38053,7 +38069,7 @@
       "pt.pneumococcal-polysaccharide-vaccine",
       "read.vaccine-antibody",
       "hm.humoral-vaccine-response",
-      "fn.memory-breadth"
+      "read.breadth"
     ],
     "id": "baff-pps",
     "arm": "HOST",
@@ -38082,7 +38098,7 @@
       "pt.pneumococcal-polysaccharide-vaccine",
       "read.vaccine-antibody",
       "hm.humoral-vaccine-response",
-      "fn.memory-breadth"
+      "read.breadth"
     ],
     "id": "baff-breadth",
     "arm": "HOST",
@@ -38833,7 +38849,7 @@
       "cell.t",
       "mol.ifng",
       "site.blood",
-      "fn.persist"
+      "fn.recall-t"
     ],
     "id": "improve-cells",
     "arm": "HOST",
@@ -40189,7 +40205,8 @@
       "cell.red",
       "fn.replace-loss",
       "read.iron-incorporation",
-      "design.followup-loss"
+      "design.followup-loss",
+      "fn.incorporate-iron"
     ],
     "id": "iron-tracer",
     "arm": "HOST",
@@ -51602,7 +51619,7 @@
     "source": "32726529",
     "study": "NCT02624947",
     "setting": "Passive immunization",
-    "population": "Pregnant participants and infants in the multinational PREPARE trial",
+    "population": "The PREPARE per-protocol infant immunogenicity subset. Eligibility included birth at 37 weeks or later and maternal receipt of the assigned injection at least two weeks before delivery. Further exclusions applied.",
     "design": "Randomized placebo-controlled maternal vaccination trial",
     "compartment": "Maternal and newborn sera",
     "denominator": "2,517 vs 1,322 pairs with anti-F IgG ratios, from 2,557 vs 1,343 infant measurements",
@@ -51619,10 +51636,10 @@
     "id": "prepare-transfer",
     "arm": "HOST",
     "role": "Binding antibody ratio",
-    "outcome": "Cord to maternal ratio of binding IgG at delivery",
-    "estimate": "Cord to maternal ratios were 1.17 vs 1.43. The corresponding cord geometric means were 9,501 vs 752 in assay units.",
-    "uncertainty": "95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the cord means, 9,224–9,787 and 719–785.",
-    "qualification": "The vaccinated group had a lower ratio alongside a higher absolute cord concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.",
+    "outcome": "Newborn to maternal ratio of binding IgG around delivery",
+    "estimate": "Newborn to maternal ratios were 1.17 vs 1.43. Corresponding newborn geometric means were 9,501 vs 752 in assay units.",
+    "uncertainty": "95% CIs for the ratios were 1.14–1.19 and 1.38–1.47. For the newborn means, 9,224–9,787 and 719–785.",
+    "qualification": "The vaccinated group had a lower ratio alongside a higher absolute newborn concentration. The maternal denominator had also increased. A higher ratio alone does not imply a larger amount transferred.",
     "locator": "Madhi et al., Table 3, anti-F IgG at delivery, infant results, paired ratios and per-protocol immunogenicity footnote."
   },
   {
@@ -53336,7 +53353,9 @@
       "mol.il6",
       "mol.hepcidin",
       "site.blood",
-      "read.available-iron"
+      "read.available-iron",
+      "fn.redistribute-iron",
+      "mol.transferrin"
     ],
     "study": "PMID-15124018",
     "id": "il6-iron",
@@ -58501,5 +58520,442 @@
     "uncertainty": "Panel annotations only. No donor summary or interval for the contrast.",
     "qualification": "The displayed zero applies to one sample and its detection limits. It cannot rule out a response in all memory populations.",
     "locator": "Figure 1C–D, starting subsets and annotated percentages in panel D"
+  },
+  {
+    "source": "25163699",
+    "arm": "HOST",
+    "design": "Randomized double-blind placebo comparison",
+    "setting": "Acute experimental inflammation",
+    "population": "Healthy young adult men in the Netherlands",
+    "compartment": "Serum",
+    "study": "NCT01522794",
+    "id": "lex-iron",
+    "role": "Change from baseline",
+    "outcome": "Change in serum iron",
+    "terms": [
+      "drug.lexaptepid",
+      "mol.hepcidin",
+      "fn.redistribute-iron",
+      "site.blood",
+      "read.available-iron"
+    ],
+    "contrast": "Lexaptepid versus placebo during the same inflammatory challenge",
+    "denominator": "24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately.",
+    "window": "Nine hours after the start of the challenge",
+    "estimate": "The mean change from baseline was +15.9 µmol/L with lexaptepid and −8.3 µmol/L with placebo.",
+    "uncertainty": "SD 9.8 and 9.0 µmol/L, respectively. P < .0001 for the group contrast.",
+    "qualification": "The antagonist binds hepcidin. Total hormone measured in its presence need not reflect active hormone. This short physiological comparison cannot establish a lasting change in red cell production.",
+    "locator": "Results, prespecified nine-hour comparison and Figure 1C"
+  },
+  {
+    "source": "25163699",
+    "arm": "HOST",
+    "design": "Randomized double-blind placebo comparison",
+    "setting": "Acute experimental inflammation",
+    "population": "Healthy young adult men in the Netherlands",
+    "compartment": "Serum",
+    "study": "NCT01522794",
+    "id": "lex-late",
+    "role": "Later level",
+    "outcome": "Serum iron at later visits",
+    "terms": [
+      "drug.lexaptepid",
+      "mol.hepcidin",
+      "fn.redistribute-iron",
+      "site.blood",
+      "read.available-iron"
+    ],
+    "contrast": "Lexaptepid versus placebo in the same trial",
+    "denominator": "24 volunteers. The meeting report lists 12 in each group. Visit-specific counts are not given separately.",
+    "window": "24 and 48 hours after the start of the challenge",
+    "estimate": "Serum iron was lower with lexaptepid at both later visits. The earlier report gives means of 9.3 versus 13.7 µmol/L at 24 hours and 10.1 versus 17.4 µmol/L at 48 hours.",
+    "uncertainty": "Respective SDs were 5.83 versus 5.96 and 4.17 versus 3.96 µmol/L in the meeting report. No visit-specific interval for the treatment difference was extracted.",
+    "qualification": "These are descriptive concentrations at later visits. The primary contrast used the change from baseline at nine hours. The same volunteers contributed to both reports.",
+    "locator": "Results, late direction after Figure 1C. Earlier meeting report, table rows at 24 and 48 hours"
+  },
+  {
+    "source": "24295403",
+    "arm": "HOST",
+    "design": "Secondary analysis of the MEASURE randomized trial",
+    "setting": "Rheumatoid arthritis during methotrexate treatment",
+    "population": "Adults with active rheumatoid arthritis, median age 57 in both groups",
+    "compartment": "Serum",
+    "study": "NCT00535782",
+    "id": "measure-hepcidin",
+    "role": "Treatment groups as analyzed",
+    "outcome": "Early serum hepcidin change",
+    "terms": [
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "site.blood",
+      "mol.il6r",
+      "mol.hepcidin",
+      "read.hepcidin-blood"
+    ],
+    "contrast": "Tocilizumab plus methotrexate versus placebo plus methotrexate, grouped by treatment received",
+    "denominator": "132 randomized, 69 versus 63. One participant assigned placebo received tocilizumab from the start. The analysis used 70 versus 62. No day-one assay count was extracted.",
+    "window": "Day 1 relative to baseline",
+    "estimate": "Hepcidin declined more in the tocilizumab group. The authors describe a difference by the first day.",
+    "uncertainty": "P < .001 versus placebo. No between-group magnitude or confidence interval was extracted.",
+    "qualification": "The published grouping differs from random allocation. The plotted time series shows only the active group. A later rise in hemoglobin does not establish mediation by hepcidin.",
+    "locator": "Results, baseline allocation and first paragraph on change over time, immediately before Figure 1"
+  },
+  {
+    "source": "24295403",
+    "arm": "HOST",
+    "design": "Secondary analysis of the MEASURE randomized trial",
+    "setting": "Rheumatoid arthritis during methotrexate treatment",
+    "population": "Adults with active rheumatoid arthritis, median age 57 in both groups",
+    "compartment": "Blood",
+    "study": "NCT00535782",
+    "id": "measure-crp",
+    "role": "Within the treated group",
+    "outcome": "C-reactive protein and haptoglobin",
+    "terms": [
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "site.blood",
+      "fn.acute-phase",
+      "mol.crp",
+      "mol.haptoglobin",
+      "read.circulating-protein"
+    ],
+    "contrast": "After starting tocilizumab with methotrexate, relative to baseline in the same treatment group",
+    "denominator": "70 in the active group as analyzed. Counts for each marker at each visit were not extracted.",
+    "window": "From baseline through week 1",
+    "estimate": "Median changes in CRP and haptoglobin were downward by the first week.",
+    "uncertainty": "The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.",
+    "qualification": "These proteins have different functions. A fall in both does not show that all circulating proteins changed together.",
+    "locator": "Results, changes over time and Figure 1, active group only"
+  },
+  {
+    "source": "24295403",
+    "arm": "HOST",
+    "design": "Secondary analysis of the MEASURE randomized trial",
+    "setting": "Rheumatoid arthritis during methotrexate treatment",
+    "population": "Adults with active rheumatoid arthritis, median age 57 in both groups",
+    "compartment": "Blood",
+    "study": "NCT00535782",
+    "id": "measure-hgb",
+    "role": "Within the treated group",
+    "outcome": "Blood hemoglobin",
+    "terms": [
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "site.blood",
+      "fn.redistribute-iron",
+      "fn.incorporate-iron",
+      "read.hgb"
+    ],
+    "contrast": "After starting tocilizumab with methotrexate, relative to baseline in the same treatment group",
+    "denominator": "70 in the active group as analyzed. Counts for each marker at each visit were not extracted.",
+    "window": "Weeks 4 and 12 relative to baseline",
+    "estimate": "Hemoglobin rose by week 4 and increased further through week 12.",
+    "uncertainty": "The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.",
+    "qualification": "A hemoglobin concentration cannot determine how much iron entered developing red cells. The time course alone cannot identify mediation.",
+    "locator": "Results, changes over time and Figure 1, active group only"
+  },
+  {
+    "source": "24295403",
+    "arm": "HOST",
+    "design": "Secondary analysis of the MEASURE randomized trial",
+    "setting": "Rheumatoid arthritis during methotrexate treatment",
+    "population": "Adults with active rheumatoid arthritis, median age 57 in both groups",
+    "compartment": "Blood",
+    "study": "NCT00535782",
+    "id": "measure-ferritin",
+    "role": "Within the treated group",
+    "outcome": "Ferritin and total iron-binding capacity",
+    "terms": [
+      "state.ra",
+      "drug.tocilizumab",
+      "pt.methotrexate",
+      "site.blood",
+      "fn.redistribute-iron",
+      "mol.ferritin",
+      "read.circulating-protein",
+      "read.available-iron",
+      "fn.acute-phase"
+    ],
+    "contrast": "After starting tocilizumab with methotrexate, relative to baseline in the same treatment group",
+    "denominator": "70 in the active group as analyzed. Counts for each marker at each visit were not extracted.",
+    "window": "Baseline through the first 12 weeks",
+    "estimate": "Ferritin fell while total iron-binding capacity increased during treatment.",
+    "uncertainty": "The figure presents median percentage changes. No numerical interval or between-group effect was extracted for these trajectories.",
+    "qualification": "These are different properties of blood. An acute-phase protein level cannot identify iron stores, and binding capacity differs from fractional saturation.",
+    "locator": "Results, changes over time and Figure 1, active group only"
+  },
+  {
+    "source": "21698100",
+    "arm": "HOST",
+    "design": "Randomized double-blind placebo-controlled trial",
+    "setting": "Routine infant immunizations in the United States",
+    "population": "Infants aged 16–42 weeks in the primary study analysis",
+    "compartment": "Rectal temperature recorded in diaries",
+    "study": "NCT00325819",
+    "id": "avis-fever",
+    "role": "Primary temperature endpoint",
+    "outcome": "Temperature of at least 38 °C after immunization",
+    "terms": [
+      "drug.acetaminophen",
+      "fn.fever",
+      "read.temperature"
+    ],
+    "contrast": "Acetaminophen versus placebo around routine immunization",
+    "denominator": "374 randomized. The report analyzed 352 who received study product and returned a diary, 176 per group. Table 2 excludes one and two missing temperatures, leaving 175 versus 174.",
+    "window": "First 32 hours after vaccination",
+    "estimate": "Table 2 reports 14% versus 22%, relative risk 0.66. The abstract gives 25/176 versus 37/176 and a relative risk of 0.63.",
+    "uncertainty": "Table 2 gives 95% CI 0.41–1.01 and P = .053. The abstract gives 95% CI 0.40–1.01. Both intervals include 1.",
+    "qualification": "The counts, denominators and estimated ratios are inconsistent across the report. The table and footnote anchor this comparison. The observation does not measure the hypothalamic response or vaccine effectiveness.",
+    "locator": "Figure 1, Table 2 primary row and missing-temperature footnote, compared with the abstract"
+  },
+  {
+    "source": "31324040",
+    "arm": "HOST",
+    "design": "Double-blind randomized parallel dietary trial",
+    "setting": "Study of intestinal function in the Netherlands",
+    "population": "Healthy adults aged 18–40 and 65–75",
+    "compartment": "Urine reflecting passage across the intestinal barrier",
+    "study": "NCT02376270",
+    "id": "pectin-passage",
+    "role": "Barrier function",
+    "outcome": "Colonic and whole-gut permeability by timed urinary probe ratio",
+    "terms": [
+      "pt.pectin",
+      "site.intestine",
+      "site.colon",
+      "fn.maintain-intestinal-barrier",
+      "read.sugar-ratio"
+    ],
+    "contrast": "Pectin versus placebo, compared separately within each age stratum",
+    "denominator": "Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted.",
+    "window": "After four weeks, 5–24 hours and 0–24 hours of urine collection",
+    "estimate": "Neither the colonic nor the whole-gut ratio clearly differed between treatment groups in either age stratum.",
+    "uncertainty": "All four reported comparisons P ≥ .130. No interval for the group difference was extracted.",
+    "qualification": "An absence of a clear contrast does not imply equal permeability. These two windows overlap. They do not assess the composition of the luminal community.",
+    "locator": "Results, intestinal permeability in vivo and Figure 4A–D"
+  },
+  {
+    "source": "31324040",
+    "arm": "HOST",
+    "design": "Double-blind randomized parallel dietary trial",
+    "setting": "Study of intestinal function in the Netherlands",
+    "population": "Healthy adults aged 18–40 and 65–75",
+    "compartment": "Saliva and stool",
+    "study": "NCT02376270",
+    "id": "pectin-iga",
+    "role": "Secretory antibody",
+    "outcome": "Secretory IgA in feces and salivary IgA subclasses",
+    "terms": [
+      "pt.pectin",
+      "mol.iga",
+      "site.saliva",
+      "site.lumen",
+      "fn.local-antibody",
+      "read.secretory-iga"
+    ],
+    "contrast": "Pectin versus placebo, compared separately within each age stratum",
+    "denominator": "Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew. Counts at each visit and assay were not extracted.",
+    "window": "Baseline and four weeks",
+    "estimate": "No clear treatment difference was reported for fecal secretory IgA or either salivary secretory IgA subclass in either age group.",
+    "uncertainty": "The authors report P ≥ .128 for the set of IgA comparisons, including serum. No outcome-specific interval was extracted.",
+    "qualification": "Concentration does not determine secretion rate or the fraction of the microbial community bound by antibodies. The same trial supplied the urinary probe comparison.",
+    "locator": "Results, paragraph reporting secretory and serum IgA, referring to Figure S1"
+  },
+  {
+    "source": "31547291",
+    "arm": "HOST",
+    "design": "Paired pre/post analyses within groups of a randomized dietary trial",
+    "setting": "Study of intestinal function in the Netherlands",
+    "population": "Healthy adults aged 18–40 and 65–75",
+    "compartment": "Stool",
+    "study": "NCT02376270",
+    "id": "pectin-profile",
+    "role": "Community composition",
+    "outcome": "Fecal microbiota composition and diversity",
+    "terms": [
+      "pt.pectin",
+      "site.intestine",
+      "site.lumen",
+      "read.fecal-profile"
+    ],
+    "contrast": "Four weeks versus baseline within each treatment and age group",
+    "denominator": "Pectin versus placebo in younger adults, 25 versus 27 assigned, and in older adults, 24 versus 24. Three younger adults withdrew, two on pectin and one on placebo. A further younger placebo specimen was excluded at follow-up.",
+    "window": "Baseline and four weeks",
+    "estimate": "Global fecal community profiles and diversity indices showed no clear change within groups. Between-person variation in one diversity measure fell among the younger pectin recipients.",
+    "uncertainty": "No single effect interval summarizes these analyses. A change in dispersion within one group cannot establish a treatment-by-time difference.",
+    "qualification": "Fecal composition cannot establish immune selection, barrier permeability or the distribution of organisms at the lining. This report uses the same population as the permeability study.",
+    "locator": "Results, participant flow and microbiota comparison, Figure 4A–D"
+  },
+  {
+    "source": "24191150",
+    "arm": "HOST",
+    "design": "Comparison of a chemokine with a negative control in human blood cells",
+    "setting": "Movement of cells from healthy volunteers",
+    "population": "Adults younger than 35 or older than 65 in the Figure 2 comparison",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-24191150",
+    "id": "track-speed",
+    "role": "Cellular response",
+    "outcome": "Speed in any direction",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.cell-speed"
+    ],
+    "contrast": "CXCL8 versus the negative control within each age group",
+    "denominator": "Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.",
+    "window": "Single ex vivo assessment",
+    "estimate": "Means with CXCL8 and control were 3.6 vs 2.3 µm/min in younger adults and 3.4 vs 2.7 µm/min in older adults.",
+    "uncertainty": "SDs in the same order were 0.07 vs 0.08 and 0.4 vs 0.1 µm/min. Both within-group P values were .0001.",
+    "qualification": "The increase within each group answers a different question from the comparison between ages. Speed alone does not specify a direction.",
+    "locator": "Results, younger and older groups compared with control, Figure 2A and its legend"
+  },
+  {
+    "source": "26928196",
+    "arm": "HOST",
+    "design": "Cross-sectional comparison by habitual activity with an ex vivo cell assay",
+    "setting": "Older adults grouped by measured activity in Birmingham, UK",
+    "population": "Two groups of healthy older adults matched on age and sex",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-26928196",
+    "id": "motion-speed",
+    "role": "Cellular response",
+    "outcome": "Overall speed by activity group",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.cell-speed"
+    ],
+    "contrast": "The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.",
+    "denominator": "Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.",
+    "window": "Single cell assessment after a week of activity monitoring",
+    "estimate": "The authors did not detect a group difference in overall movement speed.",
+    "uncertainty": "No exact P value for the two activity groups was given in the results text. The reported P = .098 compares younger with older participants.",
+    "qualification": "The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.",
+    "locator": "Results on migration and Figure 1B, including the sample sizes in the legend"
+  },
+  {
+    "source": "24191150",
+    "arm": "HOST",
+    "design": "Comparison of a chemokine with a negative control in human blood cells",
+    "setting": "Movement of cells from healthy volunteers",
+    "population": "Adults younger than 35 or older than 65 in the Figure 2 comparison",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-24191150",
+    "id": "track-velocity",
+    "role": "Cellular response",
+    "outcome": "Velocity toward the signal",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.directional-speed"
+    ],
+    "contrast": "CXCL8 versus the negative control within each age group",
+    "denominator": "Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.",
+    "window": "Single ex vivo assessment",
+    "estimate": "Means with CXCL8 and control were 1.12 vs 0.05 µm/min in younger adults and 0.52 vs 0.04 µm/min in older adults.",
+    "uncertainty": "SDs in the same order were 0.10 vs 0.07 and 0.10 vs 0.06 µm/min. P < .0001 and P = .001, respectively.",
+    "qualification": "The printed means with CXCL8 differ by 0.60 µm/min across ages. The text gives 0.73 for the age contrast. Its basis was not resolved. Only the comparisons with control are mapped.",
+    "locator": "Results, younger and older groups compared with control, Figure 2C and its legend"
+  },
+  {
+    "source": "26928196",
+    "arm": "HOST",
+    "design": "Cross-sectional comparison by habitual activity with an ex vivo cell assay",
+    "setting": "Older adults grouped by measured activity in Birmingham, UK",
+    "population": "Two groups of healthy older adults matched on age and sex",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-26928196",
+    "id": "motion-velocity",
+    "role": "Cellular response",
+    "outcome": "Directed velocity by activity group",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.directional-speed"
+    ],
+    "contrast": "The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.",
+    "denominator": "Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.",
+    "window": "Single cell assessment after a week of activity monitoring",
+    "estimate": "Directed velocity was higher in the more active group.",
+    "uncertainty": "P = .044 for the comparison of the two activity groups. No interval for the difference was extracted.",
+    "qualification": "The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.",
+    "locator": "Results on migration and Figure 1A, including the sample sizes in the legend"
+  },
+  {
+    "source": "24191150",
+    "arm": "HOST",
+    "design": "Comparison of a chemokine with a negative control in human blood cells",
+    "setting": "Movement of cells from healthy volunteers",
+    "population": "Adults younger than 35 or older than 65 in the Figure 2 comparison",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-24191150",
+    "id": "track-accuracy",
+    "role": "Cellular response",
+    "outcome": "Directional accuracy",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.chemotactic-index"
+    ],
+    "contrast": "CXCL8 versus the negative control within each age group",
+    "denominator": "Ten donors per age group. Ten cell tracks contributed to each donor average. The comparison does not have 100 independent people per group.",
+    "window": "Single ex vivo assessment",
+    "estimate": "Mean chemotactic indices with CXCL8 and control were 0.30 vs 0.01 in younger adults and 0.20 vs 0.04 in older adults.",
+    "uncertainty": "SDs in the same order were 0.01 vs 0.02 and 0.03 vs 0.02. P < .0001 and P = .001, respectively.",
+    "qualification": "The displayed indices with CXCL8 differ by 0.10 across ages. The text gives 0.23 for the age contrast. The within-group comparisons are retained separately.",
+    "locator": "Results, younger and older groups compared with control, Figure 2E and its legend"
+  },
+  {
+    "source": "26928196",
+    "arm": "HOST",
+    "design": "Cross-sectional comparison by habitual activity with an ex vivo cell assay",
+    "setting": "Older adults grouped by measured activity in Birmingham, UK",
+    "population": "Two groups of healthy older adults matched on age and sex",
+    "compartment": "Blood neutrophils assessed outside the body",
+    "study": "PMID-26928196",
+    "id": "motion-accuracy",
+    "role": "Cellular response",
+    "outcome": "Accuracy by activity group",
+    "terms": [
+      "mol.cxcl8",
+      "mol.chemokine",
+      "cell.neutrophil",
+      "fn.respond-chemokine",
+      "hm.neutrophil-function-ex-vivo",
+      "site.blood",
+      "read.chemotactic-index"
+    ],
+    "contrast": "The more active versus the less active group of older adults. Both groups’ cells were assessed with CXCL8.",
+    "denominator": "Twenty more active and twenty less active older donors selected from 211 screened. Ten younger donors served as a separate reference.",
+    "window": "Single cell assessment after a week of activity monitoring",
+    "estimate": "The chemotactic index was higher in the more active group.",
+    "uncertainty": "P = .002 for the comparison of the two activity groups. No interval for the difference was extracted.",
+    "qualification": "The same selected donors supplied all three measures. Activity was not assigned. Differences in body composition or other characteristics could contribute. No effect size was read off the graph.",
+    "locator": "Results on migration and Figure 1C, including the sample sizes in the legend"
   }
 ]

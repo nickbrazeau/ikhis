@@ -1,6 +1,6 @@
 # IKHIS · Coverage and open questions
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -14,43 +14,155 @@ The last column counts individual results supported only by an abstract. See the
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract-only observations |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 25 | 25 | 83 | 98 | 11 | 88 | 3 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 68 | 60 | 12 | 66 | 4 |
-| [Sensing](ATLAS.md#f03) | 14 | 14 | 86 | 38 | 6 | 56 | 0 |
-| [Coordination](ATLAS.md#f04) | 17 | 17 | 84 | 42 | 16 | 71 | 1 |
+| [Renewal](ATLAS.md#f01) | 26 | 26 | 87 | 101 | 12 | 91 | 3 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 73 | 60 | 12 | 70 | 4 |
+| [Sensing and inflammation](ATLAS.md#f03) | 14 | 14 | 82 | 38 | 6 | 55 | 0 |
+| [Cell traffic](ATLAS.md#f04) | 11 | 11 | 63 | 30 | 11 | 52 | 0 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 56 | 32 | 10 | 51 | 1 |
-| [Selection](ATLAS.md#f06) | 18 | 18 | 85 | 46 | 23 | 78 | 1 |
-| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 89 | 74 | 9 | 75 | 4 |
+| [Selection](ATLAS.md#f06) | 16 | 16 | 80 | 37 | 21 | 74 | 1 |
+| [Complement and clearance](ATLAS.md#f07) | 22 | 22 | 90 | 74 | 9 | 76 | 4 |
 | [Cellular control](ATLAS.md#f08) | 20 | 20 | 71 | 65 | 5 | 66 | 0 |
-| [Antibody function](ATLAS.md#f09) | 40 | 40 | 135 | 155 | 9 | 134 | 1 |
-| [Memory](ATLAS.md#f10) | 37 | 37 | 155 | 128 | 18 | 119 | 1 |
-| [Regulation](ATLAS.md#f11) | 36 | 36 | 143 | 144 | 14 | 140 | 1 |
-| [Recovery](ATLAS.md#f12) | 25 | 25 | 108 | 106 | 13 | 100 | 3 |
+| [Antibody function](ATLAS.md#f09) | 40 | 40 | 139 | 155 | 9 | 135 | 1 |
+| [Memory](ATLAS.md#f10) | 42 | 42 | 161 | 156 | 18 | 133 | 1 |
+| [Regulation and tolerance](ATLAS.md#f11) | 32 | 32 | 132 | 121 | 14 | 126 | 1 |
+| [Repair and recovery](ATLAS.md#f12) | 22 | 22 | 92 | 94 | 13 | 91 | 3 |
+| [Signal exchange](ATLAS.md#f13) | 6 | 6 | 30 | 12 | 5 | 22 | 1 |
+| [Systemic responses](ATLAS.md#f14) | 3 | 3 | 24 | 12 | 0 | 12 | 0 |
 
 <a id="experiments"></a>
 ## What the experimental comparisons cover
 
-The [guide](EXPERIMENTS.md) follows 250 HOST results. 210 appear only in experiments and 40 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
+The [guide](EXPERIMENTS.md) follows 310 HOST results. 220 appear only in experiments and 90 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
 
 Controlled includes paired and parallel controls as well as assigned groups. Unclear counts comparisons with at least one null or inconclusive result. These columns can overlap. Marked links have a varied input or measured response in that selection. A related measurement alone earns no marker.
 
 | Family | Comparisons | Controlled | Unclear | HOST results | Source records | Marked links |
 |---|---:|---:|---:|---:|---:|---:|
-| [Renewal](EXPERIMENTS.md#f01) | 12 | 9 | 2 | 16 | 10 | 12 |
-| [Interfaces](EXPERIMENTS.md#f02) | 13 | 8 | 3 | 19 | 9 | 11 |
-| [Sensing](EXPERIMENTS.md#f03) | 18 | 15 | 8 | 32 | 11 | 27 |
-| [Coordination](EXPERIMENTS.md#f04) | 13 | 11 | 3 | 20 | 8 | 15 |
-| [Presentation](EXPERIMENTS.md#f05) | 12 | 9 | 1 | 16 | 9 | 18 |
-| [Selection](EXPERIMENTS.md#f06) | 19 | 9 | 2 | 24 | 10 | 25 |
-| [Extracellular clearance](EXPERIMENTS.md#f07) | 8 | 8 | 2 | 13 | 5 | 18 |
-| [Cellular control](EXPERIMENTS.md#f08) | 11 | 9 | 4 | 17 | 7 | 15 |
-| [Antibody function](EXPERIMENTS.md#f09) | 10 | 9 | 1 | 20 | 9 | 16 |
-| [Memory](EXPERIMENTS.md#f10) | 18 | 10 | 6 | 27 | 9 | 19 |
-| [Regulation](EXPERIMENTS.md#f11) | 12 | 11 | 3 | 18 | 10 | 20 |
-| [Recovery](EXPERIMENTS.md#f12) | 19 | 15 | 4 | 28 | 13 | 21 |
-| All distinct | 165 | 123 | 39 | 250 | 105 | 205 |
+| [Renewal](EXPERIMENTS.md#f01) | 15 | 10 | 2 | 19 | 13 | 15 |
+| [Interfaces](EXPERIMENTS.md#f02) | 19 | 13 | 7 | 27 | 15 | 15 |
+| [Sensing and inflammation](EXPERIMENTS.md#f03) | 17 | 13 | 8 | 29 | 11 | 25 |
+| [Cell traffic](EXPERIMENTS.md#f04) | 15 | 11 | 4 | 24 | 10 | 15 |
+| [Presentation](EXPERIMENTS.md#f05) | 13 | 10 | 1 | 17 | 10 | 18 |
+| [Selection](EXPERIMENTS.md#f06) | 21 | 10 | 2 | 27 | 12 | 28 |
+| [Complement and clearance](EXPERIMENTS.md#f07) | 14 | 10 | 2 | 21 | 11 | 23 |
+| [Cellular control](EXPERIMENTS.md#f08) | 12 | 9 | 4 | 18 | 8 | 15 |
+| [Antibody function](EXPERIMENTS.md#f09) | 15 | 11 | 2 | 27 | 13 | 20 |
+| [Memory](EXPERIMENTS.md#f10) | 19 | 10 | 5 | 25 | 11 | 15 |
+| [Regulation and tolerance](EXPERIMENTS.md#f11) | 18 | 15 | 4 | 24 | 16 | 23 |
+| [Repair and recovery](EXPERIMENTS.md#f12) | 19 | 16 | 3 | 31 | 13 | 22 |
+| [Signal exchange](EXPERIMENTS.md#f13) | 7 | 5 | 0 | 10 | 6 | 10 |
+| [Systemic responses](EXPERIMENTS.md#f14) | 6 | 4 | 1 | 11 | 6 | 9 |
+| All distinct | 210 | 147 | 45 | 310 | 148 | 239 |
 
-On the [twelve reading paths](EXPERIMENTS.md#paths), 33 of 38 distinct steps have a varied input or a measured response in a controlled comparison.
+On the [14 reading paths](EXPERIMENTS.md#paths), 35 of 42 distinct steps have a varied input or a measured response in a controlled comparison.
+
+<a id="functions"></a>
+## Where experiments meet the diagram
+
+Of 82 functions, **55** touch a link with a varied input or measured response in a controlled comparison. Another 11 have a marked link only under other designs, 10 have related measurements only and 6 have no experiments mapped to their links. Follow a function to see which endpoint was measured. A count here cannot establish the entire function or exclude evidence elsewhere.
+
+Each row counts incoming and outgoing links once, in column order. **Varied** and **Response** require a control in the same comparison as the input or response. **Other** covers the same roles with a different comparator. **Related** means only an adjacent readout is available. **Unmapped** includes links with background reading alone. A link between two functions appears in both rows. Use the [family review](FAMILIES.md) to see why boundaries changed.
+
+| Family | Branch | Function | Varied | Response | Other | Related | Unmapped |
+|---|---|---|---:|---:|---:|---:|---:|
+| [F01](index.html#network/region/F01) | Production and release | [Cell renewal](index.html#network/fn.renew-cells) | 0 | 0 | 1 | 0 | 2 |
+| [F01](index.html#network/region/F01) | Production and release | [Neutrophil supply](index.html#network/fn.maintain-neutrophil-supply) | 1 | 2 | 0 | 1 | 0 |
+| [F01](index.html#network/region/F01) | Production and release | [Marrow egress](index.html#network/fn.release-marrow) | 1 | 1 | 0 | 1 | 0 |
+| [F01](index.html#network/region/F01) | Development in the thymus | [Thymic selection](index.html#network/fn.select-thymus) | 0 | 0 | 0 | 0 | 3 |
+| [F01](index.html#network/region/F01) | Development in the thymus | [Thymic output](index.html#network/fn.thymic-output) | 0 | 0 | 0 | 1 | 1 |
+| [F01](index.html#network/region/F01) | Reconstitution | [Lymphocyte recovery](index.html#network/fn.rebuild-lymphocytes) | 0 | 1 | 0 | 1 | 3 |
+| [F01](index.html#network/region/F01) | Reconstitution | [Repertoire diversity](index.html#network/fn.maintain-repertoire) | 0 | 0 | 1 | 0 | 3 |
+| [F02](index.html#network/region/F02) | Surface integrity | [Skin barrier](index.html#network/fn.maintain-skin-barrier) | 0 | 2 | 0 | 0 | 1 |
+| [F02](index.html#network/region/F02) | Surface integrity | [Gut barrier](index.html#network/fn.maintain-intestinal-barrier) | 0 | 1 | 0 | 0 | 3 |
+| [F02](index.html#network/region/F02) | Secretions and transport | [Mucus hydration](index.html#network/fn.hydrate) | 1 | 2 | 0 | 0 | 1 |
+| [F02](index.html#network/region/F02) | Secretions and transport | [Surface clearance](index.html#network/fn.clear-surfaces) | 1 | 4 | 0 | 1 | 0 |
+| [F02](index.html#network/region/F02) | Secretions and transport | [Surface secretions](index.html#network/fn.secrete-surface) | 0 | 1 | 0 | 0 | 1 |
+| [F02](index.html#network/region/F02) | Antibodies at surfaces | [Mucosal antibody](index.html#network/fn.local-antibody) | 0 | 1 | 0 | 1 | 1 |
+| [F03](index.html#network/region/F03) | What was detected? | [Microbial sensing](index.html#network/fn.sense-microbial) | 0 | 0 | 0 | 0 | 5 |
+| [F03](index.html#network/region/F03) | What was detected? | [Injury sensing](index.html#network/fn.sense-injury) | 1 | 1 | 0 | 0 | 1 |
+| [F03](index.html#network/region/F03) | What was detected? | [Allergen sensing](index.html#network/fn.recognize-allergen) | 0 | 2 | 0 | 0 | 4 |
+| [F03](index.html#network/region/F03) | First and later responses | [Inflammation](index.html#network/fn.trigger-inflammation) | 1 | 5 | 1 | 1 | 3 |
+| [F03](index.html#network/region/F03) | First and later responses | [Repeat response](index.html#network/fn.distinguish-repeated) | 0 | 0 | 0 | 1 | 2 |
+| [F04](index.html#network/region/F04) | Circulation and entry | [Circulation](index.html#network/fn.circulate) | 0 | 0 | 0 | 1 | 3 |
+| [F04](index.html#network/region/F04) | Circulation and entry | [Chemokine response](index.html#network/fn.respond-chemokine) | 1 | 0 | 0 | 1 | 1 |
+| [F04](index.html#network/region/F04) | Circulation and entry | [Recruitment](index.html#network/fn.recruit-cells-into-tissue) | 3 | 2 | 1 | 3 | 1 |
+| [F04](index.html#network/region/F04) | Residence and contact | [Local retention](index.html#network/fn.retain-and-organize-cells-at-a-site) | 0 | 0 | 1 | 1 | 1 |
+| [F04](index.html#network/region/F04) | Residence and contact | [Cell contact](index.html#network/fn.organize-contact) | 0 | 0 | 0 | 0 | 6 |
+| [F05](index.html#network/region/F05) | Processing and display | [Antigen processing](index.html#network/fn.process) | 0 | 3 | 0 | 0 | 2 |
+| [F05](index.html#network/region/F05) | Processing and display | [Peptide display](index.html#network/fn.display) | 0 | 2 | 0 | 3 | 0 |
+| [F05](index.html#network/region/F05) | Processing and display | [Cross-presentation](index.html#network/fn.cross-present) | 0 | 0 | 1 | 0 | 1 |
+| [F05](index.html#network/region/F05) | Priming | [Costimulation](index.html#network/fn.costimulate) | 1 | 0 | 0 | 0 | 2 |
+| [F05](index.html#network/region/F05) | Priming | [T-cell priming](index.html#network/fn.prime) | 1 | 1 | 2 | 2 | 1 |
+| [F06](index.html#network/region/F06) | Selection and cell number | [Clonal selection](index.html#network/fn.select-clones) | 0 | 0 | 1 | 4 | 0 |
+| [F06](index.html#network/region/F06) | Selection and cell number | [Clonal expansion](index.html#network/fn.expand) | 2 | 1 | 2 | 2 | 2 |
+| [F06](index.html#network/region/F06) | Cell fate and antibody change | [Differentiation](index.html#network/fn.differentiate) | 3 | 2 | 1 | 0 | 1 |
+| [F06](index.html#network/region/F06) | Cell fate and antibody change | [Class switching](index.html#network/fn.switch-class) | 1 | 1 | 0 | 1 | 4 |
+| [F06](index.html#network/region/F06) | Cell fate and antibody change | [Affinity maturation](index.html#network/fn.affinity-maturation) | 0 | 0 | 2 | 1 | 0 |
+| [F07](index.html#network/region/F07) | Complement | [Complement activation](index.html#network/fn.activate-complement) | 2 | 1 | 0 | 0 | 2 |
+| [F07](index.html#network/region/F07) | Complement | [Terminal pathway](index.html#network/fn.terminal-complement) | 0 | 0 | 1 | 1 | 0 |
+| [F07](index.html#network/region/F07) | Marking and physical clearance | [Opsonization](index.html#network/fn.coat) | 2 | 2 | 0 | 1 | 1 |
+| [F07](index.html#network/region/F07) | Marking and physical clearance | [Blood filtration](index.html#network/fn.filter) | 0 | 1 | 0 | 1 | 1 |
+| [F07](index.html#network/region/F07) | Marking and physical clearance | [Complex clearance](index.html#network/fn.complex-disposal) | 0 | 0 | 2 | 0 | 3 |
+| [F07](index.html#network/region/F07) | Uptake and disposal | [Engulfment](index.html#network/fn.engulf) | 3 | 2 | 0 | 2 | 2 |
+| [F07](index.html#network/region/F07) | Uptake and disposal | [Efferocytosis](index.html#network/fn.efferocytosis) | 0 | 2 | 2 | 1 | 2 |
+| [F07](index.html#network/region/F07) | Uptake and disposal | [Cargo processing](index.html#network/fn.after-uptake) | 0 | 3 | 0 | 0 | 1 |
+| [F08](index.html#network/region/F08) | Recognition | [Cell surveillance](index.html#network/fn.monitor-cellular) | 0 | 0 | 0 | 1 | 1 |
+| [F08](index.html#network/region/F08) | Recognition | [Cell recognition](index.html#network/fn.recognize-cell) | 0 | 1 | 0 | 1 | 1 |
+| [F08](index.html#network/region/F08) | Recognition | [Fc recruitment](index.html#network/fn.antibody-cell) | 0 | 1 | 0 | 0 | 0 |
+| [F08](index.html#network/region/F08) | Delivery and damage | [Granule orientation](index.html#network/fn.polarize-granules) | 1 | 1 | 0 | 1 | 0 |
+| [F08](index.html#network/region/F08) | Delivery and damage | [Degranulation](index.html#network/fn.release-granule) | 4 | 5 | 0 | 2 | 0 |
+| [F08](index.html#network/region/F08) | Delivery and damage | [Target cell killing](index.html#network/fn.kill-cell) | 0 | 2 | 1 | 2 | 1 |
+| [F09](index.html#network/region/F09) | Production | [Antibody production](index.html#network/fn.produce-and-deploy-antibodies) | 0 | 0 | 0 | 1 | 1 |
+| [F09](index.html#network/region/F09) | Production | [Antibody secretion](index.html#network/fn.secrete) | 3 | 4 | 1 | 1 | 0 |
+| [F09](index.html#network/region/F09) | External supply | [Maternal transfer](index.html#network/fn.transfer) | 0 | 1 | 0 | 1 | 2 |
+| [F09](index.html#network/region/F09) | External supply | [Passive supply](index.html#network/fn.supplement) | 0 | 0 | 1 | 0 | 1 |
+| [F09](index.html#network/region/F09) | Binding and function | [Antigen binding](index.html#network/fn.bind) | 0 | 3 | 1 | 0 | 1 |
+| [F09](index.html#network/region/F09) | Binding and function | [Neutralization](index.html#network/fn.neutralize) | 0 | 1 | 0 | 0 | 0 |
+| [F10](index.html#network/region/F10) | Persistence and breadth | [Persistence](index.html#network/fn.persist) | 0 | 1 | 0 | 1 | 3 |
+| [F10](index.html#network/region/F10) | Persistence and breadth | [Memory breadth](index.html#network/fn.memory-breadth) | 0 | 0 | 0 | 0 | 2 |
+| [F10](index.html#network/region/F10) | Persistence and breadth | [Local memory](index.html#network/fn.tissue-memory) | 0 | 0 | 1 | 0 | 1 |
+| [F10](index.html#network/region/F10) | Adaptive recall | [Antigen recall](index.html#network/fn.recall-antigen) | 0 | 2 | 0 | 0 | 1 |
+| [F10](index.html#network/region/F10) | Adaptive recall | [B-cell recall](index.html#network/fn.recall-b) | 0 | 5 | 0 | 0 | 1 |
+| [F10](index.html#network/region/F10) | Adaptive recall | [T-cell recall](index.html#network/fn.recall-t) | 0 | 1 | 1 | 1 | 1 |
+| [F10](index.html#network/region/F10) | Innate responses | [Innate memory](index.html#network/fn.innate-recall) | 0 | 0 | 0 | 0 | 3 |
+| [F11](index.html#network/region/F11) | Restraint of activity | [Immune restraint](index.html#network/fn.regulatory) | 2 | 1 | 1 | 0 | 2 |
+| [F11](index.html#network/region/F11) | Restraint of activity | [Inflammation control](index.html#network/fn.limit-activation) | 2 | 1 | 0 | 0 | 2 |
+| [F11](index.html#network/region/F11) | Restraint of activity | [Checkpoint control](index.html#network/fn.checkpoint) | 0 | 0 | 1 | 1 | 3 |
+| [F11](index.html#network/region/F11) | Restraint of activity | [Protease control](index.html#network/fn.protease-control) | 1 | 0 | 0 | 0 | 1 |
+| [F11](index.html#network/region/F11) | Restraint of activity | [Gut regulation](index.html#network/fn.regulate-intestinal-inflammation) | 0 | 0 | 0 | 1 | 2 |
+| [F11](index.html#network/region/F11) | Tolerance to self | [Self-tolerance](index.html#network/fn.self-tolerance) | 0 | 0 | 0 | 1 | 3 |
+| [F11](index.html#network/region/F11) | Allergen-specific responses | [Allergen tolerance](index.html#network/fn.allergen) | 0 | 1 | 0 | 1 | 1 |
+| [F11](index.html#network/region/F11) | Allergen-specific responses | [IgE competition](index.html#network/fn.block-ige) | 0 | 2 | 0 | 1 | 0 |
+| [F12](index.html#network/region/F12) | Resolution and tissue repair | [Resolution](index.html#network/fn.resolve-inflammation) | 0 | 2 | 0 | 2 | 1 |
+| [F12](index.html#network/region/F12) | Resolution and tissue repair | [Wound closure](index.html#network/fn.close) | 1 | 4 | 1 | 1 | 0 |
+| [F12](index.html#network/region/F12) | Resolution and tissue repair | [Tissue replacement](index.html#network/fn.replace-loss) | 0 | 0 | 0 | 1 | 2 |
+| [F12](index.html#network/region/F12) | Limiting injury during illness | [Tissue protection](index.html#network/fn.limit-damage) | 0 | 0 | 0 | 1 | 4 |
+| [F12](index.html#network/region/F12) | Limiting injury during illness | [Disease tolerance](index.html#network/fn.disease-tolerance) | 0 | 0 | 0 | 0 | 2 |
+| [F12](index.html#network/region/F12) | Recovery of function | [Organ recovery](index.html#network/fn.restore-organ) | 0 | 1 | 0 | 0 | 4 |
+| [F12](index.html#network/region/F12) | Recovery of function | [Functional recovery](index.html#network/fn.regain) | 0 | 1 | 0 | 1 | 2 |
+| [F13](index.html#network/region/F13) | Production and release | [Mediator release](index.html#network/fn.release-mediators) | 1 | 10 | 2 | 1 | 1 |
+| [F13](index.html#network/region/F13) | Response in another cell | [Signal reception](index.html#network/fn.receive-signal) | 0 | 1 | 0 | 1 | 1 |
+| [F13](index.html#network/region/F13) | Response in another cell | [Type I IFN response](index.html#network/fn.respond-to-type-i-interferon) | 1 | 2 | 0 | 0 | 0 |
+| [F14](index.html#network/region/F14) | Acute-phase proteins | [Acute-phase response](index.html#network/fn.acute-phase) | 0 | 1 | 2 | 0 | 2 |
+| [F14](index.html#network/region/F14) | Iron availability and use | [Iron availability](index.html#network/fn.redistribute-iron) | 1 | 0 | 1 | 0 | 1 |
+| [F14](index.html#network/region/F14) | Iron availability and use | [Iron incorporation](index.html#network/fn.incorporate-iron) | 0 | 1 | 0 | 1 | 1 |
+| [F14](index.html#network/region/F14) | Body temperature | [Fever generation](index.html#network/fn.fever) | 0 | 0 | 0 | 1 | 0 |
+
+<a id="unmapped"></a>
+### What the closest studies leave open
+
+- **Thymic selection** · Blood counts and antibody responses after surgery cannot identify which developing cells passed selection in the thymus. [Thymic output after early surgery](ATLAS.md#thymic-selection)
+- **Microbial sensing** · The blood assays measured cytokine output. They did not isolate the receptor or recognition step shown on these links. [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+- **Cell contact** · Aspirates, tissue images and cell assays come from different comparisons. Finding the cells in a sample cannot establish a functional contact in tissue. [Organization of a follicle](ATLAS.md#follicular-contact)
+- **Memory breadth** · An increase in total reactivity after vaccination does not identify which prior targets remained recognizable. The longitudinal loss of previously recognized targets comes from a separate observational cohort. [Breadth of memory after measles](ATLAS.md#post-measles)
+- **Innate memory** · The trials measured responses to other stimuli in mixed blood samples. The results cannot isolate durable change in an innate cell from cell composition or adaptive responses. [Changing innate responsiveness](ATLAS.md#trained-responses)
+- **Disease tolerance** · The human experiment measured an immune response. The comparison of health at a given burden comes from separate clinical observations. [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+### Do measurements precede clinical events?
+
+Questions in 12 of 14 families include a HOST measurement classified as earlier, updated during follow-up or examined among later cases. These categories answer different questions. Updated measurements can include the day of the event. See [timing and participant linkage](FOLLOWUP.md).
+
+No such HOST comparison is indexed under [Cell traffic](ATLAS.md#f04) or [Systemic responses](ATLAS.md#f14).
 
 <a id="clinical-scope"></a>
 ## What was observed clinically?
@@ -67,7 +179,6 @@ The clinical arm here consists of trial adverse events. Check who reported them 
 - F03 · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 - F03 · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
 - F03 · [Peak symptoms and the full response](ATLAS.md#nasal-time)
-- F04 · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 - F05 · [First response or recall?](ATLAS.md#new-antigen)
 - F05 · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
 - F05 · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
@@ -91,6 +202,7 @@ The clinical arm here consists of trial adverse events. Check who reported them 
 - F11 · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 - F11 · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 - F12 · [Regaining the sense of smell](ATLAS.md#nasal-course)
+- F13 · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 ### Safety reporting beyond the trial tables · 4
 
@@ -124,14 +236,14 @@ Clinical follow-up here starts with diagnosed cases. It cannot estimate who deve
 <a id="pairs"></a>
 ## Two results in detail
 
-The 286 readings use 283 distinct pairs. A pair can illustrate more than one question. These are editorial selections. The rest of a question can draw on other studies with a different relationship. A study label alone cannot establish a person-level association or independence.
+The 286 readings use 284 distinct pairs. A pair can illustrate more than one question. These are editorial selections. The rest of a question can draw on other studies with a different relationship. A study label alone cannot establish a person-level association or independence.
 
 | Relationship in the selected pair | Questions |
 |---|---:|
-| Same study | 113 |
+| Same study | 112 |
 | Different study labels | 87 |
 | Earlier measurement | 29 |
-| Group results only | 25 |
+| Group results only | 26 |
 | Uncertain order | 15 |
 | Overlapping studies | 6 |
 | Among later cases | 5 |
@@ -154,11 +266,11 @@ Every question has evidence beyond the abstract in each arm. The two highlighted
 
 ## Treatments, probes and other interventions
 
-Of 155 [indexed interventions](INTERVENTIONS.md), 135 have both arms, 19 have HOST only and 1 have PATHOGEN only. Ingredient names match 42 of 234 entries in the IDSA reference table. These counts measure name coverage. A group comparison can involve several drugs at once.
+Of 157 [indexed interventions](INTERVENTIONS.md), 135 have both arms, 21 have HOST only and 1 have PATHOGEN only. Ingredient names match 43 of 234 entries in the IDSA reference table. These counts measure name coverage. A group comparison can involve several drugs at once.
 
 | Role in selected result | HOST | PATHOGEN |
 |---|---:|---:|
-| Direct comparison | 90 | 89 |
+| Direct comparison | 92 | 89 |
 | Regimen comparison | 13 | 13 |
 | Treated series | 27 | 17 |
 | Shared background | 5 | 10 |
@@ -172,19 +284,21 @@ Count each source once per family. A report can describe several participant gro
 
 | Family | Reports | Prenatal tissue | Pregnancy or postpartum | Infants and toddlers | Children and adolescents | Adults | Older adults | Group missing | Location missing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](TISSUES.md#f01) | 88 | 2 | 0 | 19 | 30 | 54 | 16 | 23 | 33 |
-| [Interfaces](TISSUES.md#f02) | 66 | 0 | 0 | 5 | 24 | 42 | 8 | 11 | 18 |
-| [Sensing](TISSUES.md#f03) | 56 | 0 | 0 | 6 | 13 | 41 | 16 | 8 | 14 |
-| [Coordination](TISSUES.md#f04) | 71 | 0 | 0 | 7 | 13 | 38 | 11 | 22 | 39 |
+| [Renewal](TISSUES.md#f01) | 91 | 2 | 0 | 21 | 32 | 55 | 16 | 23 | 34 |
+| [Interfaces](TISSUES.md#f02) | 70 | 0 | 0 | 5 | 24 | 44 | 10 | 13 | 20 |
+| [Sensing and inflammation](TISSUES.md#f03) | 55 | 0 | 0 | 6 | 13 | 40 | 16 | 8 | 14 |
+| [Cell traffic](TISSUES.md#f04) | 52 | 0 | 0 | 5 | 11 | 25 | 8 | 18 | 29 |
 | [Presentation](TISSUES.md#f05) | 51 | 0 | 0 | 6 | 4 | 30 | 13 | 16 | 23 |
-| [Selection](TISSUES.md#f06) | 78 | 1 | 0 | 14 | 21 | 53 | 17 | 10 | 26 |
-| [Extracellular clearance](TISSUES.md#f07) | 75 | 0 | 4 | 21 | 25 | 44 | 25 | 12 | 21 |
+| [Selection](TISSUES.md#f06) | 74 | 0 | 0 | 11 | 19 | 51 | 17 | 10 | 25 |
+| [Complement and clearance](TISSUES.md#f07) | 76 | 0 | 4 | 21 | 25 | 45 | 26 | 12 | 22 |
 | [Cellular control](TISSUES.md#f08) | 66 | 0 | 2 | 3 | 18 | 42 | 26 | 14 | 17 |
-| [Antibody function](TISSUES.md#f09) | 134 | 0 | 11 | 27 | 25 | 90 | 27 | 17 | 22 |
-| [Memory](TISSUES.md#f10) | 119 | 0 | 5 | 26 | 31 | 70 | 30 | 13 | 24 |
-| [Regulation](TISSUES.md#f11) | 140 | 1 | 0 | 13 | 44 | 94 | 32 | 27 | 31 |
-| [Recovery](TISSUES.md#f12) | 100 | 0 | 2 | 24 | 31 | 62 | 17 | 13 | 22 |
-| All distinct reports | 962 | 2 | 23 | 158 | 264 | 605 | 220 | 171 | 261 |
+| [Antibody function](TISSUES.md#f09) | 135 | 0 | 11 | 27 | 26 | 90 | 27 | 17 | 23 |
+| [Memory](TISSUES.md#f10) | 133 | 0 | 5 | 26 | 30 | 79 | 36 | 18 | 24 |
+| [Regulation and tolerance](TISSUES.md#f11) | 126 | 1 | 0 | 13 | 44 | 85 | 28 | 22 | 30 |
+| [Repair and recovery](TISSUES.md#f12) | 91 | 0 | 2 | 20 | 27 | 59 | 17 | 11 | 20 |
+| [Signal exchange](TISSUES.md#f13) | 22 | 0 | 0 | 2 | 2 | 17 | 6 | 3 | 10 |
+| [Systemic responses](TISSUES.md#f14) | 12 | 0 | 0 | 4 | 6 | 5 | 1 | 1 | 1 |
+| All distinct reports | 969 | 2 | 23 | 158 | 265 | 611 | 225 | 171 | 262 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -212,9 +326,8 @@ A clinical observation and an experiment can illuminate the same function withou
 - [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) — Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.
 - [Sensing a change in temperature](ATLAS.md#cold-sensing) — The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.
 - [Movement, blood counts and a changing history](ATLAS.md#adhesion-history) — These are individual reports. Clinical care changed over time, and the long-term history cannot supply the missing comparison for the intervention.
-- [Cell-specific signal reception](ATLAS.md#interferon-response) — The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.
 - [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) — Small tissue subsets, brief observation and different drugs matter. Changes in blood lymphocytes cannot account for a local macrophage count, and a local response is not a measure of systemic defense.
-- [Local signals and cell arrival](ATLAS.md#local-signals) — The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection.
+- [Local signals and cell arrival](ATLAS.md#local-signals) — The exposures and populations differ across these studies. A protein concentration does not identify a responding cell, and cell arrival is not a test of protection from infection. A count in tissue alone cannot establish directed movement toward a signal.
 - [Organization of a follicle](ATLAS.md#follicular-contact) — The laboratory comparison does not measure signaling in the children. The choice of comparison tissue matters because enlargement itself can accompany larger centers.
 - [Antigen display and recognition](ATLAS.md#antigen-display) — The two clinical series may include the same patients. They concern a systemic disorder and a different organ. Neither can assign pneumonia to a particular gut cell or rank the effectiveness of presenting cells in living tissue.
 - [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) — The probes differ in route, antigen and response definition. The clinical cohort had a different underlying condition, treatment history and endpoint. Its clinical results cannot validate either probe.
@@ -245,6 +358,7 @@ A clinical observation and an experiment can illuminate the same function withou
 - [Wound repair](ATLAS.md#wound-repair) — The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.
 - [Illness at a given infection burden](ATLAS.md#disease-tolerance) — Age carries exposure history and other differences. A conditional temperature model cannot establish a causal tolerance mechanism, organ protection or the pathway through which a vaccine works. Antigen-specific immune tolerance is a different question.
 - [A wound, a limb and a person](ATLAS.md#infected-wound) — The clinical cohort did not test the proposed neutrophil mechanism. Perfusion, other lesions, treatment and incomplete follow-up matter. Clinical infection at enrollment does not establish that infection caused every subsequent event.
+- [Cell-specific signal reception](ATLAS.md#interferon-response) — The number of measured cells cannot increase the number of independent donors. Pooling, cell assignment and the single time point affect interpretation. The registry cannot identify which response mattered for illness.
 
 ## Observation context
 
@@ -260,6 +374,7 @@ The main clinical or experimental setting.
 | Acquired dysfunction | 123 | 179 | 27 |
 | Acquired immune change | 6 | 16 | 0 |
 | Active ulcerative colitis | 5 | 0 | 0 |
+| Acute experimental inflammation | 2 | 0 | 0 |
 | Adolescent vaccination | 8 | 2 | 0 |
 | Airway physiology | 5 | 0 | 0 |
 | Allergen processing | 2 | 0 | 0 |
@@ -309,7 +424,9 @@ The main clinical or experimental setting.
 | Mild allergic asthma | 7 | 0 | 0 |
 | Mild asthma | 5 | 0 | 0 |
 | Mixed populations | 23 | 11 | 9 |
+| Movement of cells from healthy volunteers | 3 | 0 | 0 |
 | Obstructive airway disease | 2 | 0 | 0 |
+| Older adults grouped by measured activity in Birmingham, UK | 3 | 0 | 0 |
 | Outpatient burn care | 2 | 0 | 0 |
 | Passive immunization | 13 | 31 | 0 |
 | Primary response to an unfamiliar protein | 2 | 0 | 0 |
@@ -319,9 +436,12 @@ The main clinical or experimental setting.
 | Response to a model antigen | 2 | 0 | 0 |
 | Rheumatic disease | 17 | 12 | 0 |
 | Rheumatoid arthritis | 3 | 0 | 0 |
+| Rheumatoid arthritis during methotrexate treatment | 4 | 0 | 0 |
+| Routine infant immunizations in the United States | 1 | 0 | 0 |
 | Seasonal allergic rhinitis | 4 | 0 | 0 |
 | Seasonal influenza vaccination in 2012–13 or 2014–15 | 3 | 0 | 0 |
 | Splenic dysfunction | 3 | 0 | 0 |
+| Study of intestinal function in the Netherlands | 3 | 0 | 0 |
 | Superficial skin repair | 2 | 0 | 0 |
 | Tissue repair in a human cell model | 2 | 0 | 0 |
 | Type 1 diabetes | 2 | 0 | 0 |
@@ -336,11 +456,11 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned treatment or comparison | 287 | 0 | 0 |
-| Cell or tissue assay | 221 | 0 | 0 |
+| Assigned treatment or comparison | 295 | 0 | 0 |
+| Cell or tissue assay | 227 | 0 | 0 |
 | Controlled human infection | 14 | 0 | 0 |
 | Functional test on a sample | 68 | 0 | 0 |
-| Noninfectious challenge | 66 | 0 | 0 |
+| Noninfectious challenge | 68 | 0 | 0 |
 | Passive antibody | 3 | 0 | 0 |
 | Physiology or tracer study | 33 | 0 | 0 |
 | Reconstitution or replacement | 42 | 0 | 0 |
@@ -356,12 +476,12 @@ The level of the result, from a count to a functional response or a model estima
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Antibody activity | 58 | 0 | 5 |
-| Antibody amount or binding | 116 | 0 | 9 |
-| Blood count or hemoglobin index | 20 | 0 | 0 |
+| Antibody amount or binding | 117 | 0 | 9 |
+| Blood count or hemoglobin index | 21 | 0 | 0 |
 | Blood sedimentation | 1 | 0 | 0 |
 | Cell abundance | 132 | 0 | 27 |
 | Cell state or expression | 65 | 0 | 24 |
-| Cellular activity | 150 | 0 | 0 |
+| Cellular activity | 149 | 0 | 0 |
 | Clinical association | 15 | 0 | 12 |
 | Clinical course | 14 | 0 | 7 |
 | Clinical decision or exposure | 3 | 0 | 6 |
@@ -370,14 +490,14 @@ The level of the result, from a count to a functional response or a model estima
 | Functional challenge outcome | 15 | 0 | 0 |
 | Gene expression | 23 | 0 | 1 |
 | Model or inferred quantity | 21 | 0 | 3 |
-| Movement or uptake | 49 | 0 | 0 |
-| Multiple readouts | 54 | 0 | 1 |
-| Organ function | 41 | 0 | 1 |
-| Organism or burden | 3 | 0 | 1 |
+| Movement or uptake | 55 | 0 | 0 |
+| Multiple readouts | 56 | 0 | 1 |
+| Organ function | 42 | 0 | 1 |
+| Organism or burden | 4 | 0 | 1 |
 | Red cell biochemistry | 2 | 0 | 0 |
 | Response classification | 153 | 0 | 2 |
-| Soluble marker | 73 | 0 | 10 |
-| Symptoms or reactivity | 35 | 0 | 4 |
+| Soluble marker | 77 | 0 | 10 |
+| Symptoms or reactivity | 36 | 0 | 4 |
 | Tissue structure | 43 | 0 | 10 |
 
 ### Compartment
@@ -387,29 +507,29 @@ Where the measurement or clinical observation took place. The original compartme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Airway | 47 | 62 | 8 |
-| Blood or serum | 592 | 37 | 49 |
+| Blood or serum | 604 | 37 | 49 |
 | Blood with paired assessment | 61 | 25 | 10 |
 | Bone marrow | 16 | 0 | 1 |
 | Cerebrospinal fluid | 4 | 0 | 0 |
 | Clinical follow-up | 1 | 715 | 8 |
 | Decidua | 1 | 0 | 2 |
-| Fecal sample | 1 | 3 | 0 |
+| Fecal sample | 2 | 3 | 0 |
 | Human cells or tissue | 117 | 0 | 0 |
 | Human milk | 2 | 0 | 0 |
-| Intestine | 25 | 6 | 9 |
+| Intestine | 26 | 6 | 9 |
 | Joint | 20 | 0 | 0 |
 | Kidney | 0 | 4 | 0 |
 | Liver | 1 | 0 | 1 |
 | Lung | 19 | 26 | 1 |
 | Lymph node | 13 | 1 | 4 |
 | Maternal and infant blood | 8 | 6 | 1 |
-| Multiple sites | 11 | 7 | 9 |
+| Multiple sites | 12 | 7 | 9 |
 | Oral or salivary | 14 | 10 | 0 |
 | Skin | 80 | 22 | 10 |
 | Spleen | 7 | 0 | 2 |
 | Thymus | 1 | 0 | 2 |
 | Tonsil | 10 | 2 | 7 |
-| Whole person | 71 | 7 | 4 |
+| Whole person | 72 | 7 | 4 |
 
 ### Clinical outcome
 
@@ -524,10 +644,10 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 605 |
-| Children and adolescents | 264 |
+| Adults | 611 |
+| Children and adolescents | 265 |
 | Infants and toddlers | 158 |
-| Older adults | 220 |
+| Older adults | 225 |
 | Pregnancy or postpartum | 23 |
 | Prenatal tissue | 2 |
 | Unspecified in this extraction | 171 |
@@ -581,9 +701,9 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Malaysia | 1 |
 | Mali | 2 |
 | Mozambique and Tanzania | 1 |
-| Multi-country | 171 |
+| Multi-country | 172 |
 | Nepal | 1 |
-| Netherlands | 26 |
+| Netherlands | 29 |
 | Netherlands (outpatient cohort) | 1 |
 | New Zealand | 1 |
 | Nicaragua | 1 |
@@ -606,11 +726,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Turkey | 1 |
 | Türkiye | 3 |
 | Uganda | 18 |
-| United Kingdom | 63 |
+| United Kingdom | 64 |
 | United Kingdom and the Netherlands | 2 |
-| United States | 136 |
+| United States | 137 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 261 |
+| Unspecified in this extraction | 262 |
 
 ## Reading depth
 
@@ -637,14 +757,14 @@ A report can contain results read at different levels. The observation record sp
 | Article abstract and dissertation tables | 5 | 8 |
 | Article abstract and preprint tables | 1 | 2 |
 | Article and table excerpts | 23 | 59 |
-| Article and tables | 526 | 1264 |
+| Article and tables | 527 | 1265 |
 | Article excerpt and conference table | 1 | 3 |
 | Article excerpts and secondary report | 2 | 2 |
 | Article result excerpt | 24 | 42 |
 | Article results | 9 | 17 |
 | Article results and abstract | 4 | 5 |
 | Article results and figure legend | 5 | 6 |
-| Article results and figures | 186 | 408 |
+| Article results and figures | 192 | 423 |
 | Article supplement | 0 | 2 |
 | Article table and abstract | 0 | 1 |
 | Author manuscript | 13 | 27 |
@@ -666,17 +786,17 @@ A definition may serve as a reference without a corresponding record. Counts of 
 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
-| Cell or cell state | 57 | 57 |
+| Cell or cell state | 58 | 57 |
 | Clinical event | 165 | 162 |
 | Design or analysis term | 121 | 111 |
-| Function | 78 | 78 |
-| Host measurement | 322 | 322 |
+| Function | 82 | 82 |
+| Host measurement | 329 | 329 |
 | Immune state | 108 | 106 |
-| Molecule or complex | 119 | 119 |
+| Molecule or complex | 124 | 122 |
 | Organism or syndrome | 50 | 48 |
-| Perturbation | 155 | 155 |
+| Perturbation | 157 | 157 |
 | Study distinction | 11 | 11 |
-| Tissue or compartment | 44 | 44 |
+| Tissue or compartment | 46 | 45 |
 
 ## What a missing value means
 

@@ -14512,5 +14512,108 @@
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4717282/",
     "catalog_note": "The blood studies in Figures 1 and 3 concern a model antigen. The vaccination trial cited in Methods describes an additional cohort and is not assigned to these comparisons."
+  },
+  {
+    "title": "Effect of the antihepcidin Spiegelmer lexaptepid on inflammation-induced decrease in serum iron in humans.",
+    "author": "van Eijk",
+    "year": "2014",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2014-03-559484",
+    "pmc": "PMC4208279",
+    "id": "25163699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25163699/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4208279/",
+    "catalog_note": "The main article supplies the prespecified nine-hour change and the later direction. The earlier meeting report tabulates the concentrations. Treat the two accounts as one trial.",
+    "checks": [
+      {
+        "label": "Earlier meeting report, table of serum iron concentrations",
+        "url": "https://ashpublications.org/blood/article/120/21/3452/84465/Randomized-Double-Blind-Placebo-Controlled-PK-PD"
+      }
+    ]
+  },
+  {
+    "title": "Effect of tocilizumab on haematological markers implicates interleukin-6 signalling in the anaemia of rheumatoid arthritis.",
+    "author": "Isaacs",
+    "year": "2013",
+    "journal": "Arthritis Res Ther",
+    "doi": "10.1186/ar4397",
+    "pmc": "PMC3978585",
+    "id": "24295403",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24295403/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978585/",
+    "catalog_note": "MEASURE investigated cardiovascular markers. This secondary analysis used treatment received. Its Figure 1 shows changes in the active group only."
+  },
+  {
+    "title": "A randomized placebo-controlled trial of acetaminophen for prevention of post-vaccination fever in infants.",
+    "author": "Jackson",
+    "year": "2011",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0020102",
+    "pmc": "PMC3117800",
+    "id": "21698100",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21698100/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3117800/",
+    "catalog_note": "The main table, its footnote and the abstract disagree about the primary estimate and denominator. The table is used for the comparison. The abstract is reported alongside it.",
+    "checks": [
+      {
+        "label": "AVIS registry results, analyzed temperature denominators",
+        "url": "https://clinicaltrials.gov/study/NCT00325819?tab=results"
+      }
+    ]
+  },
+  {
+    "title": "The Impact of Pectin Supplementation on Intestinal Barrier Function in Healthy Young Adults and Healthy Elderly.",
+    "author": "Wilms",
+    "year": "2019",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu11071554",
+    "pmc": "PMC6683049",
+    "id": "31324040",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31324040/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6683049/",
+    "catalog_note": "This paper and An et al. report different outcomes from the same groups. The permeability record uses Figure 4. The secretory antibody result comes from the main Results text."
+  },
+  {
+    "title": "Sugar Beet Pectin Supplementation Did Not Alter Profiles of Fecal Microbiota and Exhaled Breath in Healthy Young Adults and Healthy Elderly.",
+    "author": "An",
+    "year": "2019",
+    "journal": "Nutrients",
+    "doi": "10.3390/nu11092193",
+    "pmc": "PMC6770243",
+    "id": "31547291",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31547291/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770243/",
+    "catalog_note": "Companion to Wilms et al. on intestinal permeability. The age strata, intervention, cohort and losses overlap. These stool profiles do not add a second cohort."
+  },
+  {
+    "title": "Phosphoinositide 3-kinase inhibition restores neutrophil accuracy in the elderly: toward targeted treatments for immunosenescence.",
+    "author": "Sapey",
+    "year": "2014",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2013-08-519520",
+    "pmc": "PMC3888290",
+    "id": "24191150",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24191150/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3888290/",
+    "catalog_note": "The Figure 2 cell comparisons used ten younger and ten older adults. The larger age series addressed a different question. Two age contrasts in the text differ from subtraction of the printed means. Within-group results are kept separate."
+  },
+  {
+    "title": "Habitual physical activity is associated with the maintenance of neutrophil migratory dynamics in healthy older adults.",
+    "author": "Bartlett",
+    "year": "2016",
+    "journal": "Brain Behav Immun",
+    "doi": "10.1016/j.bbi.2016.02.024",
+    "pmc": "PMC4929133",
+    "id": "26928196",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26928196/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929133/",
+    "catalog_note": "Figure 1 compares two selected groups of older adults with a younger reference group. Habitual activity was observed. The paper and Sapey et al. have authors in common. Participant overlap was not established."
   }
 ]

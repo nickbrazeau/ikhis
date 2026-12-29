@@ -142,8 +142,7 @@
     "definition": "A layered surface tissue. Water loss, blister fluid, biopsy findings and lesion histories sample different aspects of its function.",
     "apart": "Intact, inflamed and experimentally injured skin have different baseline properties.",
     "aliases": [
-      "Cutaneous",
-      "Epidermis"
+      "Cutaneous"
     ]
   },
   {
@@ -206,8 +205,8 @@
     "id": "site.liver",
     "label": "Liver",
     "type": "tissue or compartment",
-    "definition": "An organ that receives and processes circulating material, including some immune complexes in tracer studies.",
-    "apart": "Entry, retention, release and degradation are different processes.",
+    "definition": "An organ that processes material from the circulation and produces many blood proteins. Kupffer cells help clear circulating material, including immune complexes. Hepatocytes produce hepcidin and several acute-phase proteins.",
+    "apart": "Tracer uptake, retention, release and degradation are distinct. A blood protein concentration also reflects distribution and removal, so it cannot by itself give a hepatic production rate.",
     "aliases": [
       "Hepatic"
     ]
@@ -279,8 +278,7 @@
       "MHC-II",
       "MHCII",
       "HLA class II",
-      "Major histocompatibility complex class II",
-      "HLA-DQ"
+      "Major histocompatibility complex class II"
     ]
   },
   {
@@ -354,9 +352,7 @@
     "definition": "An assay of whether cells displaying antigen can elicit a measured response in a recognizing lymphocyte.",
     "apart": "A surface molecule or bound peptide alone establishes less than a functional recognition assay.",
     "aliases": [
-      "Antigen presentation",
-      "Antigen-presenting cell",
-      "APC"
+      "Antigen presentation assay"
     ]
   },
   {
@@ -377,7 +373,7 @@
     "definition": "Strength of an interaction between an antibody binding site and an antigen under defined conditions.",
     "apart": "The total amount bound also depends on concentration and how many sites interact.",
     "aliases": [
-      "Affinity maturation"
+      "Affinity measurement"
     ]
   },
   {
@@ -387,9 +383,9 @@
     "definition": "Uptake of material from dying cells by another cell. The assay reports an early step in removal.",
     "apart": "Binding to the surface, internalization, degradation and organ clearance are separate steps.",
     "aliases": [
-      "Efferocytosis",
-      "Phagocytosis",
-      "Apoptotic cell uptake"
+      "Apoptotic cell uptake",
+      "Phagocytosis assay",
+      "Efferocytosis assay"
     ]
   },
   {
@@ -925,7 +921,11 @@
     "apart": "A downstream response in sampled blood also depends on cell composition, other signals and previous exposure.",
     "type": "function",
     "aliases": [],
-    "parent": "F03"
+    "parent": "F03",
+    "gap": {
+      "question": "blood-responsiveness",
+      "reason": "The blood assays measured cytokine output. They did not isolate the receptor or recognition step shown on these links."
+    }
   },
   {
     "id": "fn.distinguish-repeated",
@@ -1081,11 +1081,13 @@
   },
   {
     "id": "fn.respond-chemokine",
-    "label": "Recruit cells in response to a local signal",
-    "definition": "Alter the number or position of nearby cells following release of a signaling molecule.",
-    "apart": "Tissue counts reflect the balance of entry, survival, multiplication and departure. Direct attraction requires additional evidence.",
+    "label": "Respond to a chemokine",
+    "definition": "Change cellular activity or movement in response to a chemokine. A directional response can help position a cell within a tissue.",
+    "apart": "A rising tissue count can also reflect retention, survival or other signals. Receptor expression alone cannot establish responsiveness.",
     "type": "function",
-    "aliases": [],
+    "aliases": [
+      "Recruit cells in response to a local signal"
+    ],
     "parent": "F04"
   },
   {
@@ -1095,7 +1097,11 @@
     "apart": "Aspirates can establish that cells were present in one node. Proximity in a section and confirmed signaling require other measurements.",
     "type": "function",
     "aliases": [],
-    "parent": "F04"
+    "parent": "F04",
+    "gap": {
+      "question": "follicular-contact",
+      "reason": "Aspirates, tissue images and cell assays come from different comparisons. Finding the cells in a sample cannot establish a functional contact in tissue."
+    }
   },
   {
     "id": "cell.eosinophil",
@@ -1135,8 +1141,6 @@
     "aliases": [
       "CCL5",
       "RANTES",
-      "CCL11",
-      "eotaxin",
       "CCL24",
       "eotaxin-2"
     ]
@@ -1148,9 +1152,7 @@
     "apart": "Subunit expression, occupation by a drug and migration through a blood vessel require different measurements.",
     "type": "molecule or complex",
     "aliases": [
-      "α4β7",
-      "CD18",
-      "ITGB2"
+      "α4β7"
     ]
   },
   {
@@ -1386,7 +1388,11 @@
     "apart": "An estimate of thymic output or a total blood count cannot identify which specific cells passed selection.",
     "type": "function",
     "aliases": [],
-    "parent": "F06"
+    "parent": "F01",
+    "gap": {
+      "question": "thymic-selection",
+      "reason": "Blood counts and antibody responses after surgery cannot identify which developing cells passed selection in the thymus."
+    }
   },
   {
     "id": "fn.switch-class",
@@ -2198,8 +2204,8 @@
     "apart": "The number detected can change with sample yield. Measuring secretion after stimulating memory cells addresses a different question.",
     "type": "host measurement",
     "aliases": [
-      "ASC",
-      "antibody-secreting cells"
+      "ASC count",
+      "Antibody-secreting cell assay"
     ]
   },
   {
@@ -2299,7 +2305,11 @@
     "apart": "The number of recognized test targets is assay-dependent and does not directly count protected diseases.",
     "type": "function",
     "aliases": [],
-    "parent": "F10"
+    "parent": "F10",
+    "gap": {
+      "question": "post-measles",
+      "reason": "An increase in total reactivity after vaccination does not identify which prior targets remained recognizable. The longitudinal loss of previously recognized targets comes from a separate observational cohort."
+    }
   },
   {
     "id": "fn.tissue-memory",
@@ -2528,7 +2538,11 @@
       "trained immunity",
       "innate immune memory"
     ],
-    "parent": "F10"
+    "parent": "F10",
+    "gap": {
+      "question": "trained-responses",
+      "reason": "The trials measured responses to other stimuli in mixed blood samples. The results cannot isolate durable change in an innate cell from cell composition or adaptive responses."
+    }
   },
   {
     "id": "state.t1d",
@@ -2576,15 +2590,6 @@
     "label": "Limit reactions to a harmless exposure",
     "definition": "Maintain or acquire clinical nonreactivity to an environmental or food antigen even when recognition is measurable.",
     "apart": "A positive sensitization test differs from illness on exposure. Reactions may reappear when ongoing treatment stops.",
-    "type": "function",
-    "aliases": [],
-    "parent": "F11"
-  },
-  {
-    "id": "fn.limit-injury",
-    "label": "Restrain inflammatory damage",
-    "definition": "Reduce tissue injury associated with an immune response while preserving other components of function.",
-    "apart": "A decrease in inflammatory activity does not establish recovery of organ function or control of infection.",
     "type": "function",
     "aliases": [],
     "parent": "F11"
@@ -3022,9 +3027,12 @@
     "id": "fn.limit-damage",
     "label": "Preserve function during illness",
     "definition": "Limit the effect of illness on tissues and organs while a person recovers.",
-    "apart": "Evidence of disease tolerance requires comparison at comparable burden of infection. Better survival alone cannot establish that mechanism.",
+    "apart": "Less activation, fewer symptoms and preserved organ function are different outcomes. Restraint of inflammation is one possible contributor to protection from injury.",
     "type": "function",
-    "aliases": [],
+    "aliases": [
+      "Restrain inflammatory damage",
+      "Injury limitation"
+    ],
     "parent": "F12"
   },
   {
@@ -3146,9 +3154,7 @@
     "apart": "Airflow, vital capacity, airway anatomy and symptoms measure different aspects of respiratory health.",
     "type": "host measurement",
     "aliases": [
-      "FEV1",
-      "FVC",
-      "forced expiratory volume"
+      "FVC"
     ]
   },
   {
@@ -4025,7 +4031,11 @@
       "Disease tolerance",
       "Anti-disease immunity"
     ],
-    "parent": "F12"
+    "parent": "F12",
+    "gap": {
+      "question": "disease-tolerance",
+      "reason": "The human experiment measured an immune response. The comparison of health at a given burden comes from separate clinical observations."
+    }
   },
   {
     "id": "state.copd",
@@ -6789,10 +6799,10 @@
     "apart": "The Clinical Disease Activity Index uses clinical assessments. The erythrocyte sedimentation rate can influence DAS28, and C-reactive protein contributes to the Simplified Disease Activity Index.",
     "type": "host measurement",
     "aliases": [
-      "DAS28",
-      "CDAI",
       "SDAI",
-      "Rheumatoid arthritis remission"
+      "Rheumatoid arthritis remission",
+      "CDAI remission",
+      "DAS28 remission"
     ]
   },
   {
@@ -9498,5 +9508,245 @@
     "apart": "A large clone at a single visit may have been large before. The count also depends on sampling depth and the test used.",
     "type": "host measurement",
     "aliases": []
+  },
+  {
+    "id": "fn.receive-signal",
+    "label": "Respond to a soluble signal",
+    "definition": "Change activity after a signal reaches a recipient cell. Receptor engagement, intracellular signaling and the resulting cellular behavior can each be tested separately.",
+    "apart": "Receptor abundance or mediator concentration by itself does not show a response. Movement is one of several possible responses.",
+    "type": "function",
+    "aliases": [
+      "Cytokine response",
+      "Signal reception"
+    ],
+    "parent": "F13"
+  },
+  {
+    "id": "fn.acute-phase",
+    "label": "Mount an acute-phase response",
+    "definition": "Change the circulating concentrations of a set of proteins during inflammation, in part through altered production by the liver. Some rise and others fall.",
+    "apart": "A protein concentration also depends on removal and distribution. A change in C-reactive protein cannot stand in for all proteins, tissue recovery or the cause of illness.",
+    "type": "function",
+    "aliases": [
+      "Acute phase response",
+      "Acute-phase proteins"
+    ],
+    "parent": "F14"
+  },
+  {
+    "id": "fn.redistribute-iron",
+    "label": "Redistribute iron during inflammation",
+    "definition": "Adjust iron exchange between the circulation, storage sites and cells that use iron. Hepcidin can restrict the release of iron into plasma.",
+    "apart": "Serum iron measures one pool at one time. It cannot establish body stores, iron flow from an individual tissue or incorporation into red cells.",
+    "type": "function",
+    "aliases": [
+      "Iron availability",
+      "Iron sequestration",
+      "Hypoferremia"
+    ],
+    "parent": "F14"
+  },
+  {
+    "id": "fn.incorporate-iron",
+    "label": "Incorporate available iron into red cells",
+    "definition": "Use iron in developing red cells. The fraction of a tracer found later in circulating red cells can help measure this process.",
+    "apart": "A downstream use of iron shared with normal blood formation. Absorption and red cell production affect an oral tracer result. It cannot establish immune activity on its own.",
+    "type": "function",
+    "aliases": [
+      "Erythrocyte iron incorporation"
+    ],
+    "parent": "F14"
+  },
+  {
+    "id": "fn.fever",
+    "label": "Generate a febrile response",
+    "definition": "Raise the temperature that the body defends during an inflammatory response. Neural control of heat production and heat loss helps set the observed temperature.",
+    "apart": "A temperature above a threshold does not identify the signal or prove a shift in the defended temperature. Excess heat without a regulated rise can also raise temperature.",
+    "type": "function",
+    "aliases": [
+      "Fever generation",
+      "Pyrexia"
+    ],
+    "parent": "F14"
+  },
+  {
+    "id": "mol.il6r",
+    "label": "Interleukin-6 receptor alpha",
+    "definition": "The IL-6 binding component of the receptor system. Soluble and membrane forms can participate in signaling with a second component, gp130.",
+    "apart": "Receptor occupancy differs from IL-6 abundance and from a cellular or systemic response.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-6R",
+      "IL6R",
+      "CD126"
+    ]
+  },
+  {
+    "id": "cell.hepatocyte",
+    "label": "Hepatocyte",
+    "definition": "A liver cell that produces circulating proteins, including hepcidin and several acute-phase proteins.",
+    "apart": "A circulating protein concentration alone cannot localize production to a cell type or establish its synthesis rate.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Liver parenchymal cell"
+    ]
+  },
+  {
+    "id": "mol.ferroportin",
+    "label": "Ferroportin",
+    "definition": "An iron exporter on cells including macrophages and intestinal absorptive cells. Hepcidin limits iron export through this protein.",
+    "apart": "Concentration of a circulating hormone cannot establish transporter availability on an individual cell.",
+    "type": "molecule or complex",
+    "aliases": [
+      "SLC40A1",
+      "Iron exporter"
+    ]
+  },
+  {
+    "id": "mol.transferrin",
+    "label": "Transferrin",
+    "definition": "A circulating protein that binds ferric iron and supplies iron to cells, including developing red cells.",
+    "apart": "The amount of carrier, its fractional iron saturation and the quantity of iron stored in tissue can move differently.",
+    "type": "molecule or complex",
+    "aliases": [
+      "Serotransferrin"
+    ]
+  },
+  {
+    "id": "mol.haptoglobin",
+    "label": "Haptoglobin",
+    "definition": "A circulating protein that binds free hemoglobin. It can increase as part of the acute-phase response.",
+    "apart": "Consumption during hemolysis and production during inflammation can affect the same blood result in opposite directions.",
+    "type": "molecule or complex",
+    "aliases": [
+      "Hp protein"
+    ]
+  },
+  {
+    "id": "mol.pge2",
+    "label": "Prostaglandin E2",
+    "definition": "A lipid mediator involved in the regulation of temperature during inflammation. It also participates in local responses outside the brain.",
+    "apart": "A measured fever does not identify the concentration of this mediator or its site of action.",
+    "type": "molecule or complex",
+    "aliases": [
+      "PGE2",
+      "PGE₂"
+    ]
+  },
+  {
+    "id": "site.hypothalamus",
+    "label": "Hypothalamus",
+    "definition": "A region of the brain involved in controlling body temperature. It integrates information about temperature and inflammatory signals.",
+    "apart": "A thermometer samples one body site. It cannot determine which neural circuit changed activity.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Hypothalamic region"
+    ]
+  },
+  {
+    "id": "drug.lexaptepid",
+    "label": "Lexaptepid",
+    "definition": "An investigational agent that binds hepcidin and can limit its biological activity.",
+    "apart": "Bound and free hepcidin may contribute differently to an assay. A measured hormone concentration need not reflect the amount of active hormone.",
+    "type": "perturbation",
+    "aliases": [
+      "Lexaptepid pegol",
+      "NOX-H94"
+    ]
+  },
+  {
+    "id": "read.hepcidin-blood",
+    "label": "Circulating hepcidin",
+    "definition": "The concentration of the iron-regulating hormone hepcidin measured in serum or plasma.",
+    "apart": "Urinary hepcidin, biologically active hepcidin and the response of serum iron can differ.",
+    "type": "host measurement",
+    "aliases": [
+      "Serum hepcidin",
+      "Plasma hepcidin"
+    ]
+  },
+  {
+    "id": "pt.pectin",
+    "label": "Dietary pectin supplementation",
+    "definition": "An assigned dietary fiber supplement studied in healthy adults.",
+    "apart": "Assignment to a supplement alone does not describe baseline diet or the intestinal community.",
+    "type": "perturbation",
+    "aliases": [
+      "Sugar beet pectin"
+    ]
+  },
+  {
+    "id": "read.sugar-ratio",
+    "label": "Urinary sucralose to erythritol ratio",
+    "definition": "The ratio of two recovered probes in a timed urine collection used to assess intestinal permeability.",
+    "apart": "Collection windows differ. This ratio does not measure the passage of immune cells or microbes.",
+    "type": "host measurement",
+    "aliases": [
+      "S/E ratio"
+    ]
+  },
+  {
+    "id": "read.secretory-iga",
+    "label": "Secretory IgA concentration",
+    "definition": "The amount of secretory immunoglobulin A in a sampled secretion or stool.",
+    "apart": "Concentration differs from the rate of secretion and from binding to a particular target.",
+    "type": "host measurement",
+    "aliases": [
+      "sIgA concentration"
+    ]
+  },
+  {
+    "id": "read.fecal-profile",
+    "label": "Fecal community profile",
+    "definition": "A description of the relative composition or diversity of a stool sample.",
+    "apart": "A stool profile differs from a measurement at the mucosal surface and from an assay of immune function.",
+    "type": "host measurement",
+    "aliases": [
+      "Fecal microbiota",
+      "Stool microbiome"
+    ]
+  },
+  {
+    "id": "site.lumen",
+    "label": "Intestinal lumen",
+    "definition": "The space inside the intestine that faces the epithelial surface. Its contents include dietary material, microbial communities and secretions.",
+    "apart": "A fecal sample reflects passage through several regions. It need not represent a particular mucosal surface.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Gut lumen",
+      "Luminal compartment"
+    ]
+  },
+  {
+    "id": "read.cell-speed",
+    "label": "Cell speed",
+    "definition": "Distance traveled by a cell per unit time, irrespective of the direction taken.",
+    "apart": "A fast cell can repeatedly change direction and make little progress toward a signal.",
+    "type": "host measurement",
+    "aliases": [
+      "Migration speed",
+      "Chemokinesis"
+    ]
+  },
+  {
+    "id": "read.directional-speed",
+    "label": "Directed velocity",
+    "definition": "The component of a cell’s velocity along the direction toward a signal. A movement away contributes in the opposite direction.",
+    "apart": "A change in overall speed or in direction can alter this value. Counts at a destination cannot separate them.",
+    "type": "host measurement",
+    "aliases": [
+      "Directional speed",
+      "Chemotactic velocity"
+    ]
+  },
+  {
+    "id": "read.chemotactic-index",
+    "label": "Chemotactic index",
+    "definition": "A measure of how closely a cell’s movement aligns with the direction of a signal. In the studies here, higher values indicate closer alignment.",
+    "apart": "The index is dimensionless. It cannot give the distance traveled or the number of cells that reached a tissue.",
+    "type": "host measurement",
+    "aliases": [
+      "Directional accuracy"
+    ]
   }
 ]

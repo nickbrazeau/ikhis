@@ -1,6 +1,6 @@
 # IKHIS · Cells and tissues
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -14,16 +14,18 @@ Find a tissue, then check who supplied it, which observations were paired and wh
 |---|---|---|
 | [Liver and bone marrow](#f01) | [Renewal](ATLAS.md#f01) | Where blood cells develop |
 | [Bowel and airways](#f02) | [Interfaces](ATLAS.md#f02) | What a surface sample contains |
-| [Cord blood and infant plasma](#f03) | [Sensing](ATLAS.md#f03) | A changing baseline in the first week |
-| [Dermis, lymphatics and tonsil](#f04) | [Coordination](ATLAS.md#f04) | Where a cell sits and where it goes |
+| [Cord blood and infant plasma](#f03) | [Sensing and inflammation](ATLAS.md#f03) | A changing baseline in the first week |
+| [Dermis, lymphatics and tonsil](#f04) | [Cell traffic](ATLAS.md#f04) | Where a cell sits and where it goes |
 | [Epidermis](#f05) | [Presentation](ATLAS.md#f05) | What happens at a cell contact? |
-| [Thymus and splenic follicles](#f06) | [Selection](ATLAS.md#f06) | Selection takes place in a particular region |
-| [Spleen, liver, marrow and lung](#f07) | [Extracellular clearance](ATLAS.md#f07) | Whose receptor is being measured? |
+| [Lymph node and splenic follicles](#f06) | [Selection](ATLAS.md#f06) | Which cells can a biopsy find? |
+| [Spleen, liver, marrow and lung](#f07) | [Complement and clearance](ATLAS.md#f07) | Whose receptor is being measured? |
 | [Maternal blood and decidua](#f08) | [Cellular control](ATLAS.md#f08) | A tissue population changes the comparison |
 | [Jejunum, liver and bone marrow](#f09) | [Antibody function](ATLAS.md#f09) | Where antibody comes from |
 | [Lung, jejunum and lymphoid tissue](#f10) | [Memory](ATLAS.md#f10) | Memory appears at different ages in different sites |
-| [Bowel-draining nodes and spleen](#f11) | [Regulation](ATLAS.md#f11) | Counting regulatory cells and testing their effect |
-| [Wound margin and oral mucosa](#f12) | [Recovery](ATLAS.md#f12) | A surface can close while deeper tissue heals |
+| [Bowel-draining nodes and spleen](#f11) | [Regulation and tolerance](ATLAS.md#f11) | Counting regulatory cells and testing their effect |
+| [Wound margin and oral mucosa](#f12) | [Repair and recovery](ATLAS.md#f12) | A surface can close while deeper tissue heals |
+| [Peripheral blood and its cell populations](#f13) | [Signal exchange](ATLAS.md#f13) | One input, more than one response |
+| [Peripheral blood during illness](#f14) | [Systemic responses](ATLAS.md#f14) | A protein falls while the cell count rises |
 
 <a id="f01"></a>
 ## Liver and bone marrow
@@ -123,23 +125,22 @@ Continue with [What does retaining antigen-presenting cells in skin tell us abou
 
 
 <a id="f06"></a>
-## Thymus and splenic follicles
+## Lymph node and splenic follicles
 
-**Selection takes place in a particular region**
+**Which cells can a biopsy find?**
 
-The developing thymus contains distinct supporting cells in the cortex and medulla. Immature CD4 and CD8 lineage cells differed in how early their profiles appeared in the medulla. In spleen, investigators could identify a marginal zone B-cell population in infancy, even though class-switched cells remained sparse.
+Five days after vaccination, a marker on helper cells differed more between draining and opposite lymph nodes than at baseline. The investigators obtained 71 of 84 attempted biopsies. Microscopy in another study identified marginal zone B cells in the infant spleen while class-switched cells remained sparse.
 
-[Thymocyte](DICTIONARY.md#cell.thymocyte) · [Thymic epithelial cell](DICTIONARY.md#cell.tec) · [Thymic cortex](DICTIONARY.md#site.thymic-cortex) · [Thymic medulla](DICTIONARY.md#site.thymic-medulla) · [Marginal zone B cell](DICTIONARY.md#cell.mzb) · [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal)
+[Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) · [Marginal zone B cell](DICTIONARY.md#cell.mzb)
 
 | Observation | Specimen and comparison | Who contributed | Report |
 |---|---|---|---|
-| CONTEXT · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium) | Thymic cortex and medulla · Distribution of CD4 and CD8 lineage cells at corresponding developmental stages | 29 donors in the integrated cell reference. The separate spatial series included 12 prenatal and 16 pediatric tissue samples for spatial RNA and eight pediatric imaging samples. | [Yayon 2024](SOURCES.md#39567784) |
-| CONTEXT · [Distribution of immature CD4 and CD8 lineage cells](EVIDENCE.md#thymus-lineages) | Thymic cortex and medulla · Distribution of CD4 and CD8 lineage cells at corresponding developmental stages | 29 donors in the integrated cell reference. The separate spatial series included 12 prenatal and 16 pediatric tissue samples for spatial RNA and eight pediatric imaging samples. | [Yayon 2024](SOURCES.md#39567784) |
+| HOST · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) | Axillary lymph nodes · Draining vs opposite-side lymph nodes after the same vaccination | 22 volunteers in the analysis, 71 successful of 84 attempted biopsies. Paired subsets vary. | [Law 2022](SOURCES.md#35028536) |
 | CONTEXT · [Marginal zone and class-switched B cells during development](EVIDENCE.md#spleen-switch) | Splenic marginal zone and other B-cell populations · Relative abundance by age and B-cell category | 141 individuals in the composition series. Figure 1F covers 104 spleen samples. Eight infants or young children contributed the early marginal zone comparison. | [Kibler 2021](SOURCES.md#33538775) |
 
-Position and developmental stage help describe selection. They do not follow a single precursor to its final fate.
+A biopsy captures a site and a visit. A cell marker, a change in antibody class and a change in binding affinity require different tests.
 
-Continue with [How does early removal of thymic tissue relate to later immune function?](ATLAS.md#thymic-selection)
+Continue with [How much of a lymph-node response can we see in blood?](ATLAS.md#b-cell-selection)
 
 
 <a id="f07"></a>
@@ -263,6 +264,45 @@ The two reports examined separate groups. Tissue repair, wound closure and retur
 Continue with [How do tissue state and time to wound closure relate?](ATLAS.md#wound-repair)
 
 
+<a id="f13"></a>
+## Peripheral blood and its cell populations
+
+**One input, more than one response**
+
+Blood cells from eight donors were studied under both conditions. A group of 401 genes responded broadly to interferon beta. A separate group of 767 showed induction in the myeloid populations. Thousands of genes and cells still represent eight donors.
+
+[Peripheral blood](DICTIONARY.md#site.blood) · [Interferon beta](DICTIONARY.md#mol.ifnb) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon)
+
+| Observation | Specimen and comparison | Who contributed | Report |
+|---|---|---|---|
+| HOST · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) | Blood mononuclear cells · Interferon-β response vs matched control from each donor | Eight participants, two conditions per person | [Kang 2018](SOURCES.md#29227470) |
+| HOST · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) | Peripheral blood mononuclear cells · Interferon-β exposure vs paired unstimulated cells | 8 donors in each condition. Eight assigned cell types. | [Kang 2018](SOURCES.md#29227470) |
+| HOST · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) | Peripheral blood mononuclear cells · Interferon-β exposure vs paired unstimulated cells in the same experiment | 8 donors in both conditions. Eight assigned cell types. | [Kang 2018](SOURCES.md#29227470) |
+
+Pooled samples preserve donor information but do not provide independent culture replicates for every donor. Expression in a recipient cell does not measure secretion by the source.
+
+Continue with [Which parts of a blood-cell response are shared across cell types?](ATLAS.md#interferon-response)
+
+
+<a id="f14"></a>
+## Peripheral blood during illness
+
+**A protein falls while the cell count rises**
+
+In the STEP trial, the prednisone group had lower C-reactive protein on days 3, 5 and 7 and higher circulating neutrophil counts. Procalcitonin did not consistently distinguish the groups. The serial samples captured several responses to the same treatment.
+
+[Peripheral blood](DICTIONARY.md#site.blood) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Procalcitonin](DICTIONARY.md#mol.pct) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+
+| Observation | Specimen and comparison | Who contributed | Report |
+|---|---|---|---|
+| HOST · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) | Blood · Prednisone versus placebo alongside usual pneumonia care | 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied. | [Raess 2021](SOURCES.md#34031890) |
+| HOST · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells) | Blood · Prednisone versus placebo alongside usual pneumonia care | 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied. | [Raess 2021](SOURCES.md#34031890) |
+
+A concentration does not locate its source. A higher circulating count cannot establish whether more cells reached the lung.
+
+Continue with [Do changes in circulating proteins track early stability and later illness?](ATLAS.md#pneumonia-course)
+
+
 <a id="places"></a>
 ## All tissue terms
 
@@ -275,7 +315,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 26 | 0 | 0 |
 | [Bronchial reticular basement membrane](DICTIONARY.md#site.airway-matrix) | 3 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
-| [Colon](DICTIONARY.md#site.colon) | 10 | 1 | 2 |
+| [Colon](DICTIONARY.md#site.colon) | 11 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 5 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
@@ -283,8 +323,10 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
 | [Germinal center](DICTIONARY.md#site.gc) | 21 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
+| [Hypothalamus](DICTIONARY.md#site.hypothalamus) | 0 | 0 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 20 | 19 | 12 |
+| [Intestinal lumen](DICTIONARY.md#site.lumen) | 2 | 0 | 0 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 22 | 19 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
@@ -293,14 +335,14 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 4 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 9 | 0 | 1 |
-| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 15 | 0 | 3 |
+| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 17 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 318 | 34 | 35 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 331 | 34 | 35 |
 | [Phagosome](DICTIONARY.md#site.phagosome) | 1 | 0 | 0 |
 | [Placenta](DICTIONARY.md#site.placenta) | 7 | 0 | 1 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 38 | 78 | 9 |
-| [Saliva](DICTIONARY.md#site.saliva) | 6 | 1 | 0 |
+| [Saliva](DICTIONARY.md#site.saliva) | 7 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 97 | 29 | 11 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 2 |
 | [Spleen](DICTIONARY.md#site.spleen) | 15 | 13 | 9 |
@@ -311,7 +353,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 9 | 6 | 3 |
-| [Tonsil](DICTIONARY.md#site.tonsil) | 16 | 2 | 7 |
+| [Tonsil](DICTIONARY.md#site.tonsil) | 15 | 2 | 7 |
 | [Umbilical cord blood](DICTIONARY.md#site.cord) | 10 | 7 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 2 | 0 | 0 |
 
@@ -347,6 +389,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center B cell](DICTIONARY.md#cell.gc-b) | 9 | 0 | 0 |
 | [Goblet cell](DICTIONARY.md#cell.goblet) | 0 | 0 | 1 |
 | [Hematopoietic stem and progenitor cells](DICTIONARY.md#cell.hspc) | 11 | 0 | 1 |
+| [Hepatocyte](DICTIONARY.md#cell.hepatocyte) | 0 | 0 | 0 |
 | [Innate lymphoid cell](DICTIONARY.md#cell.ilc) | 0 | 0 | 1 |
 | [Keratinocyte](DICTIONARY.md#cell.keratinocyte) | 9 | 0 | 1 |
 | [Kupffer cell](DICTIONARY.md#cell.kupffer) | 0 | 0 | 2 |
@@ -364,7 +407,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 14 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 14 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 38 | 6 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 86 | 14 | 6 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 92 | 14 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 11 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 17 | 0 | 4 |

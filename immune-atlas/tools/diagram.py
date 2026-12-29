@@ -10,7 +10,7 @@ from html import escape
 from immune_network import BIOLOGY
 import experiments
 import landmarks
-from map_layout import W, H, HEIGHT, WIDTH, positions, layout, unit
+from map_layout import W, H, HEIGHT, WIDTH, left, positions, layout, unit
 
 SANS = "Arial, Helvetica, sans-serif"
 SERIF = "Georgia, Times New Roman, serif"
@@ -80,7 +80,7 @@ def indexes(net):
 def overview(net):
     """Summarize inter-region biology using only links that have detailed counterparts."""
     regions, nodes, links = indexes(net)
-    centers = {k: (W/4 * (r["col"] + .5), H/4 * r["row"] + H/8-20) for k, r in regions.items()}
+    centers = {k: (left(r)/4 + W/8, H/4 * r["row"] + H/8-20) for k, r in regions.items()}
     items = []
     for e in net["overview"]:
         a, b = e["source"], e["target"]
@@ -100,13 +100,14 @@ def overview(net):
             lx, ly, angle = sx, (sy + ty) / 2 + 5, 90 * dy
             d = f"M{sx},{sy}V{ty}"
         else:
-            # Curve around the full caption below the upper image.
-            sx, sy, tx, ty = x+80*dx, y+dy*31, u-80*dx, v-dy*31
-            if rb == "F07":
-                tx += 34
-            lx, ly = (sx+tx)/2, min(y,v) + H/8 + 25
-            angle = {(-1, -1): 202, (1, -1): -22, (1, 1): 22, (-1, 1): 158}[dx, dy]
-            d = f"M{sx},{sy}C{sx+146*dx},{sy+56*dy} {tx-146*dx},{ty-56*dy} {tx},{ty}"
+            # Start below the upper caption, end above the lower illustration.
+            # Offset paired diagonals where two routes share an illustration.
+            side = 1 if dx > 0 else -1
+            sx, sy = x + side*43, y+(111 if dy > 0 else -62)
+            tx, ty = u - side*43, v+(-62 if dy > 0 else 111)
+            lx, ly = (sx+tx)/2, (sy+ty)/2 + 5
+            angle = degrees(atan2(ty-sy, tx-sx))
+            d = f"M{sx},{sy}L{tx},{ty}"
         width = text_width(e["label"], 15, True) + 21
         link = (f'<path class="track" d="{d}" stroke="{color}" stroke-width="1.9" fill="none"/>'
                 + head(data["kind"], tx, ty, angle, color))
@@ -122,7 +123,7 @@ def overview(net):
         color = "#" + r["color"]
         graphic = (box(x-102, y-62, 204, 166, "transparent", 24)
                    + stamp(k, x, y, 1.03)
-                   + word(x, y+79, r["title"], 24, INK, True, True)
+                   + word(x, y+79, r["title"], 22 if len(r["title"]) > 21 else 24, INK, True, True)
                    + word(x, y+100, r["examples"], 15.5, SUB))
         items.append(f'<g data-region="{k}" class="m-area">{graphic}</g>')
     return '<g class="overview" transform="scale(4)">' + "".join(items) + '</g>'
@@ -130,8 +131,8 @@ def overview(net):
 
 def overview_sheet(data):
     """A portable, readable first view for the repository and small displays."""
-    return (start_svg(WIDTH//4, HEIGHT//4, "Twelve families of human immunity",
-                      "Selected links across the twelve regions of the human immune network.")
+    return (start_svg(WIDTH//4, HEIGHT//4, "Families of human immunity",
+                      "Selected links across the regions of the human immune network.")
             + box(0, 0, WIDTH//4, HEIGHT//4, PAPER)
             + '<g transform="scale(.25)">' + overview(data["network"]) + '</g></svg>\n')
 
@@ -172,7 +173,7 @@ HEADER_INSET = 116
 def geometry(net):
     regions, nodes, links = indexes(net)
     centers = positions(regions, nodes)
-    headers = [(r["col"]*W+HEADER_INSET, r["row"]*H+37, (r["col"]+1)*W-HEADER_INSET, r["row"]*H+135)
+    headers = [(left(r)+HEADER_INSET, r["row"]*H+37, left(r)+W-HEADER_INSET, r["row"]*H+135)
                for r in regions.values()]
     markers = experiments.markers(net)
     pairs = tuple((k, round(caption_width(row, markers.get(k)))) for k, row in links.items())
@@ -256,13 +257,13 @@ def detail(data):
     counts = Counter(e["family"] for e in data["entries"])
     groups, lines, captions, symbols = [], [], [], []
     for k, r in regions.items():
-        x, y = r["col"]*W, r["row"]*H
+        x, y = left(r), r["row"]*H
         color = "#"+r["color"]
         desc = next(f["capability"] for f in data["families"] if f["id"] == k)
         h = box(x+HEADER_INSET, y+43, W-2*HEADER_INSET, 88, "transparent", 16)
         h += stamp(k, x+173, y+86, .82)
         h += word(x+239, y+86, r["title"], 39, color, True, True, "start")
-        h += word(x+240, y+118, desc, 21, SUB, align="start")
+        h += word(x+240, y+118, desc, min(21, 701*21/text_width(desc, 21)), SUB, align="start")
         h += word(x+W-136, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
                   color, True, align="end", letter_spacing=1)
         h += word(x+W-136, y+113, r["examples"], 19, SUB, align="end")
@@ -304,7 +305,8 @@ def detail(data):
         term = terms[k]
         symbols.append(shape(n, *centers[k], BIOLOGY[term["type"]], color,
                              term["label"] + " · " + term["definition"]))
-    return (f'<g class="detailed" data-region-width="{W}" data-region-height="{H}">'
+    return (f'<g class="detailed" data-region-width="{W}" data-region-height="{H}" '
+            f'data-width="{WIDTH}" data-height="{HEIGHT}">'
             + "\n".join(groups+lines+captions+symbols) + '</g>')
 
 
@@ -315,7 +317,7 @@ def poster(data):
     height = HEIGHT+top+bottom
     title = "The human immune network"
     out = [start_svg(WIDTH, height, title,
-                     "Twelve regions of human immunity with individually labeled relationships. "
+                     "Regions of human immunity with individually labeled relationships. "
                      "A context link does not establish an effect. Refer to the offline map for evidence."),
            box(0, 0, WIDTH, height, PAPER),
            word(106, 64, "IKHIS     /     HUMAN IMMUNE ATLAS", 20, "#076960", True,

@@ -70,7 +70,7 @@ function checkPages() {
       check(total>0 && main.innerText.includes(total+" of "+entries.length+" records"),"clinical scope "+category);
     }
     jump("tissues");
-    check(all(".cases a").length===12 && all("#all-sites .chip").length===terms.filter(t=>t.type==="tissue or compartment").length &&
+    check(all(".cases a").length===families.length && all("#all-sites .chip").length===terms.filter(t=>t.type==="tissue or compartment").length &&
       all("#all-cells .chip").length===terms.filter(t=>t.type==="cell or cell state").length,"tissue directory");
     for(const panel of tissuePanels){
       jump("tissues/"+panel.family.id);
@@ -79,6 +79,8 @@ function checkPages() {
     }
     for(const q of entries) {
       jump("q/"+q.id);
+      if(q.scope_note)check(main.innerText.includes(q.scope_note),"assay caution "+q.id);
+      if(q.paired_with)check(main.innerText.includes("same two featured results"),"reused pair "+q.id);
       check(all(".evidence details").length===q.observations.length,"evidence "+q.id);
       const r=q.focus, chosen=$(".selected-reading");
       check(chosen && chosen.textContent.includes(r.reading) && chosen.textContent.includes(r.change) &&
@@ -124,6 +126,10 @@ function checkPages() {
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
     jump("coverage");
+    const guide=all(".function-coverage a").map(a=>a.hash.slice("#network/".length));
+    const functions=terms.filter(t=>t.type==="function");
+    check(guide.length===functions.length&&functions.every(t=>guide.includes(t.id)),"function guide");
+    check(!main.textContent.includes("undefined"),"coverage headings");
     const comparisons=data.network.experiments;
     const summary=$(".ex-coverage");
     check(summary.scrollWidth<=summary.clientWidth+1,"experiment table overflow");

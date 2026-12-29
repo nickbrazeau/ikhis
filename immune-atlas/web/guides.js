@@ -65,7 +65,7 @@ function home() {
       ["dictionary",terms,"Dictionary terms"],["sources",studies,"Sources"]],([path,list,label])=>
       `<a href="#${path}"><b>${list.length}</b> ${label} ${icon("right")}</a>`)}</div>
     <section class="chapter-index">
-      <div class="section-bar"><h2>12 families of immune function</h2><a href="#questions">All questions ${icon("arrow")}</a></div>
+      <div class="section-bar"><h2>${families.length} families of immune function</h2><a href="#questions">All questions ${icon("arrow")}</a></div>
       <div class="chapter-grid">${join(families,f=>`<a class="chapter-card" href="#family/${f.id}">
         <div class="between"><small>${f.id.slice(1)} &nbsp; / &nbsp; ${total(chapterRows(f).length,"question")}</small>${icon("arrow")}</div>
         <h3>${esc(f.name)}</h3><p>${esc(C.get(f.id).title)}</p></a>`)}</div>
@@ -80,7 +80,7 @@ function home() {
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the measured response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
         <p>In ${entries.filter(q=>q.link==="Individual follow-up").length} questions, individual follow-up is the main comparison. <a href="#followup">Trace measurement and follow-up</a> to see who contributed to each result and where the sequence remains unclear.</p>
-        <p><a href="#synthesis">Read twelve worked comparisons ${icon("arrow")}</a></p>
+        <p><a href="#synthesis">Read ${synthesis.length} worked comparisons ${icon("arrow")}</a></p>
         <a class="anchor" href="#coverage">Coverage, limitations and downloads ${icon("arrow")}</a></aside>
     </section></div>`;
 }
@@ -103,7 +103,6 @@ function familyPage(f) {
   const chapter = C.get(f.id), qs = chapterRows(f), rows = inFamily(f.id);
   const next = families[(families.indexOf(f)+1)%families.length];
   const counts = a => rows.filter(o=>o.arm===a).length;
-  const paths = unique(qs.flatMap(q=>q.terms)).filter(k=>T.get(k).parent===f.id);
   return `<div class="reader">${familyNavigation(f)}
     <article class="chapter">
       <a class="return" href="#functions">${icon("left")} Function families</a>
@@ -127,7 +126,8 @@ function familyPage(f) {
       <section id="family-questions" tabindex="-1"><h2>Questions in ${esc(f.name.toLowerCase())}</h2>
         <p>${esc(f.capability)}. Distinguish ${esc(f.distinction.toLowerCase())}.</p>
         ${join(qs,q=>rowLink("q/"+q.id,q.question,q.name+" · "+q.link))}</section>
-      <section class="after"><h2>Capabilities in the dictionary</h2>${chips(paths)}</section>
+      <section class="after"><h2>Capabilities in the dictionary</h2>
+        ${join(f.branches,b=>`<h3>${esc(b.title)}</h3><p>${esc(b.reading)}</p>${chips(b.functions)}`)}</section>
       <section class="after"><h2>Across families</h2>
         ${questionLink(Q.get(chapter.across))}${familyLink(next)}</section>
     </article></div>`;
@@ -216,14 +216,14 @@ const workedLink = r => rowLink("synthesis/"+r.id,r.title,"Worked comparison · 
 function synthesisPage(r) {
   if(!r) return `<div class="page narrow">
     <a class="return" href="#functions">${icon("left")} Function families</a>
-    ${sectionHead("Reading both arms","Twelve worked comparisons","What does each result tell us? Each family follows one claim through the people measured, the clinical outcomes and the strongest alternative explanations.")}
+    ${sectionHead("Reading both arms",synthesis.length+" worked comparisons","What does each result tell us? Each family follows one claim through the people measured, the clinical outcomes and the strongest alternative explanations.")}
     <div class="guide"><b>Different questions</b> The studies differ in a way that matters to the conclusion, such as the timing or the group followed.
       <p><b>Dependent</b> The comparisons use some of the same participants or observations. These retrospective readings describe the selected contrasts. Formal pairwise assessment under the triangulation protocol remains open.</p></div>
     ${join(synthesis,s=>rowLink("synthesis/"+s.id,s.question,s.id+" · "+F.get(s.id).name+" · "+s.judgment))}
   </div>`;
   const f=F.get(r.id), next=synthesis[(synthesis.indexOf(r)+1)%synthesis.length];
   return `<div class="page narrow worked">
-    <a class="return" href="#synthesis">${icon("left")} Twelve worked comparisons</a>
+    <a class="return" href="#synthesis">${icon("left")} ${synthesis.length} worked comparisons</a>
     ${sectionHead(r.id+" · "+f.name,r.title,r.question)}
     <section class="open"><div class="eyebrow">What the evidence supports</div><p>${esc(r.answer)}</p></section>
     <div class="pair">${join([["HOST",r.host],["PATHOGEN",r.clinical]],([arm,value])=>

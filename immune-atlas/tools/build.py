@@ -59,8 +59,11 @@ def families():
             key, name = label.split(" · ")
             result.append(dict(id=key, name=name, capability=capability,
                                examples=examples, distinction=distinction))
-    require([f["id"] for f in result] == [f"F{n:02}" for n in range(1, 13)],
-            "Blueprint family table changed. Check the mapping before rebuilding.")
+    branches = curated("family_branches")
+    require(result and [f["id"] for f in result] == list(branches),
+            "Blueprint and the function branches must agree on family identifiers and order")
+    for f in result:
+        f["branches"] = branches[f["id"]]
     return result
 
 
@@ -167,6 +170,15 @@ def dictionary():
                           aliases=[], origin="Second dictionary"))
     terms.extend(dict(row, origin="Atlas draft") for row in curated("terms"))
     by_key = index(terms)
+    # Keep the immutable pilot dictionary. Record the original values behind
+    # every local reinterpretation so the current hierarchy is reversible.
+    for key, revision in index(curated("term_revisions")).items():
+        term = by_key.get(key)
+        fields = revision.keys() - {"id"}
+        require(term and term["origin"] == "First dictionary" and fields and
+                fields <= {"parent", "definition", "apart"}, f"Invalid term revision {key}")
+        term["previous"] = {field: term[field] for field in sorted(fields)}
+        term.update(revision)
     for key, words in curated("search_terms").items():
         require(key in by_key, f"Unknown search term {key}")
         t = by_key[key]
@@ -868,6 +880,7 @@ def collection():
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
     data["network"] = immune_network.collection()
     data["experiment_coverage"] = experiments.coverage(data, lookup)
+    data["function_coverage"] = experiments.function_coverage(data["network"])
     data["verification"] = evidence_review(data)
     return data
 
@@ -987,6 +1000,8 @@ def validate(data):
         references(e, "related", entries, required=False)
         require(any(terms[i]["type"] == "function" and terms[i].get("parent") == e["family"]
                     for i in e["terms"]), f"{k} lacks a function from its family")
+        if "scope_note" in e:
+            nonempty(e, ("scope_note",))
         require(k not in e["related"], f"{k} related to itself")
         used.update(e["observations"])
         studies = {arm: {obs[i]["study"] for i in e["observations"] if obs[i]["arm"] == arm}
@@ -1009,6 +1024,12 @@ def validate(data):
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
     validate_comparisons(entries, obs, sources, data["followup"])
+    for k, item in entries.items():
+        if "paired_with" in item:
+            partner = item["paired_with"]
+            require(partner in item["related"] and entries[partner].get("paired_with") == k and
+                    all(item["focus"][field] == entries[partner]["focus"][field]
+                        for field in ("host", "clinical")), f"{k} incorrect shared comparison")
     validate_synthesis(data, entries, obs, fam)
     validate_settings(data, obs, terms)
     validate_topics(data, obs, terms)
@@ -1049,6 +1070,15 @@ def validate(data):
     require(data["verification"] == evidence_review(data), "Stale evidence review")
     immune_network.validate(data)
     require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
+    require(data["function_coverage"] == experiments.function_coverage(data["network"]), "Stale function coverage")
+    for k, row in data["function_coverage"].items():
+        gap = terms[k].get("gap")
+        if sum(row.values()) == row["unmapped"]:
+            require(gap and gap.get("reason", "").strip() and
+                    k in entries.get(gap.get("question"), {}).get("terms", []),
+                    f"{k} needs an explanation linked to a question about the function")
+        else:
+            require(not gap, f"{k} has a mapped comparison. Revisit the gap note")
     used.update(r["observation"] for x in data["network"]["experiments"] for r in x["results"])
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     return data
@@ -1410,7 +1440,8 @@ def verification_md(data, questions, obs, studies):
             "[Highlighted pairs](#highlights) · [Corrections](#notices) · " +
             " · ".join(link("", k, label) for k, label in labels.items()), "",
             "## Original observations by family", "",
-            "Within each family an observation counts once. An observation can inform several families.", "",
+            "The original observations are grouped by the current families. Within each family "
+            "an observation counts once. An observation can inform several families.", "",
             "| Family | Baseline | Article or manuscript | Additional material | Abstract only |",
             "|---|---:|---:|---:|---:|"]
     families = index(data["families"])
@@ -1462,6 +1493,52 @@ def verification_md(data, questions, obs, studies):
     return out
 
 
+def function_coverage_md(data, questions, obs):
+    rows = data["function_coverage"]
+    terms = index(data["terms"])
+    names = {r["id"]: r["name"] for r in data["network"]["nodes"]}
+    qualifiers = ("varied", "response", "other", "related", "unmapped")
+    tally = Counter(next(key for key in qualifiers if r[key]) for r in rows.values())
+    earlier = {questions[k]["family"] for trace in data["followup"] if trace["timing"] in FOLLOWUP
+               and obs[trace["measurement"]]["arm"] == "HOST" for k in trace["questions"]}
+    out = ["", anchor("functions"), "## Where experiments meet the diagram", "",
+           f"Of {len(rows)} functions, **{tally['varied'] + tally['response']}** touch a link with a varied input "
+           f"or measured response in a controlled comparison. Another {tally['other']} have a marked link only "
+           f"under other designs, {tally['related']} have related measurements only and {tally['unmapped']} "
+           "have no experiments mapped to their links. Follow a function to see which endpoint was measured. "
+           "A count here cannot establish the entire function or exclude evidence elsewhere.", "",
+           "Each row counts incoming and outgoing links once, in column order. **Varied** and **Response** "
+           "require a control in the same comparison as the input or response. **Other** covers the same roles "
+           "with a different comparator. **Related** means only an adjacent readout is available. **Unmapped** "
+           "includes links with background reading alone. A link between two functions appears in both rows. "
+           "Use the [family review](FAMILIES.md) to see why boundaries changed.", "",
+           "| Family | Branch | Function | Varied | Response | Other | Related | Unmapped |",
+           "|---|---|---|---:|---:|---:|---:|---:|"]
+    for f in data["families"]:
+        fid = f["id"]
+        for b in f["branches"]:
+            for k in b["functions"]:
+                counts = " | ".join(str(rows[k][key]) for key in qualifiers)
+                out.append(f"| [{fid}](index.html#network/region/{fid}) | {md(b['title'])} | "
+                           f"[{md(names[k])}](index.html#network/{k}) | {counts} |")
+    gaps = {k: terms[k]["gap"] for k in rows if terms[k].get("gap")}
+    if gaps:
+        out += ["", anchor("unmapped"), "### What the closest studies leave open", ""]
+        for k, note in gaps.items():
+            q = questions[note["question"]]
+            out += [f"- **{md(names[k])}** · " + md(note["reason"]) + " " +
+                    link("ATLAS.md", q["id"], q["name"])]
+    out += ["", "### Do measurements precede clinical events?", "",
+            f"Questions in {len(earlier)} of {len(data['families'])} families include a HOST measurement "
+            "classified as earlier, updated during follow-up or examined among later cases. "
+            "These categories answer different questions. Updated measurements can include the day of the event. "
+            "See [timing and participant linkage](FOLLOWUP.md)."]
+    gaps = [link("ATLAS.md", f["id"], f["name"]) for f in data["families"] if f["id"] not in earlier]
+    if gaps:
+        out += ["", "No such HOST comparison is indexed under " + " or ".join(gaps) + "."]
+    return out
+
+
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
     out = start(data, "IKHIS · Coverage and open questions")
     out += ["## Reading these counts", "",
@@ -1503,8 +1580,9 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         cells = [str(r[k]) for k in ("comparisons", "controlled", "unclear", "results", "reports", "marked")]
         out += ["| " + " | ".join([label, *cells]) + " |"]
     roles = experiments.path_roles(data["network"])
-    out += ["", f"On the [twelve reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
+    out += ["", f"On the [{len(data['network']['paths'])} reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
             f"of {len(roles)} distinct steps have a varied input or a measured response in a controlled comparison.",
+            *function_coverage_md(data, questions, obs),
             "", anchor("clinical-scope"), "## What was observed clinically?", "",
             "These lists flag questions for which all clinical observations share a limitation. "
             "A mixed collection can still include adverse events or outcomes after diagnosis. "
@@ -1857,7 +1935,7 @@ def settings_md(data, questions, obs, terms, obs_entries):
 def synthesis_md(data, questions, obs, studies):
     families = index(data["families"])
     pairs = index(data["followup"])
-    out = start(data, "IKHIS · Twelve worked comparisons")
+    out = start(data, f"IKHIS · {len(data['synthesis'])} worked comparisons")
     out += ["One comparison per family examines how far a particular inference can travel. "
             "The labels explain why the component results cannot count as independent tests of a claim. "
             "These retrospective readings cover selected contrasts. Formal pairwise assessment "
@@ -1918,7 +1996,7 @@ def pilot_md(data, questions, obs, obs_entries):
     out = start(data, "IKHIS · Six earlier research questions")
     out += ["The [triangulation pilot](../research/pilot-v3/results/RESULTS.md) compared three "
             "reports for each of six prespecified questions. Its F codes identify pilot questions "
-            "and do not correspond to the twelve atlas family numbers. These are links to current "
+            "and do not correspond to the atlas family numbers. These are links to current "
             "evidence, with no additional observations counted.", "",
             "Fit concerns the pilot’s specific comparison. Linkage concerns whether the measurement "
             "and event could be related in the original analysis. Individual data may still lack "
@@ -1989,7 +2067,7 @@ def paths_md(net, nodes, links):
     roles = experiments.path_roles(net)
     markers = experiments.markers(net)
     counts = Counter(roles.values())
-    out = ["", anchor("paths"), "## Twelve paths through the evidence", "",
+    out = ["", anchor("paths"), f"## {len(net['paths'])} paths through the evidence", "",
            f"Across {len(roles)} distinct steps, controlled comparisons varied an input on {counts['Input varied']} "
            f"and measured a response on {counts['Response measured']} more. A step shared by two paths counts "
            "once in these totals. Controls apply to individual comparisons. A path is a guide to reading the "
@@ -2043,7 +2121,7 @@ def experiments_md(data, obs, studies):
             f"Another {roles['Related readout']} have related measurements only. A link can have several roles "
             "across studies. An unmarked link can have background references or tagged results. "
             "See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. "
-            "Follow the [twelve paths](#paths) to read two results side by side.", "",
+            "Follow the [guided paths](#paths) to read two results side by side.", "",
             "| Family | Comparisons | Controlled | HOST results |",
             "|---|---:|---:|---:|"]
     for fid, reg in sorted(regions.items()):
@@ -2115,6 +2193,8 @@ def markdown(data):
         "Shared study populations and repeat observations cannot count as independent replications.", "",
         "Each question highlights two results. The relationship beside them refers to that pair alone. "
         "A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).", "",
+        "[Explore the full diagram](index.html#network) · [Family decisions](FAMILIES.md) · "
+        "[Experimental coverage by function](COVERAGE.md#functions)", "",
         "| Function | Questions |", "|---|---|"]
     for f in data["families"]:
         ids = [k for k, q in questions.items() if q["family"] == f["id"]]
@@ -2129,6 +2209,11 @@ def markdown(data):
         ch = chapters[f["id"]]
         worked = syntheses[f["id"]]
         worked_link = "Worked comparison · " + link("SYNTHESIS.md", f["id"], worked["title"])
+        atlas += [f"[Explore {f['id']} in the network](index.html#network/region/{f['id']}) · "
+                  + link("EXPERIMENTS.md", f["id"], "Experimental comparisons"), ""]
+        for branch in f["branches"]:
+            atlas += ["**" + md(branch["title"]) + "** · " + md(branch["reading"]), "",
+                      joinlinks("DICTIONARY.md", branch["functions"], terms, "label"), ""]
         atlas += ["### " + md(ch["title"]), "", md(ch["lead"]), "", worked_link, ""]
         for section in ch["sections"]:
             atlas += ["**" + md(section["heading"]) + "**", "", md(section["text"]), "",
@@ -2145,6 +2230,13 @@ def markdown(data):
             if q["family"] != f["id"]:
                 continue
             atlas += [anchor(k), f"### {q['name']}", "", f"**{q['question']}**", ""]
+            if q.get("scope_note"):
+                atlas += [md(q["scope_note"]), ""]
+            if q.get("paired_with"):
+                partner = q["paired_with"]
+                atlas += ["The same two featured results also appear in " +
+                          link("", partner, questions[partner]["name"]) +
+                          ". The surrounding studies and interpretation differ.", ""]
             for arm, field in zip(ARMS, ("host", "clinical", None)):
                 matches = [i for i in q["observations"] if obs[i]["arm"] == arm]
                 if field:
@@ -2247,8 +2339,26 @@ def markdown(data):
              "follow the human UniProtKB cross-references. The scope labels and comments are "
              "IKHIS interpretations. [Attribution and scope](README.md#reference-vocabularies).", ""]
     for k, t in terms.items():
+        if k == "fn.limit-damage":
+            book += [anchor("fn.limit-injury")]
         book += [anchor(k), f"### {md(t['label'])}", "",
                  f"*{t['type'].capitalize()} · {t['origin']}* · `{k}`", "", md(t["definition"]), ""]
+        if k in data["function_coverage"]:
+            book += [f"[View this function](index.html#network/{k}) · "
+                     "[Compare coverage](COVERAGE.md#functions)", ""]
+        if t.get("gap"):
+            case = questions[t["gap"]["question"]]
+            book += ["**Open measurement** · " + md(t["gap"]["reason"]) + " " +
+                     link("ATLAS.md", case["id"], case["name"]), ""]
+        if k == "fn.limit-damage":
+            book += ["The earlier entry `fn.limit-injury` combined this question with "
+                     "[restraint of activation](#fn.limit-activation). "
+                     "Each requires its own measurements.", ""]
+        prior = t.get("previous", {})
+        if "parent" in prior:
+            book += ["Earlier family · " + md(prior["parent"]), ""]
+        if "definition" in prior:
+            book += ["Earlier definition · " + md(prior["definition"]), ""]
         if t["apart"]:
             book += ["**Distinguish** — " + md(t["apart"]), ""]
         if t.get("aliases"):

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "fn.release-mediators",
+    "parent": "F13"
+  },
+  {
+    "id": "fn.respond-to-type-i-interferon",
+    "parent": "F13"
+  },
+  {
+    "id": "fn.retain-and-organize-cells-at-a-site",
+    "definition": "Maintain immune cells in a tissue or arrange them in a local structure. Residency of skin lymphocytes and the organization of a granuloma illustrate different aspects of this function.",
+    "apart": "Arrival, persistence and organization require different observations. An enduring population need not contain the same individual cells or show recall activity."
+  }
+]

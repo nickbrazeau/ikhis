@@ -127,6 +127,37 @@ def sensing():
                             (139, 30, 1.8), (129, 94, 2.2)]))
 
 
+def traffic():
+    # A circulating cell crosses a gap in the lining into tissue.
+    wall = path("M6 34Q61 21 153 37L154 69Q126 61 99 63L73 63Q32 62 6 73Z", BLUSH, "none")
+    for x, y, angle in [(26, 31, -7), (73, 28, 0), (125, 33, 8),
+                        (27, 67, -8), (59, 63, -3), (132, 65, 9)]:
+        length = 13 if x == 59 else 22
+        wall += place(ellipse(0, 0, length, 4.8, PALE, SEA, 1.5)
+                      + ellipse(0, 0, 6, 2.4, SEA, "none"), x, y, 1, angle)
+    return (wall + lymph(36, 47, 12) + lymph(91, 66, 15.7, angle=64)
+            + ellipse(67, 45, 10, 4.1, ROSE, PINK, 1.5, -8)
+            + ellipse(129, 48, 11, 4.6, ROSE, PINK, 1.5, 9)
+            + path("M54 15Q82 9 107 19M103 12L108 19L99 21", "none", BLUE, 2)
+            + path("M95 87Q99 101 118 105M112 99L119 105L111 109", "none", BLUE, 2)
+            + flecks(RUST, [(53, 88, 2), (39, 95, 2.8), (125, 84, 2.9), (143, 98, 3.6), (135, 106, 2)]))
+
+
+def systemic():
+    # Liver, circulation and red cells. The dots represent circulating products.
+    organ = (path("M15 49C12 25 33 16 57 19C80 20 93 34 142 29Q154 30 143 42"
+                  "C127 61 114 57 93 68C68 79 54 59 34 79Q12 98 15 49Z", ROSE, PINK, 2.2)
+             + path("M89 27Q84 46 88 62Q66 63 50 68C69 57 74 42 76 25Z", BLUSH, PINK, 1.5)
+             + path("M23 48Q20 27 49 26M99 36Q118 39 135 35", "none", BLUSH, 3)
+             + path("M80 76Q77 52 49 46M70 59L62 37M75 59Q96 49 114 47", "none", SEA, 3.6))
+    blood = path("M22 97Q67 82 110 92T151 93M22 113Q67 98 110 108T151 109", "none", PINK, 1.5)
+    for x, y, a in [(40, 100, -14), (75, 96, 0), (122, 102, 12)]:
+        blood += place(ellipse(0, 0, 10, 5, ROSE, PINK, 1.4)
+                       + ellipse(0, 0, 5, 2, BLUSH), x, y, 1, a)
+    return organ + blood + flecks(RUST, [(55, 80, 2), (68, 78, 2.4), (91, 79, 3.1),
+                                         (102, 84, 2.5), (105, 74, 1.7), (59, 100, 2), (91, 97, 2.2)])
+
+
 def signals():
     s = (lymph(41, 72, 27, (SEA, AQUA, PALE), 18)
          + lymph(125, 49, 26, (BLUE, SKY, LIGHT), 163))
@@ -232,9 +263,10 @@ def recovery():
     return s + flecks(RUST, [(75, 84), (83, 88, 1.8), (71, 93, 1.7), (90, 94), (91, 79, 1.7)])
 
 
-ART = dict(F01=renewal, F02=barriers, F03=sensing, F04=signals,
+ART = dict(F01=renewal, F02=barriers, F03=sensing, F04=traffic,
            F05=presentation, F06=selection, F07=clearance, F08=effector,
-           F09=antibodies, F10=memory, F11=regulation, F12=recovery)
+           F09=antibodies, F10=memory, F11=regulation, F12=recovery,
+           F13=signals, F14=systemic)
 
 
 def symbols():

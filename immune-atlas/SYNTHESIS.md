@@ -1,6 +1,6 @@
-# IKHIS · Twelve worked comparisons
+# IKHIS · 14 worked comparisons
 
-**Research draft · 2026-12-29 · v0.5.0**
+**Research draft · 2026-12-29 · v0.6.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -14,16 +14,18 @@ One comparison per family examines how far a particular inference can travel. Th
 |---|---|---|
 | [Renewal](ATLAS.md#f01) | [Does a low CD4 count after viral suppression imply that a treatment which raises the count will avert clinical events?](#f01) | Different questions |
 | [Interfaces](ATLAS.md#f02) | [Does mucosal IgA add information about later detection after accounting for serum IgG and previous infection?](#f02) | Dependent |
-| [Sensing](ATLAS.md#f03) | [If immune cells respond less in critical illness than in health, does the early assay distinguish patients who will develop a new infection after admission?](#f03) | Different questions |
-| [Coordination](ATLAS.md#f04) | [Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?](#f04) | Different questions |
+| [Sensing and inflammation](ATLAS.md#f03) | [If immune cells respond less in critical illness than in health, does the early assay distinguish patients who will develop a new infection after admission?](#f03) | Different questions |
+| [Cell traffic](ATLAS.md#f04) | [Can an early local signal explain which cells arrived, or what happened later?](#f04) | Different questions |
 | [Presentation](ATLAS.md#f05) | [Can two CMV-specific cellular assays be used interchangeably to anticipate recurrence after transplantation?](#f05) | Different questions |
 | [Selection](ATLAS.md#f06) | [Does a reduced response in sampled lymph nodes explain which kidney transplant recipients acquire SARS-CoV-2 or die of COVID-19?](#f06) | Different questions |
-| [Extracellular clearance](ATLAS.md#f07) | [In sepsis, does a large fraction of dying neutrophils in the lung establish that impaired removal accounts for poorer survival?](#f07) | Different questions |
+| [Complement and clearance](ATLAS.md#f07) | [In sepsis, does a large fraction of dying neutrophils in the lung establish that impaired removal accounts for poorer survival?](#f07) | Different questions |
 | [Cellular control](ATLAS.md#f08) | [Does a stronger day-100 T-cell response explain the difference in first-year CMV disease between two prevention strategies after liver transplantation?](#f08) | Different questions |
 | [Antibody function](ATLAS.md#f09) | [Among people receiving dialysis, does a faster individual decline in binding antibody explain later recorded infection?](#f09) | Different questions |
 | [Memory](ATLAS.md#f10) | [Does broad recognition by memory B cells carry the same prognostic information as breadth of circulating antibodies before a malaria season?](#f10) | Dependent |
-| [Regulation](ATLAS.md#f11) | [Does a cell pattern linked to less clinical malaria around a smear-positive visit also predict less frequent parasite detection?](#f11) | Different questions |
-| [Recovery](ATLAS.md#f12) | [Does an early response of skin blood vessels during shock also measure how well the skin barrier will recover?](#f12) | Different questions |
+| [Regulation and tolerance](ATLAS.md#f11) | [Does a cell pattern linked to less clinical malaria around a smear-positive visit also predict less frequent parasite detection?](#f11) | Different questions |
+| [Repair and recovery](ATLAS.md#f12) | [Does an early response of skin blood vessels during shock also measure how well the skin barrier will recover?](#f12) | Different questions |
+| [Signal exchange](ATLAS.md#f13) | [Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?](#f13) | Different questions |
+| [Systemic responses](ATLAS.md#f14) | [Does an earlier fall in C-reactive protein identify who recovered?](#f14) | Dependent |
 
 <a id="f01"></a>
 ## F01 · A useful count can fail as a treatment target
@@ -125,36 +127,35 @@ Related question · [Can an early test of blood cell responsiveness distinguish 
 
 
 <a id="f04"></a>
-## F04 · Two meanings of a cytokine measurement
+## F04 · What reached the tissue?
 
-**Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?**
+**Can an early local signal explain which cells arrived, or what happened later?**
 
-The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.
+A tissue count does not separate direct recruitment from responses relayed by other cells. A separate association with outcome during illness cannot fill in that step.
 
-**HOST** — Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.
+**HOST** — Eosinophils accumulated after a local exposure. Neutrophils were present early, yet a separate assay did not detect the predicted neutrophil response. The abstract gives no participant count. In another study the early skin contrast was less apparent at the last visit.
 
-**PATHOGEN** — Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.
+**PATHOGEN** — In Oulu, local IL-10 in the first 48 hours of organ failure was higher in people who later died. There were 11 deaths among 44 patients. The number of usable samples per group is unclear.
 
-**Different questions** — A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.
+**Different questions** — One study counted cells in skin. The clinical study compared a different mediator in local fluid during established illness. The timing analysis links that measurement to survival only within Oulu.
 
-**Other explanations** — Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.
+**Other explanations** — Severity might influence both the fluid measurement and survival. The tissue sample does not reveal every route by which a cell accumulated.
 
-**What survives removal** — Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.
+**What survives removal** — Leaving out the abstract still shows a timing difference in skin. It removes the specific contrast between local accumulation and the isolated response.
 
-**What would change the reading** — Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change.
+**What would change the reading** — A linked human record of cell origin, local abundance and changes over time could distinguish new arrivals from cells already present.
 
-**Follow-up** · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
+**Follow-up** · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time)
 
 | Arm | Observation | Study | Source |
 |---|---|---|---|
-| HOST | [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
-| PATHOGEN | [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
-| CONTEXT | [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
-| PATHOGEN | [First-day response classification by infection status](EVIDENCE.md#mott-day) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
-| HOST | [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
-| PATHOGEN | [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
+| HOST | [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) | PMID-12193745 | [12193745](SOURCES.md#12193745) · Abstract and secondary review |
+| HOST | [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) | PMID-12193745 | [12193745](SOURCES.md#12193745) · Abstract and secondary review |
+| HOST | [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) | PMID-9300720 | [9300720](SOURCES.md#9300720) · Article results and figures |
+| CONTEXT | [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals) | OULU-SKIN | [27514616](SOURCES.md#27514616) · Article abstract and dissertation tables |
+| PATHOGEN | [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) | OULU-SKIN | [27514616](SOURCES.md#27514616) · Article abstract and dissertation tables |
 
-Related question · [Can a high circulating signal coexist with low production in a blood test?](ATLAS.md#signals-surgery)
+Related question · [Does finding a cell in inflamed skin show that it directly sensed the initiating signal?](ATLAS.md#local-signals)
 
 
 <a id="f05"></a>
@@ -404,3 +405,68 @@ One local flow response tracked survival in a small group with shock. In a separ
 | PATHOGEN | [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) | OULU-SKIN | [19552820](SOURCES.md#19552820) · Article and tables |
 
 Related question · [Does a regional blood flow response measured during illness track subsequent survival?](ATLAS.md#sepsis-perfusion)
+
+
+<a id="f13"></a>
+## F13 · Two meanings of a cytokine measurement
+
+**Do circulating cytokines and the capacity of blood cells to release cytokines give the same account of postoperative infection?**
+
+The readings can move in different directions. A difference before bypass also limits how much of the later contrast can be assigned to surgery.
+
+**HOST** — Children who subsequently met the infection definition had lower induced TNF before bypass and on day one. In the day-one assay comparison, mean serum IL-10 was 14.3 versus 6.0 pg/mL in low versus other TNF responders. Those groups were defined by the assay.
+
+**PATHOGEN** — Sixteen of 92 children met the clinical definition by discharge. Their median age was 0.87 months versus 13.5 months in the other children. Median stays were 33 versus 7 days. The paper describes 69 day-one tests but its outcome groups account for 66.
+
+**Different questions** — A pooled analysis of surgical cohorts reports higher day-one plasma IL-6 and TNF and lower day-three induced TNF among cases. It compares outcome groups at different times. The pediatric serum comparison instead groups children by their response in the assay.
+
+**Other explanations** — Younger children may differ in baseline responses and surgical complexity. Longer stays increase opportunities for testing. An infection that began before day three could also change the later response.
+
+**What survives removal** — Excluding the pooled analysis leaves a preoperative difference and a day-one assay comparison. The serum result alone cannot establish which children later became ill.
+
+**What would change the reading** — Paired measurements from the same visits, with complete denominators and dated events after sampling, could distinguish a preexisting difference from a postoperative change.
+
+**Follow-up** · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
+
+| Arm | Observation | Study | Source |
+|---|---|---|---|
+| HOST | [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
+| PATHOGEN | [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
+| CONTEXT | [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
+| PATHOGEN | [First-day response classification by infection status](EVIDENCE.md#mott-day) | MOTT-CPB | [21996297](SOURCES.md#21996297) · Article and tables |
+| HOST | [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
+| PATHOGEN | [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) | SURGICAL-POOL-JACOBS | [41718478](SOURCES.md#41718478) · Article results and figures |
+
+Related question · [Can a high circulating signal coexist with low production in a blood test?](ATLAS.md#signals-surgery)
+
+
+<a id="f14"></a>
+## F14 · Three clocks in one trial
+
+**Does an earlier fall in C-reactive protein identify who recovered?**
+
+The trial shows treatment differences in group averages. Those averages cannot identify which participants recovered or had a later event.
+
+**HOST** — The biomarker analysis included 711 participants. Mean C-reactive protein was 46% lower with prednisone across days 3, 5 and 7. Neutrophil counts were higher. The difference in procalcitonin depended on the visit and analysis.
+
+**PATHOGEN** — Median time to clinical stability was 3.0 versus 4.4 days. Among 727 people with longer follow-up, secondary infections were recorded for 62 of 361 versus 35 of 366. The mortality interval allowed differences in both directions.
+
+**Dependent** — These publications describe overlapping groups from STEP. Stability, a circulating protein and an event by day 180 use different denominators and clocks. They cannot count as independent replications.
+
+**Other explanations** — Treatment can change C-reactive protein directly. The event definition combines several sites, recall can be imperfect and the analysis of stability censored deaths.
+
+**What survives removal** — Without the later report the evidence still shows earlier stability and changes in blood. It would say little about what followed recovery.
+
+**What would change the reading** — A participant-level analysis with dated events, competing deaths and losses accounted for could relate early measurements to later outcomes.
+
+**Follow-up** · [An early blood result and later reports in STEP](FOLLOWUP.md#step-time)
+
+| Arm | Observation | Study | Source |
+|---|---|---|---|
+| HOST | [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) | NCT00973154 | [34031890](SOURCES.md#34031890) · Article and tables |
+| HOST | [Absolute circulating neutrophil count](EVIDENCE.md#step-cells) | NCT00973154 | [34031890](SOURCES.md#34031890) · Article and tables |
+| PATHOGEN | [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) | NCT00973154 | [25608756](SOURCES.md#25608756) · Article and tables |
+| PATHOGEN | [Secondary infections across sites](EVIDENCE.md#step-later) | NCT00973154 | [38082273](SOURCES.md#38082273) · Article and tables |
+| PATHOGEN | [Time to death from any cause](EVIDENCE.md#step-mortality) | NCT00973154 | [38082273](SOURCES.md#38082273) · Article and tables |
+
+Related question · [Do changes in circulating proteins track early stability and later illness?](ATLAS.md#pneumonia-course)
