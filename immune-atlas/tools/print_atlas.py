@@ -576,14 +576,16 @@ class Book:
             overview.line("experiment-family." + fid,
                           f"{fid}    {f['name']}   ·   {len(xs)} comparisons   /   {n} results",
                           SANS, 10.2, GREEN, after=0)
-            overview.rule(pad=2.9)
+            overview.rule(pad=2.3)
         overview.gap(10)
         reports = {self.O[k]["source"] for k in self.experiment_for}
         overview.para(f"{len(self.experiments)} selected comparisons cover {len(self.experiment_for)} results "
                       f"from {len(reports)} source records. Multiple results can come from the same people. "
                       "A study reference can be reused across related links.", SANS, 9.65, SUB, after=8)
         overview.line("path-examples", "Explore two results on each reading path", BOLD, 9.6, GREEN)
+        overview.line("experimental-review", "Review newly mapped functions and limits on the arrows", BOLD, 9.6, GREEN)
         self.store(overview)
+        self.experimental_review(section, names, verbs)
         self.path_examples(section, net, names, verbs)
         for fid, f in self.F.items():
             items = []
@@ -591,7 +593,6 @@ class Book:
                 if x["family"] != fid:
                     continue
                 p = Panel()
-                p.mark("x." + x["id"])
                 p.rule(GREEN, 1, 2)
                 p.gap(4)
                 p.tag("   /   ".join((fid, x["system"], x["group"], x["design"])), after=3)
@@ -609,26 +610,70 @@ class Book:
                     p.rect(offset, top, side, height, shade)
                     p.put(part, offset+9, top+9, advance=False)
                 p.gap(height+8)
+                # Print a common denominator and window once. A different
+                # subset or time point keeps its own caption beside each result.
+                samples = {(self.O[r["observation"]]["denominator"], self.O[r["observation"]]["window"])
+                           for r in x["results"]}
+                shared = len(x["results"]) > 1 and len(samples) == 1
+                if shared:
+                    p.pair("Sample", "   ·   ".join(next(iter(samples))), col=55, size=8.9, after=6)
+                header, results = p, []
                 for r in x["results"]:
+                    p = Panel()
                     k = r["observation"]
                     o = self.O[k]
                     p.line("o." + k, f"{self.obs_codes[k]}    {r['direction']}   /   {o['outcome']}",
                            BOLD, 9.45, GREEN, after=2)
                     p.para(o["estimate"] + " " + o["uncertainty"], SANS, 9.4, after=2)
-                    p.pair("Sample", o["denominator"] + "   ·   " + o["window"], col=55, size=8.9, after=1)
+                    if not shared:
+                        p.pair("Sample", o["denominator"] + "   ·   " + o["window"], col=55, size=8.9, after=1)
                     p.pair("Limit", o["qualification"], col=55, size=8.9, after=5)
-                p.rule(pad=3)
+                    results.append(p)
+                connections = Panel()
                 for b in x["links"]:
                     a, z = b["source"], b["target"]
                     ids = ", ".join(self.obs_codes[i] for i in b["observations"])
                     subject = f"{names[a]}  ·  {verbs[a, z]}  ·  {names[z]}"
-                    p.para(f"{b['fit']}   /   {subject}   /   {ids}", BOLD, 8.5, SUB, after=2.4)
-                    p.para(b["scope"], SANS, 9.2, after=4.5)
+                    connections.para(f"{b['fit']}   /   {subject}   /   {ids}", BOLD, 8.5, SUB, after=2.4)
+                    connections.para(b["scope"], SANS, 9.2, after=4.5)
                 src = self.S[self.O[x["results"][0]["observation"]]["source"]]
                 note = "   ·   See source note" if src.get("notice") or src.get("catalog_note") else ""
                 who = "   ·   ".join(filter(None, (src["author"], src["year"])))
-                p.line("s." + src["id"], f"{who}   /   {src['journal']}   /   "
-                       f"{src['id']}   ·   {src['access']}{note}", BOLD, 8.65, GREEN, after=0)
+                citation = Panel()
+                citation.line("s." + src["id"], f"{who}   /   {src['journal']}   /   "
+                              f"{src['id']}   ·   {src['access']}{note}", BOLD, 8.65, GREEN, after=0)
+                # Keep each estimate with its own denominator and limits. Repeat
+                # the contrast on every page of a long comparison. Reserve space
+                # for the rule and a single continuation link above the citation.
+                room = BODY - header.h - citation.h - 25
+                first = room - (0 if items else 33)
+                for start, end in self.divide([r.h for r in results], first, room, 0):
+                    p = Panel()
+                    key = "x." + x["id"]
+                    p.mark(key if not start else f"{key}.{start}")
+                    p.put(header)
+                    for part in results[start:end]:
+                        p.put(part)
+                    if end < len(results):
+                        p.rule(pad=3)
+                        p.line(f"{key}.{end}", "Continue this comparison", BOLD, 9.5, GREEN)
+                        p.put(citation)
+                        items.append((x["id"], p))
+                p.rule(pad=3)
+                # Keep a long set of link-specific limits together on a linked
+                # continuation page. The family heading uses 33 pt on page one.
+                if p.h + connections.h + citation.h > BODY - (0 if items else 33):
+                    destination = "connections." + x["id"]
+                    p.line(destination, "Read the limits on the map links", BOLD, 9.5, GREEN)
+                    p.put(citation)
+                    items.append((x["id"], p))
+                    p = Panel()
+                    p.mark(destination)
+                    p.rule(GREEN, 1, 2)
+                    p.tag("Map links   /   " + fid)
+                    p.line("x." + x["id"], x["title"], SERIF, 13.5, GREEN, after=9)
+                p.put(connections)
+                p.put(citation)
                 items.append((x["id"], p))
 
             def heading(page):
@@ -637,6 +682,81 @@ class Book:
 
             self.pack(section, items, heading, lambda a, b: fid + "   /   " + f["name"],
                       separation=18, max_gap=55)
+
+    def experimental_review(self, section, names, verbs):
+        review = self.data["experimental_review"]
+        arrows = {k: v for k, v in review["links"].items() if v["arrow"]}
+        counts = Counter(r["now"] for r in arrows.values())
+        limited = {k: r for k, r in arrows.items() if r["limited"]}
+        items = []
+        for k in review["functions"]:
+            t = self.T[k]
+            note = t["measurement"]
+            x = self.experiments[note["experiment"]]
+            p = Panel()
+            p.rule(GREEN, 1, 3)
+            p.gap(3)
+            p.line("t." + k, t["parent"] + "   /   " + t["label"], SERIF, 13, GREEN, after=4)
+            p.line("x." + x["id"], x["design"] + "   /   " + x["title"], BOLD, 9.4, GREEN)
+            p.para(note["reason"], SANS, 9.55, after=1)
+            items.append((t["parent"], p))
+
+        def heading(page):
+            page.mark("experimental-review", "Experiments and their limits", 1)
+            page.heading("Comparing editions", "New measurements on the map",
+                         "These functions had no comparison on a connected link in v" + review["edition"] +
+                         ". Select a function for its definition or a question for the comparison. "
+                         "A measurement can explain just one part of the function.")
+            if counts["other design"]:
+                page.line("arrow-limits", "Which arrows still lack a controlled input or response?", BOLD, 9.8, GREEN)
+            if limited:
+                page.line("access-limits", "Which arrows have limited source access?", BOLD, 9.8, GREEN)
+
+        self.pack(section, items, heading, lambda a, b: "New measurements   /   " + a + " to " + b)
+
+        def link_panel(key, row):
+            a, b = key.split("~")
+            x = self.experiments[row["example"]]
+            match = next(v for v in x["links"] if (v["source"], v["target"]) == (a, b))
+            p = Panel()
+            p.rule(GREEN, 1, 3)
+            p.gap(3)
+            p.line("x." + x["id"], f"{names[a]}   ·   {verbs[a, b]}   ·   {names[b]}", BOLD, 10.5, GREEN)
+            p.para(x["design"] + "   /   " + match["scope"], SANS, 9.45, after=2)
+            if row["open_question"]:
+                p.para(row["open_question"], BOLD, 9.45, after=3)
+            for result in match["observations"]:
+                p.line("o." + result, self.obs_codes[result] + "   /   " + self.O[result]["outcome"] +
+                       "   /   " + self.O[result]["access"],
+                       SANS, 9.2, GREEN, after=1)
+            return p
+
+        def numbered(rows):
+            return [(str(i), link_panel(k, r)) for i, (k, r) in enumerate(rows, 1)]
+
+        items = numbered((k, r) for k, r in arrows.items() if r["now"] == "other design")
+
+        def limits(page):
+            page.mark("arrow-limits", "Arrows with other designs", 1)
+            page.heading("Limits of the comparisons", "What other designs tell us",
+                         f"Among {len(arrows)} action and restraint arrows, controlled comparisons varied the "
+                         f"input on {counts['controlled input']} and measured a response on "
+                         f"{counts['controlled response']} more. These {len(items)} rely on other designs. "
+                         "Select the link for an example or the E number for the result and source.")
+
+        if items:
+            self.pack(section, items, limits, lambda a, b: f"Other designs   /   {a} to {b}", separation=10)
+
+        def access(page):
+            page.mark("access-limits", "Arrows with limited source access", 1)
+            page.heading("Checking the sources", "Where access was limited",
+                         "Every result supporting the current category relies on an abstract, excerpt "
+                         "or supporting account. Other designs may have full reports. "
+                         "Select an E number for the study location and limits of one example.")
+
+        if limited:
+            self.pack(section, numbered(limited.items()), access,
+                      lambda a, b: f"Limited access   /   {a} to {b}", separation=10)
 
     def path_examples(self, section, net, names, verbs):
         items = []
@@ -1362,7 +1482,8 @@ class Book:
                 if score < cost[start]:
                     cost[start], ends[start] = score, stop + 1
         if cost[0] == float("inf"):
-            raise ValueError("Record too tall for a page")
+            i = next(i for i, h in enumerate(heights) if h > (first if i == 0 else rest) + .001)
+            raise ValueError(f"Record {i + 1} too tall for a page ({heights[i]:.1f} pt)")
         pos = 0
         while pos < n:
             yield pos, ends[pos]
@@ -1510,6 +1631,11 @@ class Book:
             use = t["gap"]["question"]
             p.pair("Open question", t["gap"]["reason"], color=SUB)
             p.line("q." + use, self.Q[use]["name"], BOLD, 9, GREEN)
+        if t.get("measurement"):
+            note = t["measurement"]
+            x = self.experiments[note["experiment"]]
+            p.line("x." + x["id"], x["title"], BOLD, 9, GREEN)
+            p.pair("Study limit", note["reason"], color=SUB)
         p.pair("Distinguish", t["apart"])
         p.pair("Also called", "  ·  ".join(t["aliases"]), color=SUB)
         parent = t.get("parent")
@@ -1706,9 +1832,10 @@ class Book:
                   f"Of the original {n} abstract-only observations, we checked {counts['article']} in "
                   f"articles or author manuscripts. Another {counts['additional']} have additional "
                   f"supporting material. Abstracts alone support the other {counts['abstract']}.")
-        for k, o in self.O.items():
-            if k not in review["records"] and o["access"] == "Abstract":
-                p.line("o." + k, "Abstract only, outside the baseline   /   " + o["outcome"], SANS, 9, GREEN)
+        later = [k for k, o in self.O.items() if k not in review["records"] and o["access"] == "Abstract"]
+        if later:
+            p.line("later-abstracts", f"Abstract-only results outside this review   /   {len(later)}",
+                   BOLD, 9, GREEN)
         p.gap(9)
         xs = (260, 335, 425, WIDTH)
         p.at(0, p.h, "Family", BOLD, 8.6, SUB)
@@ -1740,6 +1867,24 @@ class Book:
                    ORANGE if row["status"] in ("Scope unresolved", "Withheld", "Later warning") else GREEN)
                   for row in review["notices"] + review["later_notices"]])
         self.store(p)
+
+        if later:
+            def abstract_heading(page):
+                page.mark("later-abstracts", "Other abstract-only results", 1)
+                page.heading("Evidence review", "Other abstract-only results",
+                             f"These {len(later)} observations fall outside the fixed review of v{review['edition']}. "
+                             "The available abstract can omit the number of samples, the precise comparator "
+                             "or the uncertainty. Select a result to check its limits and source.")
+
+            items = []
+            for k in later:
+                row = Panel()
+                o = self.O[k]
+                source = self.S[o["source"]]
+                row.line("o." + k, f"{self.obs_codes[k]}   /   {o['outcome']}", BOLD, 9.5, GREEN, after=2)
+                row.para(f"{source['author']} {source['year']}   ·   " + o["qualification"], SANS, 9.1, SUB)
+                items.append((self.obs_codes[k], row))
+            self.pack("Scope and credits", items, abstract_heading, lambda a, b: f"Abstracts   /   {a} to {b}")
 
         def heading(page):
             page.mark("revisited", "Original highlighted results", 1)

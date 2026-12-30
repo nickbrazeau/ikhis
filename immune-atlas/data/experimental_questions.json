@@ -1,0 +1,5 @@
+{
+  "site.marrow~site.thymus": "How much does the supply of precursors from marrow change the number that enter the thymus?",
+  "cell.kupffer~fn.complex-disposal": "How much of the removal of circulating immune complexes can be attributed to Kupffer cells?",
+  "mol.pge2~site.hypothalamus": "Does prostaglandin E₂ change the activity of temperature-regulating neurons in the human hypothalamus?"
+}

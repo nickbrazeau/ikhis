@@ -1,6 +1,6 @@
 # IKHIS · Evidence review
 
-**Research draft · 2026-12-29 · v0.6.0**
+**Research draft · 2026-12-30 · v0.7.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -10,7 +10,7 @@ The [v0.2.0 baseline](data/evidence_baseline.json) fixes the original observatio
 
 Of 245 observations previously supported by abstracts alone, 75 were checked in an article or author manuscript and 153 have additional material. Abstracts alone support the other 17.
 
-**Abstract-only results outside this baseline** · [Increase in regulatory cells as a percentage of CD4 cells](EVIDENCE.md#df-il2-share)
+**Abstract-only results outside this baseline** · [Increase in regulatory cells as a percentage of CD4 cells](EVIDENCE.md#df-il2-share) · [Recipient and donor identity in the graft](EVIDENCE.md#graft-origin) · [Timing of the signal in skin relative to blood](EVIDENCE.md#granulocyte-traffic) · [Complement receptor pattern in liver macrophages](EVIDENCE.md#kupffer-receptors) · [Wheal and flare responses to C5-derived fragments](EVIDENCE.md#complement-skin) · [CRP RNA and protein synthesis](EVIDENCE.md#liver-crp) · [Localization of IgG complex binding sites](EVIDENCE.md#sinusoidal-sites) · [Change in thymic density on imaging](EVIDENCE.md#thymus-density) · [Change in total excision circle content](EVIDENCE.md#thymus-circles) · [Relative change in naive CD4 cells](EVIDENCE.md#thymus-naive) · [Neutrophil migration through the endothelial layer](EVIDENCE.md#endothelial-passage) · [Relative uptake of iron from the two sites](EVIDENCE.md#transferrin-sites) · [Fibrillar collagen deposits outside the cells](EVIDENCE.md#fibroblast-deposits) · [Size of the local challenge response](EVIDENCE.md#nickel-site-memory) · [Reported fever by three hours with concurrent study of regional blood flow](EVIDENCE.md#pet-fever)
 
 Additional material includes individual tables, excerpts, registry results, author theses, meeting reports, regulatory assessments, reviews and plain language summaries. An author’s summary can check internal consistency. It supplies no independent replication. The linked record identifies what each source supports. Some exact estimates or intervals in this group appear only in the abstract. A denominator or baseline table alone cannot confirm an effect. These categories describe access. Study design, precision, potential bias and clinical relevance still require judgment.
 

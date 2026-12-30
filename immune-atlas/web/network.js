@@ -88,6 +88,7 @@ const immuneMap = (() => {
     const across=net.links.filter(e=>(homeOf(e.source)===id)!==(homeOf(e.target)===id));
     return `<p class="map-intro">${esc(f.capability)}.</p>
       ${detailLink("network/experiments?family="+id,"Explore experiments in this family")}
+      ${evidence.forFamily(id)}
       ${heading("Follow a path")}${walkLink(walks.get(id))}
       ${heading("Start with a human comparison")}${qLink(Q.get(r.example))}
       ${heading("Functions",f.branches.flatMap(b=>b.functions).length)}${branchGuide(f)}
@@ -100,7 +101,7 @@ const immuneMap = (() => {
     return `<p class="map-intro">${esc(t.definition)}</p>
       ${!nodes.has(k)?`<p class="map-note">${qs.length?"This term appears in study records. On the full map, the highlights show the functions indexed in those questions.":"This dictionary entry has no study result in this edition."}</p>`:""}
       ${t.apart?`<p class="map-note">${esc(t.apart)}</p>`:""}
-      ${retirementNote(t)}${functionSupport(k)}${functionGap(t,true)}
+      ${retirementNote(t)}${functionSupport(k)}${functionReading(t,true)}
       ${evidence.links(evidence.forTerm(k),"Experiments on these links",2)}
       ${near.length?heading("Connections",near.length)+join(near,edgeLink):""}
       ${studyList(qs)}${tagList(rows)}
@@ -135,7 +136,7 @@ const immuneMap = (() => {
       <p class="map-note">Across ${steps.length} distinct links, controlled studies varied an input on ${withInput.length} and measured a response on ${withResponse.length} more. Shared steps count once.</p>
       ${remaining.length?`<details class="map-more"><summary>${remaining.length} steps without a controlled input or response</summary>
         ${join(remaining,e=>`<a class="map-line" href="${href(edgeKey(e))}"><span>${esc(edgeLabel(e))}<small>${evidence.stepLabel(e)}</small></span>${icon("right")}</a>`)}
-      </details>`:""}
+      </details>`:`<a class="ex-open" href="#network/experiments?review=steps">Review the previously open steps ${icon("arrow")}</a>`}
       ${join(net.regions,r=>walkLink(walks.get(r.id)))}
       <p class="map-note">Each path is a reading guide. It cannot establish the combined effect of several steps in a person.</p>`;
   }
@@ -219,6 +220,8 @@ const immuneMap = (() => {
       <p>${linked("paths","Follow one path per family")} to check which steps have controls. Each path includes a question about two results. Choose Compare results on any link with several readings to view them side by side.</p>
       ${heading("Experiments on the chart")}
       <p>${linked("experiments","Explore human experiments")} by family, setting, comparison and endpoint. Each marker identifies the most specific comparison available for a link.</p>
+      ${Object.values(data.experimental_review.links).some(row=>row.open_question)?
+        detailLink("network/experiments?review=other","Which arrows still lack a controlled comparison?"):""}
       ${evidence.note}
       ${heading("Two kinds of human evidence")}
       <p>${role("HOST")} Human studies measure responses such as changes in cell counts or antibody levels. Some assign an intervention. Others observe a response over time.</p>
@@ -411,12 +414,17 @@ const immuneMap = (() => {
     } else if(format==="contrasts"){
       body=evidence.csv(); type="text/csv"; name="experiment-links.csv";
     } else {
-      const rows=net.links.map(e=>[e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
-        e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
-        e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
-        ...evidence.roles.map(role=>(evidence.support.get(edgeKey(e))||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" ")),
-        evidence.controlled(e)||"",evidence.stepNames(e).join(" ")]);
-      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps",
+      const rows=net.links.map(e=>{
+        const key=edgeKey(e), row=data.experimental_review.links[key];
+        return [e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
+          e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
+          e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
+          ...evidence.roles.map(role=>(evidence.support.get(key)||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" ")),
+          evidence.controlled(e)||"",evidence.stepNames(e).join(" "),row?data.experimental_review.edition:"",
+          row?.was||"",row?.now||"",row?.access.join(" | ")||"",row?.example||"",
+          row?.current_access.join(" | ")||"",row?.open_question||""];
+      });
+      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }
@@ -594,7 +602,7 @@ const immuneMap = (() => {
     const toggle=$("[data-map=alternate]");
     toggle.hidden=!(reachable() && selection.points.length || selection.counts && selection.lines.length);
     toggle.textContent=focused?"On map":nodes.has(current)?"Neighbors":edges.has(current)||current.startsWith("path/")?"Close-up":"Study links";
-    if(selection.counts)toggle.textContent=dense?(selection.family?"Links":"Families"):"On map";
+    if(selection.counts)toggle.textContent=dense?(selection.family||selection.listArrows?"Links":"Families"):"On map";
     if(selection.experiment)toggle.textContent=focused?"On map":"Comparison";
     shell.classList.toggle("map-focused",focused);
     if(!focused) $("#map-pager").hidden=true;
@@ -620,7 +628,8 @@ const immuneMap = (() => {
   function fit(wholeRegion=false){
     transformed=false;
     const auto=reachable() && !nodes.has(current) && !edges.has(current);
-    if(selection.counts && mode!=="world" && (selection.family && selection.lines.length || w<617))return drawLocal();
+    if(selection.counts && mode!=="world" &&
+       (selection.listArrows || selection.family && selection.lines.length || w<617))return drawLocal();
     if(mode==="local" || auto && mode!=="world") return drawLocal();
     switchLayer(overviewMode()?(portraitMode()?"small":"overview"):"detail");
     w=stage.clientWidth;h=stage.clientHeight;
@@ -640,7 +649,7 @@ const immuneMap = (() => {
         r=bounds([byNode.get(start)],42);
         zoom=Math.max(.85,Math.min(1.15,w/440));
       }
-    }else if(points.length){
+    }else if(points.length && layer==="detail"){
       const at=points.map(k=>byNode.get(k));
       if(lines.length===1 && !origin) at.push(byEdge.get(lines[0]),byCaption.get(lines[0]));
       r=bounds(at,65);
@@ -872,7 +881,7 @@ const immuneMap = (() => {
     },{signal});
   }
 
-  // The small screen has the same 19 edges, transposed for upright reading.
+  // The small screen transposes the same overview links for upright reading.
   // Put the full caption on each selectable relationship in the detail panel.
   function portrait(){
     const group=document.createElementNS(svg.namespaceURI,"g");
@@ -925,7 +934,7 @@ const immuneMap = (() => {
   function closeup(){
     const id=current.slice(2);
     if(selection.counts){
-      if(selection.family && selection.lines.length){
+      if(selection.listArrows || selection.family && selection.lines.length){
         return networkFocus.measuredLinks(selection.lines.map(k=>edges.get(k)),selection.markers,w,$(".map-field").clientHeight,page);
       }
       return networkFocus.families(selection.counts,w,h);

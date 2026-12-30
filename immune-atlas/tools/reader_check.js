@@ -129,6 +129,14 @@ function checkPages() {
     const guide=all(".function-coverage a").map(a=>a.hash.slice("#network/".length));
     const functions=terms.filter(t=>t.type==="function");
     check(guide.length===functions.length&&functions.every(t=>guide.includes(t.id)),"function guide");
+    for(const k of Object.keys(data.experimental_review.functions)){
+      const note=T.get(k).measurement;
+      check($(".ex-review-functions a[href='#network/"+k+"']") &&
+            $(".ex-review-functions a[href='#network/experiment/"+note.experiment+"']"),"missing review "+k);
+      check($(".ex-review-functions").textContent.includes(note.reason),"missing review limit "+k);
+    }
+    for(const group of ["arrows","other","unmapped","related","steps"])
+      check($("a[href='#network/experiments?review="+group+"']"),"missing review filter "+group);
     check(!main.textContent.includes("undefined"),"coverage headings");
     const comparisons=data.network.experiments;
     const summary=$(".ex-coverage");

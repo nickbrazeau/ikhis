@@ -3507,18 +3507,14 @@
   {
     "id": "uptake-state",
     "family": "F12",
-    "title": "What changes inside a macrophage after uptake?",
+    "title": "Did macrophages classified by uptake differ in humanin-associated RNA?",
     "system": "Cell assays",
     "design": "Cell subsets",
-    "change": "Macrophages containing material from dying neutrophils",
-    "reference": "Macrophages without evidence of uptake",
+    "change": "Macrophages classified as efferocytic",
+    "reference": "Macrophages classified as non-efferocytic",
     "results": [
       {
         "observation": "uptake-rna",
-        "direction": "Higher"
-      },
-      {
-        "observation": "uptake-peptide",
         "direction": "Higher"
       }
     ],
@@ -3528,29 +3524,18 @@
         "target": "mol.humanin",
         "fit": "Response measured",
         "observations": [
-          "uptake-rna",
-          "uptake-peptide"
+          "uptake-rna"
         ],
-        "scope": "The subsets were defined by observed uptake. A prior difference between the cells could contribute to the pattern."
-      },
-      {
-        "source": "cell.macrophage",
-        "target": "mol.humanin",
-        "fit": "Response measured",
-        "observations": [
-          "uptake-peptide"
-        ],
-        "scope": "The protein signal was measured in a human macrophage preparation. The molecular origin remains uncertain."
+        "scope": "The transcript signal was higher in the group classified by uptake. The history of exposure in the comparison group is unclear in this panel."
       },
       {
         "source": "fn.efferocytosis",
         "target": "fn.resolve-inflammation",
         "fit": "Related readout",
         "observations": [
-          "uptake-rna",
-          "uptake-peptide"
+          "uptake-rna"
         ],
-        "scope": "The endpoints are molecular. The human experiment did not measure time to resolution."
+        "scope": "RNA in a cell sample cannot measure time to resolution in tissue."
       }
     ],
     "see_also": [
@@ -4044,6 +4029,15 @@
           "cord-expanded-anc"
         ],
         "scope": "The endpoint did not trace individual precursors."
+      },
+      {
+        "source": "cell.hspc",
+        "target": "fn.renew-cells",
+        "fit": "Input varied",
+        "observations": [
+          "cord-expanded-anc"
+        ],
+        "scope": "The trial assigned different cord graft products containing progenitors. Time to donor neutrophil recovery measures replacement of one lineage and does not measure stem-cell self-renewal."
       }
     ],
     "see_also": [
@@ -4083,6 +4077,15 @@
           "cord-expanded-treated"
         ],
         "scope": "The time and cumulative incidence use the same trial as the assignment analysis. This result does not add another group of participants."
+      },
+      {
+        "source": "cell.hspc",
+        "target": "fn.renew-cells",
+        "fit": "Response measured",
+        "observations": [
+          "cord-expanded-treated"
+        ],
+        "scope": "The analysis by graft received measures recovery in the same trial as the assigned comparison. It cannot supply an independent set of recipients."
       }
     ],
     "see_also": [
@@ -5585,6 +5588,25 @@
           "tonsil-plasma"
         ],
         "scope": "The cells came from tonsillar germinal centers. The assay followed them outside that tissue."
+      },
+      {
+        "source": "site.gc",
+        "target": "fn.differentiate",
+        "fit": "Response measured",
+        "observations": [
+          "tonsil-memory",
+          "tonsil-plasma"
+        ],
+        "scope": "Germinal center B cells from human tonsil acquired memory or plasma cell features under different culture conditions. The tissue of origin was fixed."
+      },
+      {
+        "source": "fn.produce-and-deploy-antibodies",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "tonsil-igg"
+        ],
+        "scope": "The tonsil assay measured secreted IgG under two conditions. This addresses antibody production. Its subsequent distribution and activity were outside the assay."
       }
     ],
     "see_also": []
@@ -6326,6 +6348,16 @@
           "matic-block"
         ],
         "scope": "The serum result is distinct from the children’s clinical response."
+      },
+      {
+        "source": "mol.ige",
+        "target": "fn.recognize-allergen",
+        "fit": "Response measured",
+        "observations": [
+          "matic-ige",
+          "matic-block"
+        ],
+        "scope": "IgE recognizing a specified mite allergen and competition for allergen binding were measured in serum. Neither readout establishes mast cell activation."
       }
     ],
     "see_also": [
@@ -8861,6 +8893,15 @@
           "cll-serum"
         ],
         "scope": "The same people had measurements before and after treatment. Selection for testing and treatment limits interpretation. The comparison cannot identify endogenous synthesis."
+      },
+      {
+        "source": "fn.supplement",
+        "target": "mol.antibody",
+        "fit": "Response measured",
+        "observations": [
+          "cll-serum"
+        ],
+        "scope": "Serum IgG rose after replacement. The total concentration includes any endogenous antibody."
       }
     ],
     "see_also": [
@@ -9658,6 +9699,15 @@
           "complex-spleen"
         ],
         "scope": "Both splenic uptake and retention were lower. The two results describe one comparison of ten people with twelve controls, without identifying the responsible cell type."
+      },
+      {
+        "source": "cell.kupffer",
+        "target": "fn.complex-disposal",
+        "fit": "Related readout",
+        "observations": [
+          "complex-blood"
+        ],
+        "scope": "The initial clearance measurement was linked to hepatic uptake in the report. Imaging an organ does not identify the cells responsible for clearance."
       }
     ],
     "see_also": [
@@ -9909,7 +9959,7 @@
         "observations": [
           "skin-ccl5"
         ],
-        "scope": "A tissue count after CCL5 exposure does not track the direction taken by an individual cell."
+        "scope": "Both groups received CCL5. The allergy comparison alone cannot isolate the response to exposure. A separate comparison in the same report includes saline sites."
       }
     ],
     "see_also": [
@@ -10139,6 +10189,5554 @@
     ],
     "see_also": [
       "checkpoint-colitis"
+    ]
+  },
+  {
+    "id": "thymic-maturation",
+    "family": "F01",
+    "title": "What changes when the supporting cells differ?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Support from induced human thymic epithelial cells",
+    "reference": "Murine stromal cell line in the reference organoids",
+    "results": [
+      {
+        "observation": "thymic-single",
+        "direction": "Higher"
+      },
+      {
+        "observation": "thymic-naive",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.thymic-cortex",
+        "target": "cell.thymocyte",
+        "fit": "Response measured",
+        "observations": [
+          "thymic-single"
+        ],
+        "scope": "Developing cells reached single-positive states in a human epithelial model. The cortex was represented by cells resembling its epithelium. No anatomical compartment was varied."
+      },
+      {
+        "source": "fn.select-thymus",
+        "target": "cell.naive",
+        "fit": "Response measured",
+        "observations": [
+          "thymic-naive"
+        ],
+        "scope": "The study scored the naive phenotype among single-positive cells. It did not follow their release, measure their entire recognition range or show deletion of self-reactive cells."
+      }
+    ],
+    "see_also": [
+      "thymic-selection"
+    ]
+  },
+  {
+    "id": "two-sensing-readouts",
+    "family": "F03",
+    "title": "Does a receptor comparison give the same answer for both readouts?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "TLR4 antibody during the endotoxin response",
+    "reference": "Control immunoglobulin with the same stimulus",
+    "results": [
+      {
+        "observation": "sensing-cxcl8",
+        "direction": "Lower"
+      },
+      {
+        "observation": "sensing-oxidant",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.tlr",
+        "target": "fn.sense-microbial",
+        "fit": "Input varied",
+        "observations": [
+          "sensing-cxcl8",
+          "sensing-oxidant"
+        ],
+        "scope": "The comparison varied TLR4 engagement with an antibody and recorded two responses to a microbial product. The outputs differed. Physical ligand binding was not measured."
+      },
+      {
+        "source": "fn.sense-microbial",
+        "target": "fn.trigger-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "sensing-cxcl8"
+        ],
+        "scope": "A secreted inflammatory mediator was measured. The comparison does not establish a tissue response or a systemic illness."
+      }
+    ],
+    "see_also": [
+      "blood-responsiveness"
+    ]
+  },
+  {
+    "id": "tonsil-adhesion",
+    "family": "F04",
+    "title": "Which cells remained attached in the tonsil assay?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Antibody against LFA-1 on B cells",
+    "reference": "Assay without blocking antibody",
+    "results": [
+      {
+        "observation": "tonsil-clusters",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.integrin",
+        "target": "fn.organize-contact",
+        "fit": "Input varied",
+        "observations": [
+          "tonsil-clusters"
+        ],
+        "scope": "The LFA-1 comparison tests integrin-dependent contact between two human cell types. Cluster formation is the endpoint."
+      },
+      {
+        "source": "cell.stromal",
+        "target": "fn.organize-contact",
+        "fit": "Response measured",
+        "observations": [
+          "tonsil-clusters"
+        ],
+        "scope": "Follicular dendritic cells are a stromal population. The endpoint was contact with B cells. The assay removed the three-dimensional network."
+      }
+    ],
+    "see_also": [
+      "follicular-contact"
+    ]
+  },
+  {
+    "id": "tonsil-ligand",
+    "family": "F04",
+    "title": "Does changing the adhesion partner have the same effect?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Antibody against ICAM-1",
+    "reference": "Assay without blocking antibody",
+    "results": [
+      {
+        "observation": "tonsil-partner",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.integrin",
+        "target": "mol.icam1",
+        "fit": "Related readout",
+        "observations": [
+          "tonsil-partner"
+        ],
+        "scope": "Interfering with the ligand reduced clustering. The experiment measured cell contact rather than molecular binding between purified partners."
+      },
+      {
+        "source": "mol.integrin",
+        "target": "fn.organize-contact",
+        "fit": "Response measured",
+        "observations": [
+          "tonsil-partner"
+        ],
+        "scope": "The comparison changed a binding partner for an integrin and measured contact in the same assay as the integrin comparison."
+      }
+    ],
+    "see_also": [
+      "follicular-contact"
+    ]
+  },
+  {
+    "id": "four-targets",
+    "family": "F10",
+    "title": "How often did serum recognize all four targets?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Tetravalent dengue vaccine",
+    "reference": "Placebo",
+    "results": [
+      {
+        "observation": "four-targets-early",
+        "direction": "Higher"
+      },
+      {
+        "observation": "four-targets-late",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.maintain-repertoire",
+        "target": "fn.memory-breadth",
+        "fit": "Response measured",
+        "observations": [
+          "four-targets-early",
+          "four-targets-late"
+        ],
+        "scope": "Breadth is the number of previously presented serotypes recognized above threshold. Receptor sequences and clonal diversity were not measured."
+      },
+      {
+        "source": "fn.memory-breadth",
+        "target": "fn.recall-antigen",
+        "fit": "Related readout",
+        "observations": [
+          "four-targets-late"
+        ],
+        "scope": "An antibody panel after vaccination can measure persistent recognition without testing a new response to another exposure. Lasting recognition and recall are different outcomes."
+      }
+    ],
+    "see_also": [
+      "post-measles"
+    ]
+  },
+  {
+    "id": "monocyte-history",
+    "family": "F10",
+    "title": "Does a prior exposure change a later cellular response?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Cells previously exposed to oxidized LDL",
+    "reference": "Vehicle control cells evaluated with the same later stimulus",
+    "results": [
+      {
+        "observation": "monocyte-history-il6",
+        "direction": "Higher"
+      },
+      {
+        "observation": "monocyte-history-tnf",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.monocyte",
+        "target": "fn.innate-recall",
+        "fit": "Response measured",
+        "observations": [
+          "monocyte-history-il6",
+          "monocyte-history-tnf"
+        ],
+        "scope": "The assay began with monocytes and measured responses of their differentiated descendants. A defined population narrows the cell mixture problem seen in whole blood."
+      },
+      {
+        "source": "fn.distinguish-repeated",
+        "target": "fn.innate-recall",
+        "fit": "Response measured",
+        "observations": [
+          "monocyte-history-il6",
+          "monocyte-history-tnf"
+        ],
+        "scope": "The first exposures differed and the second stimulus was shared. The later response illustrates a history effect in a cell population over days."
+      }
+    ],
+    "see_also": [
+      "trained-responses"
+    ]
+  },
+  {
+    "id": "injury-and-burden",
+    "family": "F12",
+    "title": "Was liver injury less frequent at the later episode?",
+    "system": "People",
+    "design": "Donor groups",
+    "change": "A second or third episode in VAC063C",
+    "reference": "First episodes in the pooled comparison",
+    "results": [
+      {
+        "observation": "repeat-liver",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.limit-damage",
+        "target": "fn.disease-tolerance",
+        "fit": "Response measured",
+        "observations": [
+          "repeat-liver"
+        ],
+        "scope": "Liver injury and peak burden were reported for the same groups. Fewer abnormal tests despite a higher mean burden is compatible with tolerance. A health comparison at fixed individual burden remains unresolved."
+      }
+    ],
+    "see_also": [
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "origin-of-thymocytes",
+    "family": "F01",
+    "title": "Whose cells populated the graft?",
+    "system": "Human tissue",
+    "design": "Cell subsets",
+    "change": "Developing thymocytes in the graft",
+    "reference": "Thymic epithelial cells in the same specimen",
+    "results": [
+      {
+        "observation": "graft-origin",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.marrow",
+        "target": "site.thymus",
+        "fit": "Response measured",
+        "observations": [
+          "graft-origin"
+        ],
+        "scope": "HLA typing resolves the origin of developing cells at the destination. Their exact source within the recipient and the marrow-to-graft journey are inferred."
+      },
+      {
+        "source": "site.thymic-cortex",
+        "target": "cell.thymocyte",
+        "fit": "Related readout",
+        "observations": [
+          "graft-origin"
+        ],
+        "scope": "Different cells were found in the graft cortex and medulla. Location alone cannot establish positive selection."
+      }
+    ],
+    "see_also": [
+      "thymus-replacement"
+    ]
+  },
+  {
+    "id": "graft-output",
+    "family": "F01",
+    "title": "When did naive cells appear in blood?",
+    "system": "People",
+    "design": "Repeated sampling",
+    "change": "Two years after thymus implantation",
+    "reference": "One year after implantation",
+    "results": [
+      {
+        "observation": "thymus-europe-counts",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.thymocyte",
+        "target": "fn.thymic-output",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-europe-counts"
+        ],
+        "scope": "Naive cells and excision circles provide readouts of peripheral output. They do not count the fraction of thymocytes that left the graft. The measured children can differ by visit."
+      },
+      {
+        "source": "fn.select-thymus",
+        "target": "cell.naive",
+        "fit": "Related readout",
+        "observations": [
+          "thymus-europe-counts"
+        ],
+        "scope": "Counts outside the graft can change through peripheral expansion or survival. Selection of a specific clone was not measured."
+      }
+    ],
+    "see_also": [
+      "thymus-replacement",
+      "thymic-selection"
+    ]
+  },
+  {
+    "id": "chemokine-binding",
+    "family": "F01",
+    "title": "Do two circulating CXCL12 forms bind the same receptor?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CXCL12 form 22–88",
+    "reference": "CXCL12 form 22–89",
+    "results": [
+      {
+        "observation": "cxcl12-binding",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl12",
+        "target": "mol.cxcr4",
+        "fit": "Input varied",
+        "observations": [
+          "cxcl12-binding"
+        ],
+        "scope": "Investigators varied the chemokine form and measured competition directly at CXCR4. This does not quantify release of cells into the blood."
+      }
+    ],
+    "see_also": [
+      "whim-mobilization"
+    ]
+  },
+  {
+    "id": "t-cell-ligand",
+    "family": "F04",
+    "title": "How tightly does the soluble ligand bind T cells?",
+    "system": "Cell assays",
+    "design": "Different target systems",
+    "change": "Fresh blood T cells",
+    "reference": "Cultured T lymphocytes",
+    "results": [
+      {
+        "observation": "icam-affinity",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.integrin",
+        "target": "mol.icam1",
+        "fit": "Response measured",
+        "observations": [
+          "icam-affinity"
+        ],
+        "scope": "The assay measured binding of an ICAM-1 variant to LFA-1 on human lymphocytes. It did not measure whole-cell adhesion to a vessel wall."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-protein-flux",
+    "family": "F02",
+    "title": "Does lower filaggrin mean more water loss?",
+    "system": "Human tissue",
+    "design": "Paired samples",
+    "change": "Organoids with reduced filaggrin expression",
+    "reference": "Donor-matched non-targeting controls",
+    "results": [
+      {
+        "observation": "skin-flg-protein",
+        "direction": "Lower"
+      },
+      {
+        "observation": "skin-flg-water",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.keratinocyte",
+        "target": "mol.flg",
+        "fit": "Response measured",
+        "observations": [
+          "skin-flg-protein"
+        ],
+        "scope": "The protein signal fell in a human keratinocyte model. Its abundance is distinct from a single-cell secretion or synthesis rate."
+      },
+      {
+        "source": "mol.flg",
+        "target": "fn.maintain-skin-barrier",
+        "fit": "Input varied",
+        "observations": [
+          "skin-flg-water"
+        ],
+        "scope": "The experiment changed filaggrin expression and measured water loss. The mature model gave a null result on this particular endpoint."
+      }
+    ],
+    "see_also": [
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "duodenal-resistance",
+    "family": "F02",
+    "title": "Can resistance be preserved when transport fails?",
+    "system": "Human tissue",
+    "design": "Donor groups",
+    "change": "Monolayers from patients with microvillus inclusion disease",
+    "reference": "Healthy donor monolayers",
+    "results": [
+      {
+        "observation": "duodenal-teer",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.enterocyte",
+        "target": "fn.maintain-intestinal-barrier",
+        "fit": "Response measured",
+        "observations": [
+          "duodenal-teer"
+        ],
+        "scope": "Resistance was measured across a model of small-bowel lining. Enterocyte transport and resistance can vary separately."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ige-receptor-binding",
+    "family": "F03",
+    "title": "Can two antibodies block the same IgE contact differently?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "IgE binding in the presence of ligelizumab",
+    "reference": "Binding in the presence of omalizumab",
+    "results": [
+      {
+        "observation": "ige-receptor-plate",
+        "direction": "Higher"
+      },
+      {
+        "observation": "ige-receptor-cell",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ige",
+        "target": "mol.fcer1",
+        "fit": "Response measured",
+        "observations": [
+          "ige-receptor-plate",
+          "ige-receptor-cell"
+        ],
+        "scope": "The investigators changed the blocking antibody and measured IgE binding to the receptor or to basophils. Only the purified assay supplies this potency ratio."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "mast-granules",
+    "family": "F03",
+    "title": "Do mast cells release granule contents when they recognize an allergen?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Exposure to the allergen recognized by the sensitizing serum",
+    "reference": "Untreated cells with the same sensitization",
+    "results": [
+      {
+        "observation": "mast-granules",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.recognize-allergen",
+        "target": "cell.mast",
+        "fit": "Input varied",
+        "observations": [
+          "mast-granules"
+        ],
+        "scope": "Allergen exposure after specific sensitization changed granule release by human mast cells. The assay did not count receptor crosslinks."
+      }
+    ],
+    "see_also": [
+      "allergen-sensing"
+    ]
+  },
+  {
+    "id": "nasal-cell-pair",
+    "family": "F03",
+    "title": "Did the two cell counts rise together within the allergic group?",
+    "system": "People",
+    "design": "Donor groups",
+    "change": "Participants with allergic rhinitis after the same nasal challenge",
+    "reference": "Healthy controls after challenge",
+    "results": [
+      {
+        "observation": "nasal-cell-pair",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.ilc",
+        "target": "cell.eosinophil",
+        "fit": "Response measured",
+        "observations": [
+          "nasal-cell-pair"
+        ],
+        "scope": "Both cell types were counted after challenge. Neither the ILC2 population nor its IL-5 was selectively varied. The association weakened when analysis was restricted to allergic participants."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "joint-danger",
+    "family": "F03",
+    "title": "Does the extracellular partner of IL-1α matter?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "HMGB1 in a complex with IL-1α",
+    "reference": "IL-1α alone",
+    "results": [
+      {
+        "observation": "joint-danger",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.hmgb1",
+        "target": "fn.sense-injury",
+        "fit": "Input varied",
+        "observations": [
+          "joint-danger"
+        ],
+        "scope": "The investigators varied extracellular HMGB1 in the presence of IL-1α. Cytokine output measured a response to the complex. The release of HMGB1 from injured tissue was outside the assay."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "joint-receptor",
+    "family": "F03",
+    "title": "Can an antagonist limit the response to an IL-1α complex?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-1 receptor antagonist with the HMGB1 and IL-1α complex",
+    "reference": "The same complex without the antagonist",
+    "results": [
+      {
+        "observation": "joint-antagonist",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il1ra",
+        "target": "mol.il1",
+        "fit": "Input varied",
+        "observations": [
+          "joint-antagonist"
+        ],
+        "scope": "The antagonist was varied during the response to IL-1α in a complex. This tests antagonism under that condition, with cytokine release as the readout."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "keratinocyte-cxcl9",
+    "family": "F13",
+    "title": "When did the RNA and protein signals appear?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Exposure to interferon gamma alone",
+    "reference": "Medium alone",
+    "results": [
+      {
+        "observation": "skin-cxcl9-rna",
+        "direction": "Higher"
+      },
+      {
+        "observation": "skin-cxcl9-protein",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifng",
+        "target": "mol.cxcl9",
+        "fit": "Input varied",
+        "observations": [
+          "skin-cxcl9-rna",
+          "skin-cxcl9-protein"
+        ],
+        "scope": "Interferon gamma was varied and CXCL9 protein was measured outside the cells. The earlier RNA result is listed separately."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cytokine-follow-up",
+    "family": "F13",
+    "title": "What happened to circulating CXCL9 during treatment?",
+    "system": "People",
+    "design": "Before and after",
+    "change": "During treatment that included interferon gamma blockade",
+    "reference": "Before treatment",
+    "results": [
+      {
+        "observation": "ema-marker",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifng",
+        "target": "mol.cxcl9",
+        "fit": "Response measured",
+        "observations": [
+          "ema-marker"
+        ],
+        "scope": "Serial CXCL9 concentrations supply a clinical response alongside the cell assay. Other care and time also changed."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "granulocyte-traffic",
+    "family": "F04",
+    "title": "Does the skin signal simply follow the blood signal?",
+    "system": "People",
+    "design": "Sample groups",
+    "change": "Skin sites with recent local injury",
+    "reference": "Sites with injury at least eight hours before tracking began",
+    "results": [
+      {
+        "observation": "granulocyte-traffic",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.circulate",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "granulocyte-traffic"
+        ],
+        "scope": "Autologous labeled granulocytes linked a blood measurement with collection at a skin site. The timing of local injury differed. Blood disappearance alone would not locate the cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "two-neutrophil-sites",
+    "family": "F04",
+    "title": "Did one neutrophil subset predominate after tissue entry?",
+    "system": "People",
+    "design": "Paired sites",
+    "change": "Neutrophils recovered at the skin site",
+    "reference": "Neutrophils in blood from the same participant",
+    "results": [
+      {
+        "observation": "two-neutrophil-sites",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.circulate",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "two-neutrophil-sites"
+        ],
+        "scope": "The comparison tests the composition of recruited cells against the circulating population. It supplies neither a migration rate nor single-cell tracking."
+      }
+    ],
+    "see_also": [
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "duct-and-blood",
+    "family": "F04",
+    "title": "Are helper cells equally frequent in lymph and blood?",
+    "system": "Human samples",
+    "design": "Paired sites",
+    "change": "Thoracic duct lymph",
+    "reference": "Peripheral blood from the same donors",
+    "results": [
+      {
+        "observation": "duct-and-blood",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.lymphatic",
+        "target": "fn.circulate",
+        "fit": "Response measured",
+        "observations": [
+          "duct-and-blood"
+        ],
+        "scope": "Cells were directly sampled in the efferent lymph stream and blood. This establishes their distribution at the two sites, without measuring the rate of return."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "drainage-images",
+    "family": "F04",
+    "title": "Can a draining node become visible on a later image?",
+    "system": "People",
+    "design": "Within person",
+    "change": "Delayed images of the same drainage area",
+    "reference": "Early images",
+    "results": [
+      {
+        "observation": "drainage-images",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.lymphatic",
+        "target": "site.node",
+        "fit": "Response measured",
+        "observations": [
+          "drainage-images"
+        ],
+        "scope": "The paired images show tracer reaching draining nodes. The result concerns lymphatic drainage and image timing, with no immune cell label."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd4-class-ii",
+    "family": "F05",
+    "title": "Does the assay detect a weak coreceptor interaction?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Cells displaying the complete peptide–HLA-DR1 complex",
+    "reference": "Cells displaying the beta chain alone or the fluorescent marker alone",
+    "results": [
+      {
+        "observation": "cd4-class-ii",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd4",
+        "target": "mol.mhcii",
+        "fit": "Response measured",
+        "observations": [
+          "cd4-class-ii"
+        ],
+        "scope": "The comparison varied the displayed class II complex and measured binding to human CD4. It does not supply a monomeric affinity from cell recovery."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "first-division",
+    "family": "F05",
+    "title": "What happens to the first divisions when CD28 is blocked?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CD28 blockade during the primary response",
+    "reference": "Parallel culture with the same allogeneic stimulus and no blocker",
+    "results": [
+      {
+        "observation": "naive-division",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.costimulate",
+        "target": "fn.prime",
+        "fit": "Input varied",
+        "observations": [
+          "naive-division"
+        ],
+        "scope": "CD28 costimulation was blocked during the first response of naive T cells. Allogeneic stimulation differs from priming to a single defined peptide."
+      },
+      {
+        "source": "cell.naive",
+        "target": "fn.expand",
+        "fit": "Response measured",
+        "observations": [
+          "naive-division"
+        ],
+        "scope": "The experiment started from a naive population and counted cells that divided. It did not measure net growth of a single clone."
+      }
+    ],
+    "see_also": [
+      "costimulation"
+    ]
+  },
+  {
+    "id": "transition-to-naive",
+    "family": "F06",
+    "title": "What phenotype appeared after sorting early transitional B cells?",
+    "system": "Cell assays",
+    "design": "Repeated sampling",
+    "change": "Early transitional cells at day 3",
+    "reference": "The same starting population at entry and day 1",
+    "results": [
+      {
+        "observation": "transition-to-naive",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.transitional-b",
+        "target": "cell.naive-b",
+        "fit": "Response measured",
+        "observations": [
+          "transition-to-naive"
+        ],
+        "scope": "Sorted transitional cells acquired features of naive B cells. The time series gives evidence of maturation without tracing every cell in a person."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "baff-survival",
+    "family": "F06",
+    "title": "Is the survival response the same at each transitional stage?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "BAFF condition in the control sample",
+    "reference": "Medium alone in the same sample",
+    "results": [
+      {
+        "observation": "baff-survival",
+        "direction": "Higher"
+      },
+      {
+        "observation": "baff-earliest",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.baff",
+        "target": "cell.transitional-b",
+        "fit": "Input varied",
+        "observations": [
+          "baff-survival",
+          "baff-earliest"
+        ],
+        "scope": "The condition containing BAFF differed from medium alone. In one control example survival was higher in T2 cells and lower in T1 cells. Other stimulation in the comparison limits attribution to BAFF."
+      }
+    ],
+    "see_also": [
+      "baff-subsets"
+    ]
+  },
+  {
+    "id": "baff-counts",
+    "family": "F06",
+    "title": "How did circulating B-cell subsets change during BAFF inhibition?",
+    "system": "People",
+    "design": "Within a trial arm",
+    "change": "Day 532 of belimumab exposure",
+    "reference": "Start of exposure, reset at crossover for former placebo recipients",
+    "results": [
+      {
+        "observation": "baff-long",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.baff",
+        "target": "cell.transitional-b",
+        "fit": "Response measured",
+        "observations": [
+          "baff-long"
+        ],
+        "scope": "Median transitional B-cell counts fell during treatment. Samples varied between visits and the comparison used no concurrent untreated group."
+      }
+    ],
+    "see_also": [
+      "baff-subsets"
+    ]
+  },
+  {
+    "id": "tonsil-icos",
+    "family": "F06",
+    "title": "Does the effect of ICOS blockade depend on donor age?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "ICOS blockade during the vaccine response",
+    "reference": "The same vaccine stimulus without ICOS blockade",
+    "results": [
+      {
+        "observation": "tonsil-icos-state",
+        "direction": "Mixed"
+      },
+      {
+        "observation": "tonsil-icos-il21",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.icos",
+        "target": "cell.tfh",
+        "fit": "Input varied",
+        "observations": [
+          "tonsil-icos-state",
+          "tonsil-icos-il21"
+        ],
+        "scope": "ICOS blockade changed the phenotype and cytokine response of existing follicular helper cells in tonsil cultures. This does not isolate their initial development."
+      },
+      {
+        "source": "cell.tfh",
+        "target": "mol.il21",
+        "fit": "Response measured",
+        "observations": [
+          "tonsil-icos-il21"
+        ],
+        "scope": "The study scored IL-21 within the helper population in adult cultures. Production by other cells and delivery to B cells were outside this readout."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "crystal-assembly",
+    "family": "F03",
+    "title": "Do crystals change the assembly pattern in human cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Monosodium urate crystals",
+    "reference": "No crystals in the reference condition",
+    "results": [
+      {
+        "observation": "crystal-assembly",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.urate",
+        "target": "mol.inflammasome",
+        "fit": "Input varied",
+        "observations": [
+          "crystal-assembly"
+        ],
+        "scope": "Crystals were varied and the investigators examined assembly of ASC. The untreated comparison is visible in the images and blots. The percentages come from a separate contrast."
+      }
+    ],
+    "see_also": [
+      "urate-form"
+    ]
+  },
+  {
+    "id": "crystal-inhibition",
+    "family": "F03",
+    "title": "How many crystal-exposed cells had a visible speck?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "NLRP3 inhibitor in the presence of urate crystals",
+    "reference": "Urate crystals alone",
+    "results": [
+      {
+        "observation": "crystal-inhibition",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.urate",
+        "target": "mol.inflammasome",
+        "fit": "Response measured",
+        "observations": [
+          "crystal-inhibition"
+        ],
+        "scope": "The input varied here was an inhibitor. The assembly readout is quantitative, with crystal exposure held constant."
+      }
+    ],
+    "see_also": [
+      "urate-form"
+    ]
+  },
+  {
+    "id": "naive-antigen-priming",
+    "family": "F05",
+    "title": "Did naive cells acquire a response specific to displayed peptides?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Dendritic cells given melanoma material during priming",
+    "reference": "Dendritic cells without that material",
+    "results": [
+      {
+        "observation": "naive-antigen-priming",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.display",
+        "target": "fn.prime",
+        "fit": "Response measured",
+        "observations": [
+          "naive-antigen-priming"
+        ],
+        "scope": "The study compared priming with and without antigen and verified peptide-specific function in an initially naive CD8 population. It did not isolate display from other effects of antigen uptake."
+      },
+      {
+        "source": "fn.engulf",
+        "target": "fn.process",
+        "fit": "Related readout",
+        "observations": [
+          "naive-antigen-priming"
+        ],
+        "scope": "The dendritic cells received whole-cell material. Later peptide recognition leaves open whether the relevant fragments had already formed before uptake."
+      },
+      {
+        "source": "cell.cd8",
+        "target": "cell.ctl",
+        "fit": "Response measured",
+        "observations": [
+          "naive-antigen-priming"
+        ],
+        "scope": "Initially naive CD8 cells acquired the ability to lyse targets carrying a recognized peptide after the priming period."
+      },
+      {
+        "source": "fn.prime",
+        "target": "cell.cd8",
+        "fit": "Input varied",
+        "observations": [
+          "naive-antigen-priming"
+        ],
+        "scope": "The antigen supplied to the priming cells differed. The investigators tested the response of the resulting CD8 population on peptide-bearing targets."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "vaccine-receptor-class",
+    "family": "F06",
+    "title": "Which B-cell populations were enriched after immunization?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Vaccine recipients in each cohort",
+    "reference": "Placebo recipients in the same study",
+    "results": [
+      {
+        "observation": "vaccine-class-memory",
+        "direction": "Higher"
+      },
+      {
+        "observation": "vaccine-class-effector",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.b",
+        "target": "fn.select-clones",
+        "fit": "Response measured",
+        "observations": [
+          "vaccine-class-memory"
+        ],
+        "scope": "Vaccination enriched for a sequence-defined receptor class in memory B cells. Many distinct clones met the class definition. Direct competition between clones was not observed."
+      },
+      {
+        "source": "fn.select-clones",
+        "target": "fn.differentiate",
+        "fit": "Response measured",
+        "observations": [
+          "vaccine-class-memory",
+          "vaccine-class-effector"
+        ],
+        "scope": "The study measured antigen-specific differentiated populations in blood. The two readouts use different criteria and visits. Neither shows that one sampled cell became the other."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "recruited-lineages",
+    "family": "F06",
+    "title": "Did one B-cell clone account for the response?",
+    "system": "People",
+    "design": "Assigned groups",
+    "change": "Higher-dose vaccine cohort",
+    "reference": "Lower-dose vaccine cohort",
+    "results": [
+      {
+        "observation": "recruited-lineages",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.b",
+        "target": "fn.select-clones",
+        "fit": "Response measured",
+        "observations": [
+          "recruited-lineages"
+        ],
+        "scope": "The investigators counted distinct receptor lineages after vaccination across sampled compartments. The analysis concerns the diversity of recruited clones and cannot quantify selection against unsampled cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "perforin-function",
+    "family": "F08",
+    "title": "Did recovery of perforin coincide with a functional change?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Patient cells with restored perforin expression",
+    "reference": "Patient cells without restoration",
+    "results": [
+      {
+        "observation": "perforin-function",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.perforin",
+        "target": "fn.kill-cell",
+        "fit": "Input varied",
+        "observations": [
+          "perforin-function"
+        ],
+        "scope": "Restoration in patient cells was compared with an uncorrected condition using a target lysis assay. The result is limited to one donor and a redirected laboratory test."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "monocyte-interferon",
+    "family": "F13",
+    "title": "Was interferon beta detectable outside the responding cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Stronger stimulation of a host sensing pathway",
+    "reference": "Weaker stimulation with the corresponding noninfectious stimulus",
+    "results": [
+      {
+        "observation": "monocyte-interferon",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.release-mediators",
+        "target": "mol.ifnb",
+        "fit": "Response measured",
+        "observations": [
+          "monocyte-interferon"
+        ],
+        "scope": "The assay measured protein released into the surrounding fluid after a sterile stimulus. Adding interferon beta to other cells would test their response to it."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "hepatocyte-hepcidin",
+    "family": "F14",
+    "title": "Does IL-6 neutralization change the hepcidin response in human liver cells?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Neutralization of IL-6 during an inflammatory stimulus",
+    "reference": "The same stimulus without the neutralizing antibody",
+    "results": [
+      {
+        "observation": "hepatocyte-hepcidin",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6",
+        "target": "mol.hepcidin",
+        "fit": "Input varied",
+        "observations": [
+          "hepatocyte-hepcidin"
+        ],
+        "scope": "IL-6 availability was varied in stimulated primary human hepatocytes. The endpoint was hepcidin RNA. A separate six-person comparison measured urinary hepcidin."
+      },
+      {
+        "source": "cell.hepatocyte",
+        "target": "mol.hepcidin",
+        "fit": "Response measured",
+        "observations": [
+          "hepatocyte-hepcidin"
+        ],
+        "scope": "The RNA measurement places the response in hepatocytes. The assay did not measure the fraction of circulating hormone derived from these cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "self-binding-thymus",
+    "family": "F01",
+    "title": "Did late thymocytes bind a probe based on a self peptide?",
+    "system": "Human tissue",
+    "design": "Donor groups",
+    "change": "Thymocytes from HLA-A2-positive donors",
+    "reference": "Background measured in HLA-A2-negative donors",
+    "results": [
+      {
+        "observation": "self-binding-thymus",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.select-thymus",
+        "target": "fn.self-tolerance",
+        "fit": "Response measured",
+        "observations": [
+          "self-binding-thymus"
+        ],
+        "scope": "A subset bound the modified self-peptide probe. The comparison does not count cells lost during selection. The separate functional test used cells from one of these donors."
+      }
+    ],
+    "see_also": [
+      "central-tolerance"
+    ]
+  },
+  {
+    "id": "helper-differentiation",
+    "family": "F06",
+    "title": "Which early helper phenotype emerged from naive CD4 cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Naive CD4 cells with type 2 conventional dendritic cells",
+    "reference": "Naive CD4 cells with other tonsil antigen-presenting populations",
+    "results": [
+      {
+        "observation": "helper-differentiation",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.cd4",
+        "target": "cell.tfh",
+        "fit": "Response measured",
+        "observations": [
+          "helper-differentiation"
+        ],
+        "scope": "The investigators started from naive CD4 cells and compared acquisition of a follicular helper phenotype across presenting cell types. The ranking depended on sampling time."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "helper-source",
+    "family": "F06",
+    "title": "Which cells from tonsils contained IL-21?",
+    "system": "Human tissue",
+    "design": "Cell subsets",
+    "change": "Germinal center and extrafollicular helper populations",
+    "reference": "Naive CD4 cells from tonsils",
+    "results": [
+      {
+        "observation": "helper-source",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tfh",
+        "target": "mol.il21",
+        "fit": "Response measured",
+        "observations": [
+          "helper-source"
+        ],
+        "scope": "IL-21 was measured in identified human follicular helper subsets, with a naive comparison. These proportions do not assign all local production to those cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "kupffer-receptors",
+    "family": "F07",
+    "title": "Which complement receptors were visible on liver macrophages?",
+    "system": "Human tissue",
+    "design": "Paired samples",
+    "change": "Staining for CR1 and CR3 on identified Kupffer cells",
+    "reference": "Staining for CR2 and CR4 in the same tissue series",
+    "results": [
+      {
+        "observation": "kupffer-receptors",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.kupffer",
+        "target": "fn.complex-disposal",
+        "fit": "Related readout",
+        "observations": [
+          "kupffer-receptors"
+        ],
+        "scope": "Human liver macrophages carried receptors relevant to uptake. The study did not present immune complexes to the cells or measure clearance."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "red-cell-transfer",
+    "family": "F07",
+    "title": "Did red cells transfer antibody complexes equally to both recipient populations?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Complexes transferred from red cells to monocyte-derived macrophages",
+    "reference": "Complexes transferred from red cells to monocytes",
+    "results": [
+      {
+        "observation": "red-cell-transfer",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.red",
+        "target": "fn.complex-disposal",
+        "fit": "Response measured",
+        "observations": [
+          "red-cell-transfer"
+        ],
+        "scope": "The assay counted recipient cells positive for the transferred complexes. It did not measure ingestion of whole red cells or isolate the contribution of erythrocyte CR1."
+      }
+    ],
+    "see_also": [
+      "complex-clearance"
+    ]
+  },
+  {
+    "id": "oxidant-compartment",
+    "family": "F07",
+    "title": "Where did the oxidant signal appear after uptake?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Macrophages in the M1 culture condition",
+    "reference": "Macrophages in the M2 culture condition",
+    "results": [
+      {
+        "observation": "oxidant-compartment",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.oxidase",
+        "target": "fn.after-uptake",
+        "fit": "Response measured",
+        "observations": [
+          "oxidant-compartment"
+        ],
+        "scope": "The study measured oxidase components and oxidant generation after uptake. The two cell states differed in more than the oxidase alone."
+      },
+      {
+        "source": "fn.engulf",
+        "target": "site.phagosome",
+        "fit": "Response measured",
+        "observations": [
+          "oxidant-compartment"
+        ],
+        "scope": "The images show ingested particles in phagosomes and the location of deposits. They do not estimate how often uptake occurred."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "complement-start",
+    "family": "F07",
+    "title": "What happened when C1q joined the other C1 components?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Complex reconstituted with wild-type human C1q",
+    "reference": "Protease complex without C1q under the same spontaneous activation comparison",
+    "results": [
+      {
+        "observation": "complement-start",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c1q",
+        "target": "mol.c1s",
+        "fit": "Input varied",
+        "observations": [
+          "complement-start"
+        ],
+        "scope": "C1q was present or absent in a complex containing C1r and C1s. The C1s readout captures activation of that complex, including the intervening protease."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "c1s-activity",
+    "family": "F11",
+    "title": "Did native C1 inhibitor change C1s activity?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "C1s with native C1 inhibitor",
+    "reference": "C1s with buffer only",
+    "results": [
+      {
+        "observation": "c1s-activity",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c1inh",
+        "target": "mol.c1s",
+        "fit": "Input varied",
+        "observations": [
+          "c1s-activity"
+        ],
+        "scope": "Native C1 inhibitor was varied and activity of C1s was measured directly. The substrate was a laboratory reporter."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "c1s-substrate",
+    "family": "F07",
+    "title": "Can the C4 cleavage product be seen directly?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "C4 in a reaction containing C1s and C1 inhibitor without added polyphosphate",
+    "reference": "C4 alone",
+    "results": [
+      {
+        "observation": "c1s-substrate",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c1s",
+        "target": "mol.c4",
+        "fit": "Response measured",
+        "observations": [
+          "c1s-substrate"
+        ],
+        "scope": "The authors monitored the C4 substrate and its cleavage product with C1s present. A separate lane supplies the intact C4 reference."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "classical-cleavage",
+    "family": "F07",
+    "title": "What distinguishes early cleavage from remaining complement activity?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Classical components incubated with C1 inhibitor",
+    "reference": "Parallel incubation without C1 inhibitor",
+    "results": [
+      {
+        "observation": "classical-cleavage",
+        "direction": "Lower"
+      },
+      {
+        "observation": "classical-reserve",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c4",
+        "target": "mol.c3",
+        "fit": "Response measured",
+        "observations": [
+          "classical-cleavage"
+        ],
+        "scope": "The study measured C4 and C3 cleavage together under a common upstream perturbation. Their order and the isolated contribution of C4 are not resolved by this contrast."
+      },
+      {
+        "source": "fn.terminal-complement",
+        "target": "mol.terminal",
+        "fit": "Response measured",
+        "observations": [
+          "classical-reserve"
+        ],
+        "scope": "The later assay detects deposition of the assembled terminal complex. It does not assess a cell injury endpoint."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "factor-b-fragment",
+    "family": "F07",
+    "title": "Was the factor B fragment detectable when factor D was inhibited?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Serum with a factor D inhibitor",
+    "reference": "The corresponding serum condition without inhibitor",
+    "results": [
+      {
+        "observation": "factor-b-fragment",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cfd",
+        "target": "mol.cfb",
+        "fit": "Input varied",
+        "observations": [
+          "factor-b-fragment"
+        ],
+        "scope": "The study inhibited factor D and examined the factor B fragment directly in normal human serum. An activating surface was present."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "bb-convertases",
+    "family": "F07",
+    "title": "Do two complexes containing Bb cleave C3 equally efficiently?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Bb bound to C3b",
+    "reference": "Bb bound to hydrolyzed C3",
+    "results": [
+      {
+        "observation": "bb-convertases",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cfb",
+        "target": "mol.c3",
+        "fit": "Response measured",
+        "observations": [
+          "bb-convertases"
+        ],
+        "scope": "C3 cleavage was measured with a factor B fragment in each complex. The comparison varied its partner and measured enzyme kinetics in solution."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "c3b-distribution",
+    "family": "F07",
+    "title": "Does the distribution of C3b matter when its total amount is fixed?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Surfaces with lower local C3b density",
+    "reference": "Surfaces bearing the same total amount of C3b at higher density",
+    "results": [
+      {
+        "observation": "c3b-distribution",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c3",
+        "target": "mol.c5",
+        "fit": "Input varied",
+        "observations": [
+          "c3b-distribution"
+        ],
+        "scope": "The investigators varied the surface density of C3b and measured C5 conversion. This is a property of a convertase containing the fragment, not a direct reaction of intact C3 with C5."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "complement-skin",
+    "family": "F07",
+    "title": "How did skin respond to two forms of a complement fragment?",
+    "system": "People",
+    "design": "Paired site controls",
+    "change": "Sites exposed to intact C5a",
+    "reference": "Sites exposed to C5a lacking its terminal arginine",
+    "results": [
+      {
+        "observation": "complement-skin",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.activate-complement",
+        "target": "fn.trigger-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "complement-skin"
+        ],
+        "scope": "The skin response to two complement cleavage products was measured. This comparison bypasses the upstream steps that produce the fragments."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "subclass-c1q",
+    "family": "F07",
+    "title": "Does greater C1q binding predict greater lysis?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Cell-bound IgG3",
+    "reference": "Cell-bound IgG1 from the matched series",
+    "results": [
+      {
+        "observation": "subclass-c1q",
+        "direction": "Higher"
+      },
+      {
+        "observation": "subclass-lysis",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.igg",
+        "target": "mol.c1q",
+        "fit": "Input varied",
+        "observations": [
+          "subclass-c1q"
+        ],
+        "scope": "A matched series varied IgG subclass and measured recruitment of C1q to a cell surface."
+      },
+      {
+        "source": "fn.terminal-complement",
+        "target": "mol.terminal",
+        "fit": "Related readout",
+        "observations": [
+          "subclass-lysis"
+        ],
+        "scope": "Cell lysis is a downstream functional comparison. The amount of assembled terminal complex was not the endpoint."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "antibody-replacement",
+    "family": "F09",
+    "title": "Do replacement periods produce different trough concentrations?",
+    "system": "People",
+    "design": "Randomized crossover",
+    "change": "Standard replacement period",
+    "reference": "Higher replacement period in the randomized crossover",
+    "results": [
+      {
+        "observation": "P05-H1",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.supplement",
+        "target": "mol.antibody",
+        "fit": "Input varied",
+        "observations": [
+          "P05-H1"
+        ],
+        "scope": "The amount of supplied immunoglobulin changed between crossover periods. The measured trough is total IgG, with no source separation."
+      },
+      {
+        "source": "fn.supplement",
+        "target": "mol.igg",
+        "fit": "Input varied",
+        "observations": [
+          "P05-H1"
+        ],
+        "scope": "The randomized periods compared two replacement amounts. Trough concentrations were measured in month nine of each period."
+      }
+    ],
+    "see_also": [
+      "replacement"
+    ]
+  },
+  {
+    "id": "marrow-subsets",
+    "family": "F10",
+    "title": "Which marrow subset retained a response to remote exposures?",
+    "system": "Human samples",
+    "design": "Cell subsets",
+    "change": "CD19-negative, CD38-high, CD138-positive plasma cells",
+    "reference": "The other sorted marrow plasma cell populations",
+    "results": [
+      {
+        "observation": "marrow-antigen",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.llpc",
+        "target": "fn.persist",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-antigen"
+        ],
+        "scope": "Secretion was concentrated in a subset associated with persistence. Subsets A and D differed, while the comparison of C with D was inconclusive with few cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "marrow-return",
+    "family": "F10",
+    "title": "Was secretion still detectable at a repeat marrow visit?",
+    "system": "People",
+    "design": "Within person",
+    "change": "A second marrow assessment one year later",
+    "reference": "Initial assessment of the returning participant",
+    "results": [
+      {
+        "observation": "marrow-repeat",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.llpc",
+        "target": "fn.persist",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-repeat"
+        ],
+        "scope": "Antigen-specific secretion was still measurable in the subset one year later in one person. It did not establish the lifespan of any single cell."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "aid-class-output",
+    "family": "F09",
+    "title": "Can deficient cells still release antibody of the original class?",
+    "system": "Cell assays",
+    "design": "Donor groups",
+    "change": "Cells from people with AID deficiency",
+    "reference": "Healthy adult control cells given the same B-cell stimulus",
+    "results": [
+      {
+        "observation": "aid-class-output",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.aid",
+        "target": "fn.switch-class",
+        "fit": "Response measured",
+        "observations": [
+          "aid-class-output"
+        ],
+        "scope": "The comparison uses a genetic deficiency and measures antibody classes after the same stimulus. Background differences between donors remain possible."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "mucosal-restraint",
+    "family": "F11",
+    "title": "Which inflammatory proteins rose when mucosal IL-10 was neutralized?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "Neutralization of endogenous IL-10",
+    "reference": "Control antibody of the same isotype",
+    "results": [
+      {
+        "observation": "mucosal-restraint",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il10",
+        "target": "fn.regulate-intestinal-inflammation",
+        "fit": "Input varied",
+        "observations": [
+          "mucosal-restraint"
+        ],
+        "scope": "IL-10 was neutralized in human colonic tissue. The response was an increase in two inflammatory mediators. This tests local restraint in culture."
+      }
+    ],
+    "see_also": [
+      "gut-regulation"
+    ]
+  },
+  {
+    "id": "colon-signal-flux",
+    "family": "F11",
+    "title": "Did epithelial signaling coincide with a tighter barrier?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Exposure to IL-22",
+    "reference": "Vehicle-treated model",
+    "results": [
+      {
+        "observation": "colon-il22-signal",
+        "direction": "Higher"
+      },
+      {
+        "observation": "colon-il22-flux",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il22",
+        "target": "site.colon",
+        "fit": "Input varied",
+        "observations": [
+          "colon-il22-signal",
+          "colon-il22-flux"
+        ],
+        "scope": "The human colonic model responded to IL-22 at both the signaling and tissue levels. These endpoints had different time courses."
+      },
+      {
+        "source": "mol.il22",
+        "target": "fn.maintain-intestinal-barrier",
+        "fit": "Input varied",
+        "observations": [
+          "colon-il22-flux"
+        ],
+        "scope": "This result limits a general claim of protection. IL-22 increased permeability in the model, where repair after a pre-existing wound was not the comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "matrix-inhibition",
+    "family": "F12",
+    "title": "Does adding TIMP-1 reduce measured MMP-9 activity?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Activated enzyme with TIMP-1",
+    "reference": "The same activated enzyme with buffer",
+    "results": [
+      {
+        "observation": "matrix-inhibition",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.timp1",
+        "target": "mol.mmp9",
+        "fit": "Input varied",
+        "observations": [
+          "matrix-inhibition"
+        ],
+        "scope": "TIMP-1 was varied after activation of MMP-9 and the activity of the enzyme was tested against substrates. This differs from an abundance ratio."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd25-binding",
+    "family": "F11",
+    "title": "Do antibodies against IL-2 differ in permitting contact with CD25?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "IL-2 with antibodies grouped as alpha-chain blockers",
+    "reference": "IL-2 with the antibody used as the alpha-binding reference",
+    "results": [
+      {
+        "observation": "cd25-binding",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il2",
+        "target": "mol.il2ra",
+        "fit": "Response measured",
+        "observations": [
+          "cd25-binding"
+        ],
+        "scope": "The assay varied a competing antibody and directly recorded physical binding of IL-2 to CD25. A response of regulatory cells is a different measurement."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il6-receptor-contact",
+    "family": "F13",
+    "title": "Must two receptor antibodies affect the same molecular contact?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Tocilizumab present during the binding test",
+    "reference": "Binding with HZ0412a in the same assay",
+    "results": [
+      {
+        "observation": "il6-receptor-contact",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6",
+        "target": "mol.il6r",
+        "fit": "Response measured",
+        "observations": [
+          "il6-receptor-contact"
+        ],
+        "scope": "The comparison varied the antibody and measured IL-6 binding to the soluble receptor directly. It is separate from the subsequent cellular assay."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il6-receptor-signal",
+    "family": "F13",
+    "title": "Did receptor blockade alter the intracellular response?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Receptor blockade with HZ0412a",
+    "reference": "Receptor blockade with tocilizumab",
+    "results": [
+      {
+        "observation": "il6-receptor-signal",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6r",
+        "target": "fn.receive-signal",
+        "fit": "Input varied",
+        "observations": [
+          "il6-receptor-signal"
+        ],
+        "scope": "Two perturbations of the receptor were compared using a downstream phosphorylation readout. Their ranking differs from their effect on ligand binding."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "liver-protein-panel",
+    "family": "F14",
+    "title": "Do all liver proteins move together in an inflammatory response?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-6 exposure",
+    "reference": "Parallel exposure to IL-1β or tumor necrosis factor alpha",
+    "results": [
+      {
+        "observation": "liver-protein-panel",
+        "direction": "Mixed"
+      },
+      {
+        "observation": "liver-crp-protein",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6",
+        "target": "fn.acute-phase",
+        "fit": "Input varied",
+        "observations": [
+          "liver-protein-panel",
+          "liver-crp-protein"
+        ],
+        "scope": "The cytokine stimulus was varied and acute-phase protein production was compared across the series."
+      },
+      {
+        "source": "cell.hepatocyte",
+        "target": "fn.acute-phase",
+        "fit": "Response measured",
+        "observations": [
+          "liver-protein-panel",
+          "liver-crp-protein"
+        ],
+        "scope": "Direct measurement in adult hepatocytes locates the response in these cells. The result does not determine circulating concentrations."
+      },
+      {
+        "source": "fn.acute-phase",
+        "target": "mol.haptoglobin",
+        "fit": "Response measured",
+        "observations": [
+          "liver-protein-panel"
+        ],
+        "scope": "The authors measured haptoglobin in the same panel as albumin and transferrin. These proteins moved in different directions."
+      },
+      {
+        "source": "mol.il6",
+        "target": "mol.crp",
+        "fit": "Input varied",
+        "observations": [
+          "liver-crp-protein"
+        ],
+        "scope": "The identity of the cytokine varied. The protein measurement gives a direct comparison for CRP in primary cells."
+      },
+      {
+        "source": "fn.acute-phase",
+        "target": "mol.crp",
+        "fit": "Response measured",
+        "observations": [
+          "liver-crp-protein"
+        ],
+        "scope": "The study tracked production of one acute-phase protein in liver cell cultures. It cannot establish the concentration in blood."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "liver-crp",
+    "family": "F14",
+    "title": "Which cytokine induced both CRP transcript and protein?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-6 stimulation",
+    "reference": "IL-1β or tumor necrosis factor alpha alone",
+    "results": [
+      {
+        "observation": "liver-crp",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6",
+        "target": "mol.crp",
+        "fit": "Input varied",
+        "observations": [
+          "liver-crp"
+        ],
+        "scope": "The cytokine comparison included RNA and protein readouts for CRP. The authors used human liver cells under defined conditions."
+      },
+      {
+        "source": "mol.il6",
+        "target": "fn.acute-phase",
+        "fit": "Input varied",
+        "observations": [
+          "liver-crp"
+        ],
+        "scope": "CRP induction in primary hepatocytes is one component of the broader acute-phase response."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ferroportin-availability",
+    "family": "F14",
+    "title": "How quickly did circulating iron change after ferroportin inhibition?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Groups assigned a ferroportin inhibitor",
+    "reference": "Pooled placebo groups in the multiple-dose phase",
+    "results": [
+      {
+        "observation": "ferroportin-availability",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ferroportin",
+        "target": "fn.redistribute-iron",
+        "fit": "Input varied",
+        "observations": [
+          "ferroportin-availability"
+        ],
+        "scope": "The randomized intervention targeted ferroportin and changed serum iron and transferrin saturation. The data do not partition iron flux by tissue."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ferroportin-location",
+    "family": "F14",
+    "title": "Where was ferroportin after exposure to hepcidin?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Exposure to hepcidin",
+    "reference": "No hepcidin",
+    "results": [
+      {
+        "observation": "ferroportin-location",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.hepcidin",
+        "target": "mol.ferroportin",
+        "fit": "Input varied",
+        "observations": [
+          "ferroportin-location"
+        ],
+        "scope": "Hepcidin was varied and the location of the exporter was observed directly. This assay does not measure serum iron."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "gingival-recovery",
+    "family": "F12",
+    "title": "Did less inflammation coincide with better tissue measurements?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Lipoxin analogue rinse",
+    "reference": "Placebo rinse",
+    "results": [
+      {
+        "observation": "gingival-index",
+        "direction": "Lower"
+      },
+      {
+        "observation": "gum-attachment",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.resolve-inflammation",
+        "target": "fn.limit-damage",
+        "fit": "Response measured",
+        "observations": [
+          "gingival-index",
+          "gum-attachment"
+        ],
+        "scope": "The trial assessed inflammation and, in a small subgroup, tissue attachment after a pro-resolution treatment. The evidence for protection was inconclusive. Mediation by resolution was not tested."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "phagosome-protein",
+    "family": "F07",
+    "title": "Can similar uptake coexist with different protein breakdown?",
+    "system": "Cell assays",
+    "design": "Donor groups",
+    "change": "Alveolar macrophages from donors living with HIV",
+    "reference": "Alveolar macrophages from donors without HIV",
+    "results": [
+      {
+        "observation": "cargo-particles",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "cargo-proteolysis",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.phagocyte",
+        "target": "fn.engulf",
+        "fit": "Response measured",
+        "observations": [
+          "cargo-particles"
+        ],
+        "scope": "Uptake of the reporter particles was measured in human alveolar macrophages. This contrast concerns uptake alone."
+      },
+      {
+        "source": "fn.engulf",
+        "target": "fn.process",
+        "fit": "Response measured",
+        "observations": [
+          "cargo-proteolysis"
+        ],
+        "scope": "Uptake and proteolytic activity were measured separately using reporter particles. The comparison was by donor group. It stops before identification of a peptide on an HLA molecule."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "labeled-memory",
+    "family": "F10",
+    "title": "Were cells marked during expansion still represented in memory?",
+    "system": "People",
+    "design": "Repeated sampling",
+    "change": "Antigen-specific memory cells during later follow-up",
+    "reference": "Label in cells dividing during the initial vaccine response",
+    "results": [
+      {
+        "observation": "labeled-memory",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.expand",
+        "target": "cell.memory-t",
+        "fit": "Response measured",
+        "observations": [
+          "labeled-memory"
+        ],
+        "scope": "A division label connected the expansion period with a later antigen-specific memory population. It does not establish the fate of every cell that divided."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "coated-red-cells",
+    "family": "F09",
+    "title": "Did binding of antibody mark red cells for uptake?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Red cells coated with human anti-RhD IgG",
+    "reference": "Red cells without the antibody coat",
+    "results": [
+      {
+        "observation": "coated-red-cells",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.bind",
+        "target": "fn.coat",
+        "fit": "Input varied",
+        "observations": [
+          "coated-red-cells"
+        ],
+        "scope": "Red cells with or without bound antibody were compared for uptake by human macrophages. This tests the functional consequence of coating with a specific IgG."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "checkpoint-targets",
+    "family": "F08",
+    "title": "Did release of the checkpoint change both granules and target injury?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "PD-1 blockade during the cell comparison",
+    "reference": "Parallel contact without blockade",
+    "results": [
+      {
+        "observation": "checkpoint-injury",
+        "direction": "Mixed"
+      },
+      {
+        "observation": "checkpoint-granules",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.checkpoint",
+        "target": "cell.ctl",
+        "fit": "Input varied",
+        "observations": [
+          "checkpoint-injury",
+          "checkpoint-granules"
+        ],
+        "scope": "PD-1 was blocked and a CD8 response and target injury were recorded separately. Expansion yielded a mixed effector population."
+      },
+      {
+        "source": "fn.release-granule",
+        "target": "fn.kill-cell",
+        "fit": "Response measured",
+        "observations": [
+          "checkpoint-injury",
+          "checkpoint-granules"
+        ],
+        "scope": "Two endpoints were measured under checkpoint blockade. Results differed by target and sample size. The study did not isolate degranulation as the cause of death."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "clone-switching",
+    "family": "F06",
+    "title": "Did B-cell cultures produce IgE with each helper population?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Activated CD4 helper clones with IL-4",
+    "reference": "CD8 clones or resting T cells in the helper comparisons",
+    "results": [
+      {
+        "observation": "clone-switching",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.cd4",
+        "target": "fn.switch-class",
+        "fit": "Input varied",
+        "observations": [
+          "clone-switching"
+        ],
+        "scope": "The helper comparison measures IgE production. The separate analysis of B cells starting with surface IgM addresses switching. A result in mixed B cells alone could also reflect survival of pre-existing producers."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd40-contact",
+    "family": "F06",
+    "title": "Can soluble CD40 compete for ligand binding to B cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Soluble CD40 competitor present",
+    "reference": "Binding without competitor",
+    "results": [
+      {
+        "observation": "cd40-contact",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd40l",
+        "target": "mol.cd40",
+        "fit": "Response measured",
+        "observations": [
+          "cd40-contact"
+        ],
+        "scope": "Binding of CD40 ligand was measured with and without a soluble CD40 competitor on a human B-cell line. Downstream antibody switching was outside the assay."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd40-complex",
+    "family": "F06",
+    "title": "Does the receptor recruit signaling proteins after ligand contact?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Cells given soluble CD40 ligand",
+    "reference": "Unstimulated cells",
+    "results": [
+      {
+        "observation": "cd40-complex",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd40l",
+        "target": "mol.cd40",
+        "fit": "Input varied",
+        "observations": [
+          "cd40-complex"
+        ],
+        "scope": "CD40 ligand was varied and assembly of signaling proteins on CD40 was measured. An intact activated T cell was absent."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "local-prostaglandin",
+    "family": "F14",
+    "title": "Did a local inflammatory signal increase prostaglandin release?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Fibroblasts stimulated with IL-1β",
+    "reference": "Control fibroblasts without that stimulus",
+    "results": [
+      {
+        "observation": "local-prostaglandin",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.trigger-inflammation",
+        "target": "mol.pge2",
+        "fit": "Input varied",
+        "observations": [
+          "local-prostaglandin"
+        ],
+        "scope": "An inflammatory cytokine was added and the local PGE₂ response measured. Other tissues can use different sources and timing."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "brain-binding",
+    "family": "F14",
+    "title": "Where could the investigators detect prostaglandin E₂ binding?",
+    "system": "Human tissue",
+    "design": "Sample groups",
+    "change": "Human hypothalamic tissue",
+    "reference": "Cerebellar tissue and putamen in the regional assay",
+    "results": [
+      {
+        "observation": "brain-binding",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.pge2",
+        "target": "site.hypothalamus",
+        "fit": "Response measured",
+        "observations": [
+          "brain-binding"
+        ],
+        "scope": "The human tissue study found hypothalamic binding. A later review agrees here but differs on a cerebellar comparison. The study did not measure fever."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "liver-complex-capture",
+    "family": "F07",
+    "title": "Where did model immune complexes bind in human liver?",
+    "system": "Human tissue",
+    "design": "Cell subsets",
+    "change": "Signal on Kupffer cells in liver tissue during recovery from acute hepatitis",
+    "reference": "Signal on hepatocyte membranes in the same tissue",
+    "results": [
+      {
+        "observation": "liver-complex-capture",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.kupffer",
+        "target": "fn.complex-disposal",
+        "fit": "Response measured",
+        "observations": [
+          "liver-complex-capture"
+        ],
+        "scope": "The study located complexes on human Kupffer cells and compared the staining with hepatocyte membranes. It measured binding in sections. The contribution to clearance in the circulation remains unknown."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "sinusoidal-sites",
+    "family": "F07",
+    "title": "Was capture confined to Kupffer cells?",
+    "system": "Human tissue",
+    "design": "Cell subsets",
+    "change": "Complex binding sites on Kupffer cells",
+    "reference": "Binding sites on the sinusoidal endothelium",
+    "results": [
+      {
+        "observation": "sinusoidal-sites",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.kupffer",
+        "target": "fn.complex-disposal",
+        "fit": "Related readout",
+        "observations": [
+          "sinusoidal-sites"
+        ],
+        "scope": "The human sections also implicated sinusoidal endothelium. This is a reason to avoid assigning an organ-level tracer result entirely to macrophages."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "progenitor-peak",
+    "family": "F01",
+    "title": "Did the circulating progenitor peak change with CXCR4 antagonism?",
+    "system": "People",
+    "design": "Randomized crossover",
+    "change": "Higher exposure to the CXCR4 antagonist plerixafor",
+    "reference": "Conventional exposure in the crossover trial",
+    "results": [
+      {
+        "observation": "progenitor-peak",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcr4",
+        "target": "fn.release-marrow",
+        "fit": "Input varied",
+        "observations": [
+          "progenitor-peak"
+        ],
+        "scope": "Varying a CXCR4 antagonist changed the peak mobilized CD34 count. It did not directly measure flux at the marrow surface."
+      }
+    ],
+    "see_also": [
+      "marrow-release"
+    ]
+  },
+  {
+    "id": "mast-tryptase",
+    "family": "F03",
+    "title": "How much tryptase appeared outside the mast cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Anti-IgE stimulus",
+    "reference": "Buffer control",
+    "results": [
+      {
+        "observation": "mast-tryptase",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.mast",
+        "target": "mol.tryptase",
+        "fit": "Response measured",
+        "observations": [
+          "mast-tryptase"
+        ],
+        "scope": "Identified human mast cells released tryptase during the assay. The stimulus differed between conditions and the cell lineage was fixed."
+      }
+    ],
+    "see_also": [
+      "mast-cell-response"
+    ]
+  },
+  {
+    "id": "dendritic-route",
+    "family": "F04",
+    "title": "How much label reached a draining node by each route?",
+    "system": "People",
+    "design": "Paired site controls",
+    "change": "Intradermal administration of labeled mature dendritic cells",
+    "reference": "Subcutaneous administration in the same patients",
+    "results": [
+      {
+        "observation": "dendritic-route",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.dc",
+        "target": "site.node",
+        "fit": "Response measured",
+        "observations": [
+          "dendritic-route"
+        ],
+        "scope": "The source was an administered dendritic cell population and the outcome was nodal label. Only the administration site varied."
+      },
+      {
+        "source": "site.lymphatic",
+        "target": "site.node",
+        "fit": "Response measured",
+        "observations": [
+          "dendritic-route"
+        ],
+        "scope": "The draining nodes accumulated label after peripheral administration by two routes. The route through individual afferent vessels was not imaged."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "peptide-contact",
+    "family": "F05",
+    "title": "Does the displayed peptide change binding by the same T-cell receptor?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "HLA-A2 presenting the ten-residue peptide",
+    "reference": "HLA-A2 presenting the nine-residue peptide",
+    "results": [
+      {
+        "observation": "peptide-contact",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.display",
+        "target": "mol.tcr",
+        "fit": "Input varied",
+        "observations": [
+          "peptide-contact"
+        ],
+        "scope": "The displayed peptide–HLA complex was varied and binding to each receptor measured. The assay did not assess cellular activation."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "target-discrimination",
+    "family": "F08",
+    "title": "Did primed cells respond equally to different target cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "HLA-A2-positive melanoma targets",
+    "reference": "HLA-A2-positive breast cancer targets and the donor’s own monocytes",
+    "results": [
+      {
+        "observation": "target-discrimination",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.recognize-cell",
+        "target": "fn.monitor-cellular",
+        "fit": "Response measured",
+        "observations": [
+          "target-discrimination"
+        ],
+        "scope": "The study compared the capacity to discriminate among cell targets. A controlled culture comparison cannot establish surveillance in a person."
+      },
+      {
+        "source": "fn.cross-present",
+        "target": "mol.mhci",
+        "fit": "Response measured",
+        "observations": [
+          "target-discrimination"
+        ],
+        "scope": "The priming antigen source lacked the class I type on the responding targets. The result is functional evidence of cross-priming. Target type, rather than the HLA allele alone, differed."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-receptor-diversity",
+    "family": "F06",
+    "title": "How many independent receptor families were represented at each site?",
+    "system": "Human samples",
+    "design": "Cell subsets",
+    "change": "Germinal center cells in the draining nodes",
+    "reference": "Blood memory B cells in the same study",
+    "results": [
+      {
+        "observation": "node-receptor-diversity",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.gc",
+        "target": "fn.select-clones",
+        "fit": "Response measured",
+        "observations": [
+          "node-receptor-diversity"
+        ],
+        "scope": "The investigators measured the composition of receptor families in germinal centers. The result cannot partition selection, proliferation and sampling."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "alpha-precursors",
+    "family": "F01",
+    "title": "Did the precursor pool expand with selective receptor blockade?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Selective antagonism of retinoic acid receptor alpha",
+    "reference": "Parallel cultures without the antagonist",
+    "results": [
+      {
+        "observation": "alpha-precursors",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.rara",
+        "target": "cell.hspc",
+        "fit": "Input varied",
+        "observations": [
+          "alpha-precursors"
+        ],
+        "scope": "The authors tested selective alpha antagonism separately. The larger donor series gives an approximate scale for expansion under either antagonist, without a precise alpha-specific mean."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "thymus-and-counts",
+    "family": "F01",
+    "title": "Did thymic markers and naive T-cell recovery move together?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Recombinant human growth hormone",
+    "reference": "Placebo",
+    "results": [
+      {
+        "observation": "thymus-density",
+        "direction": "Higher"
+      },
+      {
+        "observation": "thymus-circles",
+        "direction": "Higher"
+      },
+      {
+        "observation": "thymus-naive",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.thymic-output",
+        "target": "fn.rebuild-lymphocytes",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-circles",
+          "thymus-naive"
+        ],
+        "scope": "The trial measured a circulating marker of thymic output and naive cell recovery. The difference in the marker came without a clear difference in counts. It did not trace emigrating cells."
+      },
+      {
+        "source": "cell.thymocyte",
+        "target": "fn.thymic-output",
+        "fit": "Related readout",
+        "observations": [
+          "thymus-density"
+        ],
+        "scope": "The imaging change supplies organ context only. Individual thymocytes were not followed through selection."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tethered-mucus",
+    "family": "F02",
+    "title": "What happened to transport when mucus stayed attached to secretory cells?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Cultures exposed to IL-13",
+    "reference": "Unstimulated cultures from the same donors",
+    "results": [
+      {
+        "observation": "tethered-mucus",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.goblet",
+        "target": "fn.clear-surfaces",
+        "fit": "Response measured",
+        "observations": [
+          "tethered-mucus"
+        ],
+        "scope": "Transport was measured in human epithelium containing mucus-producing cells. Localization showed adhesion of the gel to these cells. The stimulus affected the epithelium as a whole."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-eotaxins",
+    "family": "F04",
+    "title": "Which cells accumulated at skin sites exposed to eotaxins?",
+    "system": "People",
+    "design": "Paired site controls",
+    "change": "Skin sites exposed to CCL11 or CCL24",
+    "reference": "Diluent control sites, with allergen as a positive control",
+    "results": [
+      {
+        "observation": "skin-eotaxin",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.respond-chemokine",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "skin-eotaxin"
+        ],
+        "scope": "The study compared local recruitment after chemokine exposure with control sites. A biopsy shows accumulation. It cannot trace directed movement or distinguish direct from indirect responses."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "endothelial-passage",
+    "family": "F04",
+    "title": "Did E-selectin blockade always limit passage across endothelium?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "E-selectin blockade",
+    "reference": "Migration without E-selectin blockade under the corresponding stimulation condition",
+    "results": [
+      {
+        "observation": "endothelial-passage",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.sele",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Input varied",
+        "observations": [
+          "endothelial-passage"
+        ],
+        "scope": "The contribution of E-selectin to measured passage depended on activation. The response could persist in its absence from the available adhesion pathways."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "transferrin-sites",
+    "family": "F14",
+    "title": "Did reticulocytes take up iron from both transferrin sites?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Iron carried at transferrin site A",
+    "reference": "Iron carried at site B on the same protein",
+    "results": [
+      {
+        "observation": "transferrin-sites",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.transferrin",
+        "target": "fn.incorporate-iron",
+        "fit": "Response measured",
+        "observations": [
+          "transferrin-sites"
+        ],
+        "scope": "Both iron pools were traced from transferrin into human reticulocytes. Uptake is one step toward iron use in the developing red cell."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd80-contacts",
+    "family": "F05",
+    "title": "How tightly did CD80 bind each receptor?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "CD80 binding to CD28",
+    "reference": "CD80 binding to CTLA-4",
+    "results": [
+      {
+        "observation": "cd80-contacts",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd80",
+        "target": "mol.cd28",
+        "fit": "Response measured",
+        "observations": [
+          "cd80-contacts"
+        ],
+        "scope": "CD28 binding was measured directly with soluble human CD80. The comparison varied the receptor."
+      },
+      {
+        "source": "mol.ctla4",
+        "target": "mol.cd80",
+        "fit": "Response measured",
+        "observations": [
+          "cd80-contacts"
+        ],
+        "scope": "The same ligand bound CTLA-4 in this assay. The measured constant belongs to the stated molecular format."
+      },
+      {
+        "source": "mol.ctla4",
+        "target": "mol.cd28",
+        "fit": "Related readout",
+        "observations": [
+          "cd80-contacts"
+        ],
+        "scope": "Separate binding measurements do not establish competition in a cell."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd86-contacts",
+    "family": "F05",
+    "title": "How did CD86 binding differ between the two receptors?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "CD86 binding to CD28",
+    "reference": "CD86 binding to CTLA-4",
+    "results": [
+      {
+        "observation": "cd86-contacts",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd86",
+        "target": "mol.cd28",
+        "fit": "Response measured",
+        "observations": [
+          "cd86-contacts"
+        ],
+        "scope": "The study measured CD86 binding to each human receptor. The CD28 result stands on its own. Binding strength cannot establish which receptor is engaged on a cell."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "checkpoint-alone",
+    "family": "F11",
+    "title": "Did CTLA-4 blockade increase division with a defined second signal?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Antibody blockade of CTLA-4",
+    "reference": "The same ligand-driven response without CTLA-4 blockade",
+    "results": [
+      {
+        "observation": "checkpoint-alone",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ctla4",
+        "target": "mol.cd28",
+        "fit": "Input varied",
+        "observations": [
+          "checkpoint-alone"
+        ],
+        "scope": "The investigators varied CTLA-4 availability in a response shown to require CD28. No enhancement of division was evident. The assay did not count occupied receptors."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "checkpoint-regulators",
+    "family": "F11",
+    "title": "What changed when regulatory T cells shared the presenting cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CTLA-4 blockade with regulatory T cells present",
+    "reference": "The same cocultures without blockade at lower dendritic cell numbers",
+    "results": [
+      {
+        "observation": "checkpoint-regulators",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ctla4",
+        "target": "mol.cd28",
+        "fit": "Input varied",
+        "observations": [
+          "checkpoint-regulators"
+        ],
+        "scope": "CTLA-4 blockade relieved suppression where dependence on CD28 ligands was most apparent. Bypassing the presenting cells gave a different result."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "regulate-self",
+    "family": "F11",
+    "title": "Did adding regulatory T cells restrain self-reactive cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Restoration of the CD4 and CD25 positive regulatory population",
+    "reference": "CD4 cultures depleted of that population",
+    "results": [
+      {
+        "observation": "regulate-self",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.treg",
+        "target": "fn.self-tolerance",
+        "fit": "Input varied",
+        "observations": [
+          "regulate-self"
+        ],
+        "scope": "Regulatory cells were removed and returned. Expansion of self-reactive cells was the outcome. This addresses peripheral regulation separately from selection in the thymus."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cr3-complex",
+    "family": "F07",
+    "title": "How tightly did the receptor bind the C3 fragment?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "The larger C3 fragment iC3b",
+    "reference": "Its isolated thioester domain C3d",
+    "results": [
+      {
+        "observation": "cr3-complex",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c3",
+        "target": "mol.cr3",
+        "fit": "Input varied",
+        "observations": [
+          "cr3-complex"
+        ],
+        "scope": "The ligand comparison measured recognition of a processed fragment of C3. It cannot be generalized to every form of C3."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "april-binding",
+    "family": "F10",
+    "title": "How did APRIL bind two human receptors?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "APRIL binding to BCMA",
+    "reference": "APRIL binding to TACI",
+    "results": [
+      {
+        "observation": "april-binding",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.april",
+        "target": "mol.bcma",
+        "fit": "Response measured",
+        "observations": [
+          "april-binding"
+        ],
+        "scope": "The assay directly measured binding of human APRIL to human BCMA. TACI was another binding partner in the comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "dendritic-interferon",
+    "family": "F03",
+    "title": "Did human plasmacytoid dendritic cells release interferon alpha?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "RNA-containing immune complexes present",
+    "reference": "Corresponding cultures without immune complexes",
+    "results": [
+      {
+        "observation": "dendritic-interferon",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.pdc",
+        "target": "mol.ifna",
+        "fit": "Response measured",
+        "observations": [
+          "dendritic-interferon"
+        ],
+        "scope": "Interferon alpha protein was measured outside isolated human plasmacytoid dendritic cells. The experiment varied the stimulus."
+      },
+      {
+        "source": "fn.release-mediators",
+        "target": "mol.ifna",
+        "fit": "Response measured",
+        "observations": [
+          "dendritic-interferon"
+        ],
+        "scope": "The readout is released protein. A transcriptional signature has a different interpretation."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "switch-junctions",
+    "family": "F06",
+    "title": "Did the DNA show class switching after CD40 ligand exposure?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Contact with cells displaying CD40 ligand",
+    "reference": "Contact with control cells displaying CD8, both conditions without added IL-4",
+    "results": [
+      {
+        "observation": "switch-junctions",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cd40l",
+        "target": "fn.switch-class",
+        "fit": "Input varied",
+        "observations": [
+          "switch-junctions"
+        ],
+        "scope": "The experiment compared CD40 ligand with a control surface protein. It detected the DNA products of switching in a human B-cell line."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "monocyte-maturation",
+    "family": "F10",
+    "title": "How did macrophage markers vary with culture conditions?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Monocytes cultured with human serum",
+    "reference": "Separate cultures with a macrophage growth factor or immunoglobulin in place of serum",
+    "results": [
+      {
+        "observation": "monocyte-maturation",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.monocyte",
+        "target": "cell.macrophage",
+        "fit": "Response measured",
+        "observations": [
+          "monocyte-maturation"
+        ],
+        "scope": "The starting population was blood monocytes. The authors measured surface markers on the macrophages that developed under each condition."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "prdm-plasma",
+    "family": "F09",
+    "title": "Did human B cells acquire a plasma cell phenotype after PRDM1 disruption?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "PRDM1 disruption",
+    "reference": "A parallel control without gene targeting",
+    "results": [
+      {
+        "observation": "prdm-plasma",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.prdm1",
+        "target": "cell.plasma",
+        "fit": "Input varied",
+        "observations": [
+          "prdm-plasma"
+        ],
+        "scope": "The investigators changed PRDM1 availability and counted the fraction of surviving B cells with the laboratory plasma cell phenotype."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "plasmablast-fate",
+    "family": "F09",
+    "title": "Did circulating plasmablasts acquire plasma cell markers?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Blockade of IL-6 alone or together with its receptor",
+    "reference": "Untreated cultures from the same case",
+    "results": [
+      {
+        "observation": "plasmablast-fate",
+        "direction": "Lower"
+      },
+      {
+        "observation": "plasmablast-secretion",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasmablast",
+        "target": "cell.plasma",
+        "fit": "Response measured",
+        "observations": [
+          "plasmablast-fate"
+        ],
+        "scope": "A circulating precursor population acquired the plasma cell phenotype. The intervention also affected survival."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "plasmablast-secretion"
+        ],
+        "scope": "Antibody release accompanied the appearance of plasma cells. This was secretion by the whole culture."
+      },
+      {
+        "source": "cell.plasmablast",
+        "target": "fn.secrete",
+        "fit": "Related readout",
+        "observations": [
+          "plasmablast-secretion"
+        ],
+        "scope": "A culture that began with plasmablasts can also contain plasma cells by the time secretion is measured."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "granzyme-target-death",
+    "family": "F08",
+    "title": "Did the target cells themselves die?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Granzyme B inhibitor condition",
+    "reference": "Parallel target cultures with natural killer cells and no inhibitor",
+    "results": [
+      {
+        "observation": "granzyme-target-death",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.gzmb",
+        "target": "fn.kill-cell",
+        "fit": "Input varied",
+        "observations": [
+          "granzyme-target-death"
+        ],
+        "scope": "Granzyme B activity was perturbed and target death was imaged. The reported contrast is specific to the necrotic category, separate from apoptotic death."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "wound-bed",
+    "family": "F12",
+    "title": "Did the surface grow back at the same rate over different wound beds?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "Wound beds containing dermal fibroblasts",
+    "reference": "Wound beds containing adipose-derived stromal cells and adipocytes",
+    "results": [
+      {
+        "observation": "wound-bed",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.fibroblast",
+        "target": "fn.replace-loss",
+        "fit": "Input varied",
+        "observations": [
+          "wound-bed"
+        ],
+        "scope": "The investigators varied wound bed composition and measured replacement of lost epithelium. They did not isolate a fibroblast-specific mechanism."
+      },
+      {
+        "source": "cell.epithelium",
+        "target": "fn.close",
+        "fit": "Response measured",
+        "observations": [
+          "wound-bed"
+        ],
+        "scope": "Tissue sections measured surface regrowth over two kinds of wound bed. They do not establish how well the regenerated barrier functioned."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "fibroblast-deposits",
+    "family": "F12",
+    "title": "Did fibroblasts deposit collagen outside the cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Normal skin fibroblasts exposed to ascorbate",
+    "reference": "Normal fibroblast cultures without that exposure",
+    "results": [
+      {
+        "observation": "fibroblast-deposits",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.fibroblast",
+        "target": "fn.replace-loss",
+        "fit": "Response measured",
+        "observations": [
+          "fibroblast-deposits"
+        ],
+        "scope": "Human fibroblasts deposited fibrillar matrix. This addresses one component of replacement. Restored tissue architecture requires a different measurement."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "naive-expansion",
+    "family": "F05",
+    "title": "How many antigen-binding cells emerged from naive T-cell cultures?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-15 present during antigen presentation",
+    "reference": "The same priming comparison without added IL-15",
+    "results": [
+      {
+        "observation": "naive-expansion",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.prime",
+        "target": "fn.expand",
+        "fit": "Response measured",
+        "observations": [
+          "naive-expansion"
+        ],
+        "scope": "Counts of cells binding the presented antigen followed priming under two conditions. The comparison changed cytokine support. It did not withhold priming."
+      },
+      {
+        "source": "cell.naive",
+        "target": "fn.expand",
+        "fit": "Response measured",
+        "observations": [
+          "naive-expansion"
+        ],
+        "scope": "Naive CD8 cells were the starting population. The assay measured the size of the responding population after priming."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "division-specificity",
+    "family": "F06",
+    "title": "Which receptors from dividing cells recognized the original stimulus?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Tetanus toxoid response",
+    "reference": "Proinsulin C-peptide response from the same donors",
+    "results": [
+      {
+        "observation": "division-specificity",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.select-clones",
+        "target": "fn.expand",
+        "fit": "Response measured",
+        "observations": [
+          "division-specificity"
+        ],
+        "scope": "The investigators tested receptor specificity among cells that divided. They found 30 of 43 validated receptors among the ten highest ranks within samples. Division alone overstates specific expansion."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tetanus-recall",
+    "family": "F10",
+    "title": "Which memory cells responded after a tetanus booster?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Tetanus toxoid in the recall assay",
+    "reference": "An unrelated recall antigen, purified protein derivative, in the same donors",
+    "results": [
+      {
+        "observation": "tetanus-recall",
+        "direction": "Higher"
+      },
+      {
+        "observation": "tetanus-cycling",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.memory-t",
+        "target": "fn.recall-t",
+        "fit": "Response measured",
+        "observations": [
+          "tetanus-recall"
+        ],
+        "scope": "The researchers characterized memory phenotypes within cells responding to a familiar antigen. The fractions describe the responders, not all circulating memory cells."
+      },
+      {
+        "source": "cell.cd4",
+        "target": "fn.recall-t",
+        "fit": "Response measured",
+        "observations": [
+          "tetanus-recall",
+          "tetanus-cycling"
+        ],
+        "scope": "CD4 responder populations were compared in matched blood samples. The panel also identified activation and cell-cycle markers."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "resident-skin-response",
+    "family": "F10",
+    "title": "Did resident T cells show early changes after nickel re-exposure?",
+    "system": "Human tissue",
+    "design": "Paired site controls",
+    "change": "Skin exposed to nickel",
+    "reference": "Skin exposed to diluent in the same participants at eight hours",
+    "results": [
+      {
+        "observation": "resident-skin-response",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "resident-skin-fraction",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.trm",
+        "target": "fn.tissue-memory",
+        "fit": "Response measured",
+        "observations": [
+          "resident-skin-response"
+        ],
+        "scope": "Resident skin T cells were assessed at an allergen recall site. The early transcriptional result was inconclusive about the contribution of those cells to later symptoms."
+      },
+      {
+        "source": "fn.retain-and-organize-cells-at-a-site",
+        "target": "cell.trm",
+        "fit": "Response measured",
+        "observations": [
+          "resident-skin-fraction"
+        ],
+        "scope": "The study measured the local population with a resident phenotype. It did not time the retention of individual cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "nickel-site-memory",
+    "family": "F10",
+    "title": "Did previous local exposure matter for the next skin reaction?",
+    "system": "People",
+    "design": "Paired site controls",
+    "change": "Previously exposed skin sites",
+    "reference": "Previously unexposed sites challenged with the same allergen",
+    "results": [
+      {
+        "observation": "nickel-site-memory",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.trm",
+        "target": "fn.tissue-memory",
+        "fit": "Related readout",
+        "observations": [
+          "nickel-site-memory"
+        ],
+        "scope": "The human result supports a difference between sites. It does not establish that resident cells caused it."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "supply-turnover",
+    "family": "F01",
+    "title": "Was the circulating neutrophil pool renewed more rapidly?",
+    "system": "People",
+    "design": "Assigned groups",
+    "change": "Higher G-CSF exposure",
+    "reference": "Untreated volunteers",
+    "results": [
+      {
+        "observation": "supply-turnover",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.maintain-neutrophil-supply",
+        "target": "fn.circulate",
+        "fit": "Response measured",
+        "observations": [
+          "supply-turnover"
+        ],
+        "scope": "This is an estimate of cells supplied per day in the circulating pool. Its denominator differs from a circulating count and from time spent maturing."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-recruitment",
+    "family": "F04",
+    "title": "Did faster production translate into greater local recruitment?",
+    "system": "People",
+    "design": "Assigned groups",
+    "change": "Higher G-CSF exposure",
+    "reference": "Untreated volunteers",
+    "results": [
+      {
+        "observation": "skin-recruitment",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.circulate",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "skin-recruitment"
+        ],
+        "scope": "The investigators measured recruitment at a local site during a blood kinetics study. The greater circulating supply did not guarantee greater accumulation in skin."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-removal",
+    "family": "F12",
+    "title": "Were fewer dying neutrophils left at the inflamed site?",
+    "system": "People",
+    "design": "Within person",
+    "change": "Skin challenge during losmapimod treatment",
+    "reference": "Challenge without the drug in the older volunteers",
+    "results": [
+      {
+        "observation": "skin-removal",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "skin-removal"
+        ],
+        "scope": "The human comparison measured persistence of dying neutrophils at an inflammatory site. Uptake was tested separately. The study does not measure the time until complete tissue recovery."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "phagocyte-uptake",
+    "family": "F07",
+    "title": "Did cells take up more material from dying neutrophils?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Phagocytes exposed to losmapimod",
+    "reference": "Paired samples without the drug",
+    "results": [
+      {
+        "observation": "phagocyte-uptake",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.phagocyte",
+        "target": "fn.efferocytosis",
+        "fit": "Response measured",
+        "observations": [
+          "phagocyte-uptake"
+        ],
+        "scope": "This assay measured the handling of dying cells directly in human phagocytes. It supplies a cellular comparison for the tissue study."
+      },
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Related readout",
+        "observations": [
+          "phagocyte-uptake"
+        ],
+        "scope": "The cellular endpoint complements the skin comparison. Time to resolution was outside the assay."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "brain-and-temperature",
+    "family": "F14",
+    "title": "Was a hypothalamic response accompanied by a rise in temperature?",
+    "system": "People",
+    "design": "Before and after",
+    "change": "Early inflammatory response",
+    "reference": "Pre-challenge baseline in the same volunteers",
+    "results": [
+      {
+        "observation": "brain-signal",
+        "direction": "Response detected"
+      },
+      {
+        "observation": "brain-temperature",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.hypothalamus",
+        "target": "fn.fever",
+        "fit": "Response measured",
+        "observations": [
+          "brain-signal",
+          "brain-temperature"
+        ],
+        "scope": "The same study measured hypothalamic signals and oral temperature. An inflammatory signal was detectable without a clear group temperature rise. Neither a thermoregulatory set point nor a causal brain effect was measured."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "affinity-reference",
+    "family": "F06",
+    "title": "How did binding compare with the inferred precursor form?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Antibodies representing post-vaccination memory cells",
+    "reference": "Antibodies representing inferred unmutated precursors of the same receptor class",
+    "results": [
+      {
+        "observation": "affinity-reference",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.affinity-maturation",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "affinity-reference"
+        ],
+        "scope": "The assay compared measured binding of antibody forms. The unmutated reference is reconstructed. The experiment does not follow a cell lineage through selection in a person."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "falciparum-kidney",
+    "family": "F12",
+    "title": "Did the early kidney marker improve during treatment for falciparum malaria?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Assignment to regular acetaminophen alongside antimalarial care",
+    "reference": "Antimalarial care without scheduled acetaminophen",
+    "results": [
+      {
+        "observation": "falciparum-creatinine",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.kidney",
+        "target": "fn.restore-organ",
+        "fit": "Response measured",
+        "observations": [
+          "falciparum-creatinine"
+        ],
+        "scope": "The outcome was the proportional fall in creatinine after 72 hours. A larger fall can reflect better filtration. Deaths limited repeat testing."
+      },
+      {
+        "source": "fn.limit-damage",
+        "target": "fn.disease-tolerance",
+        "fit": "Related readout",
+        "observations": [
+          "falciparum-creatinine"
+        ],
+        "scope": "Initial parasite counts differed numerically between arms (Table 2). Time to clearance did not clearly separate (Results, Outcomes). The kidney comparison did not hold infection burden constant."
+      }
+    ],
+    "see_also": [
+      "kidney-injury",
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "knowlesi-kidney",
+    "family": "F12",
+    "title": "Was the early kidney marker different across the whole knowlesi trial?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Assignment to regular acetaminophen alongside antimalarial care",
+    "reference": "Antimalarial care without scheduled acetaminophen",
+    "results": [
+      {
+        "observation": "knowlesi-creatinine",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.kidney",
+        "target": "fn.restore-organ",
+        "fit": "Response measured",
+        "observations": [
+          "knowlesi-creatinine"
+        ],
+        "scope": "The full study comparison of the fall in creatinine showed no clear difference. Analyses restricted to more severe disease answer a separate question."
+      },
+      {
+        "source": "fn.limit-damage",
+        "target": "fn.disease-tolerance",
+        "fit": "Related readout",
+        "observations": [
+          "knowlesi-creatinine"
+        ],
+        "scope": "Table 4 reports clearance times for 105 and 110 participants, fewer than in the kidney analysis. Median times were similar but other clearance measures differed. These results cannot establish equal burden."
+      }
+    ],
+    "see_also": [
+      "kidney-injury",
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "exit-signal",
+    "family": "F01",
+    "title": "Could mature human thymocytes move toward an exit signal?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Modulation of sphingosine-1-phosphate receptors",
+    "reference": "Untreated thymocytes responding to the same cue",
+    "results": [
+      {
+        "observation": "exit-signal",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.thymocyte",
+        "target": "fn.thymic-output",
+        "fit": "Response measured",
+        "observations": [
+          "exit-signal"
+        ],
+        "scope": "The study measured migration by mature thymocytes in response to an exit cue. The experiment stopped short of tracking exit from a living thymus."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "duodenal-tracers",
+    "family": "F02",
+    "title": "Did both tracers cross the intestinal lining more readily?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "TNF exposure in an interferon-conditioned model",
+    "reference": "Control layers in the same permeability experiment",
+    "results": [
+      {
+        "observation": "duodenal-enzyme",
+        "direction": "Higher"
+      },
+      {
+        "observation": "duodenal-dextran",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.enterocyte",
+        "target": "fn.maintain-intestinal-barrier",
+        "fit": "Response measured",
+        "observations": [
+          "duodenal-enzyme",
+          "duodenal-dextran"
+        ],
+        "scope": "The small-intestinal lining was tested with two tracers. The results depend on the measurement and do not identify the route of passage in people."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "adhesion-blockade",
+    "family": "F04",
+    "title": "Did human T cells remain attached to an ICAM-1 surface?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Inhibition of the LFA-1 integrin",
+    "reference": "Vehicle in the corresponding control cultures",
+    "results": [
+      {
+        "observation": "adhesion-blockade",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.integrin",
+        "target": "mol.icam1",
+        "fit": "Input varied",
+        "observations": [
+          "adhesion-blockade"
+        ],
+        "scope": "The experiment interrupted LFA-1 function and measured adhesion to an ICAM-1 surface. This contrast applies to one integrin and one assay surface."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "memory-plasmablasts",
+    "family": "F10",
+    "title": "Did memory B cells become plasmablasts under the added signal?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-21 with CD40 ligand",
+    "reference": "CD40 ligand alone",
+    "results": [
+      {
+        "observation": "memory-plasmablasts",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.memory-b",
+        "target": "cell.asc",
+        "fit": "Response measured",
+        "observations": [
+          "memory-plasmablasts"
+        ],
+        "scope": "The experiment began with sorted memory B cells and counted the fraction acquiring a plasmablast phenotype under two conditions. It did not measure secretion in each cell."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ilc-output",
+    "family": "F13",
+    "title": "Could blood-derived group 2 innate lymphoid cells release IL-5?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-33 exposure",
+    "reference": "Medium alone for blood-derived cells",
+    "results": [
+      {
+        "observation": "ilc-output",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.release-mediators",
+        "target": "mol.il5",
+        "fit": "Response measured",
+        "observations": [
+          "ilc-output"
+        ],
+        "scope": "The investigators measured the released protein in the fluid from a defined human blood cell population."
+      },
+      {
+        "source": "cell.ilc",
+        "target": "cell.eosinophil",
+        "fit": "Related readout",
+        "observations": [
+          "ilc-output"
+        ],
+        "scope": "The cytokine may help explain the connection. No eosinophil response was tested in this comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "epithelial-eotaxin",
+    "family": "F13",
+    "title": "Did all eotaxins rise together in airway cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-13 exposure",
+    "reference": "Vehicle-treated cultures",
+    "results": [
+      {
+        "observation": "epithelial-eotaxin",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.release-mediators",
+        "target": "mol.ccl11",
+        "fit": "Response measured",
+        "observations": [
+          "epithelial-eotaxin"
+        ],
+        "scope": "CCL11 was measured directly. A related chemokine changed under conditions that did not clearly increase CCL11."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "vaccine-il6",
+    "family": "F03",
+    "title": "Did a vaccine change circulating IL-6 compared with placebo?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Influenza vaccination",
+    "reference": "Placebo injection",
+    "results": [
+      {
+        "observation": "vaccine-il6",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.trigger-inflammation",
+        "target": "mol.il6",
+        "fit": "Response measured",
+        "observations": [
+          "vaccine-il6"
+        ],
+        "scope": "An assigned vaccine served as the perturbation. IL-6 was one measured component of a broader response."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "uptake-protein",
+    "family": "F12",
+    "title": "Did protein staining change after exposure to dying neutrophils?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Macrophage cultures exposed to dying neutrophils",
+    "reference": "Macrophage cultures alone",
+    "results": [
+      {
+        "observation": "uptake-peptide",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.efferocytosis",
+        "target": "mol.humanin",
+        "fit": "Response measured",
+        "observations": [
+          "uptake-peptide"
+        ],
+        "scope": "The protein panels compare exposure conditions. Signals from contact or material retained from the neutrophils could contribute independently of completed uptake."
+      },
+      {
+        "source": "cell.macrophage",
+        "target": "mol.humanin",
+        "fit": "Response measured",
+        "observations": [
+          "uptake-peptide"
+        ],
+        "scope": "Microscopy and immunoblotting show humanin-associated signal in the macrophage preparation. They cannot distinguish all related peptides."
+      },
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Related readout",
+        "observations": [
+          "uptake-peptide"
+        ],
+        "scope": "The researchers did not measure human tissue recovery in these panels."
+      }
+    ],
+    "see_also": [
+      "skin-resolution"
+    ]
+  },
+  {
+    "id": "glomerular-c5",
+    "family": "F07",
+    "title": "Did C5 blockade reduce terminal complement deposits on kidney endothelial cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Activated serum with eculizumab",
+    "reference": "The same activation condition without C5 blockade",
+    "results": [
+      {
+        "observation": "endoc5-deposit",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c5",
+        "target": "fn.terminal-complement",
+        "fit": "Input varied",
+        "observations": [
+          "endoc5-deposit"
+        ],
+        "scope": "The investigators blocked C5 and measured C5b–9 on human endothelial cells. The result concerns assembly on that surface."
+      }
+    ],
+    "see_also": [
+      "terminal-complement"
+    ]
+  },
+  {
+    "id": "alveolar-removal",
+    "family": "F12",
+    "title": "Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Alpha-1 antitrypsin in smoker-derived cultures",
+    "reference": "Untreated smoker-derived cultures",
+    "results": [
+      {
+        "observation": "alveolar-long",
+        "direction": "Higher"
+      },
+      {
+        "observation": "alveolar-short",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.alveolar",
+        "target": "fn.efferocytosis",
+        "fit": "Response measured",
+        "observations": [
+          "alveolar-short",
+          "alveolar-long"
+        ],
+        "scope": "Human alveolar macrophages took up apoptotic targets. The reported increase with supplementation appeared only at the longer exposure in these cells."
+      }
+    ],
+    "see_also": [
+      "skin-resolution"
+    ]
+  },
+  {
+    "id": "hepcidin-transcript",
+    "family": "F14",
+    "title": "Did IL-6 receptor blockade change hepcidin RNA in human liver cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Cytokines with tocilizumab",
+    "reference": "The same cytokines without receptor blockade",
+    "results": [
+      {
+        "observation": "hepcidin-transcript",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il6r",
+        "target": "mol.hepcidin",
+        "fit": "Input varied",
+        "observations": [
+          "hepcidin-transcript"
+        ],
+        "scope": "Blocking the IL-6 receptor lowered the hepcidin transcript response to a mixture of cytokines in cultured cells. The outcome is upstream of serum protein."
+      }
+    ],
+    "see_also": [
+      "iron-long"
+    ]
+  },
+  {
+    "id": "nk-signal",
+    "family": "F11",
+    "title": "Did IL-2 change a signal inside human natural killer cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Cells exposed to IL-2",
+    "reference": "Unstimulated cells",
+    "results": [
+      {
+        "observation": "nk-stat",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il2",
+        "target": "cell.nk",
+        "fit": "Input varied",
+        "observations": [
+          "nk-stat"
+        ],
+        "scope": "The authors varied IL-2 and read STAT5 phosphorylation in a defined NK subset. The cell fraction during treatment is a separate observation."
+      }
+    ],
+    "see_also": [
+      "nk-recovery"
+    ]
+  },
+  {
+    "id": "airway-pair",
+    "family": "F03",
+    "title": "Did eosinophils rise in sputum when airway ILC2 also increased?",
+    "system": "People",
+    "design": "Randomized crossover",
+    "change": "Allergen challenge",
+    "reference": "Diluent challenge in the same participants",
+    "results": [
+      {
+        "observation": "airway-pair",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.ilc",
+        "target": "cell.eosinophil",
+        "fit": "Response measured",
+        "observations": [
+          "airway-pair"
+        ],
+        "scope": "The authors measured both populations in sputum. The eosinophil comparison uses diluent as its reference. The simultaneous ILC2 response cannot show which cells caused the eosinophil increase."
+      }
+    ],
+    "see_also": [
+      "airway-cells"
+    ]
+  },
+  {
+    "id": "blood-spot-output",
+    "family": "F09",
+    "title": "Did blood plasmablasts still secrete IgG during MCL-1 inhibition?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Blood cells with an inhibitor of the survival protein MCL-1",
+    "reference": "Untreated or vehicle control normalized to 100%",
+    "results": [
+      {
+        "observation": "blood-spot-output",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasmablast",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "blood-spot-output"
+        ],
+        "scope": "The assay detected IgG secretion by a circulating population the authors identify as early plasmablasts. It cannot establish which cells were dividing."
+      },
+      {
+        "source": "cell.asc",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "blood-spot-output"
+        ],
+        "scope": "The investigators counted cells releasing IgG. The number of spots and the amount released per cell are different outcomes."
+      }
+    ],
+    "see_also": [
+      "secretion-persistence"
+    ]
+  },
+  {
+    "id": "marrow-spot-output",
+    "family": "F10",
+    "title": "How much IgG secretion remained detectable in a mature marrow subset?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Marrow population D with an inhibitor of MCL-1",
+    "reference": "Untreated or vehicle control normalized to 100%",
+    "results": [
+      {
+        "observation": "marrow-spot-output",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasma",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-spot-output"
+        ],
+        "scope": "The measurement counts marrow plasma cells with detectable IgG secretion under two conditions."
+      },
+      {
+        "source": "cell.llpc",
+        "target": "fn.persist",
+        "fit": "Related readout",
+        "observations": [
+          "marrow-spot-output"
+        ],
+        "scope": "The subset is enriched for long-lived cells. This assay does not track individual lifetimes or the persistence of antibody to a particular antigen."
+      }
+    ],
+    "see_also": [
+      "secretion-persistence"
+    ]
+  },
+  {
+    "id": "rescue-iron",
+    "family": "F14",
+    "title": "Did IL-6 inhibition change blood ferritin or hepcidin more than placebo?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Each of the three ziltivekimab groups in order of increasing assigned dose",
+    "reference": "The shared placebo group",
+    "results": [
+      {
+        "observation": "rescue-ferritin",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "rescue-hepcidin",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.acute-phase",
+        "target": "mol.ferritin",
+        "fit": "Response measured",
+        "observations": [
+          "rescue-ferritin"
+        ],
+        "scope": "The researchers measured ferritin during treatment directed at one inflammatory signal. No dose group separated clearly from placebo for this marker."
+      },
+      {
+        "source": "mol.il6",
+        "target": "mol.hepcidin",
+        "fit": "Input varied",
+        "observations": [
+          "rescue-hepcidin"
+        ],
+        "scope": "Ziltivekimab binds IL-6. The serum response was uncertain relative to placebo in this population. The result concerns the ligand, while tocilizumab targets the receptor."
+      }
+    ],
+    "see_also": [
+      "iron-long"
+    ]
+  },
+  {
+    "id": "central-cycling",
+    "family": "F10",
+    "title": "Did more central memory CD4 cells show a marker of cell cycling?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Recombinant human IL-7 groups pooled for the cycling comparison",
+    "reference": "Placebo",
+    "results": [
+      {
+        "observation": "central-cycling",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.expand",
+        "target": "cell.memory-t",
+        "fit": "Response measured",
+        "observations": [
+          "central-cycling"
+        ],
+        "scope": "The investigators measured a cycling marker in central memory cells. This can reflect division of existing memory cells as well as recruitment."
+      }
+    ],
+    "see_also": [
+      "cd4-restoration"
+    ]
+  },
+  {
+    "id": "central-number",
+    "family": "F10",
+    "title": "Did central memory CD4 cell counts stay higher after the early response?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "The two higher IL-7 dose groups shown separately",
+    "reference": "Placebo across cohorts",
+    "results": [
+      {
+        "observation": "central-number",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.expand",
+        "target": "cell.memory-t",
+        "fit": "Response measured",
+        "observations": [
+          "central-number"
+        ],
+        "scope": "Blood counts for a central memory subset remained elevated after the early cycling response. The study cannot tell which individual cells persisted."
+      },
+      {
+        "source": "fn.persist",
+        "target": "cell.tcm",
+        "fit": "Response measured",
+        "observations": [
+          "central-number"
+        ],
+        "scope": "The trial followed central memory cell counts. It did not establish persistence of a particular antigen response."
+      }
+    ],
+    "see_also": [
+      "cd4-restoration"
+    ]
+  },
+  {
+    "id": "ferritin-synthesis",
+    "family": "F14",
+    "title": "Did the ferritin protein and RNA responses agree in human liver cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "HepG2 cells exposed to IL-1β",
+    "reference": "Untreated HepG2 cells",
+    "results": [
+      {
+        "observation": "ferritin-synthesis",
+        "direction": "Higher"
+      },
+      {
+        "observation": "ferritin-transcript",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.acute-phase",
+        "target": "mol.ferritin",
+        "fit": "Response measured",
+        "observations": [
+          "ferritin-synthesis",
+          "ferritin-transcript"
+        ],
+        "scope": "The protein and RNA readouts diverged in the same cell line. A separate trial measured circulating ferritin."
+      }
+    ],
+    "see_also": [
+      "iron-long"
+    ]
+  },
+  {
+    "id": "class-wells",
+    "family": "F06",
+    "title": "Which antibody classes appeared in clones that began with surface IgM?",
+    "system": "Cell assays",
+    "design": "Cell subsets",
+    "change": "Cultures started with B cells selected for surface IgM",
+    "reference": "Cultures without this additional selection",
+    "results": [
+      {
+        "observation": "class-wells",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.cd4",
+        "target": "fn.switch-class",
+        "fit": "Response measured",
+        "observations": [
+          "class-wells"
+        ],
+        "scope": "Starting with cells bearing surface IgM gives evidence of switching to other classes during growth. The CD4 helper condition was shared across this table."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "adhesion-and-crossing",
+    "family": "F04",
+    "title": "Did fewer neutrophils attach, or did fewer cross after attaching?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "E-selectin blockade on the endothelial cells",
+    "reference": "The corresponding control without E-selectin blockade",
+    "results": [
+      {
+        "observation": "selectin-attachment",
+        "direction": "Lower"
+      },
+      {
+        "observation": "selectin-crossing",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.sele",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Input varied",
+        "observations": [
+          "selectin-attachment",
+          "selectin-crossing"
+        ],
+        "scope": "Blocking E-selectin reduced attachment to human endothelium. The fraction crossing among those already attached showed no clear difference. The two measures have different denominators."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "complement-biopsy",
+    "family": "F07",
+    "title": "Which cells accumulated around skin vessels after C5a?",
+    "system": "People",
+    "design": "Assigned groups",
+    "change": "Skin sites exposed to human C5a",
+    "reference": "Saline and other preparation control sites",
+    "results": [
+      {
+        "observation": "complement-biopsy",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.activate-complement",
+        "target": "fn.trigger-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "complement-biopsy"
+        ],
+        "scope": "A complement fragment was supplied directly and the authors examined local inflammation. The comparison does not test generation of the fragment in skin."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "iron-into-heme",
+    "family": "F14",
+    "title": "Did more iron associated with red cells mean more iron in heme?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Labeled iron carried by human transferrin",
+    "reference": "Labeled iron supplied as ferric chloride",
+    "results": [
+      {
+        "observation": "iron-cell-associated",
+        "direction": "Lower"
+      },
+      {
+        "observation": "iron-heme-share",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.transferrin",
+        "target": "fn.incorporate-iron",
+        "fit": "Input varied",
+        "observations": [
+          "iron-heme-share"
+        ],
+        "scope": "The authors varied the carrier form of the iron and measured its incorporation into heme. These measurements come from a single experiment in a red cell suspension."
+      },
+      {
+        "source": "fn.incorporate-iron",
+        "target": "cell.red",
+        "fit": "Related readout",
+        "observations": [
+          "iron-cell-associated",
+          "iron-heme-share"
+        ],
+        "scope": "This experiment began with red cells. It cannot quantify incorporation into newly circulating red cells in a person."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "recovery-and-output",
+    "family": "F01",
+    "title": "Did blood T-cell recovery track the thymic measurements?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Growth hormone added to antiretroviral therapy in year one",
+    "reference": "Continued antiretroviral therapy without growth hormone in year one",
+    "results": [
+      {
+        "observation": "recovery-scan",
+        "direction": "Higher"
+      },
+      {
+        "observation": "recovery-circles",
+        "direction": "Inconclusive"
+      },
+      {
+        "observation": "recovery-naive",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.thymic-output",
+        "target": "fn.rebuild-lymphocytes",
+        "fit": "Response measured",
+        "observations": [
+          "recovery-circles",
+          "recovery-naive"
+        ],
+        "scope": "The trial compared a proxy for new T-cell production and a blood count. Different subsets contributed, so the group changes cannot show that new output accounted for an individual’s recovery."
+      },
+      {
+        "source": "cell.thymocyte",
+        "target": "fn.thymic-output",
+        "fit": "Related readout",
+        "observations": [
+          "recovery-scan",
+          "recovery-circles"
+        ],
+        "scope": "An imaging change and a blood marker do not track individual developing cells leaving the thymus."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "marrow-thymus-origin",
+    "family": "F01",
+    "title": "Was the donor marker visible in the thymus when it was present in skin?",
+    "system": "Human tissue",
+    "design": "Paired sites",
+    "change": "Cells in thymic sections",
+    "reference": "Cells in skin sections from the same recipients",
+    "results": [
+      {
+        "observation": "marrow-thymus-origin",
+        "direction": "No response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.marrow",
+        "target": "site.thymus",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-thymus-origin"
+        ],
+        "scope": "Typing after a marrow graft looked for donor cells at the destination. This contrasts with the study of recipient cells entering a thymus graft. Neither comparison traces the entire route."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "transitional-markers",
+    "family": "F06",
+    "title": "Did more B cells acquire a mature phenotype, or did the marker become brighter?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "A TLR7/8 stimulus with IL-4",
+    "reference": "IL-4 alone",
+    "results": [
+      {
+        "observation": "transitional-high",
+        "direction": "Higher"
+      },
+      {
+        "observation": "transitional-intensity",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.transitional-b",
+        "target": "cell.naive-b",
+        "fit": "Response measured",
+        "observations": [
+          "transitional-high",
+          "transitional-intensity"
+        ],
+        "scope": "Starting with transitional cells, the study measured acquisition of a phenotype associated with mature naive B cells. The fraction and the staining intensity gave different answers."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-resolution-pair",
+    "family": "F12",
+    "title": "Did fewer neutrophils remain after local inflammation peaked?",
+    "system": "People",
+    "design": "Paired site controls",
+    "change": "A mixture of pro-resolving lipid mediators at an inflamed site",
+    "reference": "Saline at the inflamed site on the opposite forearm",
+    "results": [
+      {
+        "observation": "resolution-density",
+        "direction": "Lower"
+      },
+      {
+        "observation": "resolution-macrophages",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "resolution-cd163",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.skin",
+        "target": "fn.resolve-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "resolution-density",
+          "resolution-macrophages"
+        ],
+        "scope": "The comparison was made during the decline of a local response. It measured cell concentrations at two skin sites."
+      },
+      {
+        "source": "cell.neutrophil",
+        "target": "fn.resolve-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "resolution-density"
+        ],
+        "scope": "Concentration of neutrophils in recovered fluid is one measure of residual inflammation. It does not give the total number of cells in skin."
+      },
+      {
+        "source": "cell.neutrophil",
+        "target": "site.skin",
+        "fit": "Response measured",
+        "observations": [
+          "resolution-density"
+        ],
+        "scope": "The plot uses neutrophils per milliliter. Other studies of the same site report percentages using all recovered cells as the denominator."
+      },
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Related readout",
+        "observations": [
+          "resolution-density",
+          "resolution-cd163"
+        ],
+        "scope": "The route of removal is unknown. This study counted residual neutrophils without identifying dying cells or measuring uptake. CD163 showed no clear difference."
+      },
+      {
+        "source": "cell.macrophage",
+        "target": "fn.efferocytosis",
+        "fit": "Related readout",
+        "observations": [
+          "resolution-cd163"
+        ],
+        "scope": "CD163 expression gives no count of dying cells taken up by macrophages."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lc-skin-division",
+    "family": "F05",
+    "title": "Did adding Langerhans cells change how many skin T cells divided?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Skin T cells with Langerhans cells from the same person",
+    "reference": "Skin T cells alone",
+    "results": [
+      {
+        "observation": "lc-skin-division",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.langerhans",
+        "target": "cell.t",
+        "fit": "Input varied",
+        "observations": [
+          "lc-skin-division"
+        ],
+        "scope": "Adding the donor’s own Langerhans cells increased the fraction of skin T cells that divided. The response occurred without added antigen and does not identify a particular antigen."
+      }
+    ],
+    "see_also": [
+      "skin-presentation"
+    ]
+  },
+  {
+    "id": "skin-chemokine-counts",
+    "family": "F04",
+    "title": "Did eosinophils and neutrophils accumulate together in skin?",
+    "system": "People",
+    "design": "Assigned groups",
+    "change": "Skin sites exposed to CCL5, also called RANTES",
+    "reference": "Saline control sites, available for a subset of participants",
+    "results": [
+      {
+        "observation": "skin-chemokine-eosinophils",
+        "direction": "Higher"
+      },
+      {
+        "observation": "skin-chemokine-neutrophils",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.respond-chemokine",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "skin-chemokine-eosinophils",
+          "skin-chemokine-neutrophils"
+        ],
+        "scope": "The study compared densities at exposed and control sites and found different patterns for two cell types. It varied the chemokine, without isolating a cell’s ability to follow it."
+      },
+      {
+        "source": "site.skin",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "skin-chemokine-eosinophils",
+          "skin-chemokine-neutrophils"
+        ],
+        "scope": "Biopsies measured tissue accumulation. The number present reflects several processes, including entry and how long the cells remain."
+      }
+    ],
+    "see_also": [
+      "local-signals"
+    ]
+  },
+  {
+    "id": "cxcl12-isoform-binding",
+    "family": "F01",
+    "title": "Did the two CXCL12 isoforms differ in receptor binding?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CXCL12γ as the competing ligand",
+    "reference": "CXCL12α as the competing ligand",
+    "results": [
+      {
+        "observation": "cxcl12-isoform-binding",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl12",
+        "target": "mol.cxcr4",
+        "fit": "Input varied",
+        "observations": [
+          "cxcl12-isoform-binding"
+        ],
+        "scope": "The investigators compared two naturally occurring forms of the chemokine in a receptor binding assay. The overlap in the reported intervals does not establish equivalent signaling."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cxcl12-b-cell-surface",
+    "family": "F01",
+    "title": "Did the two CXCL12 isoforms change surface CXCR4 differently on B cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CXCL12γ",
+    "reference": "CXCL12α",
+    "results": [
+      {
+        "observation": "cxcl12-b-cell-surface",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl12",
+        "target": "mol.cxcr4",
+        "fit": "Related readout",
+        "observations": [
+          "cxcl12-b-cell-surface"
+        ],
+        "scope": "The primary B-cell experiment measured receptor remaining on the surface. The separate competition experiment in Figure 1B addresses binding directly."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "switch-classes-rna",
+    "family": "F09",
+    "title": "Did two antibody classes show the same sign of recent switching?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-21 in the activated B-cell cultures",
+    "reference": "The same background activation without added cytokine in Figure 4",
+    "results": [
+      {
+        "observation": "switch-rna-aid",
+        "direction": "Higher"
+      },
+      {
+        "observation": "switch-rna-igg",
+        "direction": "Higher"
+      },
+      {
+        "observation": "switch-rna-iga",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.aid",
+        "target": "fn.switch-class",
+        "fit": "Response measured",
+        "observations": [
+          "switch-rna-igg",
+          "switch-rna-iga"
+        ],
+        "scope": "The same comparison measured AICDA RNA and products of recent switching. IgG and IgA gave different answers. The intervention did not isolate the contribution of AID."
+      },
+      {
+        "source": "mol.il21",
+        "target": "mol.il21r",
+        "fit": "Related readout",
+        "observations": [
+          "switch-rna-aid"
+        ],
+        "scope": "AICDA expression is a downstream readout after IL-21 exposure. The experiment did not measure receptor binding or vary the receptor."
+      },
+      {
+        "source": "mol.il21",
+        "target": "fn.switch-class",
+        "fit": "Input varied",
+        "observations": [
+          "switch-rna-igg",
+          "switch-rna-iga"
+        ],
+        "scope": "With IL-21, the signal for recent switching to IgG rose without a clear increase in the corresponding IgA signal. This comparison uses activated naive B cells."
+      }
+    ],
+    "see_also": [
+      "switch-selection"
+    ]
+  },
+  {
+    "id": "switch-rna-april",
+    "family": "F09",
+    "title": "Did the IgA switch signal change with IL-21 when both groups received APRIL?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-21 with APRIL",
+    "reference": "APRIL without IL-21 on the same background",
+    "results": [
+      {
+        "observation": "switch-with-april-aid",
+        "direction": "Higher"
+      },
+      {
+        "observation": "switch-with-april-iga",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.aid",
+        "target": "fn.switch-class",
+        "fit": "Response measured",
+        "observations": [
+          "switch-with-april-iga"
+        ],
+        "scope": "The report measured AICDA and a transcript associated with recent switching in the same set of conditions. Their agreement cannot isolate AID activity."
+      },
+      {
+        "source": "mol.il21",
+        "target": "mol.il21r",
+        "fit": "Related readout",
+        "observations": [
+          "switch-with-april-aid"
+        ],
+        "scope": "An RNA response in cells exposed to IL-21 cannot by itself identify the receptor pathway. The study also measured a switch circle transcript."
+      },
+      {
+        "source": "mol.il21",
+        "target": "fn.switch-class",
+        "fit": "Input varied",
+        "observations": [
+          "switch-with-april-iga"
+        ],
+        "scope": "The two groups differed in IL-21 with APRIL present in both. The direction is from plotted means in a small series."
+      }
+    ],
+    "see_also": [
+      "switch-selection"
+    ]
+  },
+  {
+    "id": "lymphatic-crossing",
+    "family": "F04",
+    "title": "How many dendritic cells crossed the lymphatic endothelium?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CD112 blockade on the cells in the migration assay",
+    "reference": "Isotype control antibodies",
+    "results": [
+      {
+        "observation": "lymphatic-crossing",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.lymphatic",
+        "target": "fn.circulate",
+        "fit": "Response measured",
+        "observations": [
+          "lymphatic-crossing"
+        ],
+        "scope": "The investigators counted cells crossing human lymphatic endothelium, one step in cell traffic. The measurement ends before entry into a draining node or return to blood."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lymphatic-emigration",
+    "family": "F04",
+    "title": "Did fewer dendritic cells also leave the skin samples?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "CD112 blockade in human skin samples",
+    "reference": "Control medium or isotype control as defined in Figure 5H",
+    "results": [
+      {
+        "observation": "lymphatic-emigration",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.lymphatic",
+        "target": "fn.circulate",
+        "fit": "Related readout",
+        "observations": [
+          "lymphatic-emigration"
+        ],
+        "scope": "The tissue comparison measures exit from skin. It cannot identify the route. The separate endothelial comparison counts cells crossing a lymphatic barrier."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "duct-lymphocyte-groups",
+    "family": "F04",
+    "title": "Did blood counts and T-cell percentages give the same answer?",
+    "system": "People",
+    "design": "Groups as treated",
+    "change": "Patients reported in the thoracic duct ligation group",
+    "reference": "Patients reported in the nonligation group",
+    "results": [
+      {
+        "observation": "duct-lymphocytes",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "duct-t-share",
+        "direction": "Lower"
+      },
+      {
+        "observation": "duct-cd4-share",
+        "direction": "Lower"
+      },
+      {
+        "observation": "duct-cd8-share",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.lymphatic",
+        "target": "fn.circulate",
+        "fit": "Related readout",
+        "observations": [
+          "duct-lymphocytes",
+          "duct-t-share",
+          "duct-cd4-share",
+          "duct-cd8-share"
+        ],
+        "scope": "The published group descriptions conflict. The blood percentages moved in different directions and the total count showed no clear difference. These data cannot establish how many cells returned in lymph."
+      }
+    ],
+    "see_also": [
+      "circulating-lymphocytes"
+    ]
+  },
+  {
+    "id": "lung-protein-cleavage",
+    "family": "F07",
+    "title": "How quickly did lung macrophages break down two engulfed proteins?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Macrophages exposed to TGF-β",
+    "reference": "Untreated macrophages",
+    "results": [
+      {
+        "observation": "lung-collagen-cleavage",
+        "direction": "Lower"
+      },
+      {
+        "observation": "lung-albumin-cleavage",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.engulf",
+        "target": "fn.process",
+        "fit": "Response measured",
+        "observations": [
+          "lung-collagen-cleavage",
+          "lung-albumin-cleavage"
+        ],
+        "scope": "The investigators measured protein cleavage after uptake and varied TGF-β exposure. They did not vary uptake itself or measure which peptides were displayed on HLA."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-receptor-class",
+    "family": "F06",
+    "title": "How often did a specific B-cell receptor class appear in germinal centers?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Each vaccine cohort considered separately",
+    "reference": "Pooled placebo recipients with a node result at the same visit",
+    "results": [
+      {
+        "observation": "node-class-lower-3",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "node-class-higher-3",
+        "direction": "Higher"
+      },
+      {
+        "observation": "node-class-lower-11",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "node-class-higher-11",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.gc",
+        "target": "fn.select-clones",
+        "fit": "Response measured",
+        "observations": [
+          "node-class-lower-3",
+          "node-class-higher-3",
+          "node-class-lower-11",
+          "node-class-higher-11"
+        ],
+        "scope": "The study counted participants with a sequence-defined receptor class in germinal center B cells. Detection was higher than placebo in one cohort and inconclusive in the other. Several clones can share the class. The test cannot separate recruitment, proliferation and selection within a germinal center."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-class-share",
+    "family": "F06",
+    "title": "Among people with detectable cells, what share of the sample met the receptor criteria?",
+    "system": "Human samples",
+    "design": "Sample groups",
+    "change": "Lower dose cohort with detectable cells",
+    "reference": "Higher dose cohort with detectable cells",
+    "results": [
+      {
+        "observation": "node-share-first",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "node-share-second",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.gc",
+        "target": "fn.select-clones",
+        "fit": "Response measured",
+        "observations": [
+          "node-share-first",
+          "node-share-second"
+        ],
+        "scope": "These medians describe the representation of a receptor class within positive node samples. A higher share of participants with detectable cells can coexist with a lower median fraction among responders. Neither measurement tracks the fate of a single clone."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "fibroblast-repair",
+    "family": "F12",
+    "title": "Did factors released after dying cells were cleared affect closure of a gap?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Factors released by human macrophages after they engulfed dying cells",
+    "reference": "Culture medium alone for cells from the same tissue category",
+    "results": [
+      {
+        "observation": "colon-gap-control",
+        "direction": "Higher"
+      },
+      {
+        "observation": "colon-gap-inflamed",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.fibroblast",
+        "target": "fn.close",
+        "fit": "Response measured",
+        "observations": [
+          "colon-gap-control",
+          "colon-gap-inflamed"
+        ],
+        "scope": "The study measured closure of a gap in a human fibroblast layer. The culture contained no epithelial layer. Barrier function and restoration of tissue structure were outside this assay."
+      },
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Related readout",
+        "observations": [
+          "colon-gap-control",
+          "colon-gap-inflamed"
+        ],
+        "scope": "The mixture came from macrophages that had taken up dying cells. The study compared it with medium, without a matched secretion sample from macrophages before uptake. Fibroblast movement and growth do not measure how fast inflammation ends."
+      },
+      {
+        "source": "cell.fibroblast",
+        "target": "fn.replace-loss",
+        "fit": "Related readout",
+        "observations": [
+          "colon-gap-control",
+          "colon-gap-inflamed"
+        ],
+        "scope": "Gap closure measures coverage of an area. It cannot establish a gain in tissue mass or replacement of extracellular matrix."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "thymus-antibody-output",
+    "family": "F10",
+    "title": "Did production of a specific antibody persist when plasma cell numbers fell?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Bortezomib exposure in the human cell comparison",
+    "reference": "No study drug in control cultures from the same donors",
+    "results": [
+      {
+        "observation": "thymus-pc-survival",
+        "direction": "Lower"
+      },
+      {
+        "observation": "thymus-specific-output",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.llpc",
+        "target": "fn.persist",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-specific-output"
+        ],
+        "scope": "The study followed continued secretion of a specific autoantibody by thymus cultures containing persistent plasma cells. Drug exposure affected several cell types. The experiment cannot establish the lifetime of a cell or the duration of a circulating antibody response."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "cell.llpc",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-pc-survival"
+        ],
+        "scope": "The authors counted plasma cells still present after two weeks in human tissue cultures. The count identifies surviving cells without tracking the lifespan of each one."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-specific-output"
+        ],
+        "scope": "Secretion refers to antibody released per day by the mixed culture. Less secretion could reflect fewer surviving cells or a change in release per cell."
+      }
+    ],
+    "see_also": [
+      "secretion-persistence"
+    ]
+  },
+  {
+    "id": "thymus-secretion-series",
+    "family": "F10",
+    "title": "Did the antibody result depend on which treatment was compared?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Separate ixazomib and dexamethasone conditions",
+    "reference": "Untreated cells from the same donors",
+    "results": [
+      {
+        "observation": "thymus-ixazomib",
+        "direction": "Lower"
+      },
+      {
+        "observation": "thymus-dexamethasone",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.llpc",
+        "target": "fn.persist",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-ixazomib",
+          "thymus-dexamethasone"
+        ],
+        "scope": "Persistent release of the same antibody under different conditions is a short-term culture outcome. The five donors appear in the earlier report. Three contributed to its cell counts. The two secretion time courses shown here involve different donors."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "fn.secrete",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-ixazomib",
+          "thymus-dexamethasone"
+        ],
+        "scope": "The values are secretion rates relative to the same donor’s untreated culture. The cell survival panel has a smaller denominator."
+      }
+    ],
+    "see_also": [
+      "secretion-persistence"
+    ]
+  },
+  {
+    "id": "fever-with-imaging",
+    "family": "F14",
+    "title": "Was fever reported during a placebo-controlled brain imaging study?",
+    "system": "People",
+    "design": "Placebo control",
+    "change": "Experimental inflammatory stimulus",
+    "reference": "Saline placebo",
+    "results": [
+      {
+        "observation": "pet-fever",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.hypothalamus",
+        "target": "fn.fever",
+        "fit": "Response measured",
+        "observations": [
+          "pet-fever"
+        ],
+        "scope": "A conference abstract reports fever versus saline and describes hypothalamic blood flow in the same human study. It gives no separate placebo contrast for that region, person-level association or evidence that the hypothalamus caused the fever."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "early-baff-viability",
+    "family": "F06",
+    "title": "Did BAFF alone improve short-term survival of early transitional B cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Soluble BAFF alone",
+    "reference": "Medium alone",
+    "results": [
+      {
+        "observation": "baff-day-one",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.baff",
+        "target": "cell.transitional-b",
+        "fit": "Input varied",
+        "observations": [
+          "baff-day-one"
+        ],
+        "scope": "The investigators compared BAFF alone with medium in sorted human T1 cells. The first-day result was inconclusive. It leaves open what happens in later subsets or at other times."
+      }
+    ],
+    "see_also": [
+      "baff-subsets"
+    ]
+  },
+  {
+    "id": "il5-asthma-trial",
+    "family": "F03",
+    "title": "How did eosinophils change in blood and sputum in refractory asthma?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "IL-5 blockade with mepolizumab",
+    "reference": "Placebo in refractory asthma",
+    "results": [
+      {
+        "observation": "haldar-blood",
+        "direction": "Lower"
+      },
+      {
+        "observation": "haldar-sputum",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il5",
+        "target": "cell.eosinophil",
+        "fit": "Input varied",
+        "observations": [
+          "haldar-blood",
+          "haldar-sputum"
+        ],
+        "scope": "The trial compared IL-5 blockade with placebo. Eosinophils fell in both sampled compartments. The estimates use different denominators and do not test a difference between compartments."
+      },
+      {
+        "source": "cell.eosinophil",
+        "target": "site.blood",
+        "fit": "Response measured",
+        "observations": [
+          "haldar-blood"
+        ],
+        "scope": "The blood measurement is a cell count relative to baseline."
+      },
+      {
+        "source": "cell.eosinophil",
+        "target": "site.airway",
+        "fit": "Response measured",
+        "observations": [
+          "haldar-sputum"
+        ],
+        "scope": "The airway measurement is the share of eosinophils in sputum. It gives no absolute tissue count."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "nasal-resolution",
+    "family": "F12",
+    "title": "Were dying eosinophils detectable as nasal inflammation subsided?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Nasal budesonide in the second period",
+    "reference": "Nasal placebo in the second period",
+    "results": [
+      {
+        "observation": "nasal-apoptotic",
+        "direction": "No response detected"
+      },
+      {
+        "observation": "nasal-tissue-total",
+        "direction": "Lower"
+      },
+      {
+        "observation": "nasal-tissue-lining",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "nasal-tissue-below",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.efferocytosis",
+        "target": "fn.resolve-inflammation",
+        "fit": "Response measured",
+        "observations": [
+          "nasal-apoptotic"
+        ],
+        "scope": "The study looked for dying eosinophils during early resolution and found none in either group. Treatment began before exposure ended. Fewer cells may have arrived. The single biopsy visit cannot show that phagocytes cleared cells faster or that the tissue recovered sooner."
+      },
+      {
+        "source": "cell.eosinophil",
+        "target": "site.airway",
+        "fit": "Response measured",
+        "observations": [
+          "nasal-tissue-total",
+          "nasal-tissue-lining",
+          "nasal-tissue-below"
+        ],
+        "scope": "The comparison concerns the nose. The whole biopsy and the two anatomical layers have different denominators. The smaller tissue count does not demonstrate clearance."
+      }
+    ],
+    "see_also": [
+      "skin-resolution",
+      "allergen-time"
+    ]
+  },
+  {
+    "id": "precursor-sources",
+    "family": "F01",
+    "title": "Was crossing the vessel lining specific to cells from marrow?",
+    "system": "Cell assays",
+    "design": "Sample groups",
+    "change": "CD34-positive cells from marrow",
+    "reference": "The other cell sources in the same model",
+    "results": [
+      {
+        "observation": "precursor-crossing",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.marrow",
+        "target": "site.thymus",
+        "fit": "Related readout",
+        "observations": [
+          "precursor-crossing"
+        ],
+        "scope": "Marrow cells crossed an endothelial boundary. The experiment did not show that they reached or populated the thymus."
+      },
+      {
+        "source": "cell.endothelium",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "precursor-crossing"
+        ],
+        "scope": "The authors counted precursor cells on either side of a human vessel lining. They did not count cells in an intact organ."
+      }
+    ],
+    "see_also": [
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "thymic-stroma-crossing",
+    "family": "F04",
+    "title": "Did supporting cells from the thymus change precursor movement?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Thymic epithelial and interstitial cells present",
+    "reference": "No thymic supporting cells",
+    "results": [
+      {
+        "observation": "stroma-precursor-crossing",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.marrow",
+        "target": "site.thymus",
+        "fit": "Related readout",
+        "observations": [
+          "stroma-precursor-crossing"
+        ],
+        "scope": "The controlled comparison involved thymic supporting cells but the precursors came from fetal liver. The study does not connect marrow origin to thymic entry under controlled conditions."
+      },
+      {
+        "source": "cell.endothelium",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Response measured",
+        "observations": [
+          "stroma-precursor-crossing"
+        ],
+        "scope": "Crossing a vessel lining was measured directly in this human cell model. Entry into an intact organ and later T-cell development were outside this comparison."
+      }
+    ],
+    "see_also": [
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "thymus-self-response",
+    "family": "F01",
+    "title": "Could selected thymus cells still respond to a natural self peptide?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Target cells presenting the natural Melan-A self peptide",
+    "reference": "The same target line with an unrelated control peptide",
+    "results": [
+      {
+        "observation": "thymus-self-lysis",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.select-thymus",
+        "target": "fn.self-tolerance",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-self-lysis"
+        ],
+        "scope": "The comparison shows residual capacity to respond to a self peptide after expansion of selected thymocytes from one donor. It cannot tell how many self-reactive cells were deleted, left the thymus or caused disease."
+      },
+      {
+        "source": "fn.recognize-cell",
+        "target": "fn.kill-cell",
+        "fit": "Response measured",
+        "observations": [
+          "thymus-self-lysis"
+        ],
+        "scope": "Lysis was measured on the same target line with different peptides. The binding result came from a broader population. The two outcomes have different denominators."
+      }
+    ],
+    "see_also": [
+      "central-tolerance"
     ]
   }
 ]

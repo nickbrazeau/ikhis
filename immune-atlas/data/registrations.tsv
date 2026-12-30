@@ -2,8 +2,11 @@ id	name	eligibility	sites
 DRKS00010050	MSC · Mid-German Sepsis Cohort	From 18 Years	Germany
 EUDRACT-2007-004367-22	D2306 · Long-term canakinumab follow-up in cryopyrin-associated periodic syndromes	From 4 Years in the French record	Multi-country
 EUDRACT-2008-000367-42	ZOE-50 · Prevention of zoster from age 50	From 50 Years	Multi-country
+EUDRACT-2008-005526-37	Healthy volunteer inflammatory responses · number reported in the skin study	-	Belgium
 EUDRACT-2009-011235-12	GAP · Grazax Asthma Prevention	5 Years – 12 Years	Multi-country
+EUDRACT-2009-011742-26	Humoral and cellular responses after tetanus and diphtheria booster vaccination	25 to 40 years or over 60 under separate prior vaccination criteria	Austria
 EUDRACT-2009-015791-94	ZOE-70 · Prevention of zoster from age 70	From 70 Years	Multi-country
+EUDRACT-2009-016579-31	Infant memory after alternative meningococcal conjugate vaccine schedules	6 to 12 weeks at enrollment in the published substudy	Multi-country
 EUDRACT-2010-020150-34	V212-001 · Zoster after autologous transplantation	From 18 Years	-
 EUDRACT-2010-021430-64	TRACTISS · Rituximab for primary Sjögren disease	18 Years – 80 Years	United Kingdom
 EUDRACT-2010-023156-89	V212-011 · Zoster in adults with cancer	From 18 Years	-
@@ -18,8 +21,10 @@ EUDRACT-2014-001372-66	Tacrolimus monotherapy in kidney transplant recipients at
 EUDRACT-2015-000939-33	VARSITY · Vedolizumab and adalimumab for ulcerative colitis	18 Years – 85 Years	Multi-country
 EUDRACT-2015-004257-41	PALISADE · Oral immunotherapy for peanut allergy	4 Years – 55 Years	Multi-country
 EUDRACT-2015-004458-16	LIBERTY AD ADOL · Adolescent atopic dermatitis	12 Years – 17 Years	Multi-country
+EUDRACT-2016-002011-18	Tdap booster and circulating immune cells in adults	-	-
 EUDRACT-2016-002918-43	STARDUST · Maintenance strategies in Crohn’s disease	From 18 Years	Multi-country
 EUDRACT-2016-004997-16	LIBERTY AD PEDS · Childhood atopic dermatitis with topical therapy	6 Years – 11 Years	Multi-country
+EUDRACT-2017-003395-31	VIT-2763 · First clinical study of ferroportin inhibition	18 to 65 years	Netherlands
 EUDRACT-2018-002069-21	CASCADE · Tezepelumab and airway inflammation in adults with uncontrolled asthma	18 Years – 75 Years	Multi-country
 EUDRACT-2019-000560-22	MATIC · House dust mite allergy in children	5 Years – 11 Years	Multi-country
 EUDRACT-2019-000598-22	TraSki · Effects of tralokinumab on skin barrier function in atopic dermatitis	From 18 Years	Germany
@@ -30,6 +35,7 @@ ISRCTN10980107	PHOSP-COVID · Outcomes after hospital admission for COVID-19	Fro
 ISRCTN11466448	REGAIN · Physical and mental health rehabilitation after COVID-19	From 18 Years	United Kingdom
 ISRCTN12680338	ALTO · Long-term follow-up of APIPPRA	18 Years – 100 Years	United Kingdom and Netherlands
 ISRCTN14197181	The impact of pausing BTKi therapy and responsiveness of vaccination in blood cancer patients: A randomised controlled study – the IMPROVE study	-	-
+ISRCTN16847938	Selnoflast in active ulcerative colitis	18 to 75 Years	Germany
 ISRCTN18256843	Pulmonary rehabilitation after treatment for tuberculosis	From 18 Years	Uganda
 ISRCTN44723643	COSTOP · Follow-up after stopping cotrimoxazole in adults receiving antiretroviral therapy	18 Years – 59 Years	Uganda
 ISRCTN45176516	CLARITY IBD · Infection and antibody responses during biologic treatment	From 5 Years	United Kingdom
@@ -37,6 +43,7 @@ ISRCTN46017566	APIPPRA · Abatacept before clinical rheumatoid arthritis	From 18
 ISRCTN61744782	SMOOTH · Primary care after severe sepsis or septic shock	Adults	Germany
 ISRCTN65360827	TRACTISS · Rituximab for primary Sjögren disease	18 Years – 80 Years	United Kingdom
 ISRCTN71603869	STAMP · Tuberculosis screening and mortality in adults with HIV admitted to hospital	From 18 Years	Malawi and South Africa
+ISRCTN75169762	Mepolizumab and exacerbation frequency in refractory eosinophilic asthma	Adults	United Kingdom
 ISRCTN89727873	Malaria prevention in children after hospital discharge	4 Months – 59 Months	Malawi and United Kingdom
 NCT00004978	An International Study to Evaluate Recombinant Interleukin-2 in HIV Positive Patients Taking Anti-retroviral Therapy	From 18 Years	Multi-country
 NCT00006400	Hydroxyurea to Prevent Organ Damage in Children With Sickle Cell Anemia	9 Months – 18 Months	United States
@@ -56,6 +63,8 @@ NCT00252915	Reconstruction of Monocytic Immunocompetence by Granulocyte-macropha
 NCT00267046	Evaluate PKs and Efficacy Assessment of Palifermin in Patients With Sarcoma	15 Years – 65 Years	United States
 NCT00271310	The Effects of Long Term Inhalation of Hypertonic Saline in Subjects With Cystic Fibrosis	From 6 Years	-
 NCT00282308	SIERRA · Immune responses during rituximab and background methotrexate for rheumatoid arthritis	18 Years – 65 Years	United States
+NCT00322127	060156 · Plerixafor and CD34-positive cell mobilization	18 to 50 years	United States
+NCT00325819	Acetaminophen Before Vaccines for Infants Study (AVIS)	6 Weeks – 9 Months	United States
 NCT00329784	Promoting Tolerance to Peanut in High-Risk Children	4 Months – 10 Months	United Kingdom
 NCT00380393	Efficacy of RTS,S/AS01 Vaccine Against Episodes of Malaria Due to P. Falciparum Infection in Children.	5 Months – 17 Months	Multi-country
 NCT00410384	A Study of Belimumab in Subjects With Systemic Lupus Erythematosus	From 18 Years	Multi-country
@@ -64,8 +73,10 @@ NCT00413699	Long-Term Effectiveness And Safety Of CP-690,550 For The Treatment O
 NCT00424476	A Study of Belimumab in Subjects With Systemic Lupus Erythematosus (SLE)	From 18 Years	Multi-country
 NCT00438048	Pilocarpine and artificial saliva in dry mouth	From 18 Years	Chile
 NCT00465985	Efficacy, Safety, and Tolerability of ACZ885 in Patients With Muckle-Wells Syndrome	4 Years – 75 Years	Multi-country
+NCT00477321	INSPIRE · IL-7 and T cells during antiretroviral therapy	From 18 Years	Multi-country
 NCT00505375	Intravenous CTLA4-lg Treatment in Recent Onset Type 1 Diabetes Mellitus	6 Years – 45 Years	Multi-country
 NCT00530348	Comparison of Alemtuzumab and Rebif® Efficacy in Multiple Sclerosis, Study One	18 Years – 50 Years	Multi-country
+NCT00535782	A Study of the Effect of Tocilizumab on Markers of Atherogenic Risk in Patients With Moderate to Severe Rheumatoid Arthritis	18 Years – 75 Years	Multi-country
 NCT00548405	Comparison of Alemtuzumab and Rebif® Efficacy in Multiple Sclerosis, Study Two	18 Years – 55 Years	Multi-country
 NCT00574288	Daratumumab (HuMax®-CD38) Safety Study in Multiple Myeloma	From 18 Years	Multi-country
 NCT00619489	Long Term Safety of Vedolizumab (MLN0002) in Patients With Ulcerative Colitis and Crohn's Disease	18 Years – 75 Years	Canada
@@ -81,6 +92,7 @@ NCT00764998	Influenza Vaccine in HIV	18 Years – 60 Years	Canada
 NCT00783692	Study of Vedolizumab (MLN0002) in Patients With Moderate to Severe Crohn's Disease	18 Years – 80 Years	-
 NCT00783718	Study of Vedolizumab (MLN0002) in Patients With Moderate to Severe Ulcerative Colitis	18 Years – 80 Years	-
 NCT00790933	An Open-label Study of Vedolizumab (MLN0002) in Participants With Ulcerative Colitis and Crohn's Disease	From 18 Years	Multi-country
+NCT00802438	Airway eosinophils and mepolizumab in allergic asthma	18 to 50 years	United States
 NCT00805389	Study to Compare the Efficacy of GSK Biologicals' Adjuvants in Combination With the Antigen of the Hepatitis B Vaccine	18 Years – 45 Years	Multi-country
 NCT00819585	A Study of the Efficacy of Canakinumab in Prevention of Acute Flares in Chronic Gout Patients Initiating Allopurinol Therapy (Core Study) and a Long-term Study of the Efficacy and Safety of Canakinumab in Patients With Gout (Extension Study...	18 Years – 80 Years	Multi-country
 NCT00866619	Efficacy of GSK Biologicals' Candidate Malaria Vaccine 257049 Against Malaria Disease in Infants and Children in Africa	6 Weeks – 17 Months	Multi-country
@@ -90,12 +102,14 @@ NCT00930553	An Extension Protocol for Multiple Sclerosis Patients Who Participat
 NCT00967785	A Phase I Study of Mozobil in the Treatment of Patients With WHIMS	18 Years – 75 Years	United States
 NCT00973154	Corticosteroid Treatment for Community-Acquired Pneumonia - The STEP Trial	From 18 Years	Switzerland
 NCT00978068	HIV Protease Inhibitors for the Prevention of Malaria in Ugandan Children	2 Months – 10 Years	Uganda
+NCT00995930	Canakinumab and vascular measurements in adults with atherosclerosis and abnormal glucose metabolism	18 to 74 years	Multi-country
 NCT01034254	Field Trial of Maternal Influenza Immunization in Asia	15 Years – 45 Years	Nepal
 NCT01057771	Meditation and Exercise for Prevention of Acute Respiratory Infection	From 50 Years	United States
 NCT01061203	Grazax Asthma Prevention	5 Years – 12 Years	Finland
 NCT01078467	The Molecular Anatomy of Oral Wound Healing	18 Years – 40 Years	United States
 NCT01084252	Phase 1/2 Dose Escalation and Efficacy Study of Anti-CD38 Monoclonal Antibody in Patients With Selected CD38+ Hematological Malignancies	From 18 Years	Multi-country
 NCT01093989	Acute vs. Delayed Iron Therapy: Effect on Iron Status, Anemia and Cognition	18 Months – 5 Years	Uganda
+NCT01094704	Duration of the clearance response in adults with cystic fibrosis	18 years and older	United States
 NCT01162265	Prognostic Value of Interferon Gamma Release Assays in Predicting Active Tuberculosis Among Individuals With, or at Risk of, Latent Tuberculosis Infection	From 16 Years	United Kingdom
 NCT01163747	A Study of the Effects of RoActemra/Actemra on Vaccination in Patients With Rheumatoid Arthritis on Background Methotrexate (VISARA)	18 Years – 64 Years	United States
 NCT01165177	Study to Evaluate Efficacy, Safety and Immunogenicity of GSK Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 50 Years and Older	From 50 Years	Multi-country
@@ -113,6 +127,7 @@ NCT01306682	Influenza Vaccination of HIV Infected Pregnant Women: Safety and Imm
 NCT01307332	Advanced MRI Measures of Repair in Alemtuzumab Treated Patients	18 Years – 50 Years	Canada
 NCT01335139	Long-Term Effects of Sublingual Grass Therapy	18 Years – 65 Years	United Kingdom
 NCT01345253	GSK1550188 A 52 Week Study of Belimumab Versus Placebo in the Treatment of Subjects With Systemic Lupus Erythematosus (SLE) Located in Northeast Asia	From 18 Years	Multi-country
+NCT01353833	IL-2 and regulatory T cells in type 1 diabetes	18 to 50 years	France
 NCT01359150	A Study To Assess the Immune Response Following Administration Of Influenza and Pneumococcal Vaccines To Subjects With Rheumatoid Arthritis Receiving CP-690,550 Or Placebo	From 18 Years	Multi-country
 NCT01366846	Persistence of Oral Tolerance to Peanut	5 Years – 5 Years	United Kingdom
 NCT01369329	A Study to Evaluate the Safety and Efficacy of Ustekinumab in Patients With Moderately to Severely Active Crohn's Disease Who Have Failed or Are Intolerant to Tumor Necrosis Factor (TNF) Antagonist Therapy (UNITI-1)	From 18 Years	Multi-country
@@ -126,12 +141,14 @@ NCT01446289	Immune Response Induced by a Vaccine Against Group B Streptococcus a
 NCT01459562	First in Human Study of an Anti-IFN Gamma Monoclonal Antibody in Healthy Volunteers	18 Years – 50 Years	United Kingdom
 NCT01484496	A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE)	From 18 Years	Multi-country
 NCT01500733	PCI-32765 for Special Cases of Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma	From 18 Years	United States
+NCT01522794	Pharmacokinetics/Pharmacodynamics of NOX-H94 in the Human Endotoxemia Model	18 Years – 35 Years	Netherlands
 NCT01527825	Immunogenicity and Safety of Different Dosing Schedules of Trivalent Influenza Vaccine in HIV-infected Pregnant Women	18 Years – 39 Years	South Africa
 NCT01548404	Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT01552369	"CMV Antiviral Prevention Strategies in D+R-Liver Transplants (""CAPSIL"")"	18 Years – 99 Years	United States
 NCT01590095	WASH Benefits Bangladesh	1 Day – 63 Years	Bangladesh
 NCT01597492	A Study to Evaluate the Effect of Belimumab on Vaccine Responses in Subjects With Systemic Lupus Erythematosus (SLE)	From 18 Years	United States
 NCT01610414	Study to Evaluate Efficacy, Safety, and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster Vaccine GSK1437173A	From 18 Years	Multi-country
+NCT01617369	Duration of the clearance response in healthy adults	18 to 55 years	United States
 NCT01641289	Paracetamol Effect on Oxidative Stress and Renal Function in Severe Malaria	From 12 Years	Bangladesh
 NCT01654289	University of Wisconsin Meditation & Exercise Cold Study	30 Years – 69 Years	United States
 NCT01705977	Belimumab Assessment of Safety in SLE	From 18 Years	Multi-country
@@ -176,10 +193,13 @@ NCT02277743	Study of Dupilumab Monotherapy Administered to Adult Patients With M
 NCT02277769	Study of Dupilumab (REGN668/SAR231893) Monotherapy Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT02297542	Immune Response to High-Dose vs. Standard Dose Influenza Vaccine	From 20 Years	Multi-country
 NCT02337829	Acalabrutinib in Patients With Relapsed/Refractory and Treatment naïve Deletion 17p CLL/SLL	From 18 Years	United States
+NCT02342691	16-085-E · Lipoxin analogue rinse in gingivitis	18 to 65 years	United States
 NCT02347176	Phase 2 Study to Evaluate the Efficacy and Safety of Tralokinumab in Adults With Atopic Dermatitis	18 Years – 75 Years	Multi-country
 NCT02361528	GM-CSF to Decrease ICU Acquired Infections	From 18 Years	France
+NCT02376270	Pectin, Aging and Intestinal Barrier Function	18 Years – 75 Years	Netherlands
 NCT02435849	Study of Efficacy and Safety of CTL019 in Pediatric ALL Patients	25 Years	Multi-country
 NCT02445222	CAR-T Long Term Follow Up (LTFU) Study	0 Years – 100 Years	Multi-country
+NCT02465580	IL-2 treatment in systemic lupus erythematosus	18 to 65 years	China
 NCT02477696	Study of Acalabrutinib (ACP-196) Versus Ibrutinib in Previously Treated Participants With High Risk Chronic Lymphocytic Leukemia (CLL)	From 18 Years	Multi-country
 NCT02497469	An Efficacy and Safety Study of Vedolizumab Intravenous (IV) Compared to Adalimumab Subcutaneous (SC) in Participants With Ulcerative Colitis	18 Years – 85 Years	Multi-country
 NCT02538172	Cell-mediated Immunity for Prevention of CMV Disease	From 18 Years	Switzerland
@@ -190,6 +210,7 @@ NCT02655458	Elotuzumab in Autologous Stem Cell Transplantation (ASCT) and Lenali
 NCT02671175	Post-discharge Malaria Chemoprevention(PMC) Study	60 Months	Multi-country
 NCT02671318	Conversion to Sirolimus: Effects in Cytomegalovirus Infection Recurrence	From 18 Years	Brazil
 NCT02683291	Sirolimus Associated With Tacrolimus at Low Doses in Elderly Kidney Transplant Patients	From 60 Years	-
+NCT02715635	Dietary nitrate and vascular function during inflammation	18 to 45 years	United Kingdom
 NCT02730299	Stem Cell Transplantation With NiCord® (Omidubicel) vs Standard UCB in Patients With Leukemia, Lymphoma, and MDS	12 Years – 65 Years	Multi-country
 NCT02731729	Ipilimumab vs Ipilimumab Plus Nivolumab in Patients With Stage III-IV Melanoma Who Have Progressed or Relapsed on PD-1 Inhibitor Therapy	From 18 Years	United States
 NCT02751255	Daratumumab in Combination With ATRA	From 18 Years	Netherlands
@@ -198,9 +219,13 @@ NCT02755948	Cell Mediated Immunity Against RSV and Influenza in a Human Experime
 NCT02803346	Evaluation of Immunosuppression in Septic Shock: Biomarkers and Pharmacological Restoration (IMMUNOSEPSIS)	From 18 Years	France
 NCT02847598	Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)	18 Years – 75 Years	Multi-country
 NCT02878330	A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended RSV LRTI in Healthy Preterm Infants.	365 Days	Multi-country
+NCT02901951	Immune memory after hepatitis B vaccination in adults	40 to 60 years	Belgium and Canada
 NCT02910583	Ibrutinib Plus Venetoclax in Subjects With Treatment-naive Chronic Lymphocytic Leukemia /Small Lymphocytic Lymphoma (CLL/SLL)	18 Years – 70 Years	Multi-country
 NCT02913261	Safety and Efficacy of Ruxolitinib Versus Best Available Therapy in Patients With Corticosteroid-refractory Acute Graft vs. Host Disease After Allogeneic Stem Cell Transplantation	From 12 Years	Multi-country
 NCT02927067	A Study of Maribavir Compared to Valganciclovir to Treat Cytomegalovirus Infections in People Who Have Received Stem Cell Transplants	From 16 Years	Multi-country
+NCT02927145	VAC063 · Vaccine and blood response study	18 to 45 years	United Kingdom
+NCT02932137	Additional IL-2 study in systemic lupus erythematosus	18 to 60 years	China
+NCT02985437	Local skin tolerability of topical surfactant in adults	18 to 60 years	Germany
 NCT02993315	Melanoma Patients Immunized with Natural DenDritic Cells	From 18 Years	Netherlands
 NCT03005327	A Dose Determination and Safety Study of X4P-001 (Mavorixafor) in Participants With Warts, Hypogammaglobulinemia, Infections, and Myelokathexis (WHIM) Syndrome	From 18 Years	Multi-country
 NCT03025542	A Study to Evaluate the Pharmacokinetics (PK), Pharmacodynamics (PD), and Safety of Bimekizumab in Patients With Chronic Plaque Psoriasis	18 Years – 70 Years	Multi-country
@@ -213,8 +238,10 @@ NCT03123627	Randomized Clinical Trial, Open, Multicenter Parallel, no Suspension
 NCT03131648	Tralokinumab Monotherapy for Moderate to Severe Atopic Dermatitis - ECZTRA 1 (ECZema TRAlokinumab Trial no. 1)	From 18 Years	Multi-country
 NCT03139565	High Dose vs. Standard Influenza Vaccine in Adult SOT	From 18 Years	Canada
 NCT03160885	Tralokinumab Monotherapy for Moderate to Severe Atopic Dermatitis - ECZTRA 2 (ECZema TRAlokinumab Trial no. 2)	From 18 Years	Multi-country
+NCT03183830	Blister-NITRATE · Dietary nitrate and skin inflammation	18 to 45 years	United Kingdom
 NCT03246230	Systems Biology to Identify Biomarkers of Neonatal Vaccine Immunogenicity	0 Days – 1 Day	Multi-country
 NCT03296423	Bacillus Calmette-guérin Vaccination to Prevent Infections of the Elderly	From 65 Years	Greece
+NCT03341637	DEN-315 · Tetravalent dengue vaccination in adolescents	12 to 17 years	Mexico
 NCT03345914	Study to Investigate the Efficacy and Safety of Dupilumab Administered With Topical Corticosteroids (TCS) in Participants ≥6 to <12 Years With Severe Atopic Dermatitis (AD)	6 Years – 11 Years	Multi-country
 NCT03346434	Safety, Pharmacokinetics and Efficacy of Dupilumab in Patients ≥6 Months to <6 Years With Moderate-to-Severe Atopic Dermatitis (Liberty AD PRESCHOOL)	6 Months – 5 Years	Multi-country
 NCT03347279	Study to Evaluate Tezepelumab in Adults & Adolescents With Severe Uncontrolled Asthma	12 Years – 80 Years	Multi-country
@@ -230,6 +257,7 @@ NCT03500549	Study to Evaluate the Efficacy and Safety of APL-2 in Patients With 
 NCT03525444	A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)	From 12 Years	Multi-country
 NCT03536884	A Study to Evaluate the Efficacy and Safety of Bimekizumab Compared to an Active Comparator in Adult Subjects With Moderate to Severe Chronic Plaque Psoriasis	From 18 Years	Multi-country
 NCT03546413	Follow up of LEAP Participants and Their Families	From 0 Months	United Kingdom
+NCT03547245	G001 · Phase 1 study of an adjuvanted vaccine candidate	18 to 50 years	United States
 NCT03562377	Vaccine Responses in Tralokinumab-Treated Atopic Dermatitis - ECZTRA 5 (ECZema TRAlokinumab Trial No. 5)	18 Years – 54 Years	Multi-country
 NCT03587805	Long-term Extension Trial in Subjects With Atopic Dermatitis Who Participated in Previous Tralokinumab Trials - ECZTEND	From 12 Years	Multi-country
 NCT03621930	RESCEU Study, Defining the Burden of Disease of RSV in Older Adults	From 60 Years	Multi-country
@@ -238,6 +266,8 @@ NCT03699839	Reducing the Burden of Influenza After Solid-Organ Transplantation	F
 NCT03702231	Response to the SHINGRIX Varicella Zoster Virus (VZV) Vaccine in Chronic Lymphocytic Leukemia (CLL) and CLL Treated With Bruton's Tyrosine Kinase Inhibitor (BTK-I)	18 Years – 99 Years	United States
 NCT03765073	Trial To Evaluate The Safety, Tolerability, And Immunogenicity Of A Multivalent Group B Streptococcus Vaccine In Healthy Nonpregnant Women And Pregnant Women And Their Infants	0 Years – 40 Years	Multi-country
 NCT03812263	A Clinical Trial to Evaluate the Safety and Efficacy of RP-L201 in Subjects With Leukocyte Adhesion Deficiency-I	From 3 Months	Multi-country
+NCT03906474	VAC063C · Immune responses across episodes	18 to 50 years	United Kingdom
+NCT03926117	RESCUE · IL-6 inhibition in chronic kidney disease and inflammation	From 18 Years	United States
 NCT03979313	A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended Lower Respiratory Tract Infection Due to Respiratory Syncytial Virus in Healthy Late Preterm and Term Infants (MELODY)	0 Years – 1 Year	Multi-country
 NCT03995108	Efficacy and Safety Study of Mavorixafor in Participants With Warts, Hypogammaglobulinemia, Infections, and Myelokathexis (WHIM) Syndrome	From 12 Years	Multi-country
 NCT04038047	A Prospective Study to Evaluate Biological and Clinical Effects of Significantly Corrected CFTR Function	From 12 Years	United States
@@ -270,25 +300,6 @@ NCT05030974	RECOVAC Repeated Vaccination Study	From 18 Years	Netherlands
 NCT05368285	A Phase 2 Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria	From 18 Years	Multi-country
 NCT05437510	Study of a Single Intramuscular Dose of Nirsevimab in the Prevention of Hospitalizations Due to Respiratory Syncytial Virus (RSV) Infection in Healthy Term and Preterm Infants During the First Year of Life	0 Days – 12 Months	Multi-country
 NCT05624112	Dupilumab Skin BArrier Function and LIpidomics STudy in Atopic Dermatitis in China	12 Years – 65 Years	China
+NCT05654441	Body and Social Behavior	18 to 35 years	United States
 NCT05663463	Seasonal Influenza Vaccine High Dose Boosting in Solid Organ Transplant Recipients	From 18 Years	United States
 NCT06282432	Long-Term Follow-Up (LTFU) for Gene Therapy of Leukocyte Adhesion Deficiency-I (LAD-I)	From 3 Months	Multi-country
-NCT02901951	Immune memory after hepatitis B vaccination in adults	40 to 60 years	Belgium and Canada
-EUDRACT-2009-011742-26	Humoral and cellular responses after tetanus and diphtheria booster vaccination	25 to 40 years or over 60 under separate prior vaccination criteria	Austria
-EUDRACT-2016-002011-18	Tdap booster and circulating immune cells in adults	-	-
-NCT02465580	IL-2 treatment in systemic lupus erythematosus	18 to 65 years	China
-NCT02932137	Additional IL-2 study in systemic lupus erythematosus	18 to 60 years	China
-NCT01617369	Duration of the clearance response in healthy adults	18 to 55 years	United States
-NCT01094704	Duration of the clearance response in adults with cystic fibrosis	18 years and older	United States
-NCT00995930	Canakinumab and vascular measurements in adults with atherosclerosis and abnormal glucose metabolism	18 to 74 years	Multi-country
-NCT00802438	Airway eosinophils and mepolizumab in allergic asthma	18 to 50 years	United States
-EUDRACT-2008-005526-37	Healthy volunteer inflammatory responses · number reported in the skin study	-	Belgium
-NCT01353833	IL-2 and regulatory T cells in type 1 diabetes	18 to 50 years	France
-NCT02985437	Local skin tolerability of topical surfactant in adults	18 to 60 years	Germany
-NCT03183830	Blister-NITRATE · Dietary nitrate and skin inflammation	18 to 45 years	United Kingdom
-NCT02715635	Dietary nitrate and vascular function during inflammation	18 to 45 years	United Kingdom
-EUDRACT-2009-016579-31	Infant memory after alternative meningococcal conjugate vaccine schedules	6 to 12 weeks at enrollment in the published substudy	Multi-country
-ISRCTN16847938	Selnoflast in active ulcerative colitis	18 to 75 Years	Germany
-NCT01522794	Pharmacokinetics/Pharmacodynamics of NOX-H94 in the Human Endotoxemia Model	18 Years – 35 Years	Netherlands
-NCT00535782	A Study of the Effect of Tocilizumab on Markers of Atherogenic Risk in Patients With Moderate to Severe Rheumatoid Arthritis	18 Years – 75 Years	Multi-country
-NCT00325819	Acetaminophen Before Vaccines for Infants Study (AVIS)	6 Weeks – 9 Months	United States
-NCT02376270	Pectin, Aging and Intestinal Barrier Function	18 Years – 75 Years	Netherlands

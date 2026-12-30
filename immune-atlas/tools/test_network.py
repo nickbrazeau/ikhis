@@ -80,11 +80,13 @@ class NetworkTests(unittest.TestCase):
             status = next(r for r in ("varied", "response", "other", "related", "unmapped") if counts[r])
             totals[status] += 1
             self.assertEqual(status == "unmapped", bool(self.terms[k].get("gap")), k)
-        self.assertEqual(totals, {"varied": 26, "response": 29, "other": 11, "related": 10, "unmapped": 6})
-        self.assertGreater(rows["fn.fever"]["related"], 0)
-        self.assertEqual(rows["fn.fever"]["response"], 0)
+        self.assertEqual(totals, {"varied": 44, "response": 37, "other": 1})
+        self.assertEqual({k for k, row in rows.items() if not (row["varied"] or row["response"])},
+                         {"fn.disease-tolerance"})
+        self.assertEqual(rows["fn.fever"]["other"], 0)
+        self.assertEqual(rows["fn.fever"]["response"], 1)
         self.assertGreater(rows["fn.respond-chemokine"]["varied"], 0)
-        self.assertEqual(rows["fn.checkpoint"]["varied"], 0)
+        self.assertEqual(rows["fn.checkpoint"]["varied"], 1)
         self.assertGreater(rows["fn.checkpoint"]["other"], 0)
         # A control on a related readout cannot promote a different comparison.
         pair = {"source": "fn.example", "target": "mol.example"}
@@ -100,9 +102,11 @@ class NetworkTests(unittest.TestCase):
         roles = experiments.path_roles(self.net)
         original = {k for fid, path in paths.items() if fid not in {"F13", "F14"}
                     for k in experiments.steps(path)}
-        self.assertEqual((len(original), sum(bool(roles[k]) for k in original)), (38, 33))
-        self.assertNotIn(("fn.release-mediators", "mol.ifnb"), support)
-        self.assertFalse(roles["mol.il6", "mol.hepcidin"])
+        self.assertEqual((len(original), sum(bool(roles[k]) for k in original)), (38, 38))
+        self.assertEqual(roles["fn.release-mediators", "mol.ifnb"], "Response measured")
+        self.assertEqual(roles["mol.il6", "mol.hepcidin"], "Input varied")
+        self.assertFalse(experiments.controlled_role(
+            [(x, b) for x, b in support["mol.il6", "mol.hepcidin"] if x["id"] == "il6-iron"]))
         self.assertEqual(roles["mol.hepcidin", "fn.redistribute-iron"], "Input varied")
         self.assertEqual({(x["id"], b["fit"]) for x, b in support["mol.hepcidin", "fn.redistribute-iron"]},
                          {("il6-iron", "Related readout"), ("hepcidin-iron", "Input varied")})
@@ -174,13 +178,13 @@ class NetworkTests(unittest.TestCase):
     def test_experiments_cover_each_family_and_keep_comparators_separate(self):
         comparisons = self.net["experiments"]
         self.assertEqual(Counter(x["group"] for x in comparisons),
-                         {"Controlled": 147, "Over time": 34, "Group comparison": 28, "Model reference": 1})
+                         {"Controlled": 284, "Over time": 43, "Group comparison": 50, "Model reference": 1})
         self.assertEqual({x["family"] for x in comparisons if x["group"] == "Controlled"}, self.regions.keys())
         ids = [r["observation"] for x in comparisons for r in x["results"]]
-        self.assertEqual(len(ids), 310)
+        self.assertEqual(len(ids), 530)
         self.assertEqual(len(set(ids)), len(ids))
-        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 148)
-        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 145)
+        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 285)
+        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 281)
         self.assertEqual(sum(k.startswith("NCT") for k in {self.obs[k]["source"] for k in ids}), 2)
         self.assertEqual({self.obs[k]["arm"] for k in ids}, {"HOST"})
         for x in comparisons:
@@ -192,11 +196,13 @@ class NetworkTests(unittest.TestCase):
 
     def test_control_must_belong_to_the_binding_on_this_step(self):
         roles = experiments.path_roles(self.net)
-        self.assertEqual(Counter(roles.values()), {"Input varied": 12, "Response measured": 23, "": 7})
+        self.assertEqual(Counter(roles.values()), {"Input varied": 15, "Response measured": 27})
         self.assertEqual(sum(len(experiments.steps(p)) for p in self.net["paths"]), 43)
         self.assertEqual(len(roles), 42)
-        self.assertEqual(Counter(experiments.markers(self.net).get(k) for k in roles if not roles[k]),
-                         {"Related readout": 3, "Response measured": 2, "Input varied": 1, None: 1})
+        review = self.data["experimental_review"]["links"]
+        previous = {tuple(k.split("~")) for k, r in review.items()
+                    if r["step"] and not r["was"].startswith("controlled")}
+        self.assertEqual(Counter(roles[k] for k in previous), {"Input varied": 3, "Response measured": 4})
         grouped = experiments.by_link(self.net)
         for k, unrelated in [
             (("fn.trigger-inflammation", "fn.release-mediators"), {"urate-processing", "nasal-signals"}),
@@ -211,12 +217,12 @@ class NetworkTests(unittest.TestCase):
             self.assertFalse(experiments.controlled_role(subset))
             self.assertEqual(roles[k], "Response measured")
         self.assertEqual(roles["fn.release-granule", "mol.perforin"], "Response measured")
-        self.assertEqual({k for k in roles if not roles[k]},
+        self.assertEqual(previous,
                          {("mol.urate", "mol.inflammasome"), ("fn.display", "fn.prime"),
                           ("cell.b", "fn.select-clones"), ("fn.select-clones", "fn.differentiate"),
                           ("mol.perforin", "fn.kill-cell"), ("fn.release-mediators", "mol.ifnb"),
                           ("mol.il6", "mol.hepcidin")})
-        self.assertTrue(all(r["controlled"] >= 1 for r in experiments.path_readings(self.net)))
+        self.assertTrue(all(r["controlled"] == r["total"] for r in experiments.path_readings(self.net)))
 
     def test_path_examples_require_distinct_mapped_results_on_the_same_step(self):
         self.invalid(lambda g: g["path_examples"].pop(), "Each path needs a HOST example")
@@ -281,12 +287,14 @@ class NetworkTests(unittest.TestCase):
         grouped = experiments.by_link(self.net)
         ranked = experiments.markers(self.net)
         self.assertEqual(Counter(ranked.values()),
-                         {"Input varied": 71, "Response measured": 168, "Related readout": 71})
+                         {"Input varied": 123, "Response measured": 235, "Related readout": 27})
         for k in ("cascade-epithelium", "pegasus-transfusion", "hlh-assays"):
             self.assertFalse(any(k in b["observations"] for rows in grouped.values() for _, b in rows))
         self.assertEqual([x["id"] for x, _ in grouped["cell.epithelium", "mol.tslp"]], ["epithelial-tslp"])
         self.assertEqual(ranked["fn.release-granule", "mol.perforin"], "Response measured")
-        self.assertEqual(ranked["mol.perforin", "fn.kill-cell"], "Response measured")
+        self.assertEqual(ranked["mol.perforin", "fn.kill-cell"], "Input varied")
+        self.assertEqual([x["id"] for x, b in grouped["mol.perforin", "fn.kill-cell"]
+                          if b["fit"] == "Input varied"], ["perforin-function"])
         self.assertEqual({b["fit"] for _, b in grouped["cell.treg", "fn.regulatory"]}, experiments.FITS.keys())
         self.assertEqual(ranked["mol.hladq", "cell.cd4"], "Input varied")
         for g in self.drawing.findall(".//*[@class='m-caption']"):
@@ -314,6 +322,20 @@ class NetworkTests(unittest.TestCase):
             questions.update((key, "question."+qid) for qid in x.get("see_also", []))
         self.assertEqual(mapped, expected)
         self.assertEqual(references, questions)
+        review = self.data["experimental_review"]
+        self.assertEqual({"~".join(pair) for pair, attrs in actual.items() if "current_evidence" in attrs},
+                         review["links"].keys())
+        for pair, row in review["links"].items():
+            attrs = actual[tuple(pair.split("~"))]
+            self.assertEqual(attrs["baseline_edition"], review["edition"])
+            self.assertEqual(attrs["baseline_evidence"], row["was"])
+            self.assertEqual(attrs["current_evidence"], row["now"])
+            self.assertEqual(attrs["measured_access"], " | ".join(row["access"]))
+            self.assertEqual(attrs["current_access"], " | ".join(row["current_access"]))
+            self.assertEqual(attrs.get("open_question", ""), row["open_question"])
+            self.assertEqual(attrs["example_experiment"], "experiment." + row["example"])
+        for o in self.data["observations"]:
+            self.assertEqual(vertices["result." + o["id"]]["result_contrast"], o["contrast"])
         grouped = experiments.by_link(self.net)
         self.assertEqual({k for k, d in actual.items() if "evidence_links" in d}, set(grouped))
         examples = {(r["source"], r["target"]): r for r in self.net["path_examples"]}
@@ -386,7 +408,7 @@ class NetworkTests(unittest.TestCase):
         nodes = graph.findall(GM+"node")
         ids = {v.attrib["id"] for v in nodes}
         self.assertEqual(len(nodes), len(ids))
-        self.assertEqual((len(ids), len(self.edges)), (4929, 20993))
+        self.assertEqual((len(ids), len(self.edges)), (5471, 22635))
         self.assertEqual(len(ids), len(self.vertices))
         self.assertEqual(len(graph.findall(GM+"edge")), len(self.edges))
         for e in graph.findall(GM+"edge"):

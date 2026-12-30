@@ -136,6 +136,12 @@
   margin:15px 0 10px; min-width:0; border:0; padding:0;
 }
 #experiment-filters label { font-size:12.5px; font-weight:600; color:#395d62; }
+#experiment-filters label:has(select[name=review]) { grid-column:1/-1; }
+.ex-review-functions { margin:14px 0; }
+.ex-review-functions summary { font-weight:600; cursor:pointer; color:var(--teal); }
+.ex-review-functions .function-gap { margin:6px 0 16px; }
+.ex-review-list em { color:var(--teal); }
+.ex-review-list small { display:block; margin-top:4px; color:var(--ink); font:400 13px/1.42 var(--sans); }
 #experiment-filters select {
   display:block; width:100%; min-width:0; background:white; font:500 13px/1.38 var(--sans);
   color:var(--ink); margin:3px 0 0; padding:9px 6px; height:39px; border-radius:6px; border:1px solid #b8cdca;

@@ -922,9 +922,10 @@
     "type": "function",
     "aliases": [],
     "parent": "F03",
-    "gap": {
+    "measurement": {
+      "experiment": "two-sensing-readouts",
       "question": "blood-responsiveness",
-      "reason": "The blood assays measured cytokine output. They did not isolate the receptor or recognition step shown on these links."
+      "reason": "In a receptor-specific comparison, the cytokine and oxidant measurements gave different answers. The clinical blood assay by itself does not isolate a receptor."
     }
   },
   {
@@ -1098,9 +1099,10 @@
     "type": "function",
     "aliases": [],
     "parent": "F04",
-    "gap": {
+    "measurement": {
+      "experiment": "tonsil-adhesion",
       "question": "follicular-contact",
-      "reason": "Aspirates, tissue images and cell assays come from different comparisons. Finding the cells in a sample cannot establish a functional contact in tissue."
+      "reason": "A human tonsil assay tested B-cell contact with follicular dendritic cells. The organization of an intact follicle and the outcome of subsequent selection remain separate questions."
     }
   },
   {
@@ -1389,9 +1391,10 @@
     "type": "function",
     "aliases": [],
     "parent": "F01",
-    "gap": {
+    "measurement": {
+      "experiment": "thymic-maturation",
       "question": "thymic-selection",
-      "reason": "Blood counts and antibody responses after surgery cannot identify which developing cells passed selection in the thymus."
+      "reason": "The organoid study measured maturation and acquisition of a naive phenotype. Passage through selection in an intact thymus and the removal of strongly self-reactive cells need separate evidence."
     }
   },
   {
@@ -2306,9 +2309,10 @@
     "type": "function",
     "aliases": [],
     "parent": "F10",
-    "gap": {
+    "measurement": {
+      "experiment": "four-targets",
       "question": "post-measles",
-      "reason": "An increase in total reactivity after vaccination does not identify which prior targets remained recognizable. The longitudinal loss of previously recognized targets comes from a separate observational cohort."
+      "reason": "This comparison counts people who recognized four targets at each visit. Different numbers supplied samples. Establishing which targets each person retained requires paired results."
     }
   },
   {
@@ -2539,9 +2543,10 @@
       "innate immune memory"
     ],
     "parent": "F10",
-    "gap": {
+    "measurement": {
+      "experiment": "monocyte-history",
       "question": "trained-responses",
-      "reason": "The trials measured responses to other stimuli in mixed blood samples. The results cannot isolate durable change in an innate cell from cell composition or adaptive responses."
+      "reason": "The later response was measured in cells derived from monocytes after a rest interval. The comparison cannot tell whether similar changes persist for months in a person."
     }
   },
   {
@@ -4032,9 +4037,10 @@
       "Anti-disease immunity"
     ],
     "parent": "F12",
-    "gap": {
+    "measurement": {
+      "experiment": "injury-and-burden",
       "question": "disease-tolerance",
-      "reason": "The human experiment measured an immune response. The comparison of health at a given burden comes from separate clinical observations."
+      "reason": "The experiment reports injury and burden for the same groups. Group means do not match individuals on burden. A conditional comparison at the same burden remains open."
     }
   },
   {
@@ -9142,7 +9148,7 @@
   {
     "id": "mol.humanin",
     "label": "Humanin",
-    "definition": "A short peptide associated with mitochondrial stress responses. Human macrophages can show increased immunoreactivity for humanin after uptake of dying cells.",
+    "definition": "A short peptide associated with mitochondrial stress responses. Human macrophages exposed to dying neutrophils showed increased staining for humanin-related material.",
     "apart": "Related peptides and several genomic sources complicate attribution. The RNA measurement and peptide detection provide separate evidence.",
     "type": "molecule or complex",
     "aliases": [
@@ -9748,5 +9754,287 @@
     "aliases": [
       "Directional accuracy"
     ]
+  },
+  {
+    "id": "read.sp-thymocyte",
+    "label": "Single-positive thymocyte fraction",
+    "definition": "The proportion of developing T cells with either CD4 or CD8 alone, within a stated parent population.",
+    "apart": "A shift toward single-positive cells can reflect maturation, differential survival or selection. Surface phenotype alone cannot show which self-antigens a cell recognizes.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.contact",
+    "label": "Cell contact and clustering",
+    "definition": "The proportion of cells bound to another population, or the frequency or duration of defined cell contacts.",
+    "apart": "Contact in a suspension does not establish organization of a follicle or successful transfer of information between cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.alt",
+    "label": "Alanine aminotransferase in blood",
+    "definition": "An enzyme measurement used to evaluate injury to liver cells. A thresholded analysis counts samples or people above the specified upper limit.",
+    "apart": "An abnormal enzyme value does not measure the full functional capacity of the liver. Timing, medication and other sources of injury matter.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.ligand-binding",
+    "label": "Molecular binding in a receptor assay",
+    "definition": "A physical interaction assessed by binding, competition or dissociation measurements in a stated assay.",
+    "apart": "The concentration giving half-maximal competition depends on the tracer and assay. A dissociation constant, an inhibitory concentration and cell adhesion are not interchangeable.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.tissue-protein",
+    "label": "Protein abundance in a human tissue model",
+    "definition": "A protein signal in tissue or its cellular model assessed by staining, immunoblot or another specified test.",
+    "apart": "Expression in the tissue can differ from circulating abundance and from the activity of the protein.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.electrical-barrier",
+    "label": "Electrical resistance across an epithelium",
+    "definition": "The opposition to ion flow across an epithelial layer, assessed under stated test conditions.",
+    "apart": "Ionic conductance is one feature of a barrier. Permeability to larger molecules and movement of specific nutrients can differ.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.tracked-cells",
+    "label": "Tracking cells by a label",
+    "definition": "A signal from previously labeled cells sampled in a defined compartment or at a specified time.",
+    "apart": "The signal can change with recovery and retention of the label. An unlabeled count at a second site cannot establish cell origin.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.lymph-drainage",
+    "label": "Lymphatic drainage on imaging",
+    "definition": "The appearance of a tracer in draining lymphatic channels or lymph nodes, assessed at a stated time.",
+    "apart": "A visible node indicates tracer transport. It does not identify which immune cells took the route.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.cell-survival",
+    "label": "Cell survival in culture",
+    "definition": "The proportion or number of cells that remain viable at a specified assessment in a cell assay.",
+    "apart": "Blood counts also depend on production and redistribution. They do not directly measure an individual cell’s survival.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.specks",
+    "label": "ASC specks and oligomers",
+    "definition": "Clusters formed by the adaptor ASC as an inflammasome assembles. Imaging can count cells with specks and biochemical assays can detect larger complexes.",
+    "apart": "This is a feature of assembly. Cytokine secretion is a later outcome, and more than one inflammasome can recruit ASC.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.lineage-detection",
+    "label": "Detection of a receptor-defined B-cell lineage or class",
+    "definition": "A count of distinct receptor lineages, or the fraction of people with a cell meeting defined receptor criteria in a specified sample.",
+    "apart": "A receptor class can include many lineages. Sampling depth limits the detection of rare cells and the ability to follow one lineage between compartments.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.complement-cleavage",
+    "label": "Complement protein cleavage",
+    "definition": "Conversion of a complement protein or substrate into fragments, measured by a change in protein bands, an activity assay or detection of a product.",
+    "apart": "The substrate, complex and assay determine which step is observable. A terminal deposition signal cannot by itself locate an earlier cleavage event.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.immune-transfer",
+    "label": "Transfer of immune complexes between cells",
+    "definition": "Detection in a recipient cell of antibody-bound material carried by another cell.",
+    "apart": "Adhesion between cells can occur without transfer. Detection of transferred material does not show that it was degraded.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.wheal-flare",
+    "label": "Skin wheal and flare",
+    "definition": "Local swelling and surrounding redness assessed after an exposure at a skin site.",
+    "apart": "The two features can have different peaks. They do not determine which cell supplied an inflammatory mediator.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.tracer-permeability",
+    "label": "Tracer permeability in an epithelial model",
+    "definition": "Passage of a defined tracer across a cell layer, often expressed as an apparent permeability coefficient.",
+    "apart": "A higher tracer permeability indicates a leakier layer in that model. Electrical resistance measures a different property.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.enzyme-substrate",
+    "label": "Enzyme activity on a defined substrate",
+    "definition": "Cleavage or conversion of a reporter or native substrate by the enzyme preparation under study.",
+    "apart": "This measures activity under the assay conditions. Total enzyme abundance and the ratio of enzyme to inhibitor do not supply the same information.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.gingival-index",
+    "label": "Gingival inflammation score",
+    "definition": "An ordered clinical rating of inflammation in the tissue surrounding teeth.",
+    "apart": "Changes in a score and changes in the chance of a higher category are distinct estimates. A score alone does not measure attachment loss.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.periodontal",
+    "label": "Periodontal pocket depth and attachment",
+    "definition": "A probe measures the depth of the space beside a tooth and the level of attachment against a fixed landmark.",
+    "apart": "Apparent pocket depth can change as swelling subsides. An attachment measurement is a different outcome and neither proves bone regeneration.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.cd34-blood",
+    "label": "Circulating CD34-positive cell count",
+    "definition": "The concentration of blood cells bearing CD34 under the study’s counting criteria.",
+    "apart": "An increase can indicate mobilization. It does not by itself establish the cellular origin of the increase or how many cells can repopulate a marrow graft.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.iron-uptake",
+    "label": "Iron uptake by immature red cells",
+    "definition": "Entry of a labeled iron pool into reticulocytes in a specified assay.",
+    "apart": "This can distinguish iron delivered by different carrier sites. It does not measure long-term red cell production or iron incorporation into hemoglobin.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.switch-junction",
+    "label": "DNA junctions after antibody class switching",
+    "definition": "Rearranged DNA products that record a change in the antibody constant region.",
+    "apart": "The presence of a switch product does not measure how many cells switched, the concentration of secreted antibody or its affinity.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.matrix-fibrils",
+    "label": "Matrix fibrils in a cell culture",
+    "definition": "Extracellular fibers containing collagen identified in a specified culture by imaging.",
+    "apart": "This records deposited material. Soluble markers of collagen production and the strength of the repaired tissue are separate outcomes.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.receptor-specificity",
+    "label": "Fraction of tested receptors recognizing the stimulus",
+    "definition": "The fraction of tested receptor sequences from a responding cell population with separately confirmed recognition of the stimulus.",
+    "apart": "Selecting abundant receptor sequences can miss rare specificities. This fraction need not equal the fraction of divided cells or the fraction of all cells in the donor.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.rechallenge-site",
+    "label": "Skin reaction on re-exposure",
+    "definition": "Size of the reaction at a skin site examined after renewed contact with an allergen.",
+    "apart": "The response can reflect prior local exposure and circulating cells. Its timing and definition can differ from an immediate skin prick reaction.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.hypothalamic-signal",
+    "label": "Hypothalamic imaging signal",
+    "definition": "A change in the blood oxygenation signal from a hypothalamic region during functional imaging.",
+    "apart": "A correlation with a circulating marker does not measure a temperature set point or establish the direction of brain and immune signaling.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.cycling",
+    "label": "Cells with a cycling marker",
+    "definition": "The fraction of a specified population positive for a cell-cycle marker such as Ki-67 at a given time.",
+    "apart": "Marker expression cannot count completed divisions. Recruitment, survival and movement can also change the size of the population.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.protein-synthesis",
+    "label": "Cellular protein synthesis",
+    "definition": "New production of a specified protein by cells over the interval studied.",
+    "apart": "Protein already present, protein released into fluid and messenger RNA abundance can each follow a different course.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.perivascular",
+    "label": "Leukocytes around skin blood vessels",
+    "definition": "The presence or composition of immune cells around small vessels in a skin biopsy. The fraction of one cell type uses all counted cells in the infiltrate as its denominator.",
+    "apart": "A cell fraction does not give the number entering the skin per minute or the size of a visible skin reaction.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.heme-share",
+    "label": "Fraction of red cell iron tracer in heme",
+    "definition": "The share of tracer associated with a red cell preparation that is recovered in heme.",
+    "apart": "An iron label bound to a cell can remain outside heme. The fraction in heme also differs from the total amount of iron incorporated.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.switch-rna",
+    "label": "Antibody switch circle transcripts",
+    "definition": "RNA made from DNA circles formed during a change in antibody class. Detection helps distinguish recent switching from expansion of cells that already carry the new class.",
+    "apart": "A switch circle transcript is distinct from a germline transcript, a stable DNA junction, a cell count or a secreted antibody concentration.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.t-share",
+    "label": "T-cell share of circulating lymphocytes",
+    "definition": "The percentage of blood lymphocytes identified as T cells or as a specified T-cell subset.",
+    "apart": "A change in percentage can accompany a fall, rise or stable absolute count. Check whether the denominator is all lymphocytes or only T cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.receptor-share",
+    "label": "Fraction of B cells in a defined receptor class",
+    "definition": "Percentage of the specified B-cell population meeting the study’s receptor criteria within a sample.",
+    "apart": "Count cells within a sample separately from people with at least one detectable cell. A median among positive samples excludes people with no detected cells.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.gap-closure",
+    "label": "Closure of a gap in a cell layer",
+    "definition": "Change in the area of an open gap in a cell layer, expressed as the fraction of the original gap covered at the observation time.",
+    "apart": "Cell movement and proliferation can both narrow the gap. The assay does not establish restoration of a continuous functional epithelium or resolution in a person.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "state.myasthenia",
+    "label": "Myasthenia gravis",
+    "type": "immune state",
+    "definition": "An autoimmune disorder of communication between nerves and muscles. In one common form, antibodies recognize the acetylcholine receptor.",
+    "apart": "Antibody production in a thymus sample, circulating antibody and muscle function are different measures. These studies selected people with early-onset disease and receptor antibodies.",
+    "aliases": [
+      "Autoimmune myasthenia gravis"
+    ]
+  },
+  {
+    "id": "read.febrile-response",
+    "label": "Fever during a physiological study",
+    "definition": "Whether a study reports a febrile response over a stated interval after a comparison or exposure.",
+    "apart": "A qualitative fever report can lack a threshold, temperature change or count of affected participants. It cannot establish the mechanism of heat production.",
+    "type": "host measurement",
+    "aliases": []
   }
 ]

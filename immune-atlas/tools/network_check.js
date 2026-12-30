@@ -74,6 +74,7 @@ async function checkNetwork(){
   by("[data-map=fit]").click();
   check(vb()===whole,"fit to sheet");
   jump("guide");
+  check(by("a[href='#network/experiments?review=other']"),"missing route from map guide to open questions");
   jump("paths");
   const bindings=net.experiments.flatMap(x=>x.links.map(b=>({x,b})));
   const stepNames=b=>net.paths.flatMap(p=>p.points.flatMap((k,i)=>k===b.target && i>0 &&
@@ -82,6 +83,7 @@ async function checkNetwork(){
     matches.some(({x,b})=>x.group==="Controlled" && b.fit===role))||"";
   const gaps=net.links.filter(e=>stepNames(e).length && !control(bindings.filter(({b})=>edgeId(e)===edgeId(b))));
   for(const e of gaps)check(by("details a[href='#network/"+edgeId(e)+"']"),"missing step without control "+edgeId(e));
+  if(!gaps.length)check(by("a[href='#network/experiments?review=steps']"),"missing previously open steps");
   for(const r of net.regions) {
     jump(r.id);
     const home=new Set(net.nodes.filter(n=>n.family===r.id).map(n=>n.id));
@@ -91,6 +93,17 @@ async function checkNetwork(){
     check(visible.size===expected.length&&expected.every(k=>visible.has(k)),"family connections "+r.id);
     jump("region/"+r.id);
     check(by("#map-panel a[href='#network/q/"+r.example+"']"),"no example "+r.id);
+    const fromHere=net.links.filter(e=>home.has(e.source)&&["action","restraint"].includes(e.kind));
+    const evidenceFor=e=>control(bindings.filter(({b})=>edgeId(e)===edgeId(b)));
+    const inputs=fromHere.filter(e=>evidenceFor(e)==="Input varied").length;
+    const responses=fromHere.filter(e=>evidenceFor(e)==="Response measured").length;
+    const summary=by(".ex-family-evidence").textContent;
+    check(summary.includes("Of "+fromHere.length+" action")&&summary.includes("input on "+inputs+" and")&&
+          summary.includes("response on "+responses+" more"),"family arrow counts "+r.id);
+    const open=fromHere.filter(e=>!evidenceFor(e));
+    check(all(".ex-family-evidence a").length===open.length&&open.every(e=>
+      by(".ex-family-evidence a[href='#network/"+edgeId(e)+"'] small")?.textContent===
+        data.experimental_review.links[edgeId(e)].open_question),"family limits "+r.id);
     const family=F.get(r.id);
     check(all(".map-function-group").length===family.branches.length,"branch count "+r.id);
     for(const k of family.branches.flatMap(b=>b.functions))
@@ -153,6 +166,55 @@ async function checkNetwork(){
   }
   verifyList("?unclear=1",tests.filter(x=>x.results.some(nullResult)),
     (b,x)=>x.results.some(r=>nullResult(r)&&b.observations.includes(r.observation)));
+  const reviewed=data.experimental_review.links;
+  for(const [filter,expected] of [["arrows",257],["inputs",113],["responses",141],["other",3],
+                                  ["unmapped",67],["related",42],["steps",7],["limited",2]]){
+    const role=filter==="inputs"?"Input varied":filter==="responses"?"Response measured":"";
+    const current=(b,x)=>{
+      const best=control(bindings.filter(item=>edgeId(item.b)===edgeId(b)));
+      return best?x.group==="Controlled"&&b.fit===best:b.fit!=="Related readout";
+    };
+    const keys=new Set(net.links.filter(e=>{
+      const key=edgeId(e), r=reviewed[key];
+      if(filter==="steps")return stepNames(e).length&&!r.was.startsWith("controlled");
+      if(e.kind!=="action"&&e.kind!=="restraint")return false;
+      if(role)return control(bindings.filter(({b})=>edgeId(b)===key))===role;
+      if(filter==="other")return !control(bindings.filter(({b})=>edgeId(b)===key));
+      if(filter==="limited"){
+        const ids=bindings.filter(({b,x})=>edgeId(b)===key&&current(b,x)).flatMap(({b})=>b.observations);
+        return ids.length&&ids.every(k=>/^Abstract|excerpt/.test(O.get(k).access));
+      }
+      return filter==="arrows"||r.was===(filter==="related"?"related only":filter);
+    }).map(edgeId));
+    const matches=(b,x)=>keys.has(edgeId(b))&&b.fit!=="Related readout"&&
+      (filter!=="limited"||current(b,x))&&
+      (!role||b.fit===role)&&(!(role||filter==="steps")||x.group==="Controlled");
+    verifyList("?review="+filter,tests.filter(x=>x.links.some(b=>matches(b,x))),matches);
+    check(keys.size===expected&&all(".m-edge.lit").length===expected,"review group "+filter);
+    if(["other","limited","steps"].includes(filter)){
+      same(all(".ex-review-list a").map(a=>a.hash),[...keys].map(k=>"#network/"+k),"arrow list "+filter);
+      check(local(),"missing diagram of review links "+filter);
+      const shown=[];
+      for(let i=0;i<keys.size;i++){
+        shown.push(...unique(all(".map-local [data-target*='~']").map(a=>a.dataset.target)));
+        const next=by("#map-pager [data-map=next]");
+        if(by("#map-pager").hidden||next.disabled)break;
+        next.click();
+      }
+      same(shown,[...keys],"visible review links "+filter);
+      toggle();
+      check(!local()&&by("[data-map=alternate]").textContent==="Links","review on full map "+filter);
+      toggle();
+      check(local(),"return to review links "+filter);
+    }
+    if(filter==="other")for(const k of keys)
+      check(by(".ex-review-list a[href='#network/"+k+"'] small")?.textContent===reviewed[k].open_question,
+            "open question in comparison list "+k);
+  }
+  verifyList("?group=Controlled&review=other",[]);
+  verifyList("?fit=Response+measured&review=inputs",[]);
+  verifyList("?fit=Input+varied&review=responses",[]);
+  verifyList("?fit=Related+readout&review=arrows",[]);
   verifyList("?group=Model+reference&fit=Input+varied",[]);
   check(by(".ex-empty"),"missing no-results message");
   for(const f of net.regions) verifyList("?family="+f.id,tests.filter(x=>x.family===f.id));
@@ -188,6 +250,13 @@ async function checkNetwork(){
   for(const e of net.links){
     const id=edgeId(e);
     jump(id);
+    check(Boolean(by(".ex-review a[href='#network/experiments?review=limited']"))===Boolean(reviewed[id]?.limited),
+          "source access flag "+id);
+    if(reviewed[id]?.now==="other design")
+      check(by(".ex-review a[href='#network/experiments?review=other']")&&
+            by(".ex-review").textContent.includes(reviewed[id].open_question),"missing comparison limit "+id);
+    else if(reviewed[id]&&reviewed[id].was!==reviewed[id].now)
+      check(by(".ex-review a[href='#network/experiment/"+reviewed[id].example+"']"),"missing example "+id);
     const matches=tests.flatMap(x=>x.links.filter(b=>edgeId(b)===id).map(b=>({x,b})));
     check(all(".ex-match").length===matches.length,"wrong comparison count "+id);
     const exact=matches.flatMap(({b})=>b.observations), compare=by(".ex-compare");
@@ -224,6 +293,12 @@ async function checkNetwork(){
     jump(n.id);
     check(by("#map-copy").textContent.includes(T.get(n.id).definition),"missing definition "+n.id);
     const gap=T.get(n.id).gap;
+    const note=T.get(n.id).measurement;
+    if(note){
+      check(by(".function-gap")?.textContent.includes(note.reason),"missing study limit "+n.id);
+      check(by(".function-gap a[href='#network/experiment/"+note.experiment+"']"),"missing experiment "+n.id);
+      check(by(".function-gap a[href='#network/q/"+note.question+"']"),"missing question "+n.id);
+    }
     if(gap){
       check(by("#map-copy").textContent.includes(gap.reason),"missing gap "+n.id);
       check(by(".function-gap a[href='#network/q/"+gap.question+"']"),"missing comparison for gap "+n.id);
@@ -293,6 +368,12 @@ async function checkNetwork(){
   const relations=rowsOf(csv);
   for(const row of relations){
     const here=bindings.filter(({b})=>b.source===row.source_id&&b.target===row.target_id);
+    const history=reviewed[row.source_id+"~"+row.target_id];
+    check(row.baseline_edition===(history?data.experimental_review.edition:"")&&
+      row.baseline_evidence===(history?.was||"")&&row.current_evidence===(history?.now||"")&&
+      row.measured_access===(history?.access.join(" | ")||"")&&row.current_access===(history?.current_access.join(" | ")||"")&&
+      row.example_experiment===(history?.example||"")&&row.open_question===(history?.open_question||""),
+      "wrong review columns "+row.source_id);
     check(row.controlled_role===control(here),"wrong controlled role "+row.source_id);
     check(row.path_steps===stepNames({source:row.source_id,target:row.target_id}).join(" "),"wrong path metadata");
     for(const fit of ["Input varied","Response measured","Related readout"]){
@@ -310,6 +391,7 @@ async function checkNetwork(){
       "wrong path example "+id);
     check(row.experiment_id===x.id && row.result_id===id && row.fit===b.fit && row.scope===b.scope &&
       row.condition===x.change && row.reference===x.reference && row.source_id===o.source &&
+      row.result_contrast===o.contrast && row.report_url===(S.get(o.source).reading||"") &&
       row.source_concept===b.source && row.target_concept===b.target && row.locator===o.locator &&
       row.direction===x.results.find(r=>r.observation===id).direction,"wrong experiment export "+i);
   });

@@ -1,6 +1,6 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-29 · v0.6.0**
+**Research draft · 2026-12-30 · v0.7.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -286,7 +286,7 @@ The vaccine visit preceded a change in treatment. Over full follow-up both group
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 33 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 14 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 15 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-drug.lexaptepid"></a>
 ### Lexaptepid
@@ -337,7 +337,7 @@ A randomized comparison in mild asthma measured cell numbers. A second report us
 - **PATHOGEN** · No directly indexed observation in this edition.
 - IDSA · Supplementary Table 2, row 24 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.mepolizumab) · 12 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.mepolizumab) · 14 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.selnoflast"></a>
 ### Selnoflast
@@ -1009,7 +1009,7 @@ A trial assessed transfusion-free hemoglobin stability. Global safety reports sp
 - Population · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 - IDSA · Supplementary Table 2, row 75 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.eculizumab) · 16 HOST · 13 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.eculizumab) · 17 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-pt.g-csf"></a>
 ### Granulocyte colony-stimulating factor (G-CSF)
@@ -1277,7 +1277,7 @@ The donor-source trial recorded both people and total episodes. Repeated infecti
   - People receiving a transplant for a hematologic malignancy in the United States or Canada · Marrow versus mobilized peripheral blood from unrelated donors
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.graft-source) · 7 HOST · 4 PATHOGEN · 4 context
+[All indexed observations](DICTIONARY.md#pt.graft-source) · 8 HOST · 4 PATHOGEN · 4 context
 
 <a id="tx-pt.thymectomy"></a>
 ### Thymectomy
@@ -1303,7 +1303,7 @@ Children who survived contributed later measurements and illness histories. Time
   - Children receiving thymus tissue implantation at one US center in a series of open-label studies · Successive intervals after treatment among survivors
 - Population · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
-[All indexed observations](DICTIONARY.md#pt.thymus-graft) · 2 HOST · 4 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.thymus-graft) · 3 HOST · 4 PATHOGEN · 1 context
 
 <a id="tx-drug.tisa"></a>
 ### Tisagenlecleucel
@@ -1693,7 +1693,7 @@ Participants received the same vaccine probe. The treatment comparison concerned
   - US adults with active rheumatoid arthritis and prior inadequate response or intolerance to TNF inhibition · Adding tocilizumab to methotrexate versus continuing methotrexate through week 8
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.tetanus) · 13 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.tetanus) · 16 HOST · 0 PATHOGEN · 0 context
 
 <a id="tx-pt.toxoid"></a>
 ### Toxoid immunization
@@ -1842,7 +1842,7 @@ Failure to detect an early clonotype in a later blood sample can reflect samplin
   - Volunteers receiving yellow fever vaccination · Early effector response versus later memory compartment
 - **PATHOGEN** · No directly indexed observation in this edition.
 
-[All indexed observations](DICTIONARY.md#pt.yellow-fever-vaccine) · 5 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.yellow-fever-vaccine) · 6 HOST · 0 PATHOGEN · 0 context
 
 
 ## Diagnostic and experimental probes
@@ -2053,7 +2053,7 @@ Two Dhaka reports measured intestinal permeability and later diarrhea. Participa
 The malaria trial measured average change in creatinine and newly developing injury. It reported the latter against the full assigned groups and analyzed persistent injury separately.
 
 - **HOST** · Direct comparison · [Mean reduction in creatinine from baseline](EVIDENCE.md#knowlesi-creatinine) · NCT03056391
-  - Malaysian patients aged 12–96 with knowlesi malaria of any severity · Acetaminophen versus no acetaminophen alongside antimalarial care
+  - Malaysian patients aged 12–96 with knowlesi malaria of any severity · Assignment to regular acetaminophen versus no scheduled acetaminophen alongside antimalarial care
 - **PATHOGEN** · Direct comparison · [Acute kidney injury developing after enrollment](EVIDENCE.md#knowlesi-aki) · NCT03056391
   - Malaysian patients aged 12–96 with knowlesi malaria of any severity · Acetaminophen versus no acetaminophen alongside antimalarial care
 - Population · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)

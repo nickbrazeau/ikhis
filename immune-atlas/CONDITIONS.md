@@ -1,6 +1,6 @@
 # IKHIS · Inborn immune disorders and acquired phenocopies
 
-**Research draft · 2026-12-29 · v0.6.0**
+**Research draft · 2026-12-30 · v0.7.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -102,7 +102,7 @@ These studies start with a syndrome or an absent thymus. Separate the underlying
 - PATHOGEN · [Infections in successive follow-up periods](EVIDENCE.md#thymus-illness) · DUKE-ATHYMIA
 - Population · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
-[All indexed observations](DICTIONARY.md#state.athymia) · 2 HOST · 4 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.athymia) · 3 HOST · 4 PATHOGEN · 1 context
 
 <a id="dx-state.ataxia-telangiectasia"></a>
 ### Ataxia-telangiectasia

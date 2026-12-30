@@ -20,7 +20,7 @@ site.thymic-medulla	cell.tec	context	contains	Medullary thymic epithelial cells 
 cell.tec	mol.aire	context	can express	A subset of medullary epithelial cells expresses AIRE, which promotes expression of many tissue-restricted self antigens.	thymus @central-tolerance
 site.thymic-medulla	fn.select-thymus	context	site of	The medulla is an important site of selection against strong self-reactivity. Selection also occurs in the cortex.	thymus self @thymic-selection
 fn.select-thymus	cell.naive	action	yields	Cells that complete thymic selection can leave as mature naive T cells. Some develop into regulatory cells.	thymus precursors @thymic-selection
-cell.thymocyte	fn.thymic-output	action	contributes to	Only a fraction of developing thymocytes complete selection and leave the thymus.	thymus
+cell.thymocyte	fn.thymic-output	action	can add to	Only a fraction of developing thymocytes complete selection and leave the thymus.	thymus
 fn.thymic-output	fn.rebuild-lymphocytes	action	supports	New T cells from the thymus can contribute to recovery. A blood marker of recent output is sensitive to subsequent cell division.	@thymus-replacement
 cell.naive	fn.maintain-repertoire	context	adds to	Diverse naive T cells carry receptors with different specificities before their first response.	@adult-renewal
 site.skin	site.dermis	context	includes	The dermis underlies the epidermis. It contains connective tissue, vessels and resident immune cells.	skin
@@ -64,7 +64,7 @@ cell.pdc	mol.bdca2	context	expresses	BDCA2 is a surface marker of human plasmacy
 fn.sense-microbial	cell.pdc	context	can involve	Plasmacytoid dendritic cells are specialized for certain nucleic acid signals. A tissue response can also arise in other cells.	pdc
 fn.sense-microbial	fn.distinguish-repeated	context	can precede	The response to a later stimulus can differ after an earlier exposure. Both reduced and enhanced responses occur.	trained
 mol.hmgb1	fn.sense-injury	action	can trigger	Extracellular HMGB1 released from damaged tissue can act as a danger signal. Its extracellular state matters.	danger
-mol.urate	mol.inflammasome	action	crystal signal	Urate crystals can engage inflammasome signaling. Crystalline material and dissolved urate give different comparisons.	danger @urate-form urate-precursor urate-release urate-panel
+mol.urate	mol.inflammasome	action	as crystals	Urate crystals can engage inflammasome signaling. Crystalline material and dissolved urate give different comparisons.	danger @urate-form urate-precursor urate-release urate-panel
 mol.inflammasome	mol.il1b	action	helps mature	Some inflammasomes activate a protease that converts precursor IL-1β to its mature form. A change in released IL-1β alone cannot locate the processing step.	sensors danger urate-release selno-blood
 fn.sense-injury	fn.trigger-inflammation	action	can initiate	Signals released by injured tissue can initiate inflammation even in the absence of infection.	danger urate-panel
 fn.sense-microbial	fn.trigger-inflammation	action	can initiate	Pattern recognition can initiate cytokine release and a local inflammatory response.	sensors
@@ -158,7 +158,7 @@ fn.activate-complement	fn.coat	action	promotes	Activation can deposit C3 fragmen
 mol.c1q	mol.c1s	action	via C1r	Recognition by C1q can start activation of the C1 complex. C1r activates C1s within that complex.	complement
 mol.c1q	fn.activate-complement	action	initiates	C1q contributes to the classical pathway. Other pathways can start without C1q.	complement c1q-replaced
 mol.c1s	mol.c4	action	cleaves	Activated C1s cleaves C4 during the classical response.	complement
-mol.c4	mol.c3	action	via convertase	A fragment of C4 combines with a fragment of C2 in a complex that cleaves C3. C4 alone is not the enzyme.	complement
+mol.c4	mol.c3	action	via complex	A fragment of C4 combines with a fragment of C2 in a complex that cleaves C3. C4 alone is not the enzyme.	complement
 mol.cfd	mol.cfb	action	cleaves	Factor D cleaves factor B after it has bound an appropriate form of C3.	cascade
 mol.cfb	mol.c3	action	via convertase	A fragment of factor B forms part of an alternative pathway convertase that acts on C3.	cascade
 mol.c3	fn.coat	action	mediates	C3b and derived fragments can mark a surface for receptor-mediated uptake.	complement c1q-replaced
@@ -393,7 +393,7 @@ cell.keratinocyte	fn.close	action	moves across gaps	Keratinocytes can move acros
 mol.hbegf	cell.keratinocyte	action	can aid movement	Blocking HB-EGF reduced keratinocyte movement in a human coculture. The work does not identify the only signal acting at the interface.	skin-pair
 mol.tgfb1	cell.keratinocyte	action	can aid movement	Keratinocyte movement decreased in a human cell comparison with TGF-β1 neutralization. Other cellular effects may differ.	skin-pair
 site.marrow	cell.fibroblast	action	cells supply cues	Products of bone marrow mononuclear cells can affect the yield of skin fibroblasts in culture. Transfer to an intact wound remains untested here.	fibroblast-growth
-fn.efferocytosis	mol.humanin	action	linked to a rise	Human macrophages showed increased humanin-associated signals after engulfing apoptotic neutrophils. A change after uptake does not establish a role in tissue recovery.	uptake-signals
+fn.efferocytosis	mol.humanin	action	linked to a rise	Macrophages classified by uptake differed in RNA abundance. The protein signal increased after exposure to dying neutrophils. The protein comparison cannot isolate the effect of completed uptake or demonstrate tissue recovery.	uptake-signals
 cell.macrophage	mol.humanin	action	can express	RNA and protein measurements in human macrophages support expression of humanin-related products. The precise molecular source may vary.	uptake-signals
 mol.cxcr4	cell.neutrophil	observation	blood count	A CXCR4 antagonist increased time above a blood neutrophil threshold in WHIM syndrome. This readout integrates several routes into and out of blood.	@marrow-release
 cell.epithelium	site.cilia	context	can bear	Ciliated epithelial cells can vary in how fast their cilia beat and how far the coordination of movement extends. Those properties can move in opposite directions.	cilia-motion airway-motion
@@ -422,7 +422,7 @@ mol.cxcl8	mol.chemokine	context	member of	CXCL8 is one member of the chemokine f
 fn.release-mediators	mol.ccl11	action	can include	A nasal allergen challenge can be followed by higher concentrations of CCL11 in nasal secretions. A fluid measurement alone cannot identify the source cell.	nasal-signals
 mol.ccl11	mol.chemokine	context	member of	CCL11 is one member of the chemokine family. Measuring it in nasal fluid does not demonstrate movement of a responding cell.	nasal-signals
 mol.il5	cell.eosinophil	action	supports abundance	IL-5 helps sustain eosinophils. In a trial in mild asthma, blocking IL-5 reduced measures of eosinophil abundance in blood and tissue. The measurements do not separate survival from production or recruitment.	il5-tissue il5-lavage
-cell.eosinophil	site.airway	context	found in	Eosinophils can be counted in bronchial tissue or recovered in airway fluid. These samples represent different parts of an airway response.	il5-tissue il5-lavage
+cell.eosinophil	site.airway	context	found in	Eosinophils can be counted in nasal or bronchial tissue or recovered in airway fluid. These samples represent different parts of an airway response.	il5-tissue il5-lavage
 cell.eosinophil	site.bronchial	context	can accumulate in	A biopsy can locate eosinophils under the bronchial surface. Counts there can persist despite a large decrease in circulating cells.	il5-tissue
 cell.eosinophil	site.blood	context	circulates in	A blood specimen can show changes in circulating eosinophils. It cannot establish the number in a particular airway region.	il5-lavage
 cell.endothelium	fn.recruit-cells-into-tissue	context	controls passage	A vessel lining provides a surface for leukocytes to attach and a boundary to cross. The fraction that attaches and the fraction that crosses can differ.	stromal-crossing crossing-icam
@@ -466,7 +466,7 @@ site.airway	mol.tgfb1	context	sampled in fluid	TGF-β1 protein was measured in a
 site.bronchial	site.airway-matrix	context	includes	The reticular basement membrane lies beneath the bronchial lining. A biopsy can show how individual matrix proteins are distributed in this layer.	il5-tissue
 mol.tgfb1	site.airway-matrix	context	studied alongside	TGF-β1 markers and airway matrix staining changed in a study that blocked IL-5. The investigators did not assign TGF-β1 or establish that it mediated a tissue change.	il5-tissue
 site.skin	fn.resolve-inflammation	context	site of recovery	Fluid recovery and cell composition after a local skin challenge can change over time. Neither finding establishes how quickly the surface barrier has recovered.	blister-time
-cell.neutrophil	fn.resolve-inflammation	context	tracked during	The share of recovered cells that are neutrophils can be followed during a local response. A lower share could reflect fewer neutrophils, a change in other cells or differences in sample recovery.	blister-time
+cell.neutrophil	fn.resolve-inflammation	context	tracked during	Some studies count neutrophils per milliliter of fluid. Others report their share of all recovered cells. Fluid volume affects the first measure and cell composition affects the second. Neither tracks individual cells.	blister-time
 mol.urate	fn.sense-injury	action	crystal can signal	Crystalline urate can act as a danger signal. Human blood samples showed different protein responses to crystalline and dissolved material. The study did not identify a single sensor.	urate-panel
 fn.release-mediators	mol.il13	context	can include	IL-13 can be recovered in nasal fluid during a local allergic response. Its concentration and the amount collected describe different properties of the sample.	nasal-controls
 fn.release-mediators	mol.il31	context	can include	IL-31 can appear in local secretions after an allergic stimulus. Its detection varies among people and over time.	nasal-controls
@@ -488,7 +488,7 @@ fn.release-mediators	mol.ifnb	context	can include	A producer can release interfe
 fn.receive-signal	fn.respond-to-type-i-interferon	context	includes	A change in gene expression after exposure to type I interferon is one example of a recipient response.	innate @interferon-response
 fn.receive-signal	fn.respond-chemokine	context	includes	A chemokine is one type of soluble signal. A response in the receiving cell can occur without a change of position.	chemotaxis @local-signals
 mol.il6	mol.il6r	action	binds	IL-6 binds its receptor alpha chain. Signaling also requires gp130. The circulating concentration of IL-6 does not quantify the cellular response.	receptor
-mol.il6r	fn.receive-signal	action	participates in	Membrane and soluble forms can participate in IL-6 signaling. A change in blood proteins is a downstream response.	receptor measure
+mol.il6r	fn.receive-signal	action	supports	Membrane and soluble forms can participate in IL-6 signaling. A change in blood proteins is a downstream response.	receptor measure
 mol.il6r	mol.hepcidin	action	can induce	Signaling through the IL-6 receptor can increase hepcidin production. The human treatment comparison targets the receptor and measures circulating hepcidin.	receptor measure
 mol.il6	fn.acute-phase	action	can induce	IL-6 helps coordinate changes in liver protein production. Different circulating proteins respond at different rates.	receptor acute measure
 site.liver	cell.hepatocyte	context	contains	Hepatocytes make many of the liver proteins released into blood. Other liver cells have different functions.	receptor iron

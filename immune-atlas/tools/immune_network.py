@@ -185,6 +185,7 @@ def graph_records(data):
         for number, pair in enumerate(zip(points, points[1:]), start=1):
             steps[pair].append(f'{path["id"]}/{number}')
     support = experiments.by_link(net)
+    review = data["experimental_review"]
     pairs = defaultdict(list)
     for row in net["path_examples"]:
         pairs[row["source"], row["target"]].append(row)
@@ -192,9 +193,17 @@ def graph_records(data):
         key = l["source"], l["target"]
         sources = [refs[k] for k in l["reading"] if not k.startswith("@")]
         examples = [k[1:] for k in l["reading"] if k.startswith("@")]
+        row = review["links"].get("~".join(key))
+        tracked = {}
+        if row:
+            tracked = dict(baseline_edition=review["edition"], baseline_evidence=row["was"],
+                           current_evidence=row["now"], measured_access=" | ".join(row["access"]),
+                           current_access=" | ".join(row["current_access"]),
+                           open_question=row["open_question"],
+                           example_experiment="experiment." + row["example"] if row["example"] else "")
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
-             paths=" ".join(steps[key]),
+             paths=" ".join(steps[key]), **tracked,
              **experiments.annotations(support[key]), **experiments.example_fields(pairs[key]))
     experiments.add_graph_records(net, vertex, edge)
     for q in data["entries"]:
@@ -214,13 +223,13 @@ def graph_records(data):
     for o in data["observations"]:
         k = "result." + o["id"]
         vertex(k, o["outcome"], "observation", detail=o["estimate"], arm=o["arm"],
-               study=o["study"], scope=o["qualification"], denominator=o["denominator"],
+               study=o["study"], result_contrast=o["contrast"], scope=o["qualification"], denominator=o["denominator"],
                interval=o["window"], uncertainty=o["uncertainty"], access=o["access"])
         for t in o["terms"]:
             edge(k, t, "annotation", "tagged with")
         edge(k, "source." + o["source"], "source", "reported in", description=o["locator"])
     for s in data["studies"]:
-        vertex("source." + s["id"], s["title"], "reference", url=s["url"],
+        vertex("source." + s["id"], s["title"], "reference", url=s["url"], report_url=s.get("reading", ""),
                scope=s.get("notice", ""), access=s["access"])
     return vertices, edges
 

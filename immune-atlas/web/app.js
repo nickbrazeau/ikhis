@@ -118,11 +118,13 @@ function retirementNote(t) {
     Compare <a href="#network/fn.limit-activation">restraint of activation</a> with
     <a href="#network/fn.limit-activation~fn.limit-damage">preservation of tissue function</a>.</aside>` : "";
 }
-function functionGap(t,onMap=false) {
-  if(!t.gap)return "";
-  const question=Q.get(t.gap.question);
-  return `<aside class="notice function-gap"><b>Open measurement</b>
-    ${esc(t.gap.reason)} <a href="#${onMap?"network/q":"q"}/${question.id}">${esc(question.name)}</a></aside>`;
+function functionReading(t,onMap=false) {
+  const note=t.measurement||t.gap;
+  if(!note)return "";
+  const question=Q.get(note.question), x=hostEvidence.X.get(note.experiment);
+  return `<aside class="notice function-gap"><b>${x?"What the study measured":"Open measurement"}</b>
+    ${x?`<a href="#network/experiment/${x.id}">${esc(x.title)}</a>`:""}
+    ${esc(note.reason)} <a href="#${onMap?"network/q":"q"}/${question.id}">${esc(question.name)}</a></aside>`;
 }
 function reader(q) {
   const family = F.get(q.family);
@@ -297,7 +299,7 @@ function termPage(t) {
   return `<div class="page narrow">
     <a class="return" href="#dictionary">${icon("left")} Dictionary</a>
     ${sectionHead(t.type,t.label,t.definition)}
-    ${retirementNote(t)}${functionGap(t)}
+    ${retirementNote(t)}${functionReading(t)}
     ${t.previous?`<details><summary>Earlier dictionary entry</summary>
       ${t.previous.parent?`<p>Previously indexed in ${esc(t.previous.parent)}.</p>`:""}
       ${t.previous.definition?`<p>${esc(t.previous.definition)}</p>`:""}</details>`:""}

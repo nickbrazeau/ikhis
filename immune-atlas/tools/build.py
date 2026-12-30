@@ -309,6 +309,15 @@ def validate_context(data, entries, obs, sources, terms):
             require(s["access"] == "Doctoral dissertation" and s.get("catalog_note") and
                     s["url"] == f"https://d-nb.info/{k[4:]}/34",
                     f"{k} inconsistent German National Library record")
+        elif k.startswith("PII-"):
+            # A published meeting abstract can have a publisher item identifier
+            # and a DOI without a separate PubMed record. Keep its access explicit.
+            require(re.fullmatch(r"PII-S[0-9]{15}[0-9X]", k) and s["access"] == "Abstract"
+                    and s.get("catalog_note") and s.get("reading") and s.get("year")
+                    and s.get("doi", "").lower().startswith("10.1016/s")
+                    and re.sub(r"[()-]", "", s["doi"].split("/", 1)[1]).upper() == k[4:]
+                    and s["url"] == "https://linkinghub.elsevier.com/retrieve/pii/" + k[4:],
+                    f"{k} inconsistent meeting abstract record")
         else:
             require(k.isdigit() or k in s["registrations"], f"{k} missing registry link to itself")
         references(s, "population_groups", POPULATIONS, required=False)
@@ -881,6 +890,8 @@ def collection():
     data["network"] = immune_network.collection()
     data["experiment_coverage"] = experiments.coverage(data, lookup)
     data["function_coverage"] = experiments.function_coverage(data["network"])
+    data["experimental_review"] = experiments.review(data["network"], curated("experimental_baseline"),
+                                                       lookup, curated("experimental_questions"))
     data["verification"] = evidence_review(data)
     return data
 
@@ -944,7 +955,7 @@ def validate(data):
         if k.isdigit():
             require(s["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{k}/", f"Wrong PMID for {k}")
             nonempty(s, ("year",))
-        elif k.startswith(("DIMDI-", "FDA-")):
+        elif k.startswith(("DIMDI-", "FDA-", "PII-")):
             nonempty(s, ("year",))
         elif k.startswith("DNB-"):
             require(re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k) and s.get("year"),
@@ -1071,6 +1082,22 @@ def validate(data):
     immune_network.validate(data)
     require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
     require(data["function_coverage"] == experiments.function_coverage(data["network"]), "Stale function coverage")
+    baseline = curated("experimental_baseline")
+    require(data["experimental_review"] == experiments.review(data["network"], baseline, obs,
+                                                               curated("experimental_questions")),
+            "Stale experimental review")
+    historical = baseline["functions"]
+    require({t["id"] for t in terms.values() if "measurement" in t} == historical.keys(),
+            "Account for each previously unmapped function")
+    comparisons = index(data["network"]["experiments"])
+    for k, previous in historical.items():
+        note = terms[k]["measurement"]
+        require(k in data["function_coverage"] and note.get("question") == previous["question"] and
+                k in entries.get(note["question"], {}).get("terms", []) and note.get("reason", "").strip(),
+                f"Keep the original question and state the measurement limit for {k}")
+        example = comparisons.get(note.get("experiment"))
+        require(example and any(k in (b["source"], b["target"]) and b["fit"] != "Related readout"
+                                for b in example["links"]), f"No input or response on a link for {k}")
     for k, row in data["function_coverage"].items():
         gap = terms[k].get("gap")
         if sum(row.values()) == row["unmapped"]:
@@ -1493,6 +1520,117 @@ def verification_md(data, questions, obs, studies):
     return out
 
 
+def experiment_review_md(data, questions, obs, studies, terms):
+    """Show the same denominators and a traceable example for each reviewed link."""
+    review = data["experimental_review"]
+    net = data["network"]
+    nodes, comparisons = index(net["nodes"]), index(net["experiments"])
+    edges = {e["source"] + "~" + e["target"]: e for e in net["links"]}
+    arrows = {k: r for k, r in review["links"].items() if r["arrow"]}
+    paths = {k: r for k, r in review["links"].items() if r["step"]}
+    old = "v" + review["edition"]
+    out = start(data, "IKHIS · Experimental evidence on the diagram")
+    out += [f"Follow the same {len(arrows)} action and restraint arrows, {len(paths)} distinct path steps "
+            f"and {len(review['functions'])} previously unmapped functions from "
+            f"[{old}](https://github.com/nickbrazeau/ikhis/tree/{review['commit']}/immune-atlas). "
+            "The [frozen list](data/experimental_baseline.json) preserves the earlier assignments. "
+            "The path and arrow lists overlap. Count each separately.", "",
+            "[Families](#families) · [Functions](#functions) · [Path steps](#steps) · "
+            "[Other designs](#other) · [Limited access](#limited) · "
+            "[Previously unmapped arrows](#unmapped) · [Previously related only](#related) · "
+            "[All other arrows](#remaining)", "",
+            "The unit is a directed link. A **controlled input** means the study varied the named input and "
+            "measured a relevant response. A **controlled response** can follow a different intervention. "
+            "Both require a control in that same comparison. A response can include a null result. "
+            "Other designs include time courses and group comparisons. None of these counts establishes "
+            "the direction or mechanism of an arrow.", "",
+            f"| Links in {old} | Total | Controlled input | Controlled response | Other design | Related only | Unmapped |",
+            "|---|---:|---:|---:|---:|---:|---:|"]
+    levels = ("controlled input", "controlled response", "other design", "related only", "unmapped")
+    for label, group in [("All arrows", arrows), *[(v.capitalize(), {k: r for k, r in arrows.items()
+                          if r["was"] == v}) for v in levels], ("All path steps", paths)]:
+        counts = Counter(r["now"] for r in group.values())
+        out.append(f"| {label} | {len(group)} | " + " | ".join(str(counts[v]) for v in levels) + " |")
+    out += ["", anchor("families"), "## Which arrows have controls in each family?", "",
+            "Count each action or restraint once, in the family where the arrow starts. The two columns "
+            "with edition numbers count arrows with a control. The last three columns divide all the "
+            "arrows by the comparison available now. An arrow can be studied in another family’s experiment.",
+            "", f"| Starting family | Arrows | With control in {old} | With control in v{data['edition']['version']} "
+            "| Controlled input | Controlled response | Still without a control |",
+            "|---|---:|---:|---:|---:|---:|---:|"]
+    for reg in sorted(net["regions"], key=lambda r: r["id"]):
+        fid = reg["id"]
+        group = {k: r for k, r in arrows.items() if nodes[edges[k]["source"]]["family"] == fid}
+        prior = sum(r["was"].startswith("controlled") for r in group.values())
+        now = Counter(r["now"] for r in group.values())
+        ni, nr = now["controlled input"], now["controlled response"]
+        missing = [f"[{md(nodes[edges[k]['source']]['name'])} → {md(nodes[edges[k]['target']]['name'])}]"
+                   f"(index.html#network/{k})" for k, r in group.items() if r["open_question"]]
+        remaining = " · ".join(missing) or "—"
+        out.append(f"| [{fid} · {md(reg['title'])}](index.html#network/region/{fid}) | {len(group)} | "
+                   f"{prior} | {ni + nr} | {ni} | {nr} | {remaining} |")
+    out += ["", anchor("functions"), "## What changed for the functions", "",
+            "Each example measures one feature of a link touching the function. Read the earlier question "
+            "alongside the new finding to see which parts remain open.", ""]
+    for k, previous in review["functions"].items():
+        note = terms[k]["measurement"]
+        x = comparisons[note["experiment"]]
+        q = questions[note["question"]]
+        out += [f"### [{md(terms[k]['label'])}](index.html#network/{k})", "",
+                link("ATLAS.md", q["id"], q["name"]) + " · " + md(previous["reason"]), "",
+                link("EXPERIMENTS.md", x["id"], x["title"]) + " · " + x["design"] + ". " + md(note["reason"]), ""]
+    out += ["Each table gives one comparison in the current category. Examples with article or registry "
+            "results come first, then file order breaks ties. Open the map link for all "
+            "comparisons or a result for its denominator, timing, uncertainty and source location. "
+            "The same result may explain several links.", ""]
+
+    def table_of_links(anchor_id, title, items, description=""):
+        out.extend([anchor(anchor_id), "## " + title, ""])
+        if description:
+            out.extend([description, ""])
+        if not items:
+            out.extend(["No links in this group.", ""])
+            return
+        out.extend([f"| Map link | {old} | Current | Comparison and design | Result and source | Scope |",
+                    "|---|---|---|---|---|---|"])
+        for key, row in items:
+            a, b = key.split("~")
+            label = f"{nodes[a]['name']} · {edges[key]['verb']} · {nodes[b]['name']}"
+            cells = [f"[{md(label)}](index.html#network/{key})", row["was"], row["now"]]
+            if row["example"]:
+                x = comparisons[row["example"]]
+                binding = next(v for v in x["links"] if (v["source"], v["target"]) == (a, b))
+                result_ids = binding["observations"]
+                src = studies[obs[result_ids[0]]["source"]]
+                results = [link("EVIDENCE.md", k, obs[k]["outcome"]) + " (" + md(obs[k]["access"]) + ")"
+                           for k in result_ids]
+                results.append(link("SOURCES.md", src["id"], f"{src['author']} {src['year']}"))
+                cells.extend([link("EXPERIMENTS.md", x["id"], x["title"]) + " · " + x["design"],
+                              " · ".join(results), md(binding["scope"])])
+            else:
+                cells.extend(["—", "—", "No mapped comparison."])
+            if anchor_id == "other" and row["open_question"]:
+                cells[-1] += " **Open question** · " + md(row["open_question"])
+            out.append("| " + " | ".join(cells) + " |")
+        out.append("")
+
+    table_of_links("steps", "Path steps that previously lacked a controlled input or response",
+                   [(k, r) for k, r in paths.items() if not r["was"].startswith("controlled")])
+    table_of_links("other", "Arrows still without a controlled input or response",
+                   [(k, r) for k, r in arrows.items() if not r["now"].startswith("controlled")])
+    limited = [(k, r) for k, r in arrows.items() if r["limited"]]
+    table_of_links("limited", "Arrows with limited access to the original evidence", limited,
+                   "For these arrows every result supporting the current category relies on an abstract, "
+                   "excerpt or supporting account. A full paper about a time course cannot supply missing "
+                   "details of a controlled comparison. Open each map link to see all designs.")
+    for name, title, categories in [
+            ("unmapped", "Previously unmapped arrows", {"unmapped"}),
+            ("related", "Arrows previously supported by related measurements alone", {"related only"}),
+            ("remaining", "Arrows that already had an input or response", set(levels[:3]))]:
+        table_of_links(name, title, [(k, r) for k, r in arrows.items() if r["was"] in categories])
+    return out
+
+
 def function_coverage_md(data, questions, obs):
     rows = data["function_coverage"]
     terms = index(data["terms"])
@@ -1501,11 +1639,13 @@ def function_coverage_md(data, questions, obs):
     tally = Counter(next(key for key in qualifiers if r[key]) for r in rows.values())
     earlier = {questions[k]["family"] for trace in data["followup"] if trace["timing"] in FOLLOWUP
                and obs[trace["measurement"]]["arm"] == "HOST" for k in trace["questions"]}
+    limits = [f"{label} · {tally[k]}" for k, label in (
+        ("other", "Other designs only"), ("related", "Related measurements only"),
+        ("unmapped", "No mapped comparison")) if tally[k]]
+    rest = " · ".join(limits) + ". " if limits else ""
     out = ["", anchor("functions"), "## Where experiments meet the diagram", "",
            f"Of {len(rows)} functions, **{tally['varied'] + tally['response']}** touch a link with a varied input "
-           f"or measured response in a controlled comparison. Another {tally['other']} have a marked link only "
-           f"under other designs, {tally['related']} have related measurements only and {tally['unmapped']} "
-           "have no experiments mapped to their links. Follow a function to see which endpoint was measured. "
+           f"or measured response in a controlled comparison. {rest}Follow a function to see which endpoint was measured. "
            "A count here cannot establish the entire function or exclude evidence elsewhere.", "",
            "Each row counts incoming and outgoing links once, in column order. **Varied** and **Response** "
            "require a control in the same comparison as the input or response. **Other** covers the same roles "
@@ -1522,12 +1662,20 @@ def function_coverage_md(data, questions, obs):
                 out.append(f"| [{fid}](index.html#network/region/{fid}) | {md(b['title'])} | "
                            f"[{md(names[k])}](index.html#network/{k}) | {counts} |")
     gaps = {k: terms[k]["gap"] for k in rows if terms[k].get("gap")}
+    out += ["", anchor("unmapped"), "### What the closest studies leave open", ""]
     if gaps:
-        out += ["", anchor("unmapped"), "### What the closest studies leave open", ""]
         for k, note in gaps.items():
             q = questions[note["question"]]
             out += [f"- **{md(names[k])}** · " + md(note["reason"]) + " " +
                     link("ATLAS.md", q["id"], q["name"])]
+    else:
+        out += ["Every function has a comparison on a connected link. "
+                "[See the previously unmapped functions and their limits](EXPERIMENTAL_REVIEW.md#functions)."]
+    for k, row in rows.items():
+        if not row["varied"] and not row["response"] and terms[k].get("measurement"):
+            note = terms[k]["measurement"]
+            out += ["", "**" + link("ATLAS.md", note["question"], names[k]) + "** · " + md(note["reason"]) + " " +
+                    link("EXPERIMENTS.md", note["experiment"], "Read the comparison")]
     out += ["", "### Do measurements precede clinical events?", "",
             f"Questions in {len(earlier)} of {len(data['families'])} families include a HOST measurement "
             "classified as earlier, updated during follow-up or examined among later cases. "
@@ -1580,7 +1728,9 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         cells = [str(r[k]) for k in ("comparisons", "controlled", "unclear", "results", "reports", "marked")]
         out += ["| " + " | ".join([label, *cells]) + " |"]
     roles = experiments.path_roles(data["network"])
-    out += ["", f"On the [{len(data['network']['paths'])} reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
+    out += ["", "The [experimental review](EXPERIMENTAL_REVIEW.md) follows the action and restraint arrows "
+            "from the earlier edition and [lists those lacking a controlled input or response](EXPERIMENTAL_REVIEW.md#other).",
+            "", f"On the [{len(data['network']['paths'])} reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
             f"of {len(roles)} distinct steps have a varied input or a measured response in a controlled comparison.",
             *function_coverage_md(data, questions, obs),
             "", anchor("clinical-scope"), "## What was observed clinically?", "",
@@ -2079,9 +2229,12 @@ def paths_md(net, nodes, links):
                f"&step={fid}/{p['step']}")
         out.append(f"| [{fid} · {md(p['title'])}](index.html#network/path/{fid}) | "
                    f"{p['controlled']} of {p['total']} | [{md(p['question'])}]({url}) | {md(p['reading'])} |")
-    out += ["", "### Steps without a controlled input or response", "",
+    out += ["", anchor("steps-without-a-controlled-input-or-response"), "### Steps without a controlled input or response", "",
             "A related measurement alone cannot test the step, even when it has a control. "
             "Other designs include measurements over time and comparisons between groups.", ""]
+    if all(roles.values()):
+        out += ["Every current step has a controlled input or response. "
+                "[Check the previously open steps](EXPERIMENTAL_REVIEW.md#steps)."]
     for (a, b), role in roles.items():
         if not role:
             label = f"{nodes[a]['name']} · {links[a, b]['verb']} · {nodes[b]['name']}"
@@ -2121,7 +2274,8 @@ def experiments_md(data, obs, studies):
             f"Another {roles['Related readout']} have related measurements only. A link can have several roles "
             "across studies. An unmarked link can have background references or tagged results. "
             "See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. "
-            "Follow the [guided paths](#paths) to read two results side by side.", "",
+            "Follow the [guided paths](#paths) to read two results side by side. "
+            "[Compare the evidence by arrow with the previous edition](EXPERIMENTAL_REVIEW.md).", "",
             "| Family | Comparisons | Controlled | HOST results |",
             "|---|---:|---:|---:|"]
     for fid, reg in sorted(regions.items()):
@@ -2350,6 +2504,11 @@ def markdown(data):
             case = questions[t["gap"]["question"]]
             book += ["**Open measurement** · " + md(t["gap"]["reason"]) + " " +
                      link("ATLAS.md", case["id"], case["name"]), ""]
+        if t.get("measurement"):
+            note = t["measurement"]
+            case = questions[note["question"]]
+            book += [link("EXPERIMENTS.md", note["experiment"], "What changed") + " · " +
+                     md(note["reason"]) + " " + link("ATLAS.md", case["id"], case["name"]), ""]
         if k == "fn.limit-damage":
             book += ["The earlier entry `fn.limit-injury` combined this question with "
                      "[restraint of activation](#fn.limit-activation). "
@@ -2397,6 +2556,7 @@ def markdown(data):
             book += ["Prior inventory · " + ", ".join(link("INVENTORY.md", rs, rs) for rs in history[k]), ""]
     ledgers = {
         "EXPERIMENTS.md": experiments_md(data, obs, studies),
+        "EXPERIMENTAL_REVIEW.md": experiment_review_md(data, questions, obs, studies, terms),
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
         "MEASURES.md": measurements_md(data, obs, studies, terms),
         "TISSUES.md": tissues_md(data, questions, obs, studies, terms, term_obs),

@@ -1,12 +1,12 @@
 # IKHIS · Observation ledger
 
-**Research draft · 2026-12-29 · v0.6.0**
+**Research draft · 2026-12-30 · v0.7.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-1138 HOST · 933 PATHOGEN · 128 CONTEXT
+1349 HOST · 933 PATHOGEN · 128 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -207,6 +207,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 [Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/)
 
 Article and tables · Eijkhout Table 4, p 170, month 9, total IgG
+
+[Experimental comparison · Do replacement periods produce different trough concentrations?](EXPERIMENTS.md#antibody-replacement)
 
 [Earlier record · P05-H1](INVENTORY.md#p05-h1)
 
@@ -1806,6 +1808,8 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue
 
 Abstract and secondary review · Review of eosinophil recruitment, reference 69, for the mixed skin infiltrate. Sim et al., Introduction, reference 10, for the neutrophil finding. Original abstract for comparison by atopy.
 
+[Experimental comparison · Which cells accumulated at skin sites exposed to eotaxins?](EXPERIMENTS.md#skin-eotaxins)
+
 > Catalog note · A review of eosinophil recruitment attributes the appearance of multiple cell types in the skin to this report. Sim et al. also cite it for the tissue neutrophil finding in atopic volunteers. Neither description checks the separate test of circulating neutrophils. Bumbacea et al. specifically cite Menzies-Gow for detectable surface CCR3 without evidence of a functional response. This is a separate result from the appearance of cells in skin.
 
 > Checked against · [Eosinophil recruitment review, skin findings, reference 69 · skin-eotaxin](https://onlinelibrary.wiley.com/doi/10.1111/j.1398-9995.2004.00476.x) · [Sim et al., Introduction, reference 10 · skin-eotaxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255321/)
@@ -1856,7 +1860,7 @@ Article results and figures · Table I, statistics, Results on leukocyte recruit
 
 [Experimental comparison · When did eosinophils accumulate in skin?](EXPERIMENTS.md#skin-kinetics)
 
-> Catalog note · Table I describes the 20 participants. The skin time course includes a subset, with six allergic participants described in the Results. The article reports means and standard errors. The exact 24-hour values are given in the abstract.
+> Catalog note · Table I describes the 20 participants. Only the first 13 received saline control injections. Figure 1A contrasts exposures at 24 hours. Figure 1B follows a subset over time. The Results describe six allergic subjects for the early comparison. The exact 24-hour group means are in the abstract.
 
 > Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
 
@@ -6026,13 +6030,15 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 - Single-center longitudinal case series · Children with complete DiGeorge syndrome treated in a European series · Peripheral blood
 - Index · Inborn disorder · Reconstitution or replacement · Cell abundance · Blood or serum
 - Comparison — Serial observations after thymus tissue implantation
-- Denominator — 12 children received implants. Cell counts describe the subset alive with measurements at each visit.
+- Denominator — 12 children received implants. Table E3 reports 10 children at 12 months and 8 at 24 months.
 - Window — 12 and 24 months after implantation
 - Limits — Few children were observed and the ranges overlap. An increasing cell count does not establish age-normal function.
 
 [Davies 2017](SOURCES.md#28400115) · EUROPE-ATHYMIA · [PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/)
 
-Article and tables · Figures 2–3, results on immune development and abstract for medians
+Article and tables · Table E3, naive CD4 row, and Figures 2–3 on immune development
+
+[Experimental comparison · When did naive cells appear in blood?](EXPERIMENTS.md#graft-output)
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
@@ -6975,14 +6981,18 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 - Open randomized adjunctive treatment trial · Patients with severe or moderately severe falciparum malaria at two hospitals in Bangladesh · Serum
 - Index · Disease cohort · Assigned treatment or comparison · Soluble marker · Blood or serum
-- Comparison — Acetaminophen versus no acetaminophen alongside antimalarial care
-- Denominator — 62 participants randomized, 31 per group. The primary analysis used available 72-hour results.
+- Comparison — Assignment to regular acetaminophen versus no scheduled acetaminophen alongside antimalarial care
+- Denominator — 62 randomized, 31 per arm. Supplementary Table 4 reports 26 observed values per arm at 72 hours. The separate imputed analysis used 27 per arm.
 - Window — Admission to 72 hours
-- Limits — Deaths accounted for many missing values at 72 hours. A serum marker can change without demonstrating preserved tissue.
+- Limits — Deaths limited follow-up. Four controls received some acetaminophen. The medians here come from the main article. Supplementary means answer a different question.
 
 [Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/)
 
-Article and tables · Results, Outcomes, initial paragraph and statistical analysis
+Article and tables · Results, Outcomes, initial paragraph. Supplementary Tables 2–4 for imputation and complete cases, Table 6 footnote on control exposure
+
+[Experimental comparison · Did the early kidney marker improve during treatment for falciparum malaria?](EXPERIMENTS.md#falciparum-kidney)
+
+> Catalog note · For the kidney marker, Supplementary Table 4 gives complete-case counts. Its mean percentage changes differ from the main article’s medians.
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -6995,7 +7005,7 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 - Open randomized adjunctive treatment trial (PACKNOW) · Malaysian patients aged 12–96 with knowlesi malaria of any severity · Serum
 - Index · Disease cohort · Assigned treatment or comparison · Soluble marker · Blood or serum
-- Comparison — Acetaminophen versus no acetaminophen alongside antimalarial care
+- Comparison — Assignment to regular acetaminophen versus no scheduled acetaminophen alongside antimalarial care
 - Denominator — 396 randomized. The primary analysis included 365 participants, 181 versus 184.
 - Window — Enrollment to 72 hours
 - Limits — The cohort included milder illness. Estimates restricted to subgroups with hemolysis address a different question.
@@ -7003,6 +7013,8 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 [Cooper 2022](SOURCES.md#35180298) · NCT03056391 · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/)
 
 Article and tables · Figure 1, Results, primary outcome and Table 3, entire cohort
+
+[Experimental comparison · Was the early kidney marker different across the whole knowlesi trial?](EXPERIMENTS.md#knowlesi-kidney)
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -7978,7 +7990,7 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 Article results and figures · Figures 2A–B and 3A–B
 
-> Catalog note · The tissue collection section identifies the skin donors as adults.
+> Catalog note · Adult skin donors supplied both cell types. Figure 1 compares the fraction of skin T cells entering division. Figures 2 and 3 instead describe the cells that divided. These are different denominators from the same study.
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
@@ -8104,6 +8116,8 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 Article results and figures · Figure 3a,c and Results on long-lived plasma cells
 
+[Experimental comparison · Which marrow subset retained a response to remote exposures?](EXPERIMENTS.md#marrow-subsets)
+
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 [Measurement index and dictionary terms](MEASURES.md#marrow-antigen)
@@ -8123,6 +8137,8 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 [Halliley 2015](SOURCES.md#26187412) · PMID-26187412 · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/)
 
 Article results and figures · Figure 3c and accompanying Results
+
+[Experimental comparison · Was secretion still detectable at a repeat marrow visit?](EXPERIMENTS.md#marrow-return)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -12168,6 +12184,8 @@ Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 Article results and figures · Results, CXCL9 response and Figure 4, NI-0501-04 only
 
+[Experimental comparison · What happened to circulating CXCL9 during treatment?](EXPERIMENTS.md#cytokine-follow-up)
+
 > Source note · The biomarker graph comes from the pediatric trial NI-0501-04. Other analyses in the article include a follow-up cohort and adult volunteers. The volunteer data are not counted as clinical responses.
 
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
@@ -15581,6 +15599,8 @@ Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 [Jacobi 2010](SOURCES.md#20039404) · BEL-PHASE2 · [PMID 20039404](https://pubmed.ncbi.nlm.nih.gov/20039404/)
 
 Article and tables · Methods on patients and statistical analyses, Figures 5–6 and B-cell subset results
+
+[Experimental comparison · How did circulating B-cell subsets change during BAFF inhibition?](EXPERIMENTS.md#baff-counts)
 
 > Catalog note · Figure 1 shows the age range of 25–69 years for the 17 participants retained in the analysis. Three of the original 21 withdrew early and one provided insufficient samples.
 
@@ -21052,7 +21072,7 @@ Article results and figures · Results, human IL-6 study, Figure 4A–B
 
 [Experimental comparison · A hormone rises as circulating iron falls](EXPERIMENTS.md#il6-iron)
 
-> Catalog note · The human comparison in Figure 4 follows six volunteers over time. The separate oral iron series, liver experiments and animal comparisons are outside this selection.
+> Catalog note · Figure 1A compares primary hepatocytes from four donors. Figure 4 follows six volunteers over time. The assays measure different steps, and the donors and volunteers are separate denominators.
 
 [Measurement index and dictionary terms](MEASURES.md#il6-hepcidin)
 
@@ -21074,7 +21094,7 @@ Article results and figures · Results, human IL-6 study, Figure 4C–D
 
 [Experimental comparison · A hormone rises as circulating iron falls](EXPERIMENTS.md#il6-iron)
 
-> Catalog note · The human comparison in Figure 4 follows six volunteers over time. The separate oral iron series, liver experiments and animal comparisons are outside this selection.
+> Catalog note · Figure 1A compares primary hepatocytes from four donors. Figure 4 follows six volunteers over time. The assays measure different steps, and the donors and volunteers are separate denominators.
 
 [Measurement index and dictionary terms](MEASURES.md#il6-iron)
 
@@ -22407,18 +22427,18 @@ Article results and figures · Results, human dermal fibroblasts and Figure 4, s
 
 **The investigators detected more MT-RNR2 RNA in macrophages with evidence of uptake.** Figure 3B reports the transcript comparison and the legend marks P &lt; .05. The text provides no interval.
 
-- Human cell uptake comparison · Human monocyte-derived macrophages with a pro-inflammatory phenotype · Human macrophages after exposure to dying neutrophils
+- Human cell uptake comparison · Human monocyte-derived macrophages with a pro-inflammatory phenotype · Human macrophages in the transcript comparison
 - Index · Human cell studies · Cell or tissue assay · Gene expression · Human cells or tissue
-- Comparison — Macrophages with evidence of uptake versus cells without uptake
+- Comparison — Macrophages classified as efferocytic versus non-efferocytic
 - Denominator — The transcript panel reports n = 4. Distinct donor count is unspecified.
 - Window — During the 24-hour human uptake series
-- Limits — The RNA has multiple possible products. Greater transcript abundance cannot identify which peptide was made.
+- Limits — Figure 3B does not fully specify the history of the reference cells. The RNA has multiple possible products. Greater abundance cannot identify which peptide was made.
 
 [Maraux 2025](SOURCES.md#40877234) · PMID-40877234 · [PMID 40877234](https://pubmed.ncbi.nlm.nih.gov/40877234/)
 
 Article results and figures · Results, humanin in human macrophages and Figure 3B
 
-[Experimental comparison · What changes inside a macrophage after uptake?](EXPERIMENTS.md#uptake-state)
+[Experimental comparison · Did macrophages classified by uptake differ in humanin-associated RNA?](EXPERIMENTS.md#uptake-state)
 
 > Catalog note · Only the human macrophage observations are included. Several possible sources of humanin-like signal are described in the paper. Separate animal experiments cannot establish the effect of this peptide on human recovery.
 
@@ -22427,20 +22447,20 @@ Article results and figures · Results, humanin in human macrophages and Figure 
 <a id="uptake-peptide"></a>
 ### uptake-peptide · Humanin-associated protein signal in macrophages
 
-**Microscopy and immunoblotting both supported an increase in humanin-associated protein signal.** The text gives no pooled magnitude or independent donor interval for these methods.
+**Microscopy and immunoblotting both supported an increase in humanin-associated protein signal.** Qualitative protein panels. The significance symbol in Figure 3B concerns the RNA result.
 
-- Human cell uptake comparison · Human monocyte-derived macrophages with a pro-inflammatory phenotype · Human macrophages after exposure to dying neutrophils
+- Parallel conditions · cell or tissue assay · Human monocyte-derived macrophages with a pro-inflammatory phenotype · Human macrophages after exposure to dying neutrophils
 - Index · Human cell studies · Cell or tissue assay · Cell state or expression · Human cells or tissue
-- Comparison — Macrophages with evidence of uptake versus cells without uptake
+- Comparison — Macrophage cultures exposed to dying neutrophils versus macrophage cultures alone
 - Denominator — The microscopy and protein panels each report n = 3. The panels need not have independent donors.
 - Window — During the 24-hour human uptake series
-- Limits — The human comparison groups cells by observed uptake. The results cannot establish that humanin caused resolution in a person.
+- Limits — Neutrophil material or contact can contribute to the protein signal independently of completed uptake. The panels cannot establish the effect of the peptide on human recovery.
 
 [Maraux 2025](SOURCES.md#40877234) · PMID-40877234 · [PMID 40877234](https://pubmed.ncbi.nlm.nih.gov/40877234/)
 
 Article results and figures · Results, humanin in human macrophages and Figure 3C–D
 
-[Experimental comparison · What changes inside a macrophage after uptake?](EXPERIMENTS.md#uptake-state)
+[Experimental comparison · Did protein staining change after exposure to dying neutrophils?](EXPERIMENTS.md#uptake-protein)
 
 > Catalog note · Only the human macrophage observations are included. Several possible sources of humanin-like signal are described in the paper. Separate animal experiments cannot establish the effect of this peptide on human recovery.
 
@@ -23836,7 +23856,7 @@ Article results and figures · Figure 1A and 1C and opening Results on compartme
 
 [Experimental comparison · After a particle has entered a macrophage](EXPERIMENTS.md#particle-ph)
 
-> Catalog note · Figure 1 uses human monocyte-derived macrophages. M1 and M2 refer to the two laboratory states in this paper. They are not a complete classification of macrophages in tissue.
+> Catalog note · Figures 1 and 2 compare pH and oxidant production in human monocyte-derived macrophages. M1 and M2 denote the two laboratory states in this report. They do not exhaust the states found in tissue.
 
 [Measurement index and dictionary terms](MEASURES.md#particle-ph)
 
@@ -24404,11 +24424,11 @@ Article results and figures · Results section on CD4 regulatory cells and Figur
 
 [Katsikis 1994](SOURCES.md#8163935) · KATSIKIS-JOINT · [PMID 8163935](https://pubmed.ncbi.nlm.nih.gov/8163935/)
 
-Article and table excerpts · Table 1, day 1 TNF column, anti-IL-10 and isotype rows
+Article and tables · Page 1522, Table 1, day 1 TNF column, anti-IL-10 and isotype rows
 
 [Experimental comparison · Which joint signals changed when a restraint was removed?](EXPERIMENTS.md#joint-feedback)
 
-> Catalog note · The atlas uses the day 1 neutralization and isotype-control rows of Table 1. The paper counts cultures separately by cytokine and day. The biopsy series used for staining has a different denominator.
+> Catalog note · Table 1 on p. 1522 reports means and standard errors for synovial membrane cultures by day and cytokine. The contrasts use the isotype row as reference. Only the separate control row gives the culture count. The staining samples have a different denominator.
 
 [Measurement index and dictionary terms](MEASURES.md#joint-tnf)
 
@@ -24426,11 +24446,11 @@ Article and table excerpts · Table 1, day 1 TNF column, anti-IL-10 and isotype 
 
 [Katsikis 1994](SOURCES.md#8163935) · KATSIKIS-JOINT · [PMID 8163935](https://pubmed.ncbi.nlm.nih.gov/8163935/)
 
-Article and table excerpts · Table 1, day 1 IL-1β column, anti-IL-10 and isotype rows
+Article and tables · Page 1522, Table 1, day 1 IL-1β column, anti-IL-10 and isotype rows
 
 [Experimental comparison · Which joint signals changed when a restraint was removed?](EXPERIMENTS.md#joint-feedback)
 
-> Catalog note · The atlas uses the day 1 neutralization and isotype-control rows of Table 1. The paper counts cultures separately by cytokine and day. The biopsy series used for staining has a different denominator.
+> Catalog note · Table 1 on p. 1522 reports means and standard errors for synovial membrane cultures by day and cytokine. The contrasts use the isotype row as reference. Only the separate control row gives the culture count. The staining samples have a different denominator.
 
 [Measurement index and dictionary terms](MEASURES.md#joint-il1)
 
@@ -24448,11 +24468,11 @@ Article and table excerpts · Table 1, day 1 IL-1β column, anti-IL-10 and isoty
 
 [Katsikis 1994](SOURCES.md#8163935) · KATSIKIS-JOINT · [PMID 8163935](https://pubmed.ncbi.nlm.nih.gov/8163935/)
 
-Article and table excerpts · Table 1, day 1 IL-6 column, anti-IL-10 and isotype rows, and abstract summary
+Article and tables · Page 1522, Table 1, day 1 IL-6 column, anti-IL-10 and isotype rows, and Results on cytokine production
 
 [Experimental comparison · Which joint signals changed when a restraint was removed?](EXPERIMENTS.md#joint-feedback)
 
-> Catalog note · The atlas uses the day 1 neutralization and isotype-control rows of Table 1. The paper counts cultures separately by cytokine and day. The biopsy series used for staining has a different denominator.
+> Catalog note · Table 1 on p. 1522 reports means and standard errors for synovial membrane cultures by day and cytokine. The contrasts use the isotype row as reference. Only the separate control row gives the culture count. The staining samples have a different denominator.
 
 [Measurement index and dictionary terms](MEASURES.md#joint-il6)
 
@@ -25595,6 +25615,4620 @@ Article results and figures · Results on migration and Figure 1C, including the
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#motion-accuracy)
+
+<a id="thymic-single"></a>
+### thymic-single · Single-positive T cells after thymic culture
+
+**With induced epithelium, 47% of the CD3-positive αβ T cells were CD4 single-positive and 21% CD8 single-positive. With reference stroma 91% remained double-positive.** Between systems, P = 0.00378 for the CD4 fraction and P = 0.0447 for the CD8 fraction. Bars show SEM.
+
+- Parallel conditions · cell or tissue assay · Developing CD4 and CD8 double-positive cells from pediatric human thymi · Human thymocytes in organoids
+- Index · What changes when the supporting cells differ? · Cell or tissue assay · Cell state or expression · Thymus
+- Comparison — Support from induced human thymic epithelial cells versus murine stromal cell line in the reference organoids
+- Denominator — Four independent experiments for the phenotype panels. The number of distinct thymus donors in that comparison is unclear.
+- Window — After 14 days
+- Limits — The induced population includes cortical-like cells. This comparison changes the entire support system and cannot isolate the contribution of an intact cortex.
+
+[Pretemer 2025](SOURCES.md#40855082) · PMID-40855082 · [PMID 40855082](https://pubmed.ncbi.nlm.nih.gov/40855082/)
+
+Article results and figures · Results on positive selection, Figure 4c–d and legend
+
+[Experimental comparison · What changes when the supporting cells differ?](EXPERIMENTS.md#thymic-maturation)
+
+> Catalog note · Figure 4 compares human pediatric thymocytes in two support systems. Four experiments used epithelium derived from one reporter line. The repertoire panel has one experiment.
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-single)
+
+<a id="thymic-naive"></a>
+### thymic-naive · Naive surface phenotype within each single-positive population
+
+**The fraction positive for CD62L, CD45RA and CCR7 together was higher with induced epithelium in both populations.** CD4 subset P = 0.000944 and CD8 subset P = 0.00123. The two tests use the same experiments.
+
+- Parallel conditions · cell or tissue assay · Developing CD4 and CD8 double-positive cells from pediatric human thymi · Human thymocytes in organoids
+- Index · What changes when the supporting cells differ? · Cell or tissue assay · Cell state or expression · Thymus
+- Comparison — Support from induced human thymic epithelial cells versus murine stromal cell line in the reference organoids
+- Denominator — Four independent experiments for the phenotype panels. The number of distinct thymus donors in that comparison is unclear.
+- Window — After 14 days
+- Limits — These are phenotype frequencies within subsets. No emigrants were counted in peripheral blood.
+
+[Pretemer 2025](SOURCES.md#40855082) · PMID-40855082 · [PMID 40855082](https://pubmed.ncbi.nlm.nih.gov/40855082/)
+
+Article results and figures · Results on positive selection, Figure 4d, naive phenotype panels
+
+[Experimental comparison · What changes when the supporting cells differ?](EXPERIMENTS.md#thymic-maturation)
+
+> Catalog note · Figure 4 compares human pediatric thymocytes in two support systems. Four experiments used epithelium derived from one reporter line. The repertoire panel has one experiment.
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-naive)
+
+<a id="sensing-cxcl8"></a>
+### sensing-cxcl8 · IL-8 release during the endotoxin response
+
+**Less IL-8 was released in the TLR4 antibody condition. The difference depended on the comparison point.** Figure 2B marks pointwise differences at P &lt; 0.05 or P &lt; 0.001. No single pooled effect was estimated.
+
+- Parallel conditions · cell or tissue assay · Human peripheral blood mononuclear cells, with responses attributed to monocytes · Blood cells tested outside the body
+- Index · Does a receptor comparison give the same answer for both readouts? · Cell or tissue assay · Soluble marker · Blood or serum
+- Comparison — TLR4 antibody during the endotoxin response versus control immunoglobulin with the same stimulus
+- Denominator — Figure 2 reports triplicate samples and similar results in three experiments. The number of unique donors for this contrast is unspecified.
+- Window — Six-hour readout
+- Limits — An extracellular cytokine response tests signaling through the receptor system. It cannot give a binding affinity or identify the whole sensing complex.
+
+[Blomkalns 2011](SOURCES.md#21352551) · PMID-21352551 · [PMID 21352551](https://pubmed.ncbi.nlm.nih.gov/21352551/)
+
+Article results and figures · Results on CD14 and TLR4, Figure 2B, control immunoglobulin comparison
+
+[Experimental comparison · Does a receptor comparison give the same answer for both readouts?](EXPERIMENTS.md#two-sensing-readouts)
+
+> Catalog note · The blood-cell comparison used the same receptor perturbation with two different readouts. The replication units in Figures 2 and 5 differ.
+
+[Measurement index and dictionary terms](MEASURES.md#sensing-cxcl8)
+
+<a id="sensing-oxidant"></a>
+### sensing-oxidant · Integrated superoxide signal
+
+**The authors found no statistically clear difference in superoxide production across the two response curves.** No confidence interval for the difference was provided. A small effect remains possible.
+
+- Parallel conditions · cell or tissue assay · Human peripheral blood mononuclear cells, with responses attributed to monocytes · Blood cells tested outside the body
+- Index · Does a receptor comparison give the same answer for both readouts? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — TLR4 antibody during the endotoxin response versus control immunoglobulin with the same stimulus
+- Denominator — Means of duplicate samples, normalized to monocyte count. The legend does not give a donor total for this comparison.
+- Window — Signal integrated over three hours
+- Limits — This early oxidant signal differs from the later secreted protein. Repeated readings are not independent people.
+
+[Blomkalns 2011](SOURCES.md#21352551) · PMID-21352551 · [PMID 21352551](https://pubmed.ncbi.nlm.nih.gov/21352551/)
+
+Article results and figures · Results on superoxide production, Figure 5 and legend
+
+[Experimental comparison · Does a receptor comparison give the same answer for both readouts?](EXPERIMENTS.md#two-sensing-readouts)
+
+> Catalog note · The blood-cell comparison used the same receptor perturbation with two different readouts. The replication units in Figures 2 and 5 differ.
+
+[Measurement index and dictionary terms](MEASURES.md#sensing-oxidant)
+
+<a id="tonsil-clusters"></a>
+### tonsil-clusters · B cells in clusters with follicular dendritic cells
+
+**Antibodies against either subunit of LFA-1 abolished adhesion in this assay. The other control antibodies did not inhibit clustering.** Figure 3 gives means and standard errors. The text reports complete inhibition without a numerical confidence interval.
+
+- Parallel conditions · cell or tissue assay · Human tonsillar B cells and follicular dendritic cells · Cell clusters from human tonsils
+- Index · Which cells remained attached in the tonsil assay? · Cell or tissue assay · Cellular activity · Tonsil
+- Comparison — Antibody against LFA-1 on B cells versus assay without blocking antibody
+- Denominator — Three independent experiments. The figure reports experiments rather than a count of tissue donors.
+- Window — Single adhesion assay. Clustering peaked within two to three hours in the assay series.
+- Limits — Clustering of two isolated populations does not demonstrate affinity selection or T-cell help in an intact follicle.
+
+[Koopman 1991](SOURCES.md#1709674) · PMID-1709674 · [PMID 1709674](https://pubmed.ncbi.nlm.nih.gov/1709674/)
+
+Article results and figures · Results on adhesion receptors, Figure 3 and accompanying text, pages 1301–1302
+
+[Experimental comparison · Which cells remained attached in the tonsil assay?](EXPERIMENTS.md#tonsil-adhesion)
+
+> Catalog note · Figure 3 on page 1301 reports clustering of human tonsil cells. The different antibody conditions share an assay and controls.
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-clusters)
+
+<a id="tonsil-partner"></a>
+### tonsil-partner · Cell clustering during the ICAM-1 comparison
+
+**Adhesion was partially inhibited with an ICAM-1 antibody. Inhibition with antibodies to LFA-1 was complete.** Means and standard errors are graphed. No numerical contrast between the antibodies was extracted.
+
+- Parallel conditions · cell or tissue assay · Human tonsillar B cells and follicular dendritic cells · Cell clusters from human tonsils
+- Index · Does changing the adhesion partner have the same effect? · Cell or tissue assay · Cellular activity · Tonsil
+- Comparison — Antibody against ICAM-1 versus assay without blocking antibody
+- Denominator — Three experiments, sharing the reference in the LFA-1 comparison.
+- Window — Single adhesion assay. Clustering peaked within two to three hours in the assay series.
+- Limits — The assay measures cell adhesion with several available binding partners. It does not quantify purified binding or endothelial transit.
+
+[Koopman 1991](SOURCES.md#1709674) · PMID-1709674 · [PMID 1709674](https://pubmed.ncbi.nlm.nih.gov/1709674/)
+
+Article results and figures · Figure 3 and Results on adhesion receptors, pages 1301–1302
+
+[Experimental comparison · Does changing the adhesion partner have the same effect?](EXPERIMENTS.md#tonsil-ligand)
+
+> Catalog note · Figure 3 on page 1301 reports clustering of human tonsil cells. The different antibody conditions share an assay and controls.
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-partner)
+
+<a id="four-targets-early"></a>
+### four-targets-early · Month 4 neutralization above threshold for all four serotypes
+
+**At month 4, 99.6% of vaccine recipients tested positive to all four serotypes. The corresponding placebo proportion was near zero in Figure 3.** Vaccine proportion 95% CI 97.7% to 100%. The comparator is read qualitatively from the figure.
+
+- Randomized groups · vaccine probe · Adolescents aged 12 to 17 in Mexico City, initially seronegative in the per-protocol analysis · Serum neutralization panel
+- Index · How often did serum recognize all four targets? · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Tetravalent dengue vaccine versus placebo
+- Denominator — 300 assigned vaccine and 100 placebo. Per protocol, 271 and 82 at baseline. At month 4, 243 and 72 contributed. At month 9, 254 and 73 contributed.
+- Window — Month 4 after initial vaccination
+- Limits — The outcome counts participants above all four thresholds. It does not identify which memory cells supplied the antibodies.
+
+[Biswal 2021](SOURCES.md#34131423) · DEN-315 · [PMID 34131423](https://pubmed.ncbi.nlm.nih.gov/34131423/)
+
+Article results and figures · Immunogenicity results and Figure 3, current study, tetravalent panel at day 120
+
+[Experimental comparison · How often did serum recognize all four targets?](EXPERIMENTS.md#four-targets)
+
+> Catalog note · Current study columns in Figures 1 and 3 only. The separate efficacy study supplies a reference in the publication. It contributes no additional participants here.
+
+[Measurement index and dictionary terms](MEASURES.md#four-targets-early)
+
+<a id="four-targets-late"></a>
+### four-targets-late · Month 9 neutralization above threshold for all four serotypes
+
+**At month 9, 85.8% of the vaccine group tested positive to all four serotypes, versus a near-zero proportion in the plotted placebo group.** Vaccine proportion 95% CI 80.9% to 89.9%. The paper plots the control value. No between-arm interval was extracted.
+
+- Randomized groups · vaccine probe · Adolescents aged 12 to 17 in Mexico City, initially seronegative in the per-protocol analysis · Serum neutralization panel
+- Index · How often did serum recognize all four targets? · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Tetravalent dengue vaccine versus placebo
+- Denominator — 300 assigned vaccine and 100 placebo. Per protocol, 271 and 82 at baseline. At month 4, 243 and 72 contributed. At month 9, 254 and 73 contributed.
+- Window — Month 9 after initial vaccination
+- Limits — The two visits have different sample counts. Their difference is not the proportion of participants who lost a response. The study does not establish protection against illness.
+
+[Biswal 2021](SOURCES.md#34131423) · DEN-315 · [PMID 34131423](https://pubmed.ncbi.nlm.nih.gov/34131423/)
+
+Article results and figures · Figures 1 and 3, current study, tetravalent panel at day 270 and text on seropositivity
+
+[Experimental comparison · How often did serum recognize all four targets?](EXPERIMENTS.md#four-targets)
+
+> Catalog note · Current study columns in Figures 1 and 3 only. The separate efficacy study supplies a reference in the publication. It contributes no additional participants here.
+
+[Measurement index and dictionary terms](MEASURES.md#four-targets-late)
+
+<a id="monocyte-history-il6"></a>
+### monocyte-history-il6 · IL-6 at the later response
+
+**Cells with prior exposure released more IL-6 than the comparison cells.** Figure 1A marks P &lt; 0.001 for this comparison. Error bars show SD.
+
+- Parallel conditions · cell or tissue assay · Human donor monocytes followed as they differentiated into macrophages · Monocyte-derived cells and culture fluid
+- Index · Does a prior exposure change a later cellular response? · Cell or tissue assay · Soluble marker · Human cells or tissue
+- Comparison — Cells previously exposed to oxidized LDL versus vehicle control cells evaluated with the same later stimulus
+- Denominator — At least six individuals across at least three experiments in Figure 1. Numbers are not additive across proteins.
+- Window — Second response assessed after an interval of several days, around one week after the initial exposure
+- Limits — These cells differentiated over days. This does not measure lifelong memory or an effect on infection incidence.
+
+[Sohrabi 2018](SOURCES.md#30723479) · PMID-30723479 · [PMID 30723479](https://pubmed.ncbi.nlm.nih.gov/30723479/)
+
+Article results and figures · Results on inflammatory priming and Figure 1A, prior exposure versus vehicle with the same second stimulus
+
+[Experimental comparison · Does a prior exposure change a later cellular response?](EXPERIMENTS.md#monocyte-history)
+
+> Catalog note · Read the two secreted proteins in Figure 1 as outcomes in the same series. The paper reports a minimum number of individuals and experiments rather than an exact count for each panel.
+
+[Measurement index and dictionary terms](MEASURES.md#monocyte-history-il6)
+
+<a id="monocyte-history-tnf"></a>
+### monocyte-history-tnf · TNF at the later response
+
+**The concentration of TNF was also higher after the earlier exposure.** Figure 1B marks P &lt; 0.001. Bars show means and SD.
+
+- Parallel conditions · cell or tissue assay · Human donor monocytes followed as they differentiated into macrophages · Monocyte-derived cells and culture fluid
+- Index · Does a prior exposure change a later cellular response? · Cell or tissue assay · Soluble marker · Human cells or tissue
+- Comparison — Cells previously exposed to oxidized LDL versus vehicle control cells evaluated with the same later stimulus
+- Denominator — At least six individuals across at least three experiments in Figure 1. Numbers are not additive across proteins.
+- Window — Second response assessed after an interval of several days, around one week after the initial exposure
+- Limits — The two proteins come from the same experimental series. They are separate outcomes with shared evidence.
+
+[Sohrabi 2018](SOURCES.md#30723479) · PMID-30723479 · [PMID 30723479](https://pubmed.ncbi.nlm.nih.gov/30723479/)
+
+Article results and figures · Figure 1B and legend, prior exposure versus vehicle with the same second stimulus
+
+[Experimental comparison · Does a prior exposure change a later cellular response?](EXPERIMENTS.md#monocyte-history)
+
+> Catalog note · Read the two secreted proteins in Figure 1 as outcomes in the same series. The paper reports a minimum number of individuals and experiments rather than an exact count for each panel.
+
+[Measurement index and dictionary terms](MEASURES.md#monocyte-history-tnf)
+
+<a id="repeat-liver"></a>
+### repeat-liver · Alanine aminotransferase above the upper reference limit
+
+**ALT was abnormal in 2/8 (25%) after a repeat episode and 72/98 (73.5%) after a first episode. The repeat group had a higher weighted mean peak burden.** Figure 7B reports P &lt; 0.01. The text gives 75% for first episodes. The panel counts give 73.5%.
+
+- Donor groups · controlled human infection · Adults in published malaria studies with blood measurements after a first or later episode · Blood ALT and group summaries of parasite density
+- Index · Was liver injury less frequent at the later episode? · Controlled human infection · Organ function · Blood or serum
+- Comparison — A second or third episode in VAC063C versus first episodes in the pooled comparison
+- Denominator — Eight repeat participants compared with 98 first episodes, including 95 historical and three concurrent first episodes. This is not a paired 98-person cohort.
+- Window — Up to six days after treatment
+- Limits — Peak burden was summarized by group. Participants were not individually matched on burden. The very small returning group, historical controls and treatment can affect this comparison.
+
+[Muñoz Sandoval 2025](SOURCES.md#40214640) · VAC063-ALT · [PMID 40214640](https://pubmed.ncbi.nlm.nih.gov/40214640/)
+
+Article results and figures · Figure 7A–B, table and stacked bars, and Results on liver injury
+
+[Experimental comparison · Was liver injury less frequent at the later episode?](EXPERIMENTS.md#injury-and-burden)
+
+> Catalog note · The registrations describe the VAC063 series only. Figure 7 pools 95 historical participants from Reuling and colleagues with three from VAC063C for its first-episode group. A different species cohort is excluded.
+
+[Measurement index and dictionary terms](MEASURES.md#repeat-liver)
+
+<a id="graft-origin"></a>
+### graft-origin · Recipient and donor identity in the graft
+
+**HLA typing identified the developing thymocytes as recipient cells and the thymic epithelium as donor tissue.** Qualitative within-graft comparison in a single case. No estimate of the fraction migrating from marrow was available.
+
+- Cell subsets · reconstitution or replacement · An infant with complete DiGeorge syndrome after thymus implantation · Thymic allograft biopsy
+- Index · Whose cells populated the graft? · Reconstitution or replacement · Cell state or expression · Thymus
+- Comparison — Developing thymocytes in the graft versus thymic epithelial cells in the same specimen
+- Denominator — One child, two cell compartments in the same graft.
+- Window — Three months after implantation
+- Limits — The result shows entry of recipient precursors into an implanted thymus. The study could not track the route from a particular marrow site. Later transplant series may include the same child.
+
+[Markert 1997](SOURCES.md#8993022) · PMID-8993022 · [PMID 8993022](https://pubmed.ncbi.nlm.nih.gov/8993022/)
+
+Abstract · Abstract, biopsy and HLA analysis
+
+[Experimental comparison · Whose cells populated the graft?](EXPERIMENTS.md#origin-of-thymocytes)
+
+> Catalog note · This single case reports the origin of cells in a thymus graft. It may overlap subsequent institutional series. The abstract supports the origin finding and gives no direct tracking data from marrow.
+
+[Measurement index and dictionary terms](MEASURES.md#graft-origin)
+
+<a id="cxcl12-binding"></a>
+### cxcl12-binding · Half-maximal competition at CXCR4
+
+**The reported concentrations were 0.164 versus 0.131 nM. Both forms competed for receptor binding.** SEM 0.085 and 0.088 nM, respectively. The authors described similar values. This was not an equivalence test.
+
+- Parallel conditions · cell or tissue assay · Human CXCL12 forms evaluated on receptor-expressing cells · Cell surface CXCR4 competition assay
+- Index · Do two circulating CXCL12 forms bind the same receptor? · Cell or tissue assay · Receptor binding · Human cells or tissue
+- Comparison — CXCL12 form 22–88 versus CXCL12 form 22–89
+- Denominator — At least three independent determinations per Table 3. The units are assays, not plasma donors.
+- Window — Single competition assay
+- Limits — These are competition concentrations. The study measured heparin binding separately and did not track marrow traffic in people with this comparison.
+
+[Richter 2014](SOURCES.md#24708339) · PMID-24708339 · [PMID 24708339](https://pubmed.ncbi.nlm.nih.gov/24708339/)
+
+Article result excerpt · Results on CXCL12 receptor binding, Table 3, CXCR4 competition column
+
+[Experimental comparison · Do two circulating CXCL12 forms bind the same receptor?](EXPERIMENTS.md#chemokine-binding)
+
+> Catalog note · Only receptor competition for two human CXCL12 forms from Table 3 is used. The heparin assay and animal mobilization experiments have different endpoints.
+
+[Measurement index and dictionary terms](MEASURES.md#cxcl12-binding)
+
+<a id="icam-affinity"></a>
+### icam-affinity · Apparent dissociation constant for soluble Hi3-ICAM-1
+
+**The fitted values were 40.7 versus 36.6 µM.** Intervals of one standard error were 37.3 to 44.5 and 33.6 to 39.9 µM. P = 0.43.
+
+- Different target systems · cell or tissue assay · Fresh peripheral blood T cells and cultured human T lymphocytes · LFA-1 on the T-cell surface
+- Index · How tightly does the soluble ligand bind T cells? · Cell or tissue assay · Receptor binding · Blood or serum
+- Comparison — Fresh blood T cells versus cultured T lymphocytes
+- Denominator — Figure 2 reports two independent experiments with triplicate measurements. A separate donor count for the fresh-cell panel was not established.
+- Window — Equilibrium binding assay
+- Limits — The soluble ligand is an affinity-enhanced variant. Binding to it cannot be read as the native affinity on a vessel wall or the probability of cell entry.
+
+[Schürpf 2011](SOURCES.md#21946563) · PMID-21946563 · [PMID 21946563](https://pubmed.ncbi.nlm.nih.gov/21946563/)
+
+Article result excerpt · Results on soluble ligand binding, Figure 2B and Supplementary Figure S1B
+
+[Experimental comparison · How tightly does the soluble ligand bind T cells?](EXPERIMENTS.md#t-cell-ligand)
+
+> Catalog note · Figure 2 and the fresh-cell supplement use a soluble ICAM-1 variant. Wild-type affinity estimates elsewhere in the paper are extrapolations.
+
+[Measurement index and dictionary terms](MEASURES.md#icam-affinity)
+
+<a id="skin-flg-protein"></a>
+### skin-flg-protein · Filaggrin protein in organoid epidermis
+
+**Protein abundance was lower in the treated epidermis. The study also detected an RNA decrease.** Figure 3B reports P &lt; 0.0005 for approximate densitometry.
+
+- Paired samples · cell or tissue assay · Donor-matched human skin organoids containing keratinocytes · Reconstructed human epidermis
+- Index · Does lower filaggrin mean more water loss? · Cell or tissue assay · Cell state or expression · Skin
+- Comparison — Organoids with reduced filaggrin expression versus donor-matched non-targeting controls
+- Denominator — Seven biological replicates for the protein comparison. Five for the barrier measurement.
+- Window — Protein at day 10 after the intervention, mature barrier at day 7 after air exposure
+- Limits — Protein was measured in reconstructed epidermis. A signal in the whole sheet cannot quantify production per keratinocyte.
+
+[Elias 2019](SOURCES.md#31641698) · PMID-31641698 · [PMID 31641698](https://pubmed.ncbi.nlm.nih.gov/31641698/)
+
+Article results and figures · Version 2, Results on persistence of the reduction and Figure 3A–B
+
+[Experimental comparison · Does lower filaggrin mean more water loss?](EXPERIMENTS.md#skin-protein-flux)
+
+> Catalog note · Version 2. Figures 3 and 6 report separate sample counts in the same human skin model. Earlier maturation and the mature barrier gave different readings.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-flg-protein)
+
+<a id="skin-flg-water"></a>
+### skin-flg-water · Water loss from the mature skin model
+
+**The investigators found no clear difference in mean water loss between the mature models. Other readouts suggested variable delay earlier in maturation.** Figure 6 shows SEM for five replicates. The study did not establish equivalent barriers.
+
+- Paired samples · cell or tissue assay · Donor-matched human skin organoids containing keratinocytes · Reconstructed human epidermis
+- Index · Does lower filaggrin mean more water loss? · Cell or tissue assay · Organ function · Skin
+- Comparison — Organoids with reduced filaggrin expression versus donor-matched non-targeting controls
+- Denominator — Seven biological replicates for the protein comparison. Five for the barrier measurement.
+- Window — Protein at day 10 after the intervention, mature barrier at day 7 after air exposure
+- Limits — An outward water flux does not establish normal inward penetration of larger molecules. The organoids do not represent all effects of inherited variation in skin.
+
+[Elias 2019](SOURCES.md#31641698) · PMID-31641698 · [PMID 31641698](https://pubmed.ncbi.nlm.nih.gov/31641698/)
+
+Article results and figures · Version 2, Figures 6–8 and accompanying functional results
+
+[Experimental comparison · Does lower filaggrin mean more water loss?](EXPERIMENTS.md#skin-protein-flux)
+
+> Catalog note · Version 2. Figures 3 and 6 report separate sample counts in the same human skin model. Earlier maturation and the mature barrier gave different readings.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-flg-water)
+
+<a id="duodenal-teer"></a>
+### duodenal-teer · Electrical resistance across the epithelium
+
+**The authors reported similar resistance despite abnormal absorptive transport in the patient models.** Means and SEM are shown. No margin for equivalence was tested.
+
+- Donor groups · cell or tissue assay · Duodenal enteroids from two patients with microvillus inclusion disease and age-matched healthy controls · Differentiated human intestinal epithelial monolayers
+- Index · Can resistance be preserved when transport fails? · Cell or tissue assay · Organ function · Intestine
+- Comparison — Monolayers from patients with microvillus inclusion disease versus healthy donor monolayers
+- Denominator — Figure 4A labels six monolayers. The study used biopsies from two affected people. Replicate layers do not represent six affected donors.
+- Window — 10 to 14 days after plating
+- Limits — This endpoint measures passage of ions. It cannot determine the permeability of an intact intestine to larger molecules.
+
+[Kalashyan 2023](SOURCES.md#37643022) · PMID-37643022 · [PMID 37643022](https://pubmed.ncbi.nlm.nih.gov/37643022/)
+
+Article results and figures · Results on electrolyte transport, Figure 4A
+
+[Experimental comparison · Can resistance be preserved when transport fails?](EXPERIMENTS.md#duodenal-resistance)
+
+> Catalog note · Figure 4A provides an electrical measure of epithelial barrier function. The other panels address individual ion and nutrient transport processes.
+
+[Measurement index and dictionary terms](MEASURES.md#duodenal-teer)
+
+<a id="ige-receptor-plate"></a>
+### ige-receptor-plate · Receptor plate assay of potency against IgE binding to FcεRIα
+
+**Ligelizumab was about 20 times as potent as omalizumab in the plate assay.** Means with standard errors across technical duplicates. No confidence interval for the potency ratio.
+
+- Parallel conditions · functional test on a sample · Human IgE and the extracellular binding component of its high-affinity receptor, with a second test on human basophils · Purified proteins and isolated blood basophils
+- Index · Can two antibodies block the same IgE contact differently? · Functional test on a sample · Antibody activity · Human cells or tissue
+- Comparison — IgE binding in the presence of ligelizumab versus binding in the presence of omalizumab
+- Denominator — Technical duplicates in each assay. Figure 2 does not specify a number of independent donors.
+- Window — At the binding assay endpoints
+- Limits — This is a ratio of inhibitory potencies under assay conditions. It is separate from clinical benefit.
+
+[Gasser 2020](SOURCES.md#31913280) · PMID-31913280 · [PMID 31913280](https://pubmed.ncbi.nlm.nih.gov/31913280/)
+
+Article results and figures · Results on FcεRIα inhibition and Figure 2a
+
+[Experimental comparison · Can two antibodies block the same IgE contact differently?](EXPERIMENTS.md#ige-receptor-binding)
+
+> Catalog note · Figure 2 separates binding to a purified human receptor from surface staining on primary human basophils. Replicates in the legend are technical.
+
+[Measurement index and dictionary terms](MEASURES.md#ige-receptor-plate)
+
+<a id="ige-receptor-cell"></a>
+### ige-receptor-cell · Basophil assay of potency against IgE binding to human cells
+
+**The same antibody inhibited binding more potently on the primary cells.** Technical duplicates with standard errors. The text gives the 20-fold estimate for the plate assay only.
+
+- Parallel conditions · functional test on a sample · Human IgE and the extracellular binding component of its high-affinity receptor, with a second test on human basophils · Purified proteins and isolated blood basophils
+- Index · Can two antibodies block the same IgE contact differently? · Functional test on a sample · Antibody activity · Human cells or tissue
+- Comparison — IgE binding in the presence of ligelizumab versus binding in the presence of omalizumab
+- Denominator — Technical duplicates in each assay. Figure 2 does not specify a number of independent donors.
+- Window — At the binding assay endpoints
+- Limits — The measured endpoint was surface IgE. The study did not use this signal as a measure of cell degranulation.
+
+[Gasser 2020](SOURCES.md#31913280) · PMID-31913280 · [PMID 31913280](https://pubmed.ncbi.nlm.nih.gov/31913280/)
+
+Article results and figures · Figure 2b–c and accompanying results
+
+[Experimental comparison · Can two antibodies block the same IgE contact differently?](EXPERIMENTS.md#ige-receptor-binding)
+
+> Catalog note · Figure 2 separates binding to a purified human receptor from surface staining on primary human basophils. Replicates in the legend are technical.
+
+[Measurement index and dictionary terms](MEASURES.md#ige-receptor-cell)
+
+<a id="mast-granules"></a>
+### mast-granules · Surface granule markers and release of a granule enzyme
+
+**The cells showed dose-related increases in surface CD63 and CD107a and in release of β-hexosaminidase with the corresponding allergen.** Individual serum results with means and standard deviations. Duplicate or triplicate assays do not provide additional serum donors.
+
+- Parallel conditions · cell or tissue assay · Human mast cells tested with serum from people sensitized to peanut, grass pollen or both · Mast cells from healthy donors in culture
+- Index · Do mast cells release granule contents when they recognize an allergen? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Exposure to the allergen recognized by the sensitizing serum versus untreated cells with the same sensitization
+- Denominator — Five sera with dual sensitization and one for each single sensitization. Mast cells were pooled from at least three donors.
+- Window — One hour after the comparison began
+- Limits — The response depends on the serum used. Symptoms in the individual supplying the serum were a separate outcome.
+
+[Bahri 2018](SOURCES.md#29518421) · PMID-29518421 · [PMID 29518421](https://pubmed.ncbi.nlm.nih.gov/29518421/)
+
+Article results and figures · Figure 1A–C and first results section
+
+[Experimental comparison · Do mast cells release granule contents when they recognize an allergen?](EXPERIMENTS.md#mast-granules)
+
+> Catalog note · Figure 1 gives the serum groups and the separate pool of donors who supplied mast cells. This entry concerns the cell assay.
+
+[Measurement index and dictionary terms](MEASURES.md#mast-granules)
+
+<a id="nasal-cell-pair"></a>
+### nasal-cell-pair · Nasal type 2 innate lymphoid cells and eosinophils
+
+**Both cell populations were enriched in allergic participants. Across the combined groups their counts correlated positively. The association was uncertain within the allergic group.** Spearman tests for the association gave P = 0.0003 overall and P = 0.1475 within the allergic group. These are not tests of the difference between groups.
+
+- Donor groups · noninfectious challenge · People with allergic rhinitis and healthy controls in a grass pollen challenge study · Nasal mucosal cells
+- Index · Did the two cell counts rise together within the allergic group? · Noninfectious challenge · Cell abundance · Airway
+- Comparison — Participants with allergic rhinitis after the same nasal challenge versus healthy controls after challenge
+- Denominator — Nine participants with atopy and eight controls in the experiment. The restricted analysis includes only the allergic group.
+- Window — Six hours after challenge
+- Limits — The two counts may reflect the same exposure or the group difference. The comparison does not establish that one population maintained the other.
+
+[Dhariwal 2017](SOURCES.md#28085492) · PMID-28085492 · [PMID 28085492](https://pubmed.ncbi.nlm.nih.gov/28085492/)
+
+Article and tables · Figures 2–3 and 5A, Table 3
+
+[Experimental comparison · Did the two cell counts rise together within the allergic group?](EXPERIMENTS.md#nasal-cell-pair)
+
+> Catalog note · Figure 5A and Table 3 give both a combined analysis and one restricted to participants with allergic rhinitis.
+
+[Measurement index and dictionary terms](MEASURES.md#nasal-cell-pair)
+
+<a id="joint-danger"></a>
+### joint-danger · IL-8 and IL-6 in fibroblast supernatants
+
+**More IL-8 and IL-6 were released in response to the complex than to IL-1α alone.** The authors report significant differences using Mann–Whitney tests. No numerical interval for either contrast is reported in the text.
+
+- Parallel conditions · cell or tissue assay · People with rheumatoid arthritis or osteoarthritis who provided synovial tissue · Primary human synovial fibroblasts
+- Index · Does the extracellular partner of IL-1α matter? · Cell or tissue assay · Soluble marker · Joint
+- Comparison — HMGB1 in a complex with IL-1α versus IL-1α alone
+- Denominator — Six pooled observations across the two diagnoses in panel A. The results are not stratified by diagnosis.
+- Window — Supernatant assay at the study endpoint
+- Limits — This comparison concerns a specific complex. It cannot assign an effect to free HMGB1 released during injury.
+
+[Wähämaa 2011](SOURCES.md#21871094) · PMID-21871094 · [PMID 21871094](https://pubmed.ncbi.nlm.nih.gov/21871094/)
+
+Article results and figures · Figure 5A and accompanying results
+
+[Experimental comparison · Does the extracellular partner of IL-1α matter?](EXPERIMENTS.md#joint-danger)
+
+> Catalog note · Figure 5A shows two contrasts in the same human synovial fibroblast experiments. They share the HMGB1 and IL-1α condition.
+
+[Measurement index and dictionary terms](MEASURES.md#joint-danger)
+
+<a id="joint-antagonist"></a>
+### joint-antagonist · IL-8 and IL-6 in fibroblast supernatants
+
+**Anakinra reduced release of both IL-8 and IL-6 in the response to the complex.** The authors report significant differences using Mann–Whitney tests. No numerical interval for either contrast is reported in the text.
+
+- Parallel conditions · cell or tissue assay · People with rheumatoid arthritis or osteoarthritis who provided synovial tissue · Primary human synovial fibroblasts
+- Index · Can an antagonist limit the response to an IL-1α complex? · Cell or tissue assay · Soluble marker · Joint
+- Comparison — IL-1 receptor antagonist with the HMGB1 and IL-1α complex versus the same complex without the antagonist
+- Denominator — Six pooled observations across the two diagnoses in panel A. The results are not stratified by diagnosis.
+- Window — Supernatant assay at the study endpoint
+- Limits — The endpoint measures signaling through a cytokine response. It gives no direct estimate of receptor occupancy.
+
+[Wähämaa 2011](SOURCES.md#21871094) · PMID-21871094 · [PMID 21871094](https://pubmed.ncbi.nlm.nih.gov/21871094/)
+
+Article results and figures · Figure 5A and accompanying results
+
+[Experimental comparison · Can an antagonist limit the response to an IL-1α complex?](EXPERIMENTS.md#joint-receptor)
+
+> Catalog note · Figure 5A shows two contrasts in the same human synovial fibroblast experiments. They share the HMGB1 and IL-1α condition.
+
+[Measurement index and dictionary terms](MEASURES.md#joint-antagonist)
+
+<a id="skin-cxcl9-rna"></a>
+### skin-cxcl9-rna · CXCL9 transcript relative to the medium control
+
+**The authors report a 15,278-fold induction relative to the control at six hours.** P &lt; 0.01 for the comparison with medium. No interval for the fold change.
+
+- Parallel conditions · cell or tissue assay · Primary human skin keratinocytes · Skin cells and their culture medium
+- Index · When did the RNA and protein signals appear? · Cell or tissue assay · Gene expression · Skin
+- Comparison — Exposure to interferon gamma alone versus medium alone
+- Denominator — The text gives a summary value at each time. The number of independent donors for these results is unclear.
+- Window — Six hours for RNA and nine hours for secreted CXCL9
+- Limits — The fold change depends on the baseline transcript level. It cannot be applied to secreted protein.
+
+[Sanmiguel 2009](SOURCES.md#19166933) · PMID-19166933 · [PMID 19166933](https://pubmed.ncbi.nlm.nih.gov/19166933/)
+
+Article results and figures · Figure 5A and section 3.4
+
+[Experimental comparison · When did the RNA and protein signals appear?](EXPERIMENTS.md#keratinocyte-cxcl9)
+
+> Catalog note · The CXCL9 protein value is in section 3.4 of the results. Figure 5A shows an earlier RNA measurement in the same system.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-cxcl9-rna)
+
+<a id="skin-cxcl9-protein"></a>
+### skin-cxcl9-protein · CXCL9 detected in the surrounding medium
+
+**At nine hours the medium contained 460 pg/mL CXCL9 with interferon gamma alone. The authors reported detectable protein only in conditions containing interferon gamma.** The text gives a concentration without an interval or a numerical control value.
+
+- Parallel conditions · cell or tissue assay · Primary human skin keratinocytes · Skin cells and their culture medium
+- Index · When did the RNA and protein signals appear? · Cell or tissue assay · Soluble marker · Skin
+- Comparison — Exposure to interferon gamma alone versus medium alone
+- Denominator — The text gives a summary value at each time. The number of independent donors for these results is unclear.
+- Window — Six hours for RNA and nine hours for secreted CXCL9
+- Limits — A value below detection in the control cannot be assigned a concentration of zero.
+
+[Sanmiguel 2009](SOURCES.md#19166933) · PMID-19166933 · [PMID 19166933](https://pubmed.ncbi.nlm.nih.gov/19166933/)
+
+Article results and figures · Section 3.4, protein results following Figure 5A
+
+[Experimental comparison · When did the RNA and protein signals appear?](EXPERIMENTS.md#keratinocyte-cxcl9)
+
+> Catalog note · The CXCL9 protein value is in section 3.4 of the results. Figure 5A shows an earlier RNA measurement in the same system.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-cxcl9-protein)
+
+<a id="granulocyte-traffic"></a>
+### granulocyte-traffic · Timing of the signal in skin relative to blood
+
+**In recently injured skin the signal peaked at 3–8 hours, when cell-associated blood activity was about half its initial value. At older sites the signal tracked blood activity.** The abstract gives a range for peak time and an approximate blood value without an interval estimate.
+
+- Sample groups · physiology or tracer study · Healthy volunteers studied with their own labeled granulocytes · Paired blood and forearm skin collections
+- Index · Does the skin signal simply follow the blood signal? · Physiology or tracer study · Movement or uptake · Blood with paired assessment
+- Comparison — Skin sites with recent local injury versus sites with injury at least eight hours before tracking began
+- Denominator — The abstract does not give the numbers of participants, sites or paired collections.
+- Window — First hours of follow-up, including the 3–8 hour interval
+- Limits — Radioactivity in the skin collection is a tracer measurement. The timing comparison does not quantify the total number entering a tissue.
+
+[Pinching 1990](SOURCES.md#2303726) · PMID-2303726 · [PMID 2303726](https://pubmed.ncbi.nlm.nih.gov/2303726/)
+
+Abstract · Abstract, comparison of skin windows of different ages
+
+[Experimental comparison · Does the skin signal simply follow the blood signal?](EXPERIMENTS.md#granulocyte-traffic)
+
+> Catalog note · The timing comparison in the abstract distinguishes radioactivity in a skin collection from cell-associated signal in blood. Sample size is unavailable there.
+
+[Measurement index and dictionary terms](MEASURES.md#granulocyte-traffic)
+
+<a id="two-neutrophil-sites"></a>
+### two-neutrophil-sites · Fraction of neutrophils positive for olfactomedin 4
+
+**Both subsets were recovered from skin. The fraction positive for the marker was similar in blood and skin.** Three paired donors. The authors report no preferential recruitment and give no equivalence margin.
+
+- Paired sites · noninfectious challenge · Healthy volunteers in a local skin inflammation study · Neutrophils from blood and skin chambers in the same volunteers
+- Index · Did one neutrophil subset predominate after tissue entry? · Noninfectious challenge · Cell abundance · Blood with paired assessment
+- Comparison — Neutrophils recovered at the skin site versus neutrophils in blood from the same participant
+- Denominator — Three donors in Figure 4A, with one example histogram.
+- Window — At sampling of the local inflammatory response
+- Limits — Matching subset proportions can coexist with substantial entry by both populations. Individual cells were not traced.
+
+[Welin 2013](SOURCES.md#23922742) · PMID-23922742 · [PMID 23922742](https://pubmed.ncbi.nlm.nih.gov/23922742/)
+
+Article results and figures · Figure 4A and results on transmigration
+
+[Experimental comparison · Did one neutrophil subset predominate after tissue entry?](EXPERIMENTS.md#two-neutrophil-sites)
+
+> Catalog note · Figure 4A compares the proportions of two neutrophil subsets at paired sites. The synovial comparison in panel B has a separate population.
+
+[Measurement index and dictionary terms](MEASURES.md#two-neutrophil-sites)
+
+<a id="duct-and-blood"></a>
+### duct-and-blood · CXCR5 and PD-1 double-positive fraction among nonnaive CD4 T cells
+
+**The follicular helper phenotype was more frequent in lymph than in blood within the paired comparison.** Figure 1C shows paired frequencies with standard deviation and uses a paired two-sided t test. No interval for the difference appears in the text.
+
+- Paired sites · physiology or tracer study · Donors with thoracic duct lymph and blood available together · Efferent lymph and peripheral blood
+- Index · Are helper cells equally frequent in lymph and blood? · Physiology or tracer study · Cell abundance · Blood with paired assessment
+- Comparison — Thoracic duct lymph versus peripheral blood from the same donors
+- Denominator — Ten donors with both samples, distinct from the full sets of 15 lymph and 17 blood samples.
+- Window — Paired collection
+- Limits — A difference in proportions can reflect other cells in the denominator. It does not quantify net traffic or trace individual cells.
+
+[Vella 2019](SOURCES.md#31264971) · PMID-31264971 · [PMID 31264971](https://pubmed.ncbi.nlm.nih.gov/31264971/)
+
+Article results and figures · Figure 1A–C and first results section
+
+[Experimental comparison · Are helper cells equally frequent in lymph and blood?](EXPERIMENTS.md#duct-and-blood)
+
+> Catalog note · The ten paired donors in Figure 1C are a subset of the samples in panel B. Frequencies use nonnaive CD4 cells as the reference.
+
+[Measurement index and dictionary terms](MEASURES.md#duct-and-blood)
+
+<a id="drainage-images"></a>
+### drainage-images · Number of visible draining nodes
+
+**The later image showed more nodes in 67 of 204 comparisons, the same number in 124 and fewer in 13. Of 76 early negative studies with a later scan, 40 showed a node later.** Observed counts from a retrospective series. Eight other early negative examinations lacked a delayed scan.
+
+- Within person · physiology or tracer study · Patients undergoing sentinel node assessment for breast cancer · Draining nodes on lymphoscintigraphy
+- Index · Can a draining node become visible on a later image? · Physiology or tracer study · Movement or uptake · Lymph node
+- Comparison — Delayed images of the same drainage area versus early images
+- Denominator — 204 examinations with paired images among 238 examinations in 232 patients, six with bilateral studies.
+- Window — Two hours and about 18 hours
+- Limits — Timing affects detection. Tracer passage to a node cannot establish transit of antigen-bearing cells.
+
+[Taumberger 2020](SOURCES.md#32231498) · PMID-32231498 · [PMID 32231498](https://pubmed.ncbi.nlm.nih.gov/32231498/)
+
+Article and tables · Results immediately following Figure 1 and early-negative subgroup
+
+[Experimental comparison · Can a draining node become visible on a later image?](EXPERIMENTS.md#drainage-images)
+
+> Catalog note · The denominator is an imaging examination. Some participants underwent bilateral studies. The 204 paired examinations and 76 delayed scans after an early negative result answer different questions.
+
+[Measurement index and dictionary terms](MEASURES.md#drainage-images)
+
+<a id="cd4-class-ii"></a>
+### cd4-class-ii · Recovery of cells bound to multivalent CD4
+
+**Roughly three to four times more cells were recovered with intact class II than with either control.** The plotted error bars represent one standard error. The text supplies a fold range with no interval for the ratio.
+
+- Parallel conditions · cell or tissue assay · Human cells displaying HLA-DR1 in a receptor binding assay · Human cell line and recombinant CD4
+- Index · Does the assay detect a weak coreceptor interaction? · Cell or tissue assay · Receptor binding · Human cells or tissue
+- Comparison — Cells displaying the complete peptide–HLA-DR1 complex versus cells displaying the beta chain alone or the fluorescent marker alone
+- Denominator — Replicate cell recovery measurements. The number of independent experiments in this panel is unspecified.
+- Window — At cell recovery
+- Limits — Multivalent binding can reveal a contact that is too weak to quantify in solution. The result is separate from T-cell activation.
+
+[Jönsson 2016](SOURCES.md#27114505) · PMID-27114505 · [PMID 27114505](https://pubmed.ncbi.nlm.nih.gov/27114505/)
+
+Article results and figures · Figure 1B–C and results on multivalent binding
+
+[Experimental comparison · Does the assay detect a weak coreceptor interaction?](EXPERIMENTS.md#cd4-class-ii)
+
+> Catalog note · The cell recovery comparison in Figure 1B uses multivalent CD4. In the soluble assay in Figure 1A the same interaction was too weak to quantify.
+
+[Measurement index and dictionary terms](MEASURES.md#cd4-class-ii)
+
+<a id="naive-division"></a>
+### naive-division · Number of naive T cells that proliferated
+
+**The authors found significantly fewer proliferating cells with CD28 blockade in the sorted naive population.** The figure shows results by donor pair. The text supplies no interval for the naive-cell contrast.
+
+- Parallel conditions · cell or tissue assay · Naive human T cells and dendritic cells from different donors · Sorted naive T cells in a mixed leukocyte reaction
+- Index · What happens to the first divisions when CD28 is blocked? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — CD28 blockade during the primary response versus parallel culture with the same allogeneic stimulus and no blocker
+- Denominator — Biological replicates were donor pairs. Each plotted value is the mean of triplicates. The legend gives no separate count of naive-cell pairs.
+- Window — Day 7 of the first response
+- Limits — The readout counts proliferating cells. It does not separate changes in survival from the number of divisions per responding cell.
+
+[Dillinger 2017](SOURCES.md#28979262) · PMID-28979262 · [PMID 28979262](https://pubmed.ncbi.nlm.nih.gov/28979262/)
+
+Article results and figures · Figure 2B, primary response on the left
+
+[Experimental comparison · What happens to the first divisions when CD28 is blocked?](EXPERIMENTS.md#first-division)
+
+> Catalog note · The primary response of already separated naive cells is in the left half of Figure 2B. The later restimulation is a different comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#naive-division)
+
+<a id="transition-to-naive"></a>
+### transition-to-naive · Acquisition of a mature naive B-cell marker pattern
+
+**By day 3 the early transitional population showed low IgM and loss of CD10, overlapping the mature naive pattern. Intermediate profiles appeared earlier.** Descriptive marker distributions with no interval for the fraction that matured.
+
+- Repeated sampling · cell or tissue assay · Human transitional B cells isolated from peripheral blood · Sorted early transitional B cells in culture
+- Index · What phenotype appeared after sorting early transitional B cells? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Early transitional cells at day 3 versus the same starting population at entry and day 1
+- Denominator — Sorted cell populations. The number of independent donors for the time series is unclear in the results text.
+- Window — At entry, day 1 and day 3
+- Limits — These are serial populations. Changes in marker expression and selective survival both affect the distribution.
+
+[Palanichamy 2009](SOURCES.md#19414749) · PMID-19414749 · [PMID 19414749](https://pubmed.ncbi.nlm.nih.gov/19414749/)
+
+Article results and figures · Figure 8A–B and results on differentiation of sorted cells
+
+[Experimental comparison · What phenotype appeared after sorting early transitional B cells?](EXPERIMENTS.md#transition-to-naive)
+
+> Catalog note · Figure 7C labels the last population N/T3, combining naive and late transitional cells. Its caption gives 2.5 days while the results say three days. The arms include additional stimulation. Figure 8 follows a different sorted-cell comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#transition-to-naive)
+
+<a id="baff-survival"></a>
+### baff-survival · T2 transitional B cells surviving in culture
+
+**About 47% survived in the BAFF condition versus about 40% in medium alone. These are approximate values from the illustrated control sample.** The figure gives no interval or test for this pair of bars. Its asterisk concerns a different comparison after rituximab.
+
+- Parallel conditions · cell or tissue assay · Blood B cells from the control example in Figure 7C. Samples after rituximab are displayed separately. · Transitional B cells assessed outside the body
+- Index · Is the survival response the same at each transitional stage? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Condition labelled BAFF versus medium in the control panel
+- Denominator — The percentage of viable cells within the T2 subset. The figure is representative of at least three independent experiments. The donor count is not given for this contrast.
+- Window — The Figure 7C caption gives 2.5 days. The text rounds or reports it as three days.
+- Limits — The study describes combinations with B-cell receptor stimulation. The plotted contrast with medium cannot isolate the contribution of BAFF. The mixed naive and T3 population shows a larger difference.
+
+[Palanichamy 2009](SOURCES.md#19414749) · PMID-19414749 · [PMID 19414749](https://pubmed.ncbi.nlm.nih.gov/19414749/)
+
+Article results and figures · Figure 7C, control cluster, striped T2 bars for BAFF and medium. Results on survival and Figure 7 caption.
+
+[Experimental comparison · Is the survival response the same at each transitional stage?](EXPERIMENTS.md#baff-survival)
+
+> Catalog note · Figure 7C labels the last population N/T3, combining naive and late transitional cells. Its caption gives 2.5 days while the results say three days. The arms include additional stimulation. Figure 8 follows a different sorted-cell comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#baff-survival)
+
+<a id="tonsil-icos-state"></a>
+### tonsil-icos-state · Activation of the CXCR3-positive follicular helper subset
+
+**The share of follicular helpers with CXCR3 fell in both groups. Activation of that subset fell significantly in adult samples and changed little in pediatric samples.** Paired Wilcoxon comparisons within age groups. Different within-group results alone do not establish an interaction with age.
+
+- Paired samples · cell or tissue assay · Pediatric and adult donors selected for strong tonsil organoid responses to a vaccine · Human tonsil organoids
+- Index · Does the effect of ICOS blockade depend on donor age? · Cell or tissue assay · Cell state or expression · Tonsil
+- Comparison — ICOS blockade during the vaccine response versus the same vaccine stimulus without ICOS blockade
+- Denominator — Six selected donors in each age group. Parallel conditions were compared within donor.
+- Window — Day 7
+- Limits — The authors selected high responders. The measurements describe cell states in a tissue model.
+
+[Sureshchandra 2026](SOURCES.md#41727083) · PMID-41727083 · [PMID 41727083](https://pubmed.ncbi.nlm.nih.gov/41727083/)
+
+Article results and figures · Figure 5G, left and right panels
+
+[Experimental comparison · Does the effect of ICOS blockade depend on donor age?](EXPERIMENTS.md#tonsil-icos)
+
+> Catalog note · Figure 5G–I compares paired conditions in organoids selected for high responses. The functional readout used here is specific to the adult samples.
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-icos-state)
+
+<a id="tonsil-icos-il21"></a>
+### tonsil-icos-il21 · IL-21-positive fraction among adult follicular helper cells
+
+**The fraction of CXCR5-positive follicular helper cells expressing IL-21 was lower with blockade in adult samples.** Six selected adult donors. The panel uses a paired Wilcoxon test and the text gives no interval for the difference.
+
+- Paired samples · cell or tissue assay · Pediatric and adult donors selected for strong tonsil organoid responses to a vaccine · Human tonsil organoids
+- Index · Does the effect of ICOS blockade depend on donor age? · Cell or tissue assay · Cell state or expression · Tonsil
+- Comparison — ICOS blockade during the vaccine response versus the same vaccine stimulus without ICOS blockade
+- Denominator — Six selected adult tonsil donors, assessed under paired conditions.
+- Window — Day 7
+- Limits — Intracellular cytokine detection cannot quantify how much IL-21 reached a B cell.
+
+[Sureshchandra 2026](SOURCES.md#41727083) · PMID-41727083 · [PMID 41727083](https://pubmed.ncbi.nlm.nih.gov/41727083/)
+
+Article results and figures · Figure 5I and accompanying results
+
+[Experimental comparison · Does the effect of ICOS blockade depend on donor age?](EXPERIMENTS.md#tonsil-icos)
+
+> Catalog note · Figure 5G–I compares paired conditions in organoids selected for high responses. The functional readout used here is specific to the adult samples.
+
+[Measurement index and dictionary terms](MEASURES.md#tonsil-icos-il21)
+
+<a id="crystal-assembly"></a>
+### crystal-assembly · ASC specks and higher-order protein complexes
+
+**After crystal exposure, clusters appeared in the images and larger ASC complexes were evident on the blots relative to the untreated lane.** The untreated comparison is qualitative. The percentage plot does not include a crystal-free bar.
+
+- Parallel conditions · cell or tissue assay · Human THP-1 monocytic cell line · Cells examined for clustering of the adaptor ASC
+- Index · Do crystals change the assembly pattern in human cells? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Monosodium urate crystals versus no crystals in the reference condition
+- Denominator — Images and protein blots representative of at least three independent experiments in the same cell line.
+- Window — Six-hour assessment
+- Limits — A human cell line can show assembly without establishing the frequency in primary joint cells. ASC clustering by itself is not unique to NLRP3.
+
+[Chen 2021](SOURCES.md#34603026) · PMID-34603026 · [PMID 34603026](https://pubmed.ncbi.nlm.nih.gov/34603026/)
+
+Article results and figures · Figure 5A and untreated and crystal-only lanes of Figure 5C–D
+
+[Experimental comparison · Do crystals change the assembly pattern in human cells?](EXPERIMENTS.md#crystal-assembly)
+
+> Catalog note · Figure 5A, C and D contain untreated controls. Panel B quantifies only crystal-exposed cells with or without other treatments. This distinction changes what the numbers mean.
+
+[Measurement index and dictionary terms](MEASURES.md#crystal-assembly)
+
+<a id="crystal-inhibition"></a>
+### crystal-inhibition · Percentage of cells with ASC specks
+
+**The fraction was 4.0% with inhibitor and 22.2% with crystals alone.** Standard errors of 1.1 and 2.4 percentage points, respectively. The authors used transformed percentages for testing.
+
+- Parallel conditions · cell or tissue assay · Human THP-1 monocytic cell line · Cells scored by microscopy
+- Index · How many crystal-exposed cells had a visible speck? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — NLRP3 inhibitor in the presence of urate crystals versus urate crystals alone
+- Denominator — Three independent experiments, with the cells scored in each condition as the percentage denominator.
+- Window — Six-hour assessment
+- Limits — This contrast tests inhibitor sensitivity with crystals present in both conditions. It gives no numerical estimate of the effect of adding crystals.
+
+[Chen 2021](SOURCES.md#34603026) · PMID-34603026 · [PMID 34603026](https://pubmed.ncbi.nlm.nih.gov/34603026/)
+
+Article results and figures · Figure 5B and results on ASC oligomerization
+
+[Experimental comparison · How many crystal-exposed cells had a visible speck?](EXPERIMENTS.md#crystal-inhibition)
+
+> Catalog note · Figure 5A, C and D contain untreated controls. Panel B quantifies only crystal-exposed cells with or without other treatments. This distinction changes what the numbers mean.
+
+[Measurement index and dictionary terms](MEASURES.md#crystal-inhibition)
+
+<a id="naive-antigen-priming"></a>
+### naive-antigen-priming · Specific lysis of targets displaying the melanoma peptide panel
+
+**At the upper end of the displayed series, specific lysis reached about 75% after priming with antigen. It remained low with unloaded cells or an unrelated target peptide.** The authors give the peak value in the text. The plotted series represents two experiments, without a population interval.
+
+- Parallel conditions · cell or tissue assay · Human CD8 T cells selected for a naive CD45RA-positive, CD27-positive phenotype · Dendritic cells and CD8 T cells tested against peptide-bearing targets
+- Index · Did naive cells acquire a response specific to displayed peptides? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Dendritic cells given melanoma material during priming versus dendritic cells without that material
+- Denominator — Two experiments in the Figure 5 series. Panel C presents one example, with no separate donor count.
+- Window — Three-week priming period followed by a target-cell assay
+- Limits — Killing is a functional response after priming. Neither the exact surface density of peptide–HLA at priming nor the amount of each processed peptide was measured.
+
+[Berard 2000](SOURCES.md#11104796) · PMID-11104796 · [PMID 11104796](https://pubmed.ncbi.nlm.nih.gov/11104796/)
+
+Article results and figures · Figure 5C and results on naive CD27-positive T cells
+
+[Experimental comparison · Did naive cells acquire a response specific to displayed peptides?](EXPERIMENTS.md#naive-antigen-priming)
+
+> Catalog note · Figures 5 and 6 start from sorted naive human CD8 cells and assess the specificity of the ensuing response. Figure 5c has loaded and unloaded priming controls.
+
+[Measurement index and dictionary terms](MEASURES.md#naive-antigen-priming)
+
+<a id="vaccine-class-memory"></a>
+### vaccine-class-memory · Detection of IgG memory B cells in a prespecified receptor class
+
+**At week 4, 17 of 18 in each vaccine cohort (94.4%) had detectable VRC01-class memory cells versus 1 of 12 (8.3%) after placebo. All vaccine responders exceeded their own baseline.** 95% Wilson intervals were 74.2% to 99.0% for each vaccine group and 1.5% to 35.4% for placebo. P &lt; 0.0001 for each comparison with placebo. The rate uses detection at this visit. The article’s pooled placebo summary covers four visits.
+
+- Randomized groups · vaccine probe · Healthy adult participants in the G001 vaccine study · Blood memory B cells and plasmablasts
+- Index · Which B-cell populations were enriched after immunization? · Vaccine probe · Clonal composition · Blood or serum
+- Comparison — Each vaccine group versus pooled placebo at week 4
+- Denominator — 18 participants per active cohort and 12 pooled placebo recipients at this visit.
+- Window — Week 4 after the first immunization
+- Limits — The receptor class includes multiple lineages. Detection of class members in a memory sample does not trace all descendants of a particular naive cell. The tabulated placebo comparison uses detection at week 4 regardless of baseline.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2A–C, tables S36–S39 and results on VRC01-class memory cells
+
+[Experimental comparison · Which B-cell populations were enriched after immunization?](EXPERIMENTS.md#vaccine-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S39, authors’ table 47 with visit counts, Wilson intervals and tests · vaccine-class-memory, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-47.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#vaccine-class-memory)
+
+<a id="vaccine-class-effector"></a>
+### vaccine-class-effector · Fraction of plasmablasts recognizing the vaccine antigen
+
+**The antigen-binding fraction among IgD-negative plasmablasts was higher in vaccine recipients than in placebo recipients. The authors also found enrichment for a defined binding site.** The paper reports significant group differences and plots individual participants with medians and quartiles. No interval for the difference is given in the text.
+
+- Randomized groups · vaccine probe · Healthy adult participants in the G001 vaccine study · Blood memory B cells and plasmablasts
+- Index · Which B-cell populations were enriched after immunization? · Vaccine probe · Cell abundance · Blood or serum
+- Comparison — Vaccine recipients in each cohort versus placebo recipients in the same study
+- Denominator — Trial arms of 18, 18 and 12 participants. The fraction uses sampled IgD-negative plasmablasts within each participant. The results text does not give a common evaluable count.
+- Window — Week 9, five to eight days after the second immunization
+- Limits — The antibody-secreting phenotype and binding specificity were measured together. The experiment did not assign individual cells to a fate.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 1A–C, plasmablast panels and tables S25 and S27
+
+[Experimental comparison · Which B-cell populations were enriched after immunization?](EXPERIMENTS.md#vaccine-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7)
+
+[Measurement index and dictionary terms](MEASURES.md#vaccine-class-effector)
+
+<a id="recruited-lineages"></a>
+### recruited-lineages · Receptor-defined lineages per participant
+
+**The cohorts had medians of 65 and 32 distinct lineages per participant, respectively. In all, 1,779 inferred lineages accounted for 2,865 sequences in the class.** Descriptive medians. These counts depend on sampling depth and the authors’ clustering rule. No difference interval is supplied.
+
+- Assigned groups · vaccine probe · Vaccine recipients in the two G001 dose cohorts · B-cell receptor sequences from blood and draining lymph nodes
+- Index · Did one B-cell clone account for the response? · Vaccine probe · Clonal composition · Multiple sites
+- Comparison — Higher-dose vaccine cohort versus lower-dose vaccine cohort
+- Denominator — 18 recipients assigned to each active cohort. The pooled analysis included 2,865 post-vaccination receptor sequences in the class of interest.
+- Window — Combined post-vaccination samples through week 16
+- Limits — The two active cohorts came from a dose-escalation trial. These medians alone do not establish a dose effect or count the full set of responding clones.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 3A–E and results on receptor clustering
+
+[Experimental comparison · Did one B-cell clone account for the response?](EXPERIMENTS.md#recruited-lineages)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7)
+
+[Measurement index and dictionary terms](MEASURES.md#recruited-lineages)
+
+<a id="perforin-function"></a>
+### perforin-function · Target-cell lysis by patient T cells
+
+**The investigators reported recovery of target lysis in the restored cells. Uncorrected cells from the patient showed no detectable cytotoxicity in this assay.** One patient, with multiple test conditions. No estimate of variation between patients.
+
+- Parallel conditions · cell or tissue assay · One person with familial hemophagocytic lymphohistiocytosis and perforin deficiency · Patient-derived cytotoxic T cells
+- Index · Did recovery of perforin coincide with a functional change? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Patient cells with restored perforin expression versus patient cells without restoration
+- Denominator — One patient with a functional comparison. The healthy control in the expression panels does not increase this number.
+- Window — Functional assay after cell expansion
+- Limits — This is an ex vivo functional result against a laboratory target. Protein expression alone would not establish recovery, and clinical benefit was not tested here.
+
+[Ghosh 2018](SOURCES.md#29355678) · PMID-29355678 · [PMID 29355678](https://pubmed.ncbi.nlm.nih.gov/29355678/)
+
+Article results and figures · Figure 5C–D and results on functional recovery in patient cells
+
+[Experimental comparison · Did recovery of perforin coincide with a functional change?](EXPERIMENTS.md#perforin-function)
+
+> Catalog note · Figure 5D is a functional comparison in cells from one person. The clinical and animal outcomes are outside this record.
+
+[Measurement index and dictionary terms](MEASURES.md#perforin-function)
+
+<a id="monocyte-interferon"></a>
+### monocyte-interferon · Interferon beta protein in cell supernatants
+
+**The stronger stimulus produced detectable extracellular interferon beta by four hours. The weaker conditions produced no detectable release at either assessment.** Figure 4C reports five observations and paired tests. The results text gives no interval for the contrast.
+
+- Parallel conditions · cell or tissue assay · Purified human blood monocytes · Fluid surrounding the monocytes
+- Index · Was interferon beta detectable outside the responding cells? · Cell or tissue assay · Soluble marker · Blood or serum
+- Comparison — Stronger stimulation of a host sensing pathway versus weaker stimulation with the corresponding noninfectious stimulus
+- Denominator — Five observations in the protein panel. The legend does not specify a separate donor count for each condition.
+- Window — Four and 24 hours
+- Limits — The endpoint is extracellular protein. Response of a recipient cell to that protein is a separate question.
+
+[Kabelitz 2022](SOURCES.md#36280676) · PMID-36280676 · [PMID 36280676](https://pubmed.ncbi.nlm.nih.gov/36280676/)
+
+Article results and figures · Figure 4C, supernatant measurements
+
+[Experimental comparison · Was interferon beta detectable outside the responding cells?](EXPERIMENTS.md#monocyte-interferon)
+
+> Catalog note · Figure 4C measures interferon beta in supernatants. It is separate from the intracellular signaling measurements in the adjacent panels.
+
+[Measurement index and dictionary terms](MEASURES.md#monocyte-interferon)
+
+<a id="hepatocyte-hepcidin"></a>
+### hepatocyte-hepcidin · Hepcidin RNA relative to a reference transcript
+
+**Neutralizing IL-6 reversed the increase in hepcidin RNA. The reported expression with neutralization was below the unstimulated baseline.** The study used repeated-measures analysis of variance and Tukey comparisons. It gives no interval for this difference in the text.
+
+- Paired samples · cell or tissue assay · Primary human hepatocytes from four donors · Hepatocyte RNA
+- Index · Does IL-6 neutralization change the hepcidin response in human liver cells? · Cell or tissue assay · Gene expression · Liver
+- Comparison — Neutralization of IL-6 during an inflammatory stimulus versus the same stimulus without the neutralizing antibody
+- Denominator — Four donors with repeated conditions in panel A. The cell line in panel B is a different system.
+- Window — 24 hours
+- Limits — An RNA response in liver cells is distinct from a measured concentration of mature hormone or an effect on serum iron.
+
+[Nemeth 2004](SOURCES.md#15124018) · PMID-15124018 · [PMID 15124018](https://pubmed.ncbi.nlm.nih.gov/15124018/)
+
+Article results and figures · Figure 1A and discussion of below-baseline expression
+
+[Experimental comparison · Does IL-6 neutralization change the hepcidin response in human liver cells?](EXPERIMENTS.md#hepatocyte-hepcidin)
+
+> Catalog note · Figure 1A compares primary hepatocytes from four donors. Figure 4 follows six volunteers over time. The assays measure different steps, and the donors and volunteers are separate denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#hepatocyte-hepcidin)
+
+<a id="self-binding-thymus"></a>
+### self-binding-thymus · Binding to a modified Melan-A self-peptide probe
+
+**Six of nine HLA-A2-positive thymus samples had detectable multimer-binding cells. The reported mean was 0.04% of CD8 cells.** Standard deviation 0.01 percentage points. The authors set a 0.04% detection threshold from the negative controls.
+
+- Donor groups · functional test on a sample · Human thymus donors grouped by HLA-A2 status · Single-positive CD8 thymocytes
+- Index · Can thymocytes still recognize a self peptide late in development? · Functional test on a sample · Cell abundance · Thymus
+- Comparison — Thymocytes from HLA-A2-positive donors versus background measured in HLA-A2-negative donors
+- Denominator — Nine HLA-A2-positive donors. Nine HLA-A2-negative donors provided the background threshold.
+- Window — At tissue sampling
+- Limits — The probe used a Melan-A analogue (A27L). These low frequencies are close to the background threshold. Binding alone cannot establish a functional response, harmful activity or defective tolerance.
+
+[Zippelius 2002](SOURCES.md#11854361) · PMID-11854361 · [PMID 11854361](https://pubmed.ncbi.nlm.nih.gov/11854361/)
+
+Article results and figures · Figure 5E–F and Results on CD8 single-positive thymocytes. The multimer description identifies the A27L analogue.
+
+[Experimental comparison · Did late thymocytes bind a probe based on a self peptide?](EXPERIMENTS.md#self-binding-thymus)
+
+> Catalog note · Figure 5E compares binding to a modified Melan-A probe with background from HLA-A2-negative donors. Figure 6A tests a natural peptide in a separate functional assay with cells from one of the nine HLA-A2-positive thymus donors. The examples from blood and the analogue peptide do not add independent thymus donors.
+
+[Measurement index and dictionary terms](MEASURES.md#self-binding-thymus)
+
+<a id="helper-differentiation"></a>
+### helper-differentiation · Share of CD4 cells acquiring CXCR5 and PD-1 together
+
+**Type 2 conventional dendritic cells induced the largest double-positive fraction on day 4. By day 5 the proportion with macrophages was similar. Both conditions also gave strong BCL6 staining at day 4.** Individual donor values and Wilcoxon comparisons in the panels, without an interval for the change in rank.
+
+- Parallel conditions · cell or tissue assay · Naive human CD4 T cells studied with antigen-presenting cells isolated from human tonsils · CD4 cells in culture with tonsil cells from other donors
+- Index · Which early helper phenotype emerged from naive CD4 cells? · Cell or tissue assay · Cell state or expression · Tonsil
+- Comparison — Naive CD4 cells with type 2 conventional dendritic cells versus naive CD4 cells with other tonsil antigen-presenting populations
+- Denominator — Seven donors for the surface phenotype and BCL6 panels.
+- Window — Days 4 and 5
+- Limits — The markers support a helper phenotype in culture. They do not by themselves establish residence or function in a germinal center.
+
+[Durand 2019](SOURCES.md#31072818) · PMID-31072818 · [PMID 31072818](https://pubmed.ncbi.nlm.nih.gov/31072818/)
+
+Article results and figures · Figure 1E–G and first results section
+
+[Experimental comparison · Which early helper phenotype emerged from naive CD4 cells?](EXPERIMENTS.md#helper-differentiation)
+
+> Catalog note · Figure 1 follows naive human CD4 cells under different antigen-presenting conditions. Figure 4 compares subsets already present in tonsils.
+
+[Measurement index and dictionary terms](MEASURES.md#helper-differentiation)
+
+<a id="helper-source"></a>
+### helper-source · Fraction of cells with intracellular IL-21
+
+**IL-21-positive cells were common among extrafollicular helpers and present among germinal center helpers. Few naive cells showed that response.** The study plots individual donors. It does not give an interval for this subset comparison in the text.
+
+- Cell subsets · cell or tissue assay · Tonsil CD4 T cells separated into naive and follicular helper populations · Human tonsils
+- Index · Which cells from tonsils contained IL-21? · Cell or tissue assay · Cell state or expression · Tonsil
+- Comparison — Germinal center and extrafollicular helper populations versus naive CD4 cells from tonsils
+- Denominator — Figure 4C shows five donors analyzed after enrichment and five after sorting. The groups are not assumed to be disjoint.
+- Window — After restimulation of cells from tonsils
+- Limits — A capacity to produce the cytokine after restimulation cannot determine the amount delivered at a particular B-cell contact.
+
+[Durand 2019](SOURCES.md#31072818) · PMID-31072818 · [PMID 31072818](https://pubmed.ncbi.nlm.nih.gov/31072818/)
+
+Article results and figures · Figure 4B–C and results on cytokine expression by tonsil subsets
+
+[Experimental comparison · Which cells from tonsils contained IL-21?](EXPERIMENTS.md#helper-source)
+
+> Catalog note · Figure 1 follows naive human CD4 cells under different antigen-presenting conditions. Figure 4 compares subsets already present in tonsils.
+
+[Measurement index and dictionary terms](MEASURES.md#helper-source)
+
+<a id="kupffer-receptors"></a>
+### kupffer-receptors · Complement receptor pattern in liver macrophages
+
+**CR1 and CR3 were prominent. CR4 was detectable but weaker than CR3, and CR2 staining was absent.** Qualitative staining comparison. A statistical interval for abundance is unavailable.
+
+- Paired samples · functional test on a sample · Seven people with histologically normal liver samples · Kupffer cells in human liver biopsies
+- Index · Which complement receptors were visible on liver macrophages? · Functional test on a sample · Cell state or expression · Liver
+- Comparison — Staining for CR1 and CR3 on identified Kupffer cells versus staining for CR2 and CR4 in the same tissue series
+- Denominator — Seven biopsy samples. Separate numbers for each antibody comparison were not reported in the abstract.
+- Window — At biopsy
+- Limits — Staining across antibody reagents is not a calibrated molecule count. The study did not track uptake or destruction of immune complexes.
+
+[Hinglais 1989](SOURCES.md#2478758) · PMID-2478758 · [PMID 2478758](https://pubmed.ncbi.nlm.nih.gov/2478758/)
+
+Abstract · Abstract, paired immunostaining results
+
+[Experimental comparison · Which complement receptors were visible on liver macrophages?](EXPERIMENTS.md#kupffer-receptors)
+
+> Catalog note · Receptor staining in human liver tissue. The observation does not test uptake of immune complexes.
+
+[Measurement index and dictionary terms](MEASURES.md#kupffer-receptors)
+
+<a id="red-cell-transfer"></a>
+### red-cell-transfer · Recipient cells staining positive for transferred aggregated IgG
+
+**An average of 43.20% of macrophages and 28.60% of monocytes stained positive after contact with red cells carrying the material.** SEs were 3.77 and 1.57 percentage points, respectively. P = 0.032. The results paragraph gives no interval for the difference.
+
+- Parallel conditions · cell or tissue assay · Human red cells carrying model immune complexes and human monocytes or monocyte-derived macrophages · Red cells in contact with recipient cells under flow
+- Index · Did red cells transfer antibody complexes equally to both recipient populations? · Cell or tissue assay · Movement or uptake · Blood or serum
+- Comparison — Transfer of complexes from red cells to monocyte-derived macrophages versus to monocytes
+- Denominator — Percentage of recipient cells within each cell population. The article reports at least three independent experiments unless specified. The number of distinct donors for this measurement is unclear.
+- Window — At the end of the transfer assay
+- Limits — The study used a model complex and blood-derived cells. The uptake result cannot identify which resident cells clear complexes in the liver.
+
+[Hepburn 2006](SOURCES.md#16968408) · PMID-16968408 · [PMID 16968408](https://pubmed.ncbi.nlm.nih.gov/16968408/)
+
+Article results and figures · Page 136, Statistics and first results paragraph alongside Figure 1
+
+[Experimental comparison · Did red cells transfer antibody complexes equally to both recipient populations?](EXPERIMENTS.md#red-cell-transfer)
+
+> Catalog note · The first results section compares the fractions of recipient cells that acquired complexes. Figure 1 illustrates internalization in monocytes. Percentages and mean fluorescence per field have different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#red-cell-transfer)
+
+<a id="oxidant-compartment"></a>
+### oxidant-compartment · Intracellular oxidant signal and abundance of oxidase components
+
+**The signal was larger and persisted longer in M1 cells. Imaging located deposits at particle-containing phagosomes. Two membrane components of the oxidase were more abundant in M1 cells.** Plots show means and standard errors across three experiments. The components and the functional signal have different scales.
+
+- Parallel conditions · cell or tissue assay · Human monocytes differentiated into macrophages under two conditions · Macrophages with internalized particles
+- Index · Where did the oxidant signal appear after uptake? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Macrophages in the M1 culture condition versus macrophages in the M2 culture condition
+- Denominator — Three independent experiments using cells from two donors for the quantitative oxidant and protein comparisons.
+- Window — After particle uptake, with a time course through 90 minutes
+- Limits — The culture conditions change multiple features. The signal documents oxidant production and localization, without measuring the fate of the ingested particle.
+
+[Canton 2014](SOURCES.md#25165138) · CANTON-PH · [PMID 25165138](https://pubmed.ncbi.nlm.nih.gov/25165138/)
+
+Article results and figures · Figure 2A–E and results on intracellular oxidants
+
+[Experimental comparison · Where did the oxidant signal appear after uptake?](EXPERIMENTS.md#oxidant-compartment)
+
+> Catalog note · Figures 1 and 2 compare pH and oxidant production in human monocyte-derived macrophages. M1 and M2 denote the two laboratory states in this report. They do not exhaust the states found in tissue.
+
+[Measurement index and dictionary terms](MEASURES.md#oxidant-compartment)
+
+<a id="complement-start"></a>
+### complement-start · Extent of activation assessed by the C1s protein pattern
+
+**The authors report 95% activation at one hour with wild-type C1q. The complex without C1q gave only background activation.** No numerical interval for the contrast in panel A. The duplicate statement in the legend concerns panel B.
+
+- Parallel conditions · functional test on a sample · Purified human complement components · Reconstituted C1 complex
+- Index · What happened when C1q joined the other C1 components? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Complex reconstituted with wild-type human C1q versus protease complex without C1q under the same spontaneous activation comparison
+- Denominator — One reported time series for each preparation in panel A. The number of independent replicates for that panel is unclear.
+- Window — At one hour
+- Limits — This is spontaneous activation in a reconstituted system without the normal inhibitor. It does not show direct cleavage by C1q.
+
+[Bally 2013](SOURCES.md#23650384) · PMID-23650384 · [PMID 23650384](https://pubmed.ncbi.nlm.nih.gov/23650384/)
+
+Article results and figures · Figure 4A and results on spontaneous C1 activation
+
+[Experimental comparison · What happened when C1q joined the other C1 components?](EXPERIMENTS.md#complement-start)
+
+> Catalog note · Figure 4A contains a control without C1q and an activation readout for C1s. It tests spontaneous activation of the reconstituted human complex.
+
+[Measurement index and dictionary terms](MEASURES.md#complement-start)
+
+<a id="c1s-activity"></a>
+### c1s-activity · Rate of substrate cleavage by C1s
+
+**Native inhibitor reduced substrate cleavage in a concentration-dependent pattern relative to the buffer control.** The time curves show the relationship. The legend gives separate tests for a fixed time point with a different reference.
+
+- Parallel conditions · functional test on a sample · Human C1 inhibitor and C1s in a biochemical assay · Purified complement proteins
+- Index · Did native C1 inhibitor change C1s activity? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — C1s with native C1 inhibitor versus c1s with buffer only
+- Denominator — The figure reports three independent preparations for the experiment. They are not three patient groups.
+- Window — Activity over one hour
+- Limits — This is C1s activity against an assay substrate. It cannot measure the entire complement response in a person.
+
+[Martin 2023](SOURCES.md#37426666) · PMID-37426666 · [PMID 37426666](https://pubmed.ncbi.nlm.nih.gov/37426666/)
+
+Article results and figures · Figure 2C and results on inhibition of C1s
+
+[Experimental comparison · Did native C1 inhibitor change C1s activity?](EXPERIMENTS.md#c1s-activity)
+
+> Catalog note · The native inhibitor and buffer conditions in Figure 2C provide a direct comparison of C1s activity.
+
+[Measurement index and dictionary terms](MEASURES.md#c1s-activity)
+
+<a id="c1s-substrate"></a>
+### c1s-substrate · Detection of the cleaved C4 alpha chain
+
+**A smaller alpha-chain product was visible in the C1s reaction relative to the intact C4 reference.** Representative gel without an interval or a numerical proportion cleaved for this lane comparison.
+
+- Parallel conditions · functional test on a sample · Human complement proteins studied in a biochemical assay · C4 protein bands
+- Index · Can the C4 cleavage product be seen directly? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — C4 in a reaction containing C1s and C1 inhibitor without added polyphosphate versus c4 alone
+- Denominator — The authors report at least five experiments and show a representative gel.
+- Window — At the protein cleavage endpoint
+- Limits — The reaction includes its inhibitor as well as C1s. The contrast does not isolate the quantitative effect of adding C1s alone.
+
+[Wijeyewickrema 2016](SOURCES.md#27338096) · PMID-27338096 · [PMID 27338096](https://pubmed.ncbi.nlm.nih.gov/27338096/)
+
+Article results and figures · Figure 1A and results on cleavage of C4
+
+[Experimental comparison · Can the C4 cleavage product be seen directly?](EXPERIMENTS.md#c1s-substrate)
+
+> Catalog note · The reference lane of Figure 1A contains intact C4. The comparison here concerns cleavage of that protein in the human complement system.
+
+[Measurement index and dictionary terms](MEASURES.md#c1s-substrate)
+
+<a id="classical-cleavage"></a>
+### classical-cleavage · Detection of cleaved C4 and C3 in the initial reaction
+
+**Cleavage products of C4 and C3 appeared without inhibitor. Neither product was detected with inhibitor present at the one-hour assessment.** Qualitative protein bands. The paired numerical tests reported for the panel concern deposition.
+
+- Parallel conditions · functional test on a sample · Reconstituted human classical complement pathway · Protein fragments in the reaction and subsequent surface deposition
+- Index · What distinguishes early cleavage from remaining complement activity? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Classical components incubated with C1 inhibitor versus parallel incubation without C1 inhibitor
+- Denominator — Paired conditions across three experiments for deposition. The blot is a qualitative comparison in the same samples.
+- Window — During the first hour and at the subsequent deposition test
+- Limits — The two proteins changed together after an upstream intervention. C4 was not independently removed or restored.
+
+[Mutti 2018](SOURCES.md#30564230) · PMID-30564230 · [PMID 30564230](https://pubmed.ncbi.nlm.nih.gov/30564230/)
+
+Article results and figures · Figure 3A, blots and results on spontaneous activation
+
+[Experimental comparison · What distinguishes early cleavage from remaining complement activity?](EXPERIMENTS.md#classical-cleavage)
+
+> Catalog note · Figure 3A distinguishes proteolysis during the initial incubation from the remaining ability to deposit terminal components in a later assay.
+
+[Measurement index and dictionary terms](MEASURES.md#classical-cleavage)
+
+<a id="classical-reserve"></a>
+### classical-reserve · Ability to deposit C5b–9 after the initial incubation
+
+**The inhibitor preserved subsequent terminal deposition activity. Activity was lost after unrestrained activation during the initial incubation.** The study shows means and standard errors from three experiments with paired tests.
+
+- Parallel conditions · functional test on a sample · Reconstituted human classical complement pathway · Protein fragments in the reaction and subsequent surface deposition
+- Index · What distinguishes early cleavage from remaining complement activity? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Classical components incubated with C1 inhibitor versus parallel incubation without C1 inhibitor
+- Denominator — Paired conditions across three experiments for deposition. The blot is a qualitative comparison in the same samples.
+- Window — During the first hour and at the subsequent deposition test
+- Limits — The signal measures remaining capacity in a reconstituted system. It can increase when initial spontaneous cleavage is restrained.
+
+[Mutti 2018](SOURCES.md#30564230) · PMID-30564230 · [PMID 30564230](https://pubmed.ncbi.nlm.nih.gov/30564230/)
+
+Article results and figures · Figure 3A, deposition plot and accompanying text
+
+[Experimental comparison · What distinguishes early cleavage from remaining complement activity?](EXPERIMENTS.md#classical-cleavage)
+
+> Catalog note · Figure 3A distinguishes proteolysis during the initial incubation from the remaining ability to deposit terminal components in a later assay.
+
+[Measurement index and dictionary terms](MEASURES.md#classical-reserve)
+
+<a id="factor-b-fragment"></a>
+### factor-b-fragment · Detection of the Bb fragment of factor B
+
+**The Bb band seen in normal serum was suppressed in the presence of factor D inhibition.** Qualitative immunoblot comparison. There is no donor-level interval in this panel.
+
+- Parallel conditions · functional test on a sample · Normal human serum tested under parallel conditions · Surface-associated complement components
+- Index · Was the factor B fragment detectable when factor D was inhibited? · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Serum with a factor D inhibitor versus the corresponding serum condition without inhibitor
+- Denominator — The normal serum lanes in Figure 5A. The legend does not specify the number of independent normal donors.
+- Window — At the cleavage assay endpoint
+- Limits — The readout concerns factor B cleavage in a C3b-containing system. It does not quantify isolated factor D activity in a person.
+
+[Aradottir 2021](SOURCES.md#34177949) · PMID-34177949 · [PMID 34177949](https://pubmed.ncbi.nlm.nih.gov/34177949/)
+
+Article results and figures · Figure 5A, normal serum lanes and results on factor B cleavage
+
+[Experimental comparison · Was the factor B fragment detectable when factor D was inhibited?](EXPERIMENTS.md#factor-b-fragment)
+
+> Catalog note · The normal human serum lanes in Figure 5A show a factor D comparison without drawing on the separate variant experiments.
+
+[Measurement index and dictionary terms](MEASURES.md#factor-b-fragment)
+
+<a id="bb-convertases"></a>
+### bb-convertases · Catalytic efficiency for cleavage of native C3
+
+**The authors report efficiencies of 31.1 and 16.3 in units of 10⁴ per molar per second, respectively. Both complexes cleaved C3.** The abstract gives ±0.8 and ±1.0 on this scale. The statistical analysis section identifies these as standard errors.
+
+- Parallel conditions · functional test on a sample · Purified components of human complement · Two alternative pathway convertases in solution
+- Index · Do two complexes containing Bb cleave C3 equally efficiently? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Bb bound to C3b versus Bb bound to hydrolyzed C3
+- Denominator — Two forms of the human enzyme. Table 2 summarizes kinetic estimates without a count of independent donor preparations.
+- Window — Kinetic measurements over the life of each enzyme complex
+- Limits — The two convertases shared the Bb component. These rates cannot isolate the activity of free factor B.
+
+[Pangburn 1986](SOURCES.md#3638964) · PMID-3638964 · [PMID 3638964](https://pubmed.ncbi.nlm.nih.gov/3638964/)
+
+Article and tables · Table 2, C3b,Bb and C3(H₂O),Bb rows, Statistical analyses and abstract for errors
+
+[Experimental comparison · Do two complexes containing Bb cleave C3 equally efficiently?](EXPERIMENTS.md#bb-convertases)
+
+> Catalog note · Reported kinetic efficiencies concern two different human convertase complexes containing Bb. Neither reaction omits Bb.
+
+[Measurement index and dictionary terms](MEASURES.md#bb-convertases)
+
+<a id="c3b-distribution"></a>
+### c3b-distribution · C5 conversion assessed by the response to released C5a
+
+**C5 conversion declined as surface density fell, despite similar total C3b in the sample.** Means and standard deviations from three experiments. The authors used analysis of variance across surface conditions.
+
+- Parallel conditions · functional test on a sample · Human complement proteins tested on model surfaces · Surface convertases and a reporter for released C5a
+- Index · Does the distribution of C3b matter when its total amount is fixed? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Surfaces with lower local C3b density versus surfaces bearing the same total amount of C3b at higher density
+- Denominator — Three independent experiments for the density and activity comparisons.
+- Window — At the conversion assay endpoint
+- Limits — A functional reporter estimates released C5a. The distribution of proteins on a model surface differs from that in a vessel.
+
+[Berends 2015](SOURCES.md#26552476) · PMID-26552476 · [PMID 26552476](https://pubmed.ncbi.nlm.nih.gov/26552476/)
+
+Article results and figures · Figure 4B–D and results on C3b density
+
+[Experimental comparison · Does the distribution of C3b matter when its total amount is fixed?](EXPERIMENTS.md#c3b-distribution)
+
+> Catalog note · Figure 4 holds total C3b approximately constant while varying its surface distribution. The principal readout was a functional signal for released C5a.
+
+[Measurement index and dictionary terms](MEASURES.md#c3b-distribution)
+
+<a id="complement-skin"></a>
+### complement-skin · Wheal and flare responses to C5-derived fragments
+
+**Both fragments elicited reactions. C5a produced larger maximal reactions at a given exposure and a response at lower exposure than the processed fragment.** Qualitative ordering from the abstract. A numerical paired difference and interval are unavailable.
+
+- Paired site controls · noninfectious challenge · Healthy volunteers receiving local skin tests with two human complement fragments · Skin test sites
+- Index · How did skin respond to two forms of a complement fragment? · Noninfectious challenge · Symptoms or reactivity · Skin
+- Comparison — Sites exposed to intact C5a versus sites exposed to C5a lacking its terminal arginine
+- Denominator — Seven participants. Separate counts for individual test sites are unavailable in the abstract.
+- Window — Local wheal and flare assessments after exposure
+- Limits — The investigators supplied fragments directly. They did not measure their generation by complement activation in the skin.
+
+[Swerlick 1988](SOURCES.md#3351304) · PMID-3351304 · [PMID 3351304](https://pubmed.ncbi.nlm.nih.gov/3351304/)
+
+Abstract · Abstract, in vivo comparison and histology
+
+[Experimental comparison · How did skin respond to two forms of a complement fragment?](EXPERIMENTS.md#complement-skin)
+
+> Catalog note · This study compares two human complement fragments at skin sites in the same challenge study. The abstract supplies no numerical contrast for wheal size.
+
+[Measurement index and dictionary terms](MEASURES.md#complement-skin)
+
+<a id="subclass-c1q"></a>
+### subclass-c1q · C1q recruitment to the antibody-bearing cell surface
+
+**Estimated C1q sites per red cell were about 10,200 and 8,900 with the two IgG3 variants and 7,600 with IgG1.** The authors report similar affinities across antibodies. Site estimates changed with the red cell preparation. The text gives no interval.
+
+- Parallel conditions · functional test on a sample · Matched antibodies with human constant regions · Antibody-bearing human red cells
+- Index · Does greater C1q binding predict greater lysis? · Functional test on a sample · Antibody amount or binding · Human cells or tissue
+- Comparison — Cell-bound IgG3 versus cell-bound IgG1 from the matched series
+- Denominator — One IgG1 antibody and two IgG3 variants in the matched series. Counts of independent donors are unavailable for these panels.
+- Window — At the C1q binding measurement
+- Limits — A larger binding signal need not imply greater activity at later steps.
+
+[Bindon 1988](SOURCES.md#3260935) · PMID-3260935 · [PMID 3260935](https://pubmed.ncbi.nlm.nih.gov/3260935/)
+
+Article results and figures · Figure 2 and Results, C1q binding on page 132
+
+[Experimental comparison · Does greater C1q binding predict greater lysis?](EXPERIMENTS.md#subclass-c1q)
+
+> Catalog note · The experiments use a matched antibody series with human constant regions on human red cells. The lysis record is restricted to the human complement panel.
+
+[Measurement index and dictionary terms](MEASURES.md#subclass-c1q)
+
+<a id="subclass-lysis"></a>
+### subclass-lysis · Complement-dependent cell lysis
+
+**With human complement, IgG1 lysed the targets more efficiently than IgG3 despite the lower C1q binding estimate.** The concentration curves give a qualitative ranking. The tenfold comparison in the summary concerns C4 per C1, a different readout.
+
+- Parallel conditions · functional test on a sample · Matched antibodies with human constant regions · Antibody-bearing human red cells
+- Index · Does greater C1q binding predict greater lysis? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Cell-bound IgG3 versus cell-bound IgG1 from the matched series
+- Denominator — One IgG1 antibody and two IgG3 variants in the matched series. Counts of independent donors are unavailable for these panels.
+- Window — At the human complement lysis endpoint
+- Limits — The antibody series compares specific constant regions under the study conditions. It cannot supply a universal ordering of subclasses.
+
+[Bindon 1988](SOURCES.md#3260935) · PMID-3260935 · [PMID 3260935](https://pubmed.ncbi.nlm.nih.gov/3260935/)
+
+Article results and figures · Figure 1a and Results, complement-mediated hemolysis, with Table I on C4 and C3 binding
+
+[Experimental comparison · Does greater C1q binding predict greater lysis?](EXPERIMENTS.md#subclass-c1q)
+
+> Catalog note · The experiments use a matched antibody series with human constant regions on human red cells. The lysis record is restricted to the human complement panel.
+
+[Measurement index and dictionary terms](MEASURES.md#subclass-lysis)
+
+<a id="aid-class-output"></a>
+### aid-class-output · IgG and IgM released after stimulation
+
+**IgM release was preserved in the AID-deficient group but the authors found no IgG production. Adult control cells released both classes.** The authors report normalized results across experiments. Repeated cultures cannot be counted as additional patients.
+
+- Donor groups · cell or tissue assay · Blood cells from people with inherited AID deficiency and adult controls · Human peripheral blood cell cultures
+- Index · Can deficient cells still release antibody of the original class? · Cell or tissue assay · Antibody amount or binding · Blood or serum
+- Comparison — Cells from people with AID deficiency versus healthy adult control cells given the same B-cell stimulus
+- Denominator — Two AICDA cases in Table 2. Figure 3 reports two to five experiments per patient group, normalized to controls run in the same experiment.
+- Window — After six days of culture
+- Limits — Secretion of different classes is a functional consequence of switching. The assay did not sequence the switch junction or trace the starting class of each cell.
+
+[Aan de Kerk 2016](SOURCES.md#27484504) · PMID-27484504 · [PMID 27484504](https://pubmed.ncbi.nlm.nih.gov/27484504/)
+
+Article results and figures · Figure 3, first stimulation condition, and results on immunoglobulin secretion
+
+[Experimental comparison · Can deficient cells still release antibody of the original class?](EXPERIMENTS.md#aid-class-output)
+
+> Catalog note · Table 2 lists two participants with AICDA defects. The experiment counts in Figure 3 cover several diagnostic groups. Only the class-specific antibody readout is assigned here.
+
+[Measurement index and dictionary terms](MEASURES.md#aid-class-output)
+
+<a id="mucosal-restraint"></a>
+### mucosal-restraint · Release of IL-17 and interferon gamma
+
+**The reported mean concentrations were about twice as high for IL-17 and ten times as high for interferon gamma after IL-10 neutralization.** The figure plots six experiments and their means. The text gives no interval for either fold comparison.
+
+- Parallel conditions · cell or tissue assay · Human colonic mucosa studied as tissue explants · Fluid from colonic mucosa cultures
+- Index · Which inflammatory proteins rose when mucosal IL-10 was neutralized? · Cell or tissue assay · Soluble marker · Intestine
+- Comparison — Neutralization of endogenous IL-10 versus control antibody of the same isotype
+- Denominator — Six experiments with both cytokines measured in the same aliquots. Figure 4 does not specify a separate unique donor count.
+- Window — 48 hours
+- Limits — Short-term mediator release in tissue cannot establish a clinical change in bowel disease activity.
+
+[Jarry 2008](SOURCES.md#18259614) · PMID-18259614 · [PMID 18259614](https://pubmed.ncbi.nlm.nih.gov/18259614/)
+
+Article results and figures · Figure 4A–B and results on secreted cytokines
+
+[Experimental comparison · Which inflammatory proteins rose when mucosal IL-10 was neutralized?](EXPERIMENTS.md#mucosal-restraint)
+
+> Catalog note · The six explant experiments in Figure 4 measured both cytokines in the same fluid. Their fold differences are distinct from the RNA measurements in Figure 3.
+
+[Measurement index and dictionary terms](MEASURES.md#mucosal-restraint)
+
+<a id="colon-il22-signal"></a>
+### colon-il22-signal · Phosphorylated STAT3 relative to total STAT3
+
+**Epithelial STAT3 activation increased with exposure and was strongest at one hour. A response was still apparent at 72 hours.** Three chips per condition, with means and standard deviations. The time course used separate comparisons at each time.
+
+- Parallel conditions · cell or tissue assay · A human colon model containing primary intestinal epithelium · Colonic epithelium in a microfluidic tissue model
+- Index · Did epithelial signaling coincide with a tighter barrier? · Cell or tissue assay · Cell state or expression · Intestine
+- Comparison — Exposure to IL-22 versus vehicle-treated model
+- Denominator — Three chips per condition for the signaling comparison. The permeability panel has three to six chips per condition.
+- Window — One hour for initial signaling and up to 72 hours for tracer flux
+- Limits — A rapid intracellular signal cannot establish that barrier function improved.
+
+[Apostolou 2021](SOURCES.md#34284165) · PMID-34284165 · [PMID 34284165](https://pubmed.ncbi.nlm.nih.gov/34284165/)
+
+Article results and figures · Figure 8B–C and results on epithelial signaling
+
+[Experimental comparison · Did epithelial signaling coincide with a tighter barrier?](EXPERIMENTS.md#colon-signal-flux)
+
+> Catalog note · Figure 8 distinguishes short-term signaling from a later permeability change. Chips are experimental units. They cannot be counted as independent patients.
+
+[Measurement index and dictionary terms](MEASURES.md#colon-il22-signal)
+
+<a id="colon-il22-flux"></a>
+### colon-il22-flux · Apparent permeability to a dextran tracer
+
+**Tracer permeability increased with IL-22. The epithelial layer appeared disrupted at 48 hours. Adding the IL-22 binding protein in a separate condition prevented the permeability increase.** Three to six chips per condition. The plot gives means and 95% confidence intervals with comparisons across treatment and time.
+
+- Parallel conditions · cell or tissue assay · A human colon model containing primary intestinal epithelium · Colonic epithelium in a microfluidic tissue model
+- Index · Did epithelial signaling coincide with a tighter barrier? · Cell or tissue assay · Organ function · Intestine
+- Comparison — Exposure to IL-22 versus vehicle-treated model
+- Denominator — Three chips per condition for the signaling comparison. The permeability panel has three to six chips per condition.
+- Window — One hour for initial signaling and up to 72 hours for tracer flux
+- Limits — Greater permeability means weaker barrier integrity in this model. The direction may differ in an injured epithelium undergoing repair.
+
+[Apostolou 2021](SOURCES.md#34284165) · PMID-34284165 · [PMID 34284165](https://pubmed.ncbi.nlm.nih.gov/34284165/)
+
+Article results and figures · Figure 8E–F and results on barrier disruption
+
+[Experimental comparison · Did epithelial signaling coincide with a tighter barrier?](EXPERIMENTS.md#colon-signal-flux)
+
+> Catalog note · Figure 8 distinguishes short-term signaling from a later permeability change. Chips are experimental units. They cannot be counted as independent patients.
+
+[Measurement index and dictionary terms](MEASURES.md#colon-il22-flux)
+
+<a id="matrix-inhibition"></a>
+### matrix-inhibition · MMP-9 activity against a fluorescent substrate
+
+**TIMP-1 reduced the elevated activity to the level of the unactivated control or below. An independent readout on gelatin also showed inhibition.** Panel A shows means and standard deviations. The authors used analysis of variance with Dunnett comparisons.
+
+- Parallel conditions · functional test on a sample · Human matrix metalloproteinase 9 in a biochemical comparison · Activated enzyme and substrate
+- Index · Does adding TIMP-1 reduce measured MMP-9 activity? · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — Activated enzyme with TIMP-1 versus the same activated enzyme with buffer
+- Denominator — Three biological replicates with three technical replicates in the fluorescence assay.
+- Window — Endpoint after activation and subsequent inhibitor or buffer exposure
+- Limits — This is inhibition of active enzyme in an assay. The amount of tissue protected in a healing wound was not measured.
+
+[Wang 2022](SOURCES.md#36009335) · PMID-36009335 · [PMID 36009335](https://pubmed.ncbi.nlm.nih.gov/36009335/)
+
+Article results and figures · Figure 4A–D and results on TIMP-1 inhibition
+
+[Experimental comparison · Does adding TIMP-1 reduce measured MMP-9 activity?](EXPERIMENTS.md#matrix-inhibition)
+
+> Catalog note · Figure 4A uses an activity assay after activation of the same human enzyme. Panels B–D show the separate protein band analysis.
+
+[Measurement index and dictionary terms](MEASURES.md#matrix-inhibition)
+
+<a id="cd25-binding"></a>
+### cd25-binding · IL-2 binding to the alpha chain of its receptor
+
+**The authors identified antibodies that reduced binding of IL-2 to CD25. A separate group preferentially affected the beta chain.** Binding was normalized to the reference complex. The groups were defined by this same assay, so the result is descriptive.
+
+- Parallel conditions · functional test on a sample · Human IL-2 and the alpha chain of the human IL-2 receptor · Protein interaction assay
+- Index · Do antibodies against IL-2 differ in permitting contact with CD25? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — IL-2 with antibodies grouped as alpha-chain blockers versus IL-2 with the antibody used as the alpha-binding reference
+- Denominator — Antibody–cytokine combinations tested against the receptor chain. The binding panel does not state an independent replicate count.
+- Window — At the physical binding readout
+- Limits — Binding to one subunit does not establish assembly or signaling of the complete receptor.
+
+[Trotta 2018](SOURCES.md#29942088) · PMID-29942088 · [PMID 29942088](https://pubmed.ncbi.nlm.nih.gov/29942088/)
+
+Article results and figures · Figure 1a–b, left binding panel and results on competition
+
+[Experimental comparison · Do antibodies against IL-2 differ in permitting contact with CD25?](EXPERIMENTS.md#cd25-binding)
+
+> Catalog note · In Figure 1b the reference antibody differs between the alpha and beta receptor panels. The assigned comparison uses the alpha panel only.
+
+[Measurement index and dictionary terms](MEASURES.md#cd25-binding)
+
+<a id="il6-receptor-contact"></a>
+### il6-receptor-contact · Binding of IL-6 to the receptor alpha chain
+
+**Tocilizumab reduced ligand binding in a concentration-dependent manner. The other antibody had little effect on this contact.** Figure 1C shows mean optical signal and standard deviations. The article does not supply a single difference across concentrations.
+
+- Parallel conditions · functional test on a sample · Human IL-6 and soluble IL-6 receptor in a protein binding assay · Soluble receptor alpha chain
+- Index · Must two receptor antibodies affect the same molecular contact? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — Tocilizumab present during the binding test versus binding with HZ0412a in the same assay
+- Denominator — At least three experiments for the immunoassays in Figure 1.
+- Window — At the binding endpoint
+- Limits — The binding assay used fusion proteins. A separate interaction with gp130 can change signaling even when ligand binding persists.
+
+[Han 2023](SOURCES.md#37324549) · PMID-37324549 · [PMID 37324549](https://pubmed.ncbi.nlm.nih.gov/37324549/)
+
+Article results and figures · Figure 1C and results on soluble receptor binding
+
+[Experimental comparison · Must two receptor antibodies affect the same molecular contact?](EXPERIMENTS.md#il6-receptor-contact)
+
+> Catalog note · Figure 1C measured ligand binding and Figure 2 measured a cellular signal. Concentration units differ across these panels.
+
+[Measurement index and dictionary terms](MEASURES.md#il6-receptor-contact)
+
+<a id="il6-receptor-signal"></a>
+### il6-receptor-signal · Concentration giving half-maximal inhibition of IL-6-induced STAT3 phosphorylation
+
+**Both antibodies inhibited the signal. The reported half-inhibitory concentrations were 6.56 ng/mL for HZ0412a and 0.27 μg/mL for tocilizumab, equivalent to 270 ng/mL.** Concentrations are fitted to assay response curves. The text gives no confidence interval for their difference.
+
+- Parallel conditions · cell or tissue assay · Human DLD-1 cells exposed to IL-6 · Cellular STAT3 signaling
+- Index · Did receptor blockade alter the intracellular response? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Receptor blockade with HZ0412a versus receptor blockade with tocilizumab
+- Denominator — At least three repeats of the cell experiments. This is a cell line.
+- Window — At the phosphorylation endpoint
+- Limits — A lower inhibitory concentration in this cell line does not establish superiority in people.
+
+[Han 2023](SOURCES.md#37324549) · PMID-37324549 · [PMID 37324549](https://pubmed.ncbi.nlm.nih.gov/37324549/)
+
+Article results and figures · Figure 2A–B and results on the DLD-1 assay
+
+[Experimental comparison · Did receptor blockade alter the intracellular response?](EXPERIMENTS.md#il6-receptor-signal)
+
+> Catalog note · Figure 1C measured ligand binding and Figure 2 measured a cellular signal. Concentration units differ across these panels.
+
+[Measurement index and dictionary terms](MEASURES.md#il6-receptor-signal)
+
+<a id="liver-protein-panel"></a>
+### liver-protein-panel · Pattern of acute-phase protein production
+
+**With IL-6, haptoglobin production was ninefold and fibrinogen fourfold the respective controls. Albumin and transferrin fell. With IL-1β or TNF, fibrinogen fell and albumin also decreased.** The fold changes use each protein’s own control. The authors report no intervals for the differences between cytokines.
+
+- Parallel conditions · cell or tissue assay · Adult human hepatocytes in culture · Primary hepatocyte protein synthesis and secretion
+- Index · Do all liver proteins move together in an inflammatory response? · Cell or tissue assay · Soluble marker · Liver
+- Comparison — IL-6 exposure versus parallel exposure to IL-1β or tumor necrosis factor alpha
+- Denominator — Figure 1 gives averages from six independently treated plates per value. The number of distinct donors is unclear.
+- Window — Protein synthesis after 20 hours of cytokine exposure
+- Limits — These are individual protein responses. The fold changes do not give a combined score or a ratio between treatment groups.
+
+[Castell 1989](SOURCES.md#2464504) · PMID-2464504 · [PMID 2464504](https://pubmed.ncbi.nlm.nih.gov/2464504/)
+
+Article results and figures · Figure 1A–C and Results on haptoglobin, fibrinogen and the decrease in albumin and transferrin
+
+[Experimental comparison · Do all liver proteins move together in an inflammatory response?](EXPERIMENTS.md#liver-protein-panel)
+
+> Catalog note · The individual proteins were measured in primary human hepatocyte cultures. The two records share the comparison in Figure 1. The 1990 paper shares investigators and adds a transcript readout.
+
+[Measurement index and dictionary terms](MEASURES.md#liver-protein-panel)
+
+<a id="liver-crp"></a>
+### liver-crp · CRP RNA and protein synthesis
+
+**Only IL-6 induced both CRP RNA and CRP synthesis in this comparison. Albumin synthesis moved in the opposite direction.** The abstract reports induction without a numerical interval for the difference in CRP.
+
+- Parallel conditions · cell or tissue assay · Primary human hepatocytes · Cellular RNA and protein synthesis
+- Index · Which cytokine induced both CRP transcript and protein? · Cell or tissue assay · Multiple readouts · Liver
+- Comparison — IL-6 stimulation versus IL-1β or tumor necrosis factor alpha alone
+- Denominator — The three cytokines were tested in primary cultures. The independent donor and preparation counts are unclear from the abstract.
+- Window — Time course with maximal effects reported after 20 hours
+- Limits — A culture response does not specify how long serum CRP remains elevated. This paper and the earlier protein panel share investigators.
+
+[Castell 1990](SOURCES.md#1699862) · PMID-1699862 · [PMID 1699862](https://pubmed.ncbi.nlm.nih.gov/1699862/)
+
+Abstract · Abstract, results on transcription and protein synthesis
+
+[Experimental comparison · Which cytokine induced both CRP transcript and protein?](EXPERIMENTS.md#liver-crp)
+
+> Catalog note · The study compared individual cytokines in primary human hepatocytes and read CRP at two levels.
+
+[Measurement index and dictionary terms](MEASURES.md#liver-crp)
+
+<a id="ferroportin-availability"></a>
+### ferroportin-availability · Serum iron and the fraction of transferrin carrying iron
+
+**Both means decreased temporarily in each active group. The lowest means occurred four hours after dosing on both days. The placebo curves lacked the same decline.** The text describes per-protocol mean profiles. No interval for the active versus placebo difference at four hours is given.
+
+- Randomized groups · assigned treatment or comparison · Healthy volunteers in the multiple-dose phase of a randomized trial · Serum iron and calculated transferrin saturation
+- Index · How quickly did circulating iron change after ferroportin inhibition? · Assigned treatment or comparison · Red cell biochemistry · Blood or serum
+- Comparison — Groups assigned a ferroportin inhibitor versus pooled placebo groups in the multiple-dose phase
+- Denominator — 34 in this phase, with 26 across four active groups and eight pooled placebo recipients. The per-protocol figure does not state a denominator for every time point.
+- Window — Serial sampling on days 1 and 7
+- Limits — These markers reflect net iron availability. They cannot separate release from storage cells from absorption through the gut.
+
+[Richard 2020](SOURCES.md#31674058) · VIT-2763 · [PMID 31674058](https://pubmed.ncbi.nlm.nih.gov/31674058/)
+
+Article results and figures · Table 1B and Figure 2B–E
+
+[Experimental comparison · How quickly did circulating iron change after ferroportin inhibition?](EXPERIMENTS.md#ferroportin-availability)
+
+> Catalog note · The multiple-dose phase enrolled 34 participants. Its figure presents the per-protocol sample. The registration and eligibility limits are reported in the article.
+
+[Measurement index and dictionary terms](MEASURES.md#ferroportin-availability)
+
+<a id="ferroportin-location"></a>
+### ferroportin-location · Movement of labeled ferroportin into intracellular compartments
+
+**Wild-type ferroportin moved into internal puncta in the imaged cells. Some cells retained a fraction at the surface.** Representative microscopy. The extent differed between cells, and the authors give no interval for the fraction internalized.
+
+- Parallel conditions · cell or tissue assay · Human cells expressing tagged human ferroportin · Plasma membrane and internal cell compartments in a cell line
+- Index · Where was ferroportin after exposure to hepcidin? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Exposure to hepcidin versus no hepcidin
+- Denominator — Cells imaged under parallel conditions. The number of independent preparations for the wild-type comparison is unclear.
+- Window — Four hours
+- Limits — The study used a tagged protein in a cell line. Redistribution and net iron export are different outcomes.
+
+[Rice 2009](SOURCES.md#19150361) · PMID-19150361 · [PMID 19150361](https://pubmed.ncbi.nlm.nih.gov/19150361/)
+
+Article results and figures · Figure 4, wild-type comparison and accompanying results
+
+[Experimental comparison · Where was ferroportin after exposure to hepcidin?](EXPERIMENTS.md#ferroportin-location)
+
+> Catalog note · The control comparison concerns wild-type human ferroportin, with and without hepcidin, in Figure 4.
+
+[Measurement index and dictionary terms](MEASURES.md#ferroportin-location)
+
+<a id="gingival-index"></a>
+### gingival-index · Change in the modified gingival index
+
+**The index fell by 0.26 points with active rinse and 0.21 with placebo. An analysis of the odds of higher inflammation also favored the active group.** The least-squares comparison gave P = 0.076. The model for a higher score gave an odds ratio of 0.75 with a 95% interval of 0.58 to 0.98.
+
+- Randomized groups · assigned treatment or comparison · Adults with gingival inflammation in a three-group trial of a lipoxin analogue · Gingiva and periodontal tissue
+- Index · Did less inflammation coincide with better tissue measurements? · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
+- Comparison — Lipoxin analogue rinse versus placebo rinse
+- Denominator — 127 randomized, with 123 in the index analysis. This contrast uses 47 assigned active rinse and 49 assigned placebo.
+- Window — Through day 28
+- Limits — The analyses answer different questions. A lower gingival score need not imply recovery of lost attachment.
+
+[Hasturk 2021](SOURCES.md#34589083) · BLXA4-RINSE · [PMID 34589083](https://pubmed.ncbi.nlm.nih.gov/34589083/)
+
+Article results and figures · Figure 2 and results on the gingival index
+
+[Experimental comparison · Did less inflammation coincide with better tissue measurements?](EXPERIMENTS.md#gingival-recovery)
+
+> Catalog note · The primary outcome was safety. The inflammation analyses and the post hoc assessment of attachment in deep pockets have different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#gingival-index)
+
+<a id="gum-attachment"></a>
+### gum-attachment · Change in deep pockets and clinical attachment
+
+**Pocket depth fell by 1.23 mm with active rinse and 0.71 mm with placebo. Mean attachment gains were 1.22 and 0.72 mm, respectively.** P = 0.346 for the pocket-depth comparison. The text gives no interval for the attachment contrast.
+
+- Randomized groups · assigned treatment or comparison · Adults with gingival inflammation in a three-group trial of a lipoxin analogue · Gingiva and periodontal tissue
+- Index · Did less inflammation coincide with better tissue measurements? · Assigned treatment or comparison · Tissue structure · Oral or salivary
+- Comparison — Lipoxin analogue rinse versus placebo rinse
+- Denominator — Post hoc subgroup with deep pockets at baseline. Five active and seven placebo recipients contributed to this contrast, with five more in a separate no-rinse group.
+- Window — Through day 28
+- Limits — An exploratory subgroup with few participants cannot establish tissue protection or attribute any effect to resolution itself.
+
+[Hasturk 2021](SOURCES.md#34589083) · BLXA4-RINSE · [PMID 34589083](https://pubmed.ncbi.nlm.nih.gov/34589083/)
+
+Article results and figures · Figure 4 and results on secondary outcomes
+
+[Experimental comparison · Did less inflammation coincide with better tissue measurements?](EXPERIMENTS.md#gingival-recovery)
+
+> Catalog note · The primary outcome was safety. The inflammation analyses and the post hoc assessment of attachment in deep pockets have different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#gum-attachment)
+
+<a id="cargo-particles"></a>
+### cargo-particles · Percentage of macrophages containing reporter particles
+
+**Median uptake was 62.8% and 65.2%, respectively.** Interquartile ranges 56.1–70.2% and 54.8–71.2%. P > 0.05.
+
+- Donor groups · cell or tissue assay · Adults living with HIV and adults without HIV who provided alveolar macrophages · Human alveolar macrophages assayed with reporter particles
+- Index · Can similar uptake coexist with different protein breakdown? · Cell or tissue assay · Movement or uptake · Lung
+- Comparison — Alveolar macrophages from donors living with HIV versus alveolar macrophages from donors without HIV
+- Denominator — 14 donors living with HIV and 25 without HIV for uptake. The proteolysis panel has 11 and 18, respectively.
+- Window — At the uptake and intraphagosomal assay endpoints
+- Limits — The fraction ingesting a particle does not tell how much of its cargo was subsequently processed.
+
+[Jambo 2014](SOURCES.md#24472847) · PMID-24472847 · [PMID 24472847](https://pubmed.ncbi.nlm.nih.gov/24472847/)
+
+Article results and figures · Figure 7A and results on total macrophage populations
+
+[Experimental comparison · Can similar uptake coexist with different protein breakdown?](EXPERIMENTS.md#phagosome-protein)
+
+> Catalog note · Figure 7 reports an uptake assay and a separate proteolysis assay with fewer available samples. Neither result measures display to a T cell.
+
+[Measurement index and dictionary terms](MEASURES.md#cargo-particles)
+
+<a id="cargo-proteolysis"></a>
+### cargo-proteolysis · Protein cleavage activity inside particle-containing compartments
+
+**The mean activity index was 0.12 and 0.17, respectively. The index normalizes substrate fluorescence to the particle signal.** P = 0.04 for the comparison of log-transformed indices. The published intervals are coarsely rounded.
+
+- Donor groups · cell or tissue assay · Adults living with HIV and adults without HIV who provided alveolar macrophages · Human alveolar macrophages assayed with reporter particles
+- Index · Can similar uptake coexist with different protein breakdown? · Cell or tissue assay · Cellular activity · Lung
+- Comparison — Alveolar macrophages from donors living with HIV versus alveolar macrophages from donors without HIV
+- Denominator — 11 donors living with HIV and 18 without HIV had a protein cleavage measurement.
+- Window — At the uptake and intraphagosomal assay endpoints
+- Limits — A bulk cleavage signal shows processing of the reporter. It cannot establish the identity or display of antigenic fragments.
+
+[Jambo 2014](SOURCES.md#24472847) · PMID-24472847 · [PMID 24472847](https://pubmed.ncbi.nlm.nih.gov/24472847/)
+
+Article results and figures · Figure 7C and results on total macrophage populations
+
+[Experimental comparison · Can similar uptake coexist with different protein breakdown?](EXPERIMENTS.md#phagosome-protein)
+
+> Catalog note · Figure 7 reports an uptake assay and a separate proteolysis assay with fewer available samples. Neither result measures display to a T cell.
+
+[Measurement index and dictionary terms](MEASURES.md#cargo-proteolysis)
+
+<a id="labeled-memory"></a>
+### labeled-memory · Persistence of the division label in antigen-specific CD8 T cells
+
+**The label remained in the memory population one to two years after vaccination. The authors estimated a mean half-life of 493 days for label enrichment after washout.** A model of dilution gave a mean division rate of 0.17% per day with a reported spread of ±0.09 percentage points. The abstracted comparison is longitudinal.
+
+- Repeated sampling · vaccine probe · HLA-A2-positive participants after yellow fever vaccination · Antigen-specific CD8 T cells in blood
+- Index · Were cells marked during expansion still represented in memory? · Vaccine probe · Clonal composition · Blood or serum
+- Comparison — Antigen-specific memory cells during later follow-up versus label in cells dividing during the initial vaccine response
+- Denominator — Ten participants in study 1 for label dilution. The separate cell-frequency series had 12.
+- Window — Labeling in the first two weeks, with serial follow-up through 250–750 days and decay estimated from day 42
+- Limits — Label dilution and loss of individual cells are different processes. The estimate is not the lifespan of a memory cell.
+
+[Akondy 2017](SOURCES.md#29236685) · PMID-29236685 · [PMID 29236685](https://pubmed.ncbi.nlm.nih.gov/29236685/)
+
+Article results and figures · Figure 1b–c, study 1 results and Supplementary Table 1
+
+[Experimental comparison · Were cells marked during expansion still represented in memory?](EXPERIMENTS.md#labeled-memory)
+
+> Catalog note · Figure 1c of the first labeling study follows a population marked during the expansion phase. Its denominator differs from the frequency plot in Figure 1b.
+
+[Measurement index and dictionary terms](MEASURES.md#labeled-memory)
+
+<a id="coated-red-cells"></a>
+### coated-red-cells · Uptake of red cells by splenic macrophages
+
+**The macrophages took up IgG-coated red cells. Very little uptake was observed in the uncoated comparison.** The results paragraph gives a qualitative contrast without a numerical difference interval.
+
+- Parallel conditions · cell or tissue assay · Red pulp macrophages isolated from human spleens and human RhD-positive red cells · Human splenic macrophages
+- Index · Did binding of antibody mark red cells for uptake? · Cell or tissue assay · Movement or uptake · Spleen
+- Comparison — Red cells coated with human anti-RhD IgG versus red cells without the antibody coat
+- Denominator — The caption reports 10 experiments across target conditions. The number of distinct spleens is unclear.
+- Window — At the phagocytosis assay endpoint
+- Limits — Results for this antibody and red cell target cannot be extended to all binding antibodies. The experiment measured uptake outside the spleen and cannot assign a fraction of clearance in the circulation.
+
+[Nagelkerke 2018](SOURCES.md#29692344) · PMID-29692344 · [PMID 29692344](https://pubmed.ncbi.nlm.nih.gov/29692344/)
+
+Author manuscript · Bruggeman dissertation, chapter 2, p. 42, Figure 6A and the results above it
+
+[Experimental comparison · Did binding of antibody mark red cells for uptake?](EXPERIMENTS.md#coated-red-cells)
+
+> Catalog note · The original authors’ paper appears as chapter 2 of coauthor Bruggeman’s dissertation. Figure 6A reports target uptake. Panels B to D use a separate normalization and do not supply the denominator for panel A.
+
+[Measurement index and dictionary terms](MEASURES.md#coated-red-cells)
+
+<a id="checkpoint-injury"></a>
+### checkpoint-injury · Apoptosis of colorectal tumor targets
+
+**Apoptosis increased for mismatch-repair-deficient primary targets and DLD-1 cells. The authors did not find a clear increase for the two repair-proficient cell lines.** Reported P values were 0.005 and 0.0025 for the first pair, and 0.350 and 0.050 for SW480 and SW620.
+
+- Parallel conditions · cell or tissue assay · Expanded human lymphocytes enriched for CD8 T cells, tested against colorectal tumor cells · Effector and target cells in culture
+- Index · Did release of the checkpoint change both granules and target injury? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — PD-1 blockade during the cell comparison versus parallel contact without blockade
+- Denominator — Five observations for the apoptosis panel and four for the degranulation panel. Expanded cultures averaged 79% CD8 T cells and included other cytotoxic populations.
+- Window — After 48 hours of contact
+- Limits — The target systems differed in several respects. These results cannot establish clinical benefit or a treatment rule by repair status.
+
+[Kumar 2017](SOURCES.md#28761354) · PMID-28761354 · [PMID 28761354](https://pubmed.ncbi.nlm.nih.gov/28761354/)
+
+Article results and figures · Figure 2C–D and results on target apoptosis
+
+[Experimental comparison · Did release of the checkpoint change both granules and target injury?](EXPERIMENTS.md#checkpoint-targets)
+
+> Catalog note · Figures 2 and 3 report different readouts in the same cell system. The target populations differed in their responses to blockade.
+
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-injury)
+
+<a id="checkpoint-granules"></a>
+### checkpoint-granules · CD107a exposure on CD8 T cells
+
+**Surface CD107a increased in the comparison with primary tumor cells. The difference was less clear with DLD-1 cells.** Four observations. P = 0.018 for primary targets and P = 0.0782 for DLD-1.
+
+- Parallel conditions · cell or tissue assay · Expanded human lymphocytes enriched for CD8 T cells, tested against colorectal tumor cells · Effector and target cells in culture
+- Index · Did release of the checkpoint change both granules and target injury? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — PD-1 blockade during the cell comparison versus parallel contact without blockade
+- Denominator — Five observations for the apoptosis panel and four for the degranulation panel. Expanded cultures averaged 79% CD8 T cells and included other cytotoxic populations.
+- Window — After 48 hours of contact
+- Limits — Exposure of a granule marker on a CD8 cell does not guarantee injury of a particular target.
+
+[Kumar 2017](SOURCES.md#28761354) · PMID-28761354 · [PMID 28761354](https://pubmed.ncbi.nlm.nih.gov/28761354/)
+
+Article results and figures · Figure 3E–F and accompanying degranulation results
+
+[Experimental comparison · Did release of the checkpoint change both granules and target injury?](EXPERIMENTS.md#checkpoint-targets)
+
+> Catalog note · Figures 2 and 3 report different readouts in the same cell system. The target populations differed in their responses to blockade.
+
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-granules)
+
+<a id="clone-switching"></a>
+### clone-switching · IgE in B-cell cultures with different sources of help
+
+**IgE production was detected with activated CD4 clones. The two CD8 clones were ineffective and the authors also report no effective help from resting cells.** A qualitative comparison. The authors do not display the resting-cell data or give an interval for the difference.
+
+- Parallel conditions · cell or tissue assay · Human B cells with helper T-cell clones · Human B-cell cultures
+- Index · Did B-cell cultures produce IgE with each helper population? · Cell or tissue assay · Antibody amount or binding · Human cells or tissue
+- Comparison — Activated CD4 helpers versus CD8 clones or resting T cells
+- Denominator — The Results name five CD4 clones and two CD8 clones in this panel. Independent donor totals and counts for the resting comparator are unclear.
+- Window — At the antibody secretion endpoint
+- Limits — The helper comparison alone does not distinguish a switch in antibody class from selective survival or expansion. Table 1 addresses the starting B-cell population separately.
+
+[Gascan 1991](SOURCES.md#1997653) · PMID-1997653 · [PMID 1997653](https://pubmed.ncbi.nlm.nih.gov/1997653/)
+
+Article and tables · Results and Discussion, comparison of helper clones before the clonal analysis of IgE production
+
+[Experimental comparison · Did B-cell cultures produce IgE with each helper population?](EXPERIMENTS.md#clone-switching)
+
+> Catalog note · The T-cell comparisons and the isotype distributions among antibody-producing B-cell clones have different denominators. Table 1 separates wells containing one class, two classes or three. The abstract cannot give a joint frequency for a specific combination.
+
+[Measurement index and dictionary terms](MEASURES.md#clone-switching)
+
+<a id="cd40-contact"></a>
+### cd40-contact · Binding of labeled CD40 ligand to BJAB cells
+
+**Soluble CD40 reduced the binding signal by 94.6%.** Reported standard error 2.1 percentage points.
+
+- Parallel conditions · cell or tissue assay · Human BJAB B-lineage cells with surface CD40 · Cell-surface binding assay
+- Index · Can soluble CD40 compete for ligand binding to B cells? · Cell or tissue assay · Receptor binding · Human cells or tissue
+- Comparison — Soluble CD40 competitor present versus binding without competitor
+- Denominator — Four independent experiments in Figure 2. This is a cell line, not a sample of four people.
+- Window — At the ligand binding endpoint
+- Limits — This is competition for binding of soluble ligand. It does not reconstruct a helper-cell contact.
+
+[El Fakhry 2012](SOURCES.md#22461623) · PMID-22461623 · [PMID 22461623](https://pubmed.ncbi.nlm.nih.gov/22461623/)
+
+Article result excerpt · Figure 2A and C and results on competition for CD154
+
+[Experimental comparison · Can soluble CD40 compete for ligand binding to B cells?](EXPERIMENTS.md#cd40-contact)
+
+> Catalog note · Figure 2 measures competition for CD154 binding. The record uses the BJAB comparison. Other cells in this figure can recognize the ligand through different receptors.
+
+[Measurement index and dictionary terms](MEASURES.md#cd40-contact)
+
+<a id="cd40-complex"></a>
+### cd40-complex · TRAF2 and TRAF3 associated with CD40
+
+**Both adaptor proteins were recovered with CD40 after ligand exposure. Neither was detected with CD40 in the unstimulated comparison.** Representative protein bands. A difference interval was not reported.
+
+- Parallel conditions · cell or tissue assay · DND39 human B-lymphoma cells · CD40 receptor complexes in cell extracts
+- Index · Does the receptor recruit signaling proteins after ligand contact? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Cells given soluble CD40 ligand versus unstimulated cells
+- Denominator — One example from 12 experiments in the same cellular system.
+- Window — Within 15 minutes
+- Limits — Recruitment of signaling partners does not measure binding affinity or establish that a B cell subsequently switched class.
+
+[Kuhné 1997](SOURCES.md#9221764) · PMID-9221764 · [PMID 9221764](https://pubmed.ncbi.nlm.nih.gov/9221764/)
+
+Article results and figures · Figure 1 and results on recruitment to the receptor
+
+[Experimental comparison · Does the receptor recruit signaling proteins after ligand contact?](EXPERIMENTS.md#cd40-complex)
+
+> Catalog note · Figure 1 concerns the recruitment of intracellular proteins to the CD40 receptor complex in a human B-cell line.
+
+[Measurement index and dictionary terms](MEASURES.md#cd40-complex)
+
+<a id="local-prostaglandin"></a>
+### local-prostaglandin · Prostaglandin E₂ released into the medium
+
+**PGE₂ production was 7.5 times the control value.** P &lt; 0.05. The figure shows means and standard errors across five experiments.
+
+- Parallel conditions · cell or tissue assay · Primary human cervical fibroblasts · Fluid surrounding cultured fibroblasts
+- Index · Did a local inflammatory signal increase prostaglandin release? · Cell or tissue assay · Soluble marker · Human cells or tissue
+- Comparison — Fibroblasts stimulated with IL-1β versus control fibroblasts without that stimulus
+- Denominator — Five experiments for the prostaglandin comparison. The figure does not specify five distinct participants.
+- Window — 12 hours
+- Limits — This is a local response of cervical fibroblasts. It establishes neither brain production nor a change in body temperature.
+
+[Schmitz 2003](SOURCES.md#12529415) · PMID-12529415 · [PMID 12529415](https://pubmed.ncbi.nlm.nih.gov/12529415/)
+
+Article results and figures · Figure 3B and results on PGE₂ production
+
+[Experimental comparison · Did a local inflammatory signal increase prostaglandin release?](EXPERIMENTS.md#local-prostaglandin)
+
+> Catalog note · Figure 3B gives the 12-hour PGE₂ comparison. The six-hour observation in the abstract concerns the earlier appearance of an enzyme.
+
+[Measurement index and dictionary terms](MEASURES.md#local-prostaglandin)
+
+<a id="brain-binding"></a>
+### brain-binding · Specific binding of labeled PGE₂ to brain tissue
+
+**Binding sites were concentrated in the hypothalamus and limbic system. The authors reported no significant binding in cerebellar nuclei, cerebellar cortex or putamen.** Descriptive regional comparison. No confidence interval for a hypothalamus-to-control contrast was reported in the abstract.
+
+- Sample groups · functional test on a sample · Postmortem human brain samples · Hypothalamus and other brain regions
+- Index · Where could the investigators detect prostaglandin E₂ binding? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — Human hypothalamic tissue versus cerebellar tissue and putamen in the regional assay
+- Denominator — 17 brain regions assayed. The abstract does not report the number of donors or a separate comparison for individual hypothalamic nuclei.
+- Window — At the regional binding assay endpoint
+- Limits — The later review agrees on the hypothalamus but groups two prostaglandins together for the cerebellar nuclei. The original abstract specifically reports no significant PGE₂ binding there. Tissue binding alone cannot show a neuronal response or a change in body temperature.
+
+[Watanabe 1985](SOURCES.md#2994820) · PMID-2994820 · [PMID 2994820](https://pubmed.ncbi.nlm.nih.gov/2994820/)
+
+Abstract and secondary review · Watanabe et al. abstract on distribution in 17 regions. Mohan et al., Prostaglandin receptor expression, first paragraph on postmortem human samples.
+
+[Experimental comparison · Where could the investigators detect prostaglandin E₂ binding?](EXPERIMENTS.md#brain-binding)
+
+> Catalog note · Mohan et al. agree that PGE₂ binding was concentrated in the human hypothalamus. Their summary groups PGE₂ with PGD₂ for the cerebellar nuclei, where the primary abstract distinguishes the two. For this region the atlas follows the primary abstract. The original tables remain unavailable for this reading.
+
+> Checked against · [Mohan et al., Prostaglandin receptor expression, regional comparison with a discrepancy](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2012.00145/full)
+
+[Measurement index and dictionary terms](MEASURES.md#brain-binding)
+
+<a id="liver-complex-capture"></a>
+### liver-complex-capture · Localization of antibody complexes to liver cells
+
+**The complexes stained enlarged Kupffer cells strongly and hepatocyte membranes weakly in the illustrated tissue.** Qualitative localization without a numerical intensity ratio or interval. The two views show the same section.
+
+- Cell subsets · functional test on a sample · Human liver tissue in the acute hepatitis subgroup of a series of liver biopsies · Kupffer cells and hepatocyte membranes in frozen human liver sections
+- Index · Where did model immune complexes bind in human liver? · Functional test on a sample · Antibody amount or binding · Liver
+- Comparison — Complex staining on Kupffer cells versus hepatocyte membranes in the same section
+- Denominator — Three of the 23 patients with liver disease had acute hepatitis. Figure 5c–d shows one convalescent case at two magnifications. The report gives no cell count for this comparison.
+- Window — At biopsy during recovery from acute hepatitis, assessed in the tissue section
+- Limits — A signal in tissue does not establish uptake or degradation in the circulation. Figure 4a shows a rat liver control and cannot establish the effect of removing the antibody Fc region in these human sections.
+
+[Shinohara 1981](SOURCES.md#7014347) · PMID-7014347 · [PMID 7014347](https://pubmed.ncbi.nlm.nih.gov/7014347/)
+
+Article results and figures · Page 142 for the biopsy series, Figures 4a and 5c–d on pp. 145–146, and the acute hepatitis result on p. 148
+
+[Experimental comparison · Where did model immune complexes bind in human liver?](EXPERIMENTS.md#liver-complex-capture)
+
+> Catalog note · Figure 5c–d identifies the tissue as human and shows the localization during recovery from acute hepatitis. The fragment control illustrated in Figure 4a used rat liver. Its inclusion in the control series does not establish a matched human control.
+
+[Measurement index and dictionary terms](MEASURES.md#liver-complex-capture)
+
+<a id="sinusoidal-sites"></a>
+### sinusoidal-sites · Localization of IgG complex binding sites
+
+**The probes identified Fc binding sites on both Kupffer cells and sinusoidal endothelial cells in the human tissue.** Descriptive tissue comparison. No quantitative ordering of the two cell populations is reported.
+
+- Cell subsets · functional test on a sample · Normal human liver sections · Kupffer cells and sinusoidal endothelium identified in human tissue
+- Index · Was capture confined to Kupffer cells? · Functional test on a sample · Antibody amount or binding · Liver
+- Comparison — Complex binding sites on Kupffer cells versus binding sites on the sinusoidal endothelium
+- Denominator — Two cellular locations. The abstract gives no human donor count.
+- Window — At histologic assessment
+- Limits — Binding in sections cannot establish which population clears more complexes in vivo.
+
+[Muro 1987](SOURCES.md#3308622) · PMID-3308622 · [PMID 3308622](https://pubmed.ncbi.nlm.nih.gov/3308622/)
+
+Abstract · Abstract, human localization by cellular markers
+
+[Experimental comparison · Was capture confined to Kupffer cells?](EXPERIMENTS.md#sinusoidal-sites)
+
+> Catalog note · The entry concerns only human tissue and its cell markers. The authors used a different procedure to identify cell types in the animal portion.
+
+[Measurement index and dictionary terms](MEASURES.md#sinusoidal-sites)
+
+<a id="progenitor-peak"></a>
+### progenitor-peak · Peak circulating CD34-positive cell count
+
+**Mean peak counts were 32.2 and 27.8 cells/μL. The mean difference was 4.6 cells/μL.** 95% confidence interval 2.3 to 6.9 cells/μL, P = 0.0009. The authors found no clear period or carryover effect on this endpoint.
+
+- Randomized crossover · assigned treatment or comparison · Healthy adult stem cell donors in a randomized crossover study · Blood CD34-positive cells
+- Index · Did the circulating progenitor peak change with CXCR4 antagonism? · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Higher exposure to the CXCR4 antagonist plerixafor versus conventional exposure in the crossover trial
+- Denominator — 23 randomized in the reported primary analysis. Three stopped after the first period and 20 completed both.
+- Window — Peak during the first 24 hours of each period
+- Limits — Two active levels were compared. The assay counted circulating CD34-positive cells and did not follow individual cells across the marrow boundary.
+
+[Pantin 2017](SOURCES.md#27846612) · 060156 · [PMID 27846612](https://pubmed.ncbi.nlm.nih.gov/27846612/)
+
+Article results and figures · Table 2 and results on the primary endpoint
+
+[Experimental comparison · Did the circulating progenitor peak change with CXCR4 antagonism?](EXPERIMENTS.md#progenitor-peak)
+
+> Catalog note · Table 2 gives the primary comparison for all 23 randomized participants. Twenty completed both periods.
+
+[Measurement index and dictionary terms](MEASURES.md#progenitor-peak)
+
+<a id="mast-tryptase"></a>
+### mast-tryptase · Tryptase released per million cells
+
+**The authors report 2,070 versus 47 ng per million cells.** Reported errors ±404 and ±4.0 ng per million cells, with P &lt; 0.05.
+
+- Parallel conditions · cell or tissue assay · Human mast cells derived from cord blood · Supernatant from human mast cell cultures
+- Index · How much tryptase appeared outside the mast cells? · Cell or tissue assay · Soluble marker · Human cells or tissue
+- Comparison — Anti-IgE stimulus versus buffer control
+- Denominator — The tryptase series reports 6–16 measurements across conditions. The number of independent cord blood donors for this contrast is unspecified.
+- Window — 30 minutes
+- Limits — This measurement comes from cultured mast cells. It does not give the timing or concentration of tryptase in a patient’s blood.
+
+[Kempuraj 2005](SOURCES.md#15912140) · PMID-15912140 · [PMID 15912140](https://pubmed.ncbi.nlm.nih.gov/15912140/)
+
+Article results and figures · Tryptase release results immediately preceding Figure 3
+
+[Experimental comparison · How much tryptase appeared outside the mast cells?](EXPERIMENTS.md#mast-tryptase)
+
+> Catalog note · The unmodified cell response is reported at the beginning of the tryptase results. The normalized inhibition plots use a different reference.
+
+[Measurement index and dictionary terms](MEASURES.md#mast-tryptase)
+
+<a id="dendritic-route"></a>
+### dendritic-route · Peak nodal label relative to initial site activity
+
+**The two pairs of peak values were 0.95% versus 0.30% and 1.02% versus 0.37%, respectively. The authors describe a roughly threefold mean ratio.** Two paired observations without a precise population estimate. The authors did not find a statistically significant difference.
+
+- Paired site controls · physiology or tracer study · Two patients in a cancer study of labeled mature dendritic cells · Axillary lymph node signal relative to initial activity at the administration site
+- Index · How much label reached a draining node by each route? · Physiology or tracer study · Movement or uptake · Lymph node
+- Comparison — Intradermal administration of labeled mature dendritic cells versus subcutaneous administration in the same patients
+- Denominator — Two patients, each with a site for each administration route.
+- Window — Serial images over 44 hours
+- Limits — Radioactivity tracks the administered label. It cannot establish survival of every labeled cell or presentation of its cargo to T cells.
+
+[Ridolfi 2004](SOURCES.md#15285807) · PMID-15285807 · [PMID 15285807](https://pubmed.ncbi.nlm.nih.gov/15285807/)
+
+Article results and figures · Table 3 and results comparing administration routes
+
+[Experimental comparison · How much label reached a draining node by each route?](EXPERIMENTS.md#dendritic-route)
+
+> Catalog note · Table 3, unlike the full series of eight patients, compares the two routes simultaneously in just two people.
+
+[Measurement index and dictionary terms](MEASURES.md#dendritic-route)
+
+<a id="peptide-contact"></a>
+### peptide-contact · Equilibrium dissociation constant for receptor binding
+
+**For one receptor the constants were 6 versus 40 μM. For the other they were 29 versus 170 μM. In both pairs the lower value denotes tighter binding.** Single-site equilibrium fits without a reported interval for the difference. The receptors are distinct molecules, not replicate people.
+
+- Parallel conditions · functional test on a sample · Two human T-cell receptors that recognize a melanoma antigen · Purified peptide–HLA-A2 and receptor proteins
+- Index · Does the displayed peptide change binding by the same T-cell receptor? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — HLA-A2 presenting the ten-residue peptide versus HLA-A2 presenting the nine-residue peptide
+- Denominator — Two receptors each tested with two peptide forms. Independent repeat counts are unspecified in the binding figure.
+- Window — At binding equilibrium
+- Limits — The assay concerns physical binding. A difference in binding cannot determine whether a T cell will kill its target.
+
+[Borbulevych 2011](SOURCES.md#21795600) · PMID-21795600 · [PMID 21795600](https://pubmed.ncbi.nlm.nih.gov/21795600/)
+
+Article results and figures · Figure 7A–B and results on receptor affinities
+
+[Experimental comparison · Does the displayed peptide change binding by the same T-cell receptor?](EXPERIMENTS.md#peptide-contact)
+
+> Catalog note · Figure 7 shows binding by isolated human receptors to two peptide–HLA complexes. The graphical fits report equilibrium binding.
+
+[Measurement index and dictionary terms](MEASURES.md#peptide-contact)
+
+<a id="target-discrimination"></a>
+### target-discrimination · Selective cytolysis of targets after cross-priming
+
+**The responding T cells lysed three melanoma targets. The authors observed no comparable lysis of the breast cancer line or autologous monocytes.** Figure 6 gives the target series. The text provides no interval for a pooled target comparison.
+
+- Parallel conditions · cell or tissue assay · Human CD8 cells initially sorted for a naive phenotype and primed with dendritic cells · Cytotoxic lymphocytes tested on human target cells
+- Index · Did primed cells respond equally to different target cells? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — HLA-A2-positive melanoma targets versus HLA-A2-positive breast cancer targets and the donor’s own monocytes
+- Denominator — One illustrated target panel with three melanoma cell lines, a breast cancer line and autologous monocytes. The independent donor count for Figure 6 is unclear.
+- Window — Functional assay after priming
+- Limits — The antigen source during priming lacked HLA-A2. The assay supports cross-priming but does not directly identify an HLA-bound fragment on the presenting cell.
+
+[Berard 2000](SOURCES.md#11104796) · PMID-11104796 · [PMID 11104796](https://pubmed.ncbi.nlm.nih.gov/11104796/)
+
+Article results and figures · Figure 6 and results on cross-priming
+
+[Experimental comparison · Did primed cells respond equally to different target cells?](EXPERIMENTS.md#target-discrimination)
+
+> Catalog note · Figures 5 and 6 start from sorted naive human CD8 cells and assess the specificity of the ensuing response. Figure 5c has loaded and unloaded priming controls.
+
+[Measurement index and dictionary terms](MEASURES.md#target-discrimination)
+
+<a id="node-receptor-diversity"></a>
+### node-receptor-diversity · Fraction of sequences in unique receptor clusters
+
+**Germinal center samples showed less clonal diversity with larger sampled families. Blood memory samples remained highly diverse.** Figure 3F shows participant-level values and medians with quartiles. The report gives no interval comparing these compartments.
+
+- Cell subsets · vaccine probe · G001 participants with receptor sequences after vaccination · Germinal center B cells from draining nodes and memory cells in blood
+- Index · How many independent receptor families were represented at each site? · Vaccine probe · Clonal composition · Blood with paired assessment
+- Comparison — Germinal center cells in the draining nodes versus blood memory B cells in the same study
+- Denominator — Within each participant and time point the denominator was the receptor sequences recovered for that subset. Across the class analysis there were 2,865 sequences.
+- Window — Node samples at weeks 3 and 11 and memory samples over the post-vaccine visits
+- Limits — Cell states, compartments, timing and sampling depth all differed. More frequent recovery of a clone cannot by itself establish a selective advantage. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 3F and results on clustering of receptor sequences
+
+[Experimental comparison · How many independent receptor families were represented at each site?](EXPERIMENTS.md#node-receptor-diversity)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7)
+
+[Measurement index and dictionary terms](MEASURES.md#node-receptor-diversity)
+
+<a id="alpha-precursors"></a>
+### alpha-precursors · Expansion of lineage-negative CD133 and CD34 positive cells
+
+**The authors describe approximately 20-fold expansion with either selective alpha or broad antagonism across 15 donors, against 8–10-fold in controls.** The text rounds both active conditions together. Figure 3a shows separate means and standard errors in seven donors.
+
+- Parallel conditions · cell or tissue assay · Human donors of blood-forming precursors · Cultured marker-defined hematopoietic precursors
+- Index · Did the precursor pool expand with selective receptor blockade? · Cell or tissue assay · Cell abundance · Human cells or tissue
+- Comparison — Selective antagonism of retinoic acid receptor alpha versus parallel cultures without the antagonist
+- Denominator — Seven donors in Figure 3a. The text combines these donors with eight additional donors.
+- Window — Day 30
+- Limits — The broad antagonist result in this atlas shares the first seven donors. The marker combination cannot demonstrate durable stem cell activity.
+
+[Brown 2017](SOURCES.md#27412076) · PMID-27412076 · [PMID 27412076](https://pubmed.ncbi.nlm.nih.gov/27412076/)
+
+Article results and figures · Results, expansion of hematopoietic precursors, paragraph spanning Figure 3a and the eight additional donors
+
+[Experimental comparison · Did the precursor pool expand with selective receptor blockade?](EXPERIMENTS.md#alpha-precursors)
+
+> Catalog note · The human precursor comparisons in Figures 2 and 3 have different replicate structures. The separate cell-line experiments are outside this reading.
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-precursors)
+
+<a id="thymus-density"></a>
+### thymus-density · Change in thymic density on imaging
+
+**Density increased by 28 Hounsfield units with growth hormone and by 4 with placebo.** P = 0.006. The abstract gives no interval for the contrast.
+
+- Randomized groups · assigned treatment or comparison · Men aged 21–60 receiving antiretroviral treatment for HIV · Thymus imaging and peripheral CD4 T cells
+- Index · Did thymic markers and naive T-cell recovery move together? · Assigned treatment or comparison · Tissue structure · Blood with paired assessment
+- Comparison — Recombinant human growth hormone versus placebo
+- Denominator — 46 men randomized, 28 to growth hormone and 18 to placebo. The abstract does not give a separate sample size for each test.
+- Window — Change from baseline over 40 weeks
+- Limits — Density describes tissue composition. It cannot count cells emigrating from the thymus.
+
+[Hansen 2009](SOURCES.md#19625946) · PMID-19625946 · [PMID 19625946](https://pubmed.ncbi.nlm.nih.gov/19625946/)
+
+Abstract · Abstract, Results, thymic density and index
+
+[Experimental comparison · Did thymic markers and naive T-cell recovery move together?](EXPERIMENTS.md#thymus-and-counts)
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-density)
+
+<a id="thymus-circles"></a>
+### thymus-circles · Change in total excision circle content
+
+**Total content rose 51% with growth hormone and fell 14% with placebo.** P = 0.026. The abstract reports frequency separately.
+
+- Randomized groups · assigned treatment or comparison · Men aged 21–60 receiving antiretroviral treatment for HIV · Thymus imaging and peripheral CD4 T cells
+- Index · Did thymic markers and naive T-cell recovery move together? · Assigned treatment or comparison · Cell state or expression · Blood with paired assessment
+- Comparison — Recombinant human growth hormone versus placebo
+- Denominator — 46 men randomized, 28 to growth hormone and 18 to placebo. The abstract does not give a separate sample size for each test.
+- Window — Change from baseline over 40 weeks
+- Limits — Excision circles are a marker of T-cell development. Cell turnover also influences the circulating pool.
+
+[Hansen 2009](SOURCES.md#19625946) · PMID-19625946 · [PMID 19625946](https://pubmed.ncbi.nlm.nih.gov/19625946/)
+
+Abstract · Abstract, Results, total TREC content
+
+[Experimental comparison · Did thymic markers and naive T-cell recovery move together?](EXPERIMENTS.md#thymus-and-counts)
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-circles)
+
+<a id="thymus-naive"></a>
+### thymus-naive · Relative change in naive CD4 cells
+
+**The reported changes were 18% with growth hormone and 13% with placebo.** Interquartile ranges −4% to 40% and −12% to 39%, respectively. P = 0.79.
+
+- Randomized groups · assigned treatment or comparison · Men aged 21–60 receiving antiretroviral treatment for HIV · Thymus imaging and peripheral CD4 T cells
+- Index · Did thymic markers and naive T-cell recovery move together? · Assigned treatment or comparison · Cell abundance · Blood with paired assessment
+- Comparison — Recombinant human growth hormone versus placebo
+- Denominator — 46 men randomized, 28 to growth hormone and 18 to placebo. The abstract does not give a separate sample size for each test.
+- Window — Change from baseline over 40 weeks
+- Limits — This trial cannot exclude a modest difference. A blood count also reflects division and survival outside the thymus.
+
+[Hansen 2009](SOURCES.md#19625946) · PMID-19625946 · [PMID 19625946](https://pubmed.ncbi.nlm.nih.gov/19625946/)
+
+Abstract · Abstract, Results, naive CD4 cells
+
+[Experimental comparison · Did thymic markers and naive T-cell recovery move together?](EXPERIMENTS.md#thymus-and-counts)
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-naive)
+
+<a id="tethered-mucus"></a>
+### tethered-mucus · Median speed of particles on airway mucus
+
+**Median speed was 21 to 238 times lower across the three donors. MUC5AC-rich domains remained attached to mucus-producing cells.** Figure 2C reports P &lt; 0.0001 for particle comparisons. The many tracks come from just three biological donors.
+
+- Paired samples · cell or tissue assay · Donors of human bronchial epithelium · Differentiated airway epithelial cultures
+- Index · What happened to transport when mucus stayed attached to secretory cells? · Cell or tissue assay · Movement or uptake · Airway
+- Comparison — Cultures exposed to IL-13 versus unstimulated cultures from the same donors
+- Denominator — Three donors with triplicate cultures per condition. Figure 2C reports 810–1,198 tracked particles per distribution.
+- Window — Transport during video observation after epithelial stimulation
+- Limits — IL-13 can change several epithelial properties. This comparison does not isolate the number of goblet cells or the effect of a single mucin.
+
+[Bonser 2016](SOURCES.md#27183390) · PMID-27183390 · [PMID 27183390](https://pubmed.ncbi.nlm.nih.gov/27183390/)
+
+Article results and figures · Results on mucus transport, Figure 2C, and the subsequent localization of tethered MUC5AC
+
+[Experimental comparison · What happened to transport when mucus stayed attached to secretory cells?](EXPERIMENTS.md#tethered-mucus)
+
+[Measurement index and dictionary terms](MEASURES.md#tethered-mucus)
+
+<a id="endothelial-passage"></a>
+### endothelial-passage · Neutrophil migration through the endothelial layer
+
+**Blockade partly inhibited passage after weaker endothelial stimulation. There was little or no inhibition after stronger stimulation or with additional activation of the neutrophils.** Qualitative contrasts from the abstract. No migration fractions or uncertainty intervals are given there.
+
+- Parallel conditions · cell or tissue assay · Human umbilical vein endothelial cultures and neutrophils · Neutrophil passage through endothelial monolayers
+- Index · Did E-selectin blockade always limit passage across endothelium? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — E-selectin blockade versus migration without E-selectin blockade under the corresponding stimulation condition
+- Denominator — Parallel assay conditions. The abstract does not report the number of donors or cultures.
+- Window — After weaker or stronger endothelial stimulation, with a separate condition activating neutrophils
+- Limits — This assay measures passage across cultured endothelium. It cannot quantify recruitment to a tissue in vivo.
+
+[Furie 1992](SOURCES.md#1373167) · PMID-1373167 · [PMID 1373167](https://pubmed.ncbi.nlm.nih.gov/1373167/)
+
+Abstract · Abstract, E-selectin antibodies across endothelial activation conditions
+
+[Experimental comparison · Did E-selectin blockade always limit passage across endothelium?](EXPERIMENTS.md#endothelial-passage)
+
+[Measurement index and dictionary terms](MEASURES.md#endothelial-passage)
+
+<a id="transferrin-sites"></a>
+### transferrin-sites · Relative uptake of iron from the two sites
+
+**The human reticulocytes took up the two labels in equal proportions according to the authors.** No ratio interval or equivalence margin is given in the abstract.
+
+- Parallel conditions · functional test on a sample · Human reticulocytes exposed to human transferrin · Immature red cells in a tracer assay
+- Index · Did reticulocytes take up iron from both transferrin sites? · Functional test on a sample · Movement or uptake · Human cells or tissue
+- Comparison — Iron carried at transferrin site A versus iron carried at site B on the same protein
+- Denominator — Two labeled sites on human transferrin. The abstract gives no donor or replicate count.
+- Window — During the uptake assay
+- Limits — The comparison distinguishes the two sites. It does not establish identical rates under other conditions or determine subsequent use in heme.
+
+[Harris 1977](SOURCES.md#13868) · PMID-13868 · [PMID 13868](https://pubmed.ncbi.nlm.nih.gov/13868/)
+
+Abstract · Abstract, human reticulocyte uptake of the two iron labels
+
+[Experimental comparison · Did reticulocytes take up iron from both transferrin sites?](EXPERIMENTS.md#transferrin-sites)
+
+[Measurement index and dictionary terms](MEASURES.md#transferrin-sites)
+
+<a id="cd80-contacts"></a>
+### cd80-contacts · Equilibrium dissociation constant for soluble CD80
+
+**The mean dissociation constant was 4.0 µM for CD28 and 0.42 µM for CTLA-4. A larger constant means weaker binding.** Standard deviations 0.3 µM and 0.06 µM, respectively.
+
+- Parallel conditions · functional test on a sample · Human costimulatory proteins · Purified ligand and receptor preparations
+- Index · How tightly did CD80 bind each receptor? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — CD80 binding to CD28 versus CD80 binding to CTLA-4
+- Denominator — Four CD28 and three CTLA-4 equilibrium determinations under the reported condition. These are assay replicates.
+- Window — Equilibrium binding under the same measurement conditions
+- Limits — A difference in binding strength between purified partners cannot determine receptor occupancy on living T cells.
+
+[van der Merwe 1997](SOURCES.md#9053440) · PMID-9053440 · [PMID 9053440](https://pubmed.ncbi.nlm.nih.gov/9053440/)
+
+Article results and figures · Table 2, direct immobilization, 37 °C rows and footnote
+
+[Experimental comparison · How tightly did CD80 bind each receptor?](EXPERIMENTS.md#cd80-contacts)
+
+[Measurement index and dictionary terms](MEASURES.md#cd80-contacts)
+
+<a id="cd86-contacts"></a>
+### cd86-contacts · Equilibrium dissociation constant for CD86
+
+**For CD28 the authors report 20 µM. They report two sites for CTLA-4 at 2.6 µM and 22.4 µM. The CD28 value falls between these estimates.** The summary diagram gives average values without uncertainty intervals.
+
+- Parallel conditions · functional test on a sample · Human costimulatory proteins · Human ligand and receptor binding assays
+- Index · How did CD86 binding differ between the two receptors? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — CD86 binding to CD28 versus CD86 binding to CTLA-4
+- Denominator — The authors give averages for CD86 binding to each receptor. The summary panel does not give a replicate count.
+- Window — Equilibrium affinity comparison
+- Limits — The two CTLA-4 estimates describe separate binding sites. The CD80 value elsewhere in the diagram comes from the earlier paper (PMID 9053440).
+
+[Collins 2002](SOURCES.md#12196291) · PMID-12196291 · [PMID 12196291](https://pubmed.ncbi.nlm.nih.gov/12196291/)
+
+Article results and figures · Authors’ affinity summary, panel B, both B7-2 columns and the CTLA-4 note below the diagram
+
+[Experimental comparison · How did CD86 binding differ between the two receptors?](EXPERIMENTS.md#cd86-contacts)
+
+> Catalog note · The authors’ laboratory reproduces the human affinity summary. It credits van der Merwe and colleagues for the CD80 value.
+
+[Measurement index and dictionary terms](MEASURES.md#cd86-contacts)
+
+<a id="checkpoint-alone"></a>
+### checkpoint-alone · Division of responding CD4 T cells
+
+**The authors saw no clear change in division after CTLA-4 blockade with either ligand. A separate CD28 blockade control inhibited the response.** Representative profiles. The authors do not establish equivalence.
+
+- Parallel conditions · cell or tissue assay · Human CD4 T cells · Responder T cells with nonhuman cells displaying human CD80 or CD86
+- Index · Did CTLA-4 blockade increase division with a defined second signal? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Antibody blockade of CTLA-4 versus the same ligand-driven response without CTLA-4 blockade
+- Denominator — Data representative of five independent experiments. The figure does not give a pooled donor estimate.
+- Window — Day 5
+- Limits — Here the responding cells expressed CTLA-4. Regulatory T cells acting on antigen-presenting cells constitute a different setting.
+
+[Hou 2015](SOURCES.md#25632005) · PMID-25632005 · [PMID 25632005](https://pubmed.ncbi.nlm.nih.gov/25632005/)
+
+Article results and figures · Results on primary T-cell responses, Figure 1A–C
+
+[Experimental comparison · Did CTLA-4 blockade increase division with a defined second signal?](EXPERIMENTS.md#checkpoint-alone)
+
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-alone)
+
+<a id="checkpoint-regulators"></a>
+### checkpoint-regulators · Number of dividing responder T cells
+
+**Blocking CTLA-4 substantially reversed suppression with fewer dendritic cells. The same blockade had little effect without regulatory cells or with direct CD3 and CD28 stimulation.** Figure 6 shows means with standard errors by condition. No single effect estimate applies across the different cell ratios.
+
+- Parallel conditions · cell or tissue assay · Human naive T cells, regulatory T cells and monocyte-derived dendritic cells · Responder division with regulatory T cells and relatively few dendritic cells
+- Index · What changed when regulatory T cells shared the presenting cells? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — CTLA-4 blockade with regulatory T cells present versus the same cocultures without blockade at lower dendritic cell numbers
+- Denominator — Figure 6 reports n = 3–5 for its bars and five experiments overall. These counts do not establish independent donor numbers.
+- Window — Day 5
+- Limits — Ligand availability and the balance of cell populations matter. The study does not measure molecular competition alone.
+
+[Hou 2015](SOURCES.md#25632005) · PMID-25632005 · [PMID 25632005](https://pubmed.ncbi.nlm.nih.gov/25632005/)
+
+Article results and figures · Results on natural regulatory T cells and Figure 6A–C
+
+[Experimental comparison · What changed when regulatory T cells shared the presenting cells?](EXPERIMENTS.md#checkpoint-regulators)
+
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-regulators)
+
+<a id="regulate-self"></a>
+### regulate-self · Expansion of self-reactive T cells
+
+**Expansion of CD4 cells recognizing GAD65, NY-ESO-1 or tyrosinase was lower with regulatory cells present for each of the three antigens.** The figure shows individual staining plots. No pooled effect size or interval across donors is reported.
+
+- Parallel conditions · cell or tissue assay · Healthy human donors · Blood-derived CD4 T-cell cultures
+- Index · Did adding regulatory T cells restrain self-reactive cells? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Restoration of the CD4 and CD25 positive regulatory population versus CD4 cultures depleted of that population
+- Denominator — Three self-antigen specificities. Figure 5 gives no independent donor count for the add-back comparison.
+- Window — Day 14
+- Limits — The cells were selected by surface markers. Restraint in culture does not establish long-term tolerance in the donor.
+
+[Danke 2004](SOURCES.md#15128778) · PMID-15128778 · [PMID 15128778](https://pubmed.ncbi.nlm.nih.gov/15128778/)
+
+Article results and figures · Figure 5A–C and Results on suppression of autoreactive T cells
+
+[Experimental comparison · Did adding regulatory T cells restrain self-reactive cells?](EXPERIMENTS.md#regulate-self)
+
+[Measurement index and dictionary terms](MEASURES.md#regulate-self)
+
+<a id="cr3-complex"></a>
+### cr3-complex · Dissociation constant for the CR3 binding region
+
+**The dissociation constant was 30 nM for iC3b and 515 nM for C3d in the magnesium comparison. The lower value indicates stronger binding.** The reported standard deviations were 10 and 33.8 nM, respectively. The authors fitted binding rates for iC3b and used an equilibrium estimate for C3d.
+
+- Parallel conditions · functional test on a sample · Human complement and receptor proteins · Soluble complement receptor 3 binding region
+- Index · How tightly did the receptor bind the C3 fragment? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — The larger C3 fragment iC3b versus its isolated thioester domain C3d
+- Denominator — Three independent experiments for iC3b and three repetitions for C3d. These are binding measurements on human proteins.
+- Window — Binding measurement
+- Limits — The assay measures a receptor fragment. It does not count particles taken up by intact cells.
+
+[Jensen 2021](SOURCES.md#34117107) · PMID-34117107 · [PMID 34117107](https://pubmed.ncbi.nlm.nih.gov/34117107/)
+
+Article results and figures · Figures 1D and 1F for iC3b and 2A–B for C3d, with the Results on binding to the CR3 headpiece
+
+[Experimental comparison · How tightly did the receptor bind the C3 fragment?](EXPERIMENTS.md#cr3-complex)
+
+[Measurement index and dictionary terms](MEASURES.md#cr3-complex)
+
+<a id="april-binding"></a>
+### april-binding · Dissociation constant of APRIL for the receptor preparation
+
+**The reported constants were 0.38 nM for BCMA and 3.9 nM for TACI. Binding was stronger with the BCMA preparation.** Reported spreads were ±0.01 and ±0.3 nM, respectively, after conversion from molar units. These are binding fits.
+
+- Parallel conditions · functional test on a sample · Human APRIL and human receptor proteins · Purified receptor fusion proteins
+- Index · How did APRIL bind two human receptors? · Functional test on a sample · Receptor binding · Human cells or tissue
+- Comparison — APRIL binding to BCMA versus APRIL binding to TACI
+- Denominator — The binding analysis used three curves from separate experiments. Only the unmodified human ligand and human receptor rows are used here.
+- Window — Binding analysis for the two receptor preparations
+- Limits — Receptor fusion proteins can change apparent affinity. The comparison does not assign a survival response in plasma cells to one receptor.
+
+[Kimberley 2012](SOURCES.md#22961987) · PMID-22961987 · [PMID 22961987](https://pubmed.ncbi.nlm.nih.gov/22961987/)
+
+Article results and figures · Tables 1 and 2, wild-type rows for human BCMA-Fc and TACI-Fc
+
+[Experimental comparison · How did APRIL bind two human receptors?](EXPERIMENTS.md#april-binding)
+
+[Measurement index and dictionary terms](MEASURES.md#april-binding)
+
+<a id="dendritic-interferon"></a>
+### dendritic-interferon · Interferon alpha in the culture fluid
+
+**Interferon alpha was measurable in the stimulated cultures. The authors reported no detectable interferon without immune complexes.** Figure 3 shows means with standard errors for the stimulated conditions. No numerical contrast with the undetectable reference is assigned.
+
+- Parallel conditions · cell or tissue assay · Healthy donors of plasmacytoid dendritic cells · Released protein in isolated cell cultures
+- Index · Did human plasmacytoid dendritic cells release interferon alpha? · Cell or tissue assay · Soluble marker · Human cells or tissue
+- Comparison — RNA-containing immune complexes present versus corresponding cultures without immune complexes
+- Denominator — Six donors in two experiments. Repeated conditions are measurements on the same donor series.
+- Window — 20 hours
+- Limits — This comparison identifies a cellular source in culture. It cannot apportion circulating interferon production in people.
+
+[Hjorton 2020](SOURCES.md#32503683) · PMID-32503683 · [PMID 32503683](https://pubmed.ncbi.nlm.nih.gov/32503683/)
+
+Article results and figures · Figure 3A–C and legend, absence of interferon without RNA-containing immune complexes
+
+[Experimental comparison · Did human plasmacytoid dendritic cells release interferon alpha?](EXPERIMENTS.md#dendritic-interferon)
+
+[Measurement index and dictionary terms](MEASURES.md#dendritic-interferon)
+
+<a id="switch-junctions"></a>
+### switch-junctions · Reciprocal DNA junctions from antibody class switching
+
+**The CD40 ligand condition showed products of switching from mu to gamma and alpha, and from gamma to alpha. None was detected in the control lane series.** Presence or absence of detectable products in the displayed panels. No switching frequency can be inferred.
+
+- Parallel conditions · cell or tissue assay · The human CL-01 monoclonal B-cell line · B-cell DNA in a cell line comparison
+- Index · Did the DNA show class switching after CD40 ligand exposure? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Contact with cells displaying CD40 ligand versus contact with control cells displaying CD8, both conditions without added IL-4
+- Denominator — One human B-cell line. The displayed bands do not give a donor sample size.
+- Window — Day 5
+- Limits — These were human cell lines. The junctions identify recombination separately from secretion or a response to helper cells in tissue.
+
+[Cerutti 1998](SOURCES.md#9498752) · PMID-9498752 · [PMID 9498752](https://pubmed.ncbi.nlm.nih.gov/9498752/)
+
+Article results and figures · Figure 5A and 5C and Results on reciprocal switch products
+
+[Experimental comparison · Did the DNA show class switching after CD40 ligand exposure?](EXPERIMENTS.md#switch-junctions)
+
+[Measurement index and dictionary terms](MEASURES.md#switch-junctions)
+
+<a id="monocyte-maturation"></a>
+### monocyte-maturation · Macrophages positive for CD14 and MAX.1
+
+**CD14 positivity averaged 83% with serum, 54% with M-CSF and 38% with immunoglobulin. The corresponding MAX.1 values were 71%, 24% and 18%.** Standard deviations were 18, 20 and 22 percentage points for CD14 and 18, 13 and 15 points for MAX.1.
+
+- Parallel conditions · cell or tissue assay · Human blood monocytes · Monocytes followed in culture
+- Index · How did macrophage markers vary with culture conditions? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — Monocytes cultured with human serum versus separate cultures with a macrophage growth factor or immunoglobulin in place of serum
+- Denominator — At least three experiments per Table II. The authors give percentages of macrophages expressing each marker without a distinct donor count.
+- Window — Day 7 for the marker comparison
+- Limits — The conditions also affected survival. The phenotype of the cells recovered cannot establish the fraction of starting monocytes that matured.
+
+[Kreutz 1992](SOURCES.md#1565839) · PMID-1565839 · [PMID 1565839](https://pubmed.ncbi.nlm.nih.gov/1565839/)
+
+Article and tables · Table II, CD14 and MAX.1 columns, with the Results on the three macrophage populations
+
+[Experimental comparison · How did macrophage markers vary with culture conditions?](EXPERIMENTS.md#monocyte-maturation)
+
+[Measurement index and dictionary terms](MEASURES.md#monocyte-maturation)
+
+<a id="prdm-plasma"></a>
+### prdm-plasma · Percentage expressing both CD27 and CD38
+
+**The proportion fell in the PRDM1 group. One illustrative profile shows 18.9% against 45.1% in the control.** The five-donor graph shows means with standard errors and P &lt; 0.01 for PRDM1 versus control. The two profile percentages are examples.
+
+- Parallel conditions · cell or tissue assay · Primary human B cells from five donors · Viable B cells meeting the study’s labeling criteria
+- Index · Did human B cells acquire a plasma cell phenotype after PRDM1 disruption? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — PRDM1 disruption versus a parallel control without gene targeting
+- Denominator — Five donors contributed to Figure 4D. The displayed single profile is separate from the donor summary.
+- Window — Fourth day of differentiation
+- Limits — The percentage depends on which cells survived. Markers alone cannot establish the lifespan of the resulting cells.
+
+[Le 2022](SOURCES.md#36514352) · PMID-36514352 · [PMID 36514352](https://pubmed.ncbi.nlm.nih.gov/36514352/)
+
+Article results and figures · Figure 4D, representative plots and five-donor comparison, with the survival context in Figure 4C
+
+[Experimental comparison · Did human B cells acquire a plasma cell phenotype after PRDM1 disruption?](EXPERIMENTS.md#prdm-plasma)
+
+[Measurement index and dictionary terms](MEASURES.md#prdm-plasma)
+
+<a id="plasmablast-fate"></a>
+### plasmablast-fate · CD138-positive cells and the apoptosis marker Apo2.7
+
+**CD138 positivity fell from 25% to 9% in RP5. With combined blockade it fell from 14% to 0.5% in RP8 and 6% to 0.2% in RP9. Apo2.7 positivity rose from 13% to 42%, 8% to 25% and 4% to 10%, respectively.** Individual case values. The conditions differ by case and the authors give no pooled interval.
+
+- Parallel conditions · cell or tissue assay · People with reactive plasmacytosis · Blood plasmablast cultures after removal of CD138-positive cells
+- Index · Did circulating plasmablasts acquire plasma cell markers? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Blocking IL-6 alone or with its receptor versus untreated cultures from the same case
+- Denominator — Three cases from a series of ten. Percentages use all cells in each culture. Only RP5 has data for IL-6 blockade alone.
+- Window — Day 3
+- Limits — Loss of viable precursors could account for loss of downstream cells. This comparison cannot separate survival from differentiation.
+
+[Jego 1999](SOURCES.md#10397737) · PMID-10397737 · [PMID 10397737](https://pubmed.ncbi.nlm.nih.gov/10397737/)
+
+Article and tables · Table 4, untreated and antibody rows for RP5, RP8 and RP9, with the Results on plasmablast survival
+
+[Experimental comparison · Did circulating plasmablasts acquire plasma cell markers?](EXPERIMENTS.md#plasmablast-fate)
+
+> Catalog note · The case series contains ten people. Table 4 gives marker percentages for three individuals. The authors describe the effect on IgG separately in the text.
+
+[Measurement index and dictionary terms](MEASURES.md#plasmablast-fate)
+
+<a id="plasmablast-secretion"></a>
+### plasmablast-secretion · IgG released by the differentiating cultures
+
+**The authors report a marked reduction in IgG secretion under blockade.** The Results describe this finding without showing the data. Neither a magnitude nor an interval is available.
+
+- Parallel conditions · cell or tissue assay · People with reactive plasmacytosis · Blood plasmablast cultures after removal of CD138-positive cells
+- Index · Did circulating plasmablasts acquire plasma cell markers? · Cell or tissue assay · Antibody amount or binding · Blood or serum
+- Comparison — Blocking IL-6 alone or with its receptor versus untreated cultures from the same case
+- Denominator — Ten cases overall. The authors do not give a separate case count for the IgG comparison under blockade.
+- Window — During culture. The time of the secretion comparison is unspecified.
+- Limits — The whole culture contributed. Loss of viable cells can lower secretion. Figure 7A follows one case with IL-6 and cannot supply the missing contrast.
+
+[Jego 1999](SOURCES.md#10397737) · PMID-10397737 · [PMID 10397737](https://pubmed.ncbi.nlm.nih.gov/10397737/)
+
+Article and tables · Results, IL-6 as a survival factor for plasmablasts, paragraph immediately before the discussion of the RP5 marker percentages
+
+[Experimental comparison · Did circulating plasmablasts acquire plasma cell markers?](EXPERIMENTS.md#plasmablast-fate)
+
+> Catalog note · The case series contains ten people. Table 4 gives marker percentages for three individuals. The authors describe the effect on IgG separately in the text.
+
+[Measurement index and dictionary terms](MEASURES.md#plasmablast-secretion)
+
+<a id="granzyme-target-death"></a>
+### granzyme-target-death · Fraction of targets classified as necrotic
+
+**Approximately 13% of targets were classified as necrotic with the inhibitor versus about 55% in control cultures.** Approximate bar heights. The figure reports standard deviations and P &lt; 0.001 for this contrast.
+
+- Parallel conditions · cell or tissue assay · Primary human natural killer cells and a human breast cancer cell line · MCF7 target cells during live imaging
+- Index · Did the target cells themselves die? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Granzyme B inhibitor condition versus parallel target cultures with natural killer cells and no inhibitor
+- Denominator — Three imaging experiments with 55–112 cells per condition per experiment. Individual cells are nested within experiments.
+- Window — Six hours
+- Limits — Necrosis was only one category. Other cells underwent apoptosis. The experiment used a single target line for this contrast and a pharmacologic inhibitor.
+
+[Zhu 2021](SOURCES.md#34325694) · PMID-34325694 · [PMID 34325694](https://pubmed.ncbi.nlm.nih.gov/34325694/)
+
+Article results and figures · Figure 5B, final versus control group, black bars, and the associated Results
+
+[Experimental comparison · Did the target cells themselves die?](EXPERIMENTS.md#granzyme-target-death)
+
+[Measurement index and dictionary terms](MEASURES.md#granzyme-target-death)
+
+<a id="wound-bed"></a>
+### wound-bed · Proportion of the wound covered by new epithelium
+
+**Coverage was greater over the fibroblast bed. Complete coverage occurred in 8 of 15 constructs with fibroblasts and 1 of 9 with the adipocyte mixture.** The donor-level comparison of percentage covered gave P &lt; 0.05 after multiple comparisons. That test applies to coverage, not to the two counts of constructs.
+
+- Parallel conditions · cell or tissue assay · Reconstructed skin containing human skin and adipose-derived cells · Epithelial coverage of a wound in a human skin model
+- Index · Did the surface grow back at the same rate over different wound beds? · Cell or tissue assay · Tissue structure · Skin
+- Comparison — Wound beds containing dermal fibroblasts versus wound beds containing adipose-derived stromal cells and adipocytes
+- Denominator — 15 fibroblast constructs and 9 constructs with adipocytes include technical replicates. Figure 3 gives 4–6 independent experiments by group.
+- Window — Day 14
+- Limits — The cellular composition of the bed differed in several ways. Surface restoration cannot establish complete dermal replacement or barrier function.
+
+[Waasdorp 2025](SOURCES.md#40470675) · PMID-40470675 · [PMID 40470675](https://pubmed.ncbi.nlm.nih.gov/40470675/)
+
+Article results and figures · Results on wound beds and Figure 3C–E, coverage by day 14
+
+[Experimental comparison · Did the surface grow back at the same rate over different wound beds?](EXPERIMENTS.md#wound-bed)
+
+[Measurement index and dictionary terms](MEASURES.md#wound-bed)
+
+<a id="fibroblast-deposits"></a>
+### fibroblast-deposits · Fibrillar collagen deposits outside the cells
+
+**Collagen-containing fibrils appeared outside treated control fibroblasts. Untreated control cultures showed intracellular staining only. Scleroderma cultures already showed fibrils without treatment.** Qualitative imaging comparison. The abstract provides no interval for the amount of deposited collagen.
+
+- Parallel conditions · cell or tissue assay · Human skin fibroblast cultures from controls and people with scleroderma · Extracellular matrix around skin fibroblasts
+- Index · Did fibroblasts deposit collagen outside the cells? · Cell or tissue assay · Tissue structure · Skin
+- Comparison — Normal skin fibroblasts exposed to ascorbate versus normal fibroblast cultures without that exposure
+- Denominator — The abstract gives no count of donor lines or fields.
+- Window — After 48 hours
+- Limits — Matrix deposition can contribute to repair or fibrosis. The cultures were not intact wounds.
+
+[Heino 1989](SOURCES.md#2710030) · PMID-2710030 · [PMID 2710030](https://pubmed.ncbi.nlm.nih.gov/2710030/)
+
+Abstract · Abstract, immunofluorescence and electron microscopy of matrix deposits
+
+[Experimental comparison · Did fibroblasts deposit collagen outside the cells?](EXPERIMENTS.md#fibroblast-deposits)
+
+[Measurement index and dictionary terms](MEASURES.md#fibroblast-deposits)
+
+<a id="naive-expansion"></a>
+### naive-expansion · Number of antigen-binding CD8 T cells per milliliter
+
+**The absolute count was higher in the IL-15 condition. The illustrative profiles showed 0.57% versus 0.05% antigen-binding cells.** The study reports P = 0.004 for the paired comparison. The illustrated percentages are separate from the absolute counts in the eight experiments.
+
+- Parallel conditions · cell or tissue assay · Human naive CD8 T cells and dendritic cells from the same donor · Cells recognizing a melanocyte antigen after priming
+- Index · How many antigen-binding cells emerged from naive T-cell cultures? · Cell or tissue assay · Cell abundance · Human cells or tissue
+- Comparison — IL-15 present during antigen presentation versus the same priming comparison without added IL-15
+- Denominator — Eight independent experiments for the absolute count. The flow profiles illustrate one experiment.
+- Window — Day 9
+- Limits — All conditions included antigen presentation. A larger final count can reflect both division and survival.
+
+[Banchereau 2012](SOURCES.md#22535664) · PMID-22535664 · [PMID 22535664](https://pubmed.ncbi.nlm.nih.gov/22535664/)
+
+Article results and figures · Figure 1A, frequency on the left, absolute count on the right, and first Results paragraph
+
+[Experimental comparison · How many antigen-binding cells emerged from naive T-cell cultures?](EXPERIMENTS.md#naive-expansion)
+
+[Measurement index and dictionary terms](MEASURES.md#naive-expansion)
+
+<a id="division-specificity"></a>
+### division-specificity · Percentage of tested receptors confirming stimulus specificity
+
+**In donor order the percentages were 58.3, 77.8, 51.6, 15.9 and 23.4 for tetanus versus 1.3, 0, 9.4, 7.9 and 11.3 for C-peptide.** Figure 4A shows five pairs. The reported 7.5% mean for C-peptide uses four donors with detectable specificity. The graph gives 77.8% where the Results give a 76% upper limit for tetanus.
+
+- Paired samples · cell or tissue assay · Five donors with type 1 diabetes · Receptors from dividing blood CD4 T cells
+- Index · Which receptors from dividing cells recognized the original stimulus? · Cell or tissue assay · Clonal composition · Blood or serum
+- Comparison — Tetanus toxoid response versus proinsulin C-peptide response from the same donors
+- Denominator — Five donors supplied both sets. The authors tested 101 receptors after tetanus toxoid and 130 after proinsulin C-peptide exposure.
+- Window — Receptor testing after the cell division assay
+- Limits — Testing favored abundant sequences. Division or abundance alone cannot establish antigen recognition, and receptor percentages are not population frequencies.
+
+[Bhattacharjee 2024](SOURCES.md#39530093) · PMID-39530093 · [PMID 39530093](https://pubmed.ncbi.nlm.nih.gov/39530093/)
+
+Article results and figures · Figure 4A–C, Results on specificity in the divided population and Supplementary Table S2 counts as reported in the text
+
+[Experimental comparison · Which receptors from dividing cells recognized the original stimulus?](EXPERIMENTS.md#division-specificity)
+
+> Catalog note · Figure 4A shows the zero for C-peptide and a maximum of 77.8% for tetanus. The Results omit that zero from one mean and give 76% as the upper value for tetanus.
+
+[Measurement index and dictionary terms](MEASURES.md#division-specificity)
+
+<a id="tetanus-recall"></a>
+### tetanus-recall · Effector memory fraction of responding CD4 T cells
+
+**Effector memory cells predominated among tetanus responders, averaging 81.1% of CD40 ligand positive cells. Central memory cells predominated with the unrelated antigen, averaging 70.1% of that response.** The authors report P &lt; 0.001 for the difference in effector memory proportions. The two displayed means describe different subsets and cannot be subtracted.
+
+- Paired samples · cell or tissue assay · Healthy adults aged 25–47 after a tetanus booster · Blood CD4 T cells responding to a recall antigen
+- Index · Which memory cells responded after a tetanus booster? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Tetanus toxoid in the recall assay versus an unrelated recall antigen, purified protein derivative, in the same donors
+- Denominator — Six adults received vaccine. Figures 4B and 6A summarize five tested subjects.
+- Window — One week after the booster, in parallel recall assays
+- Limits — The assay compares responding cells after boosting. It does not establish how many pre-existing memory cells remained in blood.
+
+[Li Causi 2015](SOURCES.md#26332995) · PMID-26332995 · [PMID 26332995](https://pubmed.ncbi.nlm.nih.gov/26332995/)
+
+Article results and figures · Figure 4B, first column for each antigen group, and Results on CD45RA and CCR7
+
+[Experimental comparison · Which memory cells responded after a tetanus booster?](EXPERIMENTS.md#tetanus-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#tetanus-recall)
+
+<a id="tetanus-cycling"></a>
+### tetanus-cycling · CD38 and Ki-67 together in responding CD4 T cells
+
+**The two markers occurred together on most cells responding to tetanus and on very few cells responding to the unrelated antigen.** Figure 6A reports donor percentages with medians. The authors give a mean of 72.2% with SD 22.3 for the tetanus response at week one.
+
+- Paired samples · cell or tissue assay · Healthy adults aged 25–47 after a tetanus booster · Blood CD4 T cells responding to a recall antigen
+- Index · Which memory cells responded after a tetanus booster? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Tetanus toxoid in the recall assay versus an unrelated recall antigen, purified protein derivative, in the same donors
+- Denominator — Six adults received vaccine. Figures 4B and 6A summarize five tested subjects.
+- Window — One week after the booster, in parallel recall assays
+- Limits — A cycling phenotype measured during recall cannot locate the earlier divisions or track clonal ancestry.
+
+[Li Causi 2015](SOURCES.md#26332995) · PMID-26332995 · [PMID 26332995](https://pubmed.ncbi.nlm.nih.gov/26332995/)
+
+Article results and figures · Figure 6A–C and Results on activation and proliferative activity
+
+[Experimental comparison · Which memory cells responded after a tetanus booster?](EXPERIMENTS.md#tetanus-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#tetanus-cycling)
+
+<a id="resident-skin-response"></a>
+### resident-skin-response · Early transcriptional response of resident skin T cells
+
+**The authors detected little early change in T-cell gene expression and found no clear early response of the resident population.** Three donors. A small subset or transient response could have escaped detection. The time-matched comparison is limited to eight hours.
+
+- Paired site controls · noninfectious challenge · Three nickel-sensitized skin donors · Skin biopsies from exposed and control sites
+- Index · Did resident T cells show early changes after nickel re-exposure? · Noninfectious challenge · Gene expression · Skin
+- Comparison — Skin exposed to nickel versus skin exposed to diluent in the same participants at eight hours
+- Denominator — Three donors with nickel and diluent samples. A separate metal control in one donor is outside this comparison.
+- Window — Eight hours for the matched sites. The later nickel sample at 72 hours lacked a matching late diluent site.
+- Limits — The finding concerns the sampled skin and timing. Other cell populations showed early changes. An unchanged profile cannot exclude local memory.
+
+[Schmidt 2026](SOURCES.md#41090989) · PMID-41090989 · [PMID 41090989](https://pubmed.ncbi.nlm.nih.gov/41090989/)
+
+Article results and figures · Figures 4A and 5, Results on T-cell subsets, and Discussion on the early resident response
+
+[Experimental comparison · Did resident T cells show early changes after nickel re-exposure?](EXPERIMENTS.md#resident-skin-response)
+
+[Measurement index and dictionary terms](MEASURES.md#resident-skin-response)
+
+<a id="resident-skin-fraction"></a>
+### resident-skin-fraction · Frequency of cells with the resident CD69 and CD103 combination
+
+**There was no reported increase in the double-positive fraction at the early skin visit. The investigators also found no increase by 72 hours.** Three independent donors. No equivalence interval or matched 72-hour control was reported.
+
+- Paired site controls · noninfectious challenge · Three nickel-sensitized skin donors · Skin biopsies from exposed and control sites
+- Index · Did resident T cells show early changes after nickel re-exposure? · Noninfectious challenge · Cell abundance · Skin
+- Comparison — Skin exposed to nickel versus skin exposed to diluent in the same participants at eight hours
+- Denominator — Three donors with nickel and diluent samples. A separate metal control in one donor is outside this comparison.
+- Window — Eight hours for the matched sites. The later nickel sample at 72 hours lacked a matching late diluent site.
+- Limits — Changes in recruited cells can change a fraction even if resident cell numbers are constant. The markers cannot establish a residence time.
+
+[Schmidt 2026](SOURCES.md#41090989) · PMID-41090989 · [PMID 41090989](https://pubmed.ncbi.nlm.nih.gov/41090989/)
+
+Article results and figures · Figure 5E and Discussion on CD103 and CD69 coexpression
+
+[Experimental comparison · Did resident T cells show early changes after nickel re-exposure?](EXPERIMENTS.md#resident-skin-response)
+
+[Measurement index and dictionary terms](MEASURES.md#resident-skin-fraction)
+
+<a id="nickel-site-memory"></a>
+### nickel-site-memory · Size of the local challenge response
+
+**The response in people was stronger at previously exposed skin sites.** Qualitative human comparison in an abstract covering both human and mouse results.
+
+- Paired site controls · noninfectious challenge · People sensitized to nickel · Previously exposed and previously unexposed skin sites
+- Index · Did previous local exposure matter for the next skin reaction? · Noninfectious challenge · Symptoms or reactivity · Skin
+- Comparison — Previously exposed skin sites versus previously unexposed sites challenged with the same allergen
+- Denominator — The abstract specifies the human site contrast without a participant count or a site-level uncertainty estimate.
+- Window — Local response after another exposure
+- Limits — The abstract does not separate the human cellular correlation from the animal evidence. No human resident-cell mechanism is inferred.
+
+[Schmidt 2017](SOURCES.md#27873334) · PMID-27873334 · [PMID 27873334](https://pubmed.ncbi.nlm.nih.gov/27873334/)
+
+Abstract · Abstract, human nickel comparison in Methods and first Results sentence
+
+[Experimental comparison · Did previous local exposure matter for the next skin reaction?](EXPERIMENTS.md#nickel-site-memory)
+
+> Catalog note · Only the comparison between human skin sites is used. The abstract also describes a mouse experiment.
+
+[Measurement index and dictionary terms](MEASURES.md#nickel-site-memory)
+
+<a id="supply-turnover"></a>
+### supply-turnover · Estimated daily neutrophil turnover per kilogram
+
+**Mean turnover was 389 versus 64 in units of ten million neutrophils per kilogram per day. The lower exposure group had a mean of 103.** Standard errors 47, 11 and 23 in that order. P &lt; 0.01 for the higher exposure group versus controls.
+
+- Assigned groups · physiology or tracer study · Healthy younger and older volunteers · Neutrophil turnover estimated from blood kinetics
+- Index · Was the circulating neutrophil pool renewed more rapidly? · Physiology or tracer study · Model or inferred quantity · Blood or serum
+- Comparison — Higher G-CSF exposure versus untreated volunteers
+- Denominator — 51 volunteers overall. Table 1 gives 9 participants in the higher exposure group, 11 at lower exposure and 12 controls.
+- Window — Blood kinetics on day 6
+- Limits — Blood kinetics estimate replacement of the pool. The transit analysis in the same study used different subsets and measured time.
+
+[Price 1996](SOURCES.md#8704192) · PRICE1996-HEALTHY-GCSF · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/)
+
+Article results and figures · Table 1, PMN turnover and footnotes, and Results on blood kinetics
+
+[Experimental comparison · Was the circulating neutrophil pool renewed more rapidly?](EXPERIMENTS.md#supply-turnover)
+
+> Catalog note · The marrow transit curves use a subset. The full volunteer count also includes a separate skin-response group.
+
+[Measurement index and dictionary terms](MEASURES.md#supply-turnover)
+
+<a id="skin-recruitment"></a>
+### skin-recruitment · Neutrophils recovered at a local inflammatory site
+
+**The authors report approximately 50% lower accumulation at the higher exposure in both age groups despite increased marrow production.** Approximate contrast from the abstract. The article also compares with baseline, a different reference.
+
+- Assigned groups · physiology or tracer study · Healthy younger and older volunteers in the neutrophil kinetics study · Neutrophils recovered from skin chambers
+- Index · Did faster production translate into greater local recruitment? · Physiology or tracer study · Cell abundance · Skin
+- Comparison — Higher G-CSF exposure versus untreated volunteers
+- Denominator — 51 volunteers in the study, 32 younger and 19 older. The day-five chamber comparison has its own sample set.
+- Window — Day 5
+- Limits — A chamber count reflects arrival, survival and retention. The result does not follow individual cells from blood to the site.
+
+[Price 1996](SOURCES.md#8704192) · PRICE1996-HEALTHY-GCSF · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/)
+
+Article results and figures · Abstract, chamber comparison with controls, and Results on tissue migration at five days
+
+[Experimental comparison · Did faster production translate into greater local recruitment?](EXPERIMENTS.md#skin-recruitment)
+
+> Catalog note · The marrow transit curves use a subset. The full volunteer count also includes a separate skin-response group.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-recruitment)
+
+<a id="skin-removal"></a>
+### skin-removal · Accumulation of early apoptotic neutrophils in blister fluid
+
+**Fewer early apoptotic neutrophils accumulated during treatment. Total early infiltration did not clearly decrease.** The paired early comparison is reported as significant with eight participants. The text does not give a difference interval.
+
+- Within person · noninfectious challenge · Healthy volunteers older than 65 in the intervention series · Fluid and cells from a sterile skin blister
+- Index · Were fewer dying neutrophils left at the inflamed site? · Noninfectious challenge · Cell state or expression · Skin
+- Comparison — Skin challenge during losmapimod treatment versus challenge without the drug in the older volunteers
+- Denominator — Eleven enrolled in this series. Eight contributed to the early cell panels. The clearance plot shows 11 treated and 9 untreated older observations. Participant overlap is unclear.
+- Window — Cell profiles at 24 hours with separate counts through 72 hours
+- Limits — A lower burden of dying cells is compatible with better clearance but also depends on the rate of cell death. Follow-up counts and functional uptake tests used different samples.
+
+[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/)
+
+Article and tables · Figure 6D–E and accompanying Results on early apoptotic cells, with clearance context in Figure 6I
+
+[Experimental comparison · Were fewer dying neutrophils left at the inflamed site?](EXPERIMENTS.md#skin-removal)
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
+
+[Measurement index and dictionary terms](MEASURES.md#skin-removal)
+
+<a id="phagocyte-uptake"></a>
+### phagocyte-uptake · Uptake of material from apoptotic neutrophils
+
+**The authors found greater uptake in the exposed phagocytes.** Figure 5I reports a paired comparison, n = 7. A precise change and interval are not given in the Results text.
+
+- Paired samples · cell or tissue assay · Human mononuclear phagocytes from the companion laboratory investigation · Functional uptake assay
+- Index · Did cells take up more material from dying neutrophils? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — Phagocytes exposed to losmapimod versus paired samples without the drug
+- Denominator — Seven preparations in the paired comparison. These are not the eight skin observations.
+- Window — After the culture period in Figure 5I
+- Limits — The assay isolates an early step. It cannot establish how long inflammation lasted in skin.
+
+[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/)
+
+Article and tables · Figure 5I, legend and Results on TIM-4 and phagocyte function
+
+[Experimental comparison · Did cells take up more material from dying neutrophils?](EXPERIMENTS.md#phagocyte-uptake)
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
+
+[Measurement index and dictionary terms](MEASURES.md#phagocyte-uptake)
+
+<a id="brain-signal"></a>
+### brain-signal · Hypothalamic regions associated with inflammatory and hormonal changes
+
+**Six of 28 imaging components met both study criteria. Four correlated with TNF and all six with ACTH. Three of four TNF correlations and five of six ACTH correlations were inverse.** Exploratory selection and time-series correlations in six participants. Components are not independent people.
+
+- Before and after · physiology or tracer study · Healthy male volunteers in an experimental inflammation study · Hypothalamic imaging, circulating markers and oral temperature
+- Index · Was a hypothalamic response accompanied by a rise in temperature? · Physiology or tracer study · Organ function · Multiple sites
+- Comparison — Early inflammatory response versus pre-challenge baseline in the same volunteers
+- Denominator — Seven enrolled. One was excluded for evidence of pre-existing inflammation. Six contributed to the illustrated time courses.
+- Window — Baseline through 120 minutes of observation
+- Limits — The correlations concern circulating signals. They do not test whether a neural change reset the temperature defended by the body.
+
+[Färber 2022](SOURCES.md#34610606) · PMID-34610606 · [PMID 34610606](https://pubmed.ncbi.nlm.nih.gov/34610606/)
+
+Article results and figures · Results on hypothalamic components, Figure 4C–H and Table 1
+
+[Experimental comparison · Was a hypothalamic response accompanied by a rise in temperature?](EXPERIMENTS.md#brain-and-temperature)
+
+[Measurement index and dictionary terms](MEASURES.md#brain-signal)
+
+<a id="brain-temperature"></a>
+### brain-temperature · Oral temperature change during the imaging study
+
+**Body temperature showed no clear change from baseline to the end of observation. The authors describe one participant with prominent symptoms whose temperature peaked at 37.5 °C.** The Results do not give a temperature difference interval. The small series and short observation cannot exclude a later rise.
+
+- Before and after · physiology or tracer study · Healthy male volunteers in an experimental inflammation study · Hypothalamic imaging, circulating markers and oral temperature
+- Index · Was a hypothalamic response accompanied by a rise in temperature? · Physiology or tracer study · Organ function · Multiple sites
+- Comparison — Early inflammatory response versus pre-challenge baseline in the same volunteers
+- Denominator — Seven enrolled. One was excluded for evidence of pre-existing inflammation. Six contributed to the illustrated time courses.
+- Window — Baseline through 120 minutes of observation
+- Limits — The group did not show a clear febrile response. The study cannot identify a necessary or sufficient brain region for fever.
+
+[Färber 2022](SOURCES.md#34610606) · PMID-34610606 · [PMID 34610606](https://pubmed.ncbi.nlm.nih.gov/34610606/)
+
+Article results and figures · Results on the systemic response and Figure 2C
+
+[Experimental comparison · Was a hypothalamic response accompanied by a rise in temperature?](EXPERIMENTS.md#brain-and-temperature)
+
+[Measurement index and dictionary terms](MEASURES.md#brain-temperature)
+
+<a id="affinity-reference"></a>
+### affinity-reference · Median dissociation constant for binding to the vaccine antigen
+
+**The week-four median was 31 nM compared with 119 nM in the inferred precursor set. Lower values indicate stronger binding.** Descriptive medians for receptor sets. Replicate measurements per antibody varied. The comparison gives no participant-level interval.
+
+- Parallel conditions · functional test on a sample · Antibodies representing a defined receptor class in the lower exposure group of the human vaccine trial · Binding of human antibodies to a common vaccine antigen
+- Index · How did binding compare with the inferred precursor form? · Functional test on a sample · Antibody amount or binding · Human cells or tissue
+- Comparison — Antibodies representing post-vaccination memory cells versus antibodies representing inferred unmutated precursors of the same receptor class
+- Denominator — Figure 7 contains 778 affinity values across all receptor classes, times and reference sets. This is the figure total, not a count of participants or of matched pairs.
+- Window — Memory B-cell samples at week 4 compared with reconstructed precursor forms
+- Limits — Both sets were tested as proteins. The earlier forms were inferred from sequence, so these are not paired pre-vaccination samples. Binding alone does not demonstrate protection.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Results on receptor affinity, Figure 7, inferred germline and week-four memory columns
+
+[Experimental comparison · How did binding compare with the inferred precursor form?](EXPERIMENTS.md#affinity-reference)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7)
+
+[Measurement index and dictionary terms](MEASURES.md#affinity-reference)
+
+<a id="exit-signal"></a>
+### exit-signal · Fraction of mature thymocytes that migrated
+
+**Less than 1% migrated after receptor modulation. In untreated samples about 4% of CD4 and 7% of CD8 single-positive cells migrated.** Approximate figures from the Results. The authors label this numerical comparison as data not shown. No interval was given.
+
+- Parallel conditions · cell or tissue assay · Postnatal human thymus samples from children undergoing cardiac surgery · Migration of mature single-positive thymocytes toward sphingosine-1-phosphate
+- Index · Could mature human thymocytes move toward an exit signal? · Cell or tissue assay · Movement or uptake · Thymus
+- Comparison — Modulation of sphingosine-1-phosphate receptors versus untreated thymocytes responding to the same cue
+- Denominator — The Results give percentages for both subtypes without a separate sample count for those numerical values.
+- Window — Migration assay after receptor modulation
+- Limits — Movement in an assay is one step in egress. It cannot measure daily output into blood or the fate of cells that left.
+
+[Resop 2016](SOURCES.md#27056271) · PMID-27056271 · [PMID 27056271](https://pubmed.ncbi.nlm.nih.gov/27056271/)
+
+Article results and figures · Results on mature thymocyte migration, paragraph following Figure 1C
+
+[Experimental comparison · Could mature human thymocytes move toward an exit signal?](EXPERIMENTS.md#exit-signal)
+
+[Measurement index and dictionary terms](MEASURES.md#exit-signal)
+
+<a id="duodenal-enzyme"></a>
+### duodenal-enzyme · Passage of the peroxidase tracer
+
+**Permeability to the protein tracer was greater in the TNF condition.** P = 0.0231. The Results give no interval for the difference.
+
+- Parallel conditions · cell or tissue assay · Human duodenal organoid lines from adults with and without HIV · Patient-derived epithelial layers containing enterocytes and other epithelial cells
+- Index · Did both tracers cross the intestinal lining more readily? · Cell or tissue assay · Movement or uptake · Intestine
+- Comparison — TNF exposure in an interferon-conditioned model versus control layers in the same permeability experiment
+- Denominator — Figure 2C gives n = 8 from multiple lines. These are not necessarily eight independent donors.
+- Window — 24-hour permeability comparison
+- Limits — The epithelial layers include several cell types. The comparison does not isolate a response in enterocytes alone.
+
+[Masete 2025](SOURCES.md#40170863) · PMID-40170863 · [PMID 40170863](https://pubmed.ncbi.nlm.nih.gov/40170863/)
+
+Article results and figures · Figure 2C, right panel and accompanying Results on permeability
+
+[Experimental comparison · Did both tracers cross the intestinal lining more readily?](EXPERIMENTS.md#duodenal-tracers)
+
+[Measurement index and dictionary terms](MEASURES.md#duodenal-enzyme)
+
+<a id="duodenal-dextran"></a>
+### duodenal-dextran · Passage of the dextran tracer
+
+**The measured permeability was numerically higher. The data did not clearly separate the groups.** P = 0.0515. No equivalence bound was tested.
+
+- Parallel conditions · cell or tissue assay · Human duodenal organoid lines from adults with and without HIV · Patient-derived epithelial layers containing enterocytes and other epithelial cells
+- Index · Did both tracers cross the intestinal lining more readily? · Cell or tissue assay · Movement or uptake · Intestine
+- Comparison — TNF exposure in an interferon-conditioned model versus control layers in the same permeability experiment
+- Denominator — Figure 2C gives n = 8 from multiple lines. These are not necessarily eight independent donors.
+- Window — 24-hour permeability comparison
+- Limits — Two different P values cannot establish a tracer-specific effect without a direct comparison between effects.
+
+[Masete 2025](SOURCES.md#40170863) · PMID-40170863 · [PMID 40170863](https://pubmed.ncbi.nlm.nih.gov/40170863/)
+
+Article results and figures · Figure 2C, middle panel and accompanying Results on permeability
+
+[Experimental comparison · Did both tracers cross the intestinal lining more readily?](EXPERIMENTS.md#duodenal-tracers)
+
+[Measurement index and dictionary terms](MEASURES.md#duodenal-dextran)
+
+<a id="adhesion-blockade"></a>
+### adhesion-blockade · Number of T cells remaining attached
+
+**Both LFA-1 inhibitors reduced attachment of control T cells to ICAM-1-bearing surfaces.** Figure 6D presents means with standard errors. The Results describe the direction without a pooled estimate for the two inhibitors.
+
+- Parallel conditions · cell or tissue assay · Human T lymphocytes in the control series · T cells attached to surfaces containing ICAM-1 and a chemokine
+- Index · Did human T cells remain attached to an ICAM-1 surface? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Inhibition of the LFA-1 integrin versus vehicle in the corresponding control cultures
+- Denominator — Means from three experiments. The number of independent donors for this panel is not specified.
+- Window — After adhesion in the unmodified motility condition
+- Limits — The surface carried a chemokine as well. Cell attachment is a functional outcome and does not yield a molecular binding constant.
+
+[Morin 2008](SOURCES.md#18195072) · PMID-18195072 · [PMID 18195072](https://pubmed.ncbi.nlm.nih.gov/18195072/)
+
+Article results and figures · Figure 6D, vehicle-pretreated cells and Results on adhesion
+
+[Experimental comparison · Did human T cells remain attached to an ICAM-1 surface?](EXPERIMENTS.md#adhesion-blockade)
+
+> Catalog note · The journal correction concerns an author name.
+
+[Measurement index and dictionary terms](MEASURES.md#adhesion-blockade)
+
+<a id="memory-plasmablasts"></a>
+### memory-plasmablasts · Fraction of cells acquiring the plasmablast phenotype
+
+**Cells from the memory population more often acquired this phenotype with IL-21. The representative profile shows 53.5% versus 1.8%.** Figure 4E shows the time course with standard errors. The two single-profile percentages in panel D are illustrative.
+
+- Parallel conditions · cell or tissue assay · Sorted human memory B cells from unaffected donors · Fraction of cultured cells with high CD38 and CD27
+- Index · Did memory B cells become plasmablasts under the added signal? · Cell or tissue assay · Cell state or expression · Human cells or tissue
+- Comparison — IL-21 with CD40 ligand versus CD40 ligand alone
+- Denominator — Two control donors in the displayed time course. The authors report a second experiment with similar findings.
+- Window — Days 4 to 7, with an illustrative profile near day 5
+- Limits — The same paper reports secretion by whole cultures. Individual secretion rates and long-term plasma cell survival remain unresolved.
+
+[Deenick 2013](SOURCES.md#24218138) · PMID-24218138 · [PMID 24218138](https://pubmed.ncbi.nlm.nih.gov/24218138/)
+
+Article results and figures · Figure 4D–F, normal memory B cells, distinct from the later secretion assay in Figure 3
+
+[Experimental comparison · Did memory B cells become plasmablasts under the added signal?](EXPERIMENTS.md#memory-plasmablasts)
+
+> Catalog note · The selected panels cover separate human assays. The two signaling donors, the RNA comparisons, the secretion series and the receptor-deficient specimen are not a single followed cohort. Table 2 tests donor groups, not the effect of adding IL-21 within each group.
+
+[Measurement index and dictionary terms](MEASURES.md#memory-plasmablasts)
+
+<a id="ilc-output"></a>
+### ilc-output · IL-5 released by blood-derived cells
+
+**IL-5 was detectable after stimulation. The blood-derived cells showed little or no spontaneous release.** The figure gives group summaries. Significance symbols over the medium comparison concern blood versus polyp cells, not this stimulation contrast.
+
+- Parallel conditions · cell or tissue assay · Healthy donors of circulating group 2 innate lymphoid cells · Fluid from sorted human blood cell cultures
+- Index · Could blood-derived group 2 innate lymphoid cells release IL-5? · Cell or tissue assay · Soluble marker · Blood or serum
+- Comparison — IL-33 exposure versus medium alone for blood-derived cells
+- Denominator — Four blood samples in Figure 5A. The four polyp samples are a distinct comparison.
+- Window — Day 4
+- Limits — These results identify a possible source of IL-5. Eosinophil survival and tissue numbers were not measured in the culture.
+
+[Poposki 2017](SOURCES.md#28474861) · PMID-28474861 · [PMID 28474861](https://pubmed.ncbi.nlm.nih.gov/28474861/)
+
+Article results and figures · Figure 5A, black bars for IL-5 on two different vertical scales and accompanying Results
+
+[Experimental comparison · Could blood-derived group 2 innate lymphoid cells release IL-5?](EXPERIMENTS.md#ilc-output)
+
+[Measurement index and dictionary terms](MEASURES.md#ilc-output)
+
+<a id="epithelial-eotaxin"></a>
+### epithelial-eotaxin · Release of eotaxin-1, also called CCL11
+
+**The authors found no induction of CCL11, although eotaxin-3 increased under the same condition.** Figure 1 reports means with standard errors. There is no equivalence test for CCL11.
+
+- Parallel conditions · cell or tissue assay · Human A549 airway epithelial cell line · Culture fluid
+- Index · Did all eotaxins rise together in airway cells? · Cell or tissue assay · Soluble marker · Airway
+- Comparison — IL-13 exposure versus vehicle-treated cultures
+- Denominator — Four independent experiments on the same cell line.
+- Window — 24 hours
+- Limits — The cell line cannot establish which sources account for CCL11 in nasal fluid. Eotaxin-3 is another protein.
+
+[Provost 2012](SOURCES.md#22952702) · PMID-22952702 · [PMID 22952702](https://pubmed.ncbi.nlm.nih.gov/22952702/)
+
+Article results and figures · Figure 1 and first Results paragraph on eotaxin release
+
+[Experimental comparison · Did all eotaxins rise together in airway cells?](EXPERIMENTS.md#epithelial-eotaxin)
+
+[Measurement index and dictionary terms](MEASURES.md#epithelial-eotaxin)
+
+<a id="vaccine-il6"></a>
+### vaccine-il6 · Adjusted plasma IL-6 at the second visit
+
+**The increase in IL-6 was greater after vaccination. The reported partial eta squared was 0.18.** F(1, 91) = 20.21, P &lt; 0.001. The effect size is a model statistic, not a concentration difference.
+
+- Randomized groups · vaccine probe · Healthy young adults in a double-blind trial · Plasma
+- Index · Did a vaccine change circulating IL-6 compared with placebo? · Vaccine probe · Soluble marker · Blood or serum
+- Comparison — Influenza vaccination versus placebo injection
+- Denominator — The analysis cohort was 102 after two exclusions, 52 vaccine and 50 placebo. The adjusted IL-6 test has 91 residual degrees of freedom.
+- Window — About 24 hours after assignment, adjusting for baseline concentration
+- Limits — A circulating concentration cannot identify a cellular source. The analysis cohort count is not a count of complete plasma pairs.
+
+[Jolink 2025](SOURCES.md#40239903) · NCT05654441 · [PMID 40239903](https://pubmed.ncbi.nlm.nih.gov/40239903/)
+
+Article results and figures · Results on cytokines, participant exclusions, Table 1 and the baseline-adjusted model
+
+[Experimental comparison · Did a vaccine change circulating IL-6 compared with placebo?](EXPERIMENTS.md#vaccine-il6)
+
+[Measurement index and dictionary terms](MEASURES.md#vaccine-il6)
+
+<a id="endoc5-deposit"></a>
+### endoc5-deposit · C5b–9 deposition relative to the normal serum reference
+
+**Approximately 0.8 with blockade versus 4.5 without, relative to 1 for the parallel normal serum reference.** Approximate means read from Figure 2B, with SD bars. Bonferroni comparison P &lt; 0.01.
+
+- Parallel conditions · cell or tissue assay · Human glomerular microvascular endothelial cells exposed to pooled normal human serum · Surface of cultured human kidney endothelial cells
+- Index · Did C5 blockade reduce terminal complement deposits on kidney endothelial cells? · Cell or tissue assay · Cell state or expression · Kidney
+- Comparison — Activated serum with eculizumab versus the same activation condition without C5 blockade
+- Denominator — Nine independent experiments with at least two replicates per condition. The normal serum came from pools of 10 or 14 donors.
+- Window — Two hours
+- Limits — Replicate experiments with pooled serum do not provide a distribution of patient responses. Deposition does not by itself show cell damage.
+
+[Stevens 2023](SOURCES.md#37954621) · PMID-37954621 · [PMID 37954621](https://pubmed.ncbi.nlm.nih.gov/37954621/)
+
+Article results and figures · Figure 2A–B, activated normal serum with and without eculizumab
+
+[Experimental comparison · Did C5 blockade reduce terminal complement deposits on kidney endothelial cells?](EXPERIMENTS.md#glomerular-c5)
+
+> Catalog note · The normal-serum comparison in Figure 2 uses a human glomerular endothelial cell line. The patient serum is a separate illustration.
+
+[Measurement index and dictionary terms](MEASURES.md#endoc5-deposit)
+
+<a id="alveolar-long"></a>
+### alveolar-long · Sixteen-hour exposure and the fraction of macrophages taking up dying cells
+
+**The authors report an increase of roughly 50% relative to untreated cells after 16 hours.** Sidak comparison P &lt; 0.05. No interval for the relative increase is given.
+
+- Parallel conditions · cell or tissue assay · Alveolar macrophages from adults who smoked at enrollment · Macrophages recovered from human lung lavage
+- Index · Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages? · Cell or tissue assay · Cellular activity · Lung
+- Comparison — Alpha-1 antitrypsin in smoker-derived cultures versus untreated smoker-derived cultures
+- Denominator — Table 1 lists six current smokers. The number contributing to each condition is less clear.
+- Window — Sixteen hours of prior exposure
+- Limits — This is a relative change in the fraction of cells taking up targets. The assay does not show recovery of lung function.
+
+[Serban 2017](SOURCES.md#28448535) · PMID-28448535 · [PMID 28448535](https://pubmed.ncbi.nlm.nih.gov/28448535/)
+
+Article results and figures · Figure 1A and opening Results, current smokers at 16 hours
+
+[Experimental comparison · Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages?](EXPERIMENTS.md#alveolar-removal)
+
+> Catalog note · Only the human macrophage comparison in Figure 1A enters these results.
+
+[Measurement index and dictionary terms](MEASURES.md#alveolar-long)
+
+<a id="alveolar-short"></a>
+### alveolar-short · Four-hour exposure and the fraction of macrophages taking up dying cells
+
+**The authors found no clear increase in uptake after four hours.** No interval for this contrast is given. A small difference remains possible.
+
+- Parallel conditions · cell or tissue assay · Alveolar macrophages from adults who smoked at enrollment · Macrophages recovered from human lung lavage
+- Index · Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages? · Cell or tissue assay · Cellular activity · Lung
+- Comparison — Alpha-1 antitrypsin in smoker-derived cultures versus untreated smoker-derived cultures
+- Denominator — Table 1 lists six current smokers. The number contributing to each condition is less clear.
+- Window — Four hours of prior exposure
+- Limits — Separate comparisons against untreated cells cannot establish that the two exposure durations differ.
+
+[Serban 2017](SOURCES.md#28448535) · PMID-28448535 · [PMID 28448535](https://pubmed.ncbi.nlm.nih.gov/28448535/)
+
+Article results and figures · Figure 1A and opening Results, current smokers at four hours
+
+[Experimental comparison · Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages?](EXPERIMENTS.md#alveolar-removal)
+
+> Catalog note · Only the human macrophage comparison in Figure 1A enters these results.
+
+[Measurement index and dictionary terms](MEASURES.md#alveolar-short)
+
+<a id="hepcidin-transcript"></a>
+### hepcidin-transcript · Hepcidin messenger RNA in cultured liver cells
+
+**With tocilizumab the elevated hepcidin RNA signal returned to the unstimulated level.** The panel shows a representative mean and SD. Repeated wells cannot estimate variation among people.
+
+- Parallel conditions · cell or tissue assay · Human PLC/PRF/5 hepatoma cells exposed to a combination of IL-6, TNF and IL-1β · Cultured human liver tumor cells
+- Index · Did IL-6 receptor blockade change hepcidin RNA in human liver cells? · Cell or tissue assay · Gene expression · Liver
+- Comparison — Cytokines with tocilizumab versus the same cytokines without receptor blockade
+- Denominator — Triplicate measurements in a representative experiment. The legend reports at least three runs.
+- Window — Six hours
+- Limits — The experiment measured RNA in one liver tumor line. It cannot quantify circulating hepcidin or iron availability in a patient.
+
+[Song 2013](SOURCES.md#24286116) · PMID-24286116 · [PMID 24286116](https://pubmed.ncbi.nlm.nih.gov/24286116/)
+
+Article results and figures · Figure 5B and Results on cytokine combinations, triple stimulus with and without tocilizumab
+
+[Experimental comparison · Did IL-6 receptor blockade change hepcidin RNA in human liver cells?](EXPERIMENTS.md#hepcidin-transcript)
+
+> Catalog note · The controlled comparison here is in the human liver cell line in Figure 5B. The treated patient cohorts in this paper are separate.
+
+[Measurement index and dictionary terms](MEASURES.md#hepcidin-transcript)
+
+<a id="nk-stat"></a>
+### nk-stat · Fluorescence for phosphorylated STAT5 in CD56-bright NK cells
+
+**The adult mean fluorescence was about 5,500 after stimulation and 2,300 without it, in instrument units.** Approximate group means from the bars. The figure does not report an interval or test for this specific contrast.
+
+- Parallel conditions · cell or tissue assay · Natural killer cells from the healthy adult comparison group · CD56-bright natural killer cells from peripheral blood
+- Index · Did IL-2 change a signal inside human natural killer cells? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Cells exposed to IL-2 versus unstimulated cells
+- Denominator — Three healthy adults in one experiment. Other age groups and patients were analyzed separately.
+- Window — Thirty minutes
+- Limits — This short signaling response cannot establish expansion in blood, cytotoxicity or a clinical treatment effect.
+
+[Fernandez 2019](SOURCES.md#31040184) · PMID-31040184 · [PMID 31040184](https://pubmed.ncbi.nlm.nih.gov/31040184/)
+
+Article results and figures · Figure 2B, healthy adults, CD56-bright NK cells, open and filled black bars
+
+[Experimental comparison · Did IL-2 change a signal inside human natural killer cells?](EXPERIMENTS.md#nk-signal)
+
+> Catalog note · Figure 2B, healthy adult controls only. The correction (PMID 31088899) concerns a different T-cell plot in supplemental Figure S2G.
+
+[Measurement index and dictionary terms](MEASURES.md#nk-stat)
+
+<a id="airway-pair"></a>
+### airway-pair · Eosinophils as a fraction of cells recovered in sputum
+
+**Mean eosinophil fractions were 13.94% after allergen and 2.65% after diluent. The corresponding baseline means were 3.31% and 1.44%.** SEM 1.98 and 0.84 percentage points at 24 hours. Table 2 marks P &lt; 0.05 for the comparison with diluent.
+
+- Randomized crossover · noninfectious challenge · Adults with mild allergic asthma who had early and late responses · Induced sputum
+- Index · Did eosinophils rise in sputum when airway ILC2 also increased? · Noninfectious challenge · Cell abundance · Airway
+- Comparison — Allergen challenge versus diluent challenge in the same participants
+- Denominator — Ten people underwent both challenges in randomized order.
+- Window — Twenty-four hours after each challenge
+- Limits — Figure 2B also shows more IL-5-positive ILC2 after allergen than at baseline. The crossover varied allergen exposure. Several cells could supply IL-5.
+
+[Chen 2017](SOURCES.md#28422515) · PMID-28422515 · [PMID 28422515](https://pubmed.ncbi.nlm.nih.gov/28422515/)
+
+Article and tables · Table 2, sputum eosinophils at 24 hours, and Figure 2A–B
+
+[Experimental comparison · Did eosinophils rise in sputum when airway ILC2 also increased?](EXPERIMENTS.md#airway-pair)
+
+> Catalog note · The crossover compares inhaled allergen with diluent. Figure 2 also reports a comparison with baseline for the lymphoid cells. The two tests have different references.
+
+[Measurement index and dictionary terms](MEASURES.md#airway-pair)
+
+<a id="blood-spot-output"></a>
+### blood-spot-output · IgG-secreting cells detected by antibody spots
+
+**Approximately 15% of the control spot count remained in the blood cell preparation.** Visual estimate from Figure 4H. One blood donor gives no estimate of variation between people.
+
+- Parallel conditions · cell or tissue assay · Early circulating antibody-secreting cells after vaccination in an adult donor · Blood plasmablasts in culture
+- Index · Did blood plasmablasts still secrete IgG during MCL-1 inhibition? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Blood cells with an inhibitor of the survival protein MCL-1 versus untreated or vehicle control normalized to 100%
+- Denominator — One blood donor listed for Figure 4H in supplemental Table S1.
+- Window — Endpoint of the secretion assay. Figure 4H gives no separate follow-up interval.
+- Limits — Fewer spots can reflect fewer surviving cells or less secretion. The study did not measure antibody made per surviving plasmablast or cell division in this panel.
+
+[Joyner 2022](SOURCES.md#34952892) · PMID-34952892 · [PMID 34952892](https://pubmed.ncbi.nlm.nih.gov/34952892/)
+
+Article results and figures · Figure 4H, Blood, and Table S1, row for 4h
+
+[Experimental comparison · Did blood plasmablasts still secrete IgG during MCL-1 inhibition?](EXPERIMENTS.md#blood-spot-output)
+
+> Catalog note · Figure 4H and supplemental Table S1 identify a single blood donor and three marrow donors for the functional comparison. Other panels have different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#blood-spot-output)
+
+<a id="marrow-spot-output"></a>
+### marrow-spot-output · Relative number of IgG-secreting cells in population D
+
+**The bar for population D is near 70% of the control spot count.** The bar has a wide error range and no test against the normalized control is given for this subset.
+
+- Parallel conditions · cell or tissue assay · Human marrow plasma cells in population D, a subset enriched for long-lived cells · Sorted CD19-negative marrow plasma cells
+- Index · How much IgG secretion remained detectable in a mature marrow subset? · Cell or tissue assay · Cellular activity · Bone marrow
+- Comparison — Marrow population D with an inhibitor of MCL-1 versus untreated or vehicle control normalized to 100%
+- Denominator — Three marrow donors listed for Figure 4H in supplemental Table S1. The panel gives no separate count for population D.
+- Window — Endpoint of the secretion assay. Figure 4H gives no separate follow-up interval.
+- Limits — The authors describe relative resistance. The plot cannot establish equivalence or long-term maintenance of antibody in blood.
+
+[Joyner 2022](SOURCES.md#34952892) · PMID-34952892 · [PMID 34952892](https://pubmed.ncbi.nlm.nih.gov/34952892/)
+
+Article results and figures · Figure 4H, population D, and Table S1, rows for 4h
+
+[Experimental comparison · How much IgG secretion remained detectable in a mature marrow subset?](EXPERIMENTS.md#marrow-spot-output)
+
+> Catalog note · Figure 4H and supplemental Table S1 identify a single blood donor and three marrow donors for the functional comparison. Other panels have different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-spot-output)
+
+<a id="rescue-ferritin"></a>
+### rescue-ferritin · Difference from placebo in the adjusted change in ferritin
+
+**From the lowest through the highest dose group, differences were −7.21, +9.43 and −5.81 µg/L.** Respective 95% CIs −43.61 to 29.18, −26.70 to 45.56 and −42.65 to 31.02 µg/L.
+
+- Randomized groups · assigned treatment or comparison · Adults with stage 3–5 chronic kidney disease and systemic inflammation in RESCUE · Circulating iron markers
+- Index · Did IL-6 inhibition change blood ferritin or hepcidin more than placebo? · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Each of the three ziltivekimab groups in order of increasing assigned dose versus the shared placebo group
+- Denominator — Ferritin estimates include 58, 61 and 57 participants in ascending dose groups and 57 on placebo.
+- Window — Change from baseline through week 12
+- Limits — All intervals span zero. Other influences on ferritin include iron stores and kidney disease. The study cannot establish that these effects were absent.
+
+[Pergola 2024](SOURCES.md#38088558) · NCT03926117 · [PMID 38088558](https://pubmed.ncbi.nlm.nih.gov/38088558/)
+
+Article and tables · Table 3, Ferritin, treatment differences and footnote a
+
+[Experimental comparison · Did IL-6 inhibition change blood ferritin or hepcidin more than placebo?](EXPERIMENTS.md#rescue-iron)
+
+> Catalog note · RESCUE randomized 264 people. This secondary analysis uses available measurements for each marker. The same placebo group contributes to all three comparisons.
+
+[Measurement index and dictionary terms](MEASURES.md#rescue-ferritin)
+
+<a id="rescue-hepcidin"></a>
+### rescue-hepcidin · Difference from placebo in the adjusted change in hepcidin
+
+**From the lowest through the highest dose group, differences were −9.64, −11.65 and −14.94 µg/L.** Respective 95% CIs −25.97 to 6.69, −27.84 to 4.55 and −31.45 to 1.56 µg/L.
+
+- Randomized groups · assigned treatment or comparison · Adults with stage 3–5 chronic kidney disease and systemic inflammation in RESCUE · Circulating iron markers
+- Index · Did IL-6 inhibition change blood ferritin or hepcidin more than placebo? · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Each of the three ziltivekimab groups in order of increasing assigned dose versus the shared placebo group
+- Denominator — Hepcidin estimates include 57, 60 and 56 participants in ascending dose groups and 56 on placebo.
+- Window — Change from baseline through week 12
+- Limits — Hepcidin fell within the treated groups. Each comparison with placebo still allows no difference. The three estimates share a control group.
+
+[Pergola 2024](SOURCES.md#38088558) · NCT03926117 · [PMID 38088558](https://pubmed.ncbi.nlm.nih.gov/38088558/)
+
+Article and tables · Table 3, Hepcidin, treatment differences and footnote a
+
+[Experimental comparison · Did IL-6 inhibition change blood ferritin or hepcidin more than placebo?](EXPERIMENTS.md#rescue-iron)
+
+> Catalog note · RESCUE randomized 264 people. This secondary analysis uses available measurements for each marker. The same placebo group contributes to all three comparisons.
+
+[Measurement index and dictionary terms](MEASURES.md#rescue-hepcidin)
+
+<a id="central-cycling"></a>
+### central-cycling · Fraction of central memory CD4 T cells positive for Ki-67
+
+**The Ki-67-positive fraction rose relative to placebo on day 7. The authors report a return to baseline by day 28.** P &lt; 0.001 for the pooled treatment comparison at day 7.
+
+- Randomized groups · assigned treatment or comparison · Adults with low CD4 counts despite antiretroviral therapy for HIV · Central memory CD4 T cells in blood
+- Index · Did more central memory CD4 cells show a marker of cell cycling? · Assigned treatment or comparison · Cell state or expression · Blood or serum
+- Comparison — Recombinant human IL-7 groups pooled for the cycling comparison versus placebo
+- Denominator — Table 1 lists 26 assigned to IL-7 across three groups and six to placebo. Figure 2A gives no visit-specific count.
+- Window — Day 7
+- Limits — The return to baseline refers to the cycling marker. The study evaluated cell counts separately and did not trace the descendants of individual cells.
+
+[Lévy 2012](SOURCES.md#22550117) · INSPIRE · [PMID 22550117](https://pubmed.ncbi.nlm.nih.gov/22550117/)
+
+Article results and figures · Table 1 and Figure 2A, CD4 central memory, day 7
+
+[Experimental comparison · Did more central memory CD4 cells show a marker of cell cycling?](EXPERIMENTS.md#central-cycling)
+
+> Catalog note · The paper prints the incomplete number NCT0047732. The INSPIRE record matches the intervention and study countries, but lists 30 enrolled. The published Table 1 groups total 32. The atlas uses the paper for all group sizes.
+
+[Measurement index and dictionary terms](MEASURES.md#central-cycling)
+
+<a id="central-number"></a>
+### central-number · Central memory CD4 cell count per microliter of blood
+
+**At day 77 the middle and highest dose groups were near 140 and 320 cells/µL respectively, compared with about 65 on placebo.** Approximate values read from Figure 1D. The legend marks P &lt; 0.05 for the two higher dose groups versus placebo.
+
+- Randomized groups · assigned treatment or comparison · Adults with low CD4 counts despite antiretroviral therapy for HIV · Central memory CD4 T cells in blood
+- Index · Did central memory CD4 cell counts stay higher after the early response? · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — The two higher IL-7 dose groups shown separately versus placebo across cohorts
+- Denominator — The two higher IL-7 groups had 10 and eight participants at entry. Six received placebo across cohorts. The panel omits visit-specific denominators.
+- Window — Day 77
+- Limits — The earlier peak in cycling and this later count describe populations. Redistribution and survival may contribute. The count cannot identify a particular expanded clone.
+
+[Lévy 2012](SOURCES.md#22550117) · INSPIRE · [PMID 22550117](https://pubmed.ncbi.nlm.nih.gov/22550117/)
+
+Article results and figures · Table 1 and Figure 1D, day 77, with comparator from the figure legend
+
+[Experimental comparison · Did central memory CD4 cell counts stay higher after the early response?](EXPERIMENTS.md#central-number)
+
+> Catalog note · The paper prints the incomplete number NCT0047732. The INSPIRE record matches the intervention and study countries, but lists 30 enrolled. The published Table 1 groups total 32. The atlas uses the paper for all group sizes.
+
+[Measurement index and dictionary terms](MEASURES.md#central-number)
+
+<a id="ferritin-synthesis"></a>
+### ferritin-synthesis · Synthesis of heavy and light ferritin subunits
+
+**Synthesis of both heavy and light ferritin subunits rose at 2 and 6 hours. In a separate 6-hour comparison the authors found about three times as much newly labeled ferritin for both subunits.** The threefold estimate comes from the indicated lanes of Figure 5. It has no reported interval and is separate from the time course.
+
+- Parallel conditions · cell or tissue assay · Human HepG2 hepatoma cells · Cultured liver tumor cells
+- Index · Did the ferritin protein and RNA responses agree in human liver cells? · Cell or tissue assay · Cellular activity · Liver
+- Comparison — HepG2 cells exposed to IL-1β versus untreated HepG2 cells
+- Denominator — Four experiments for the time course in Figure 1A. The separate contrast in Figure 5 compares two lanes without a stated replicate count.
+- Window — 2, 6 and 14 hours in the time course. The separate comparison is at 6 hours.
+- Limits — This measures protein synthesis in a human liver tumor line. Circulating ferritin in a patient is a separate outcome.
+
+[Rogers 1990](SOURCES.md#1696948) · PMID-1696948 · [PMID 1696948](https://pubmed.ncbi.nlm.nih.gov/1696948/)
+
+Article results and figures · Figure 1A and Results on both subunits, plus Figure 5, lanes 2 and 4, and the corresponding scan comparison
+
+[Experimental comparison · Did the ferritin protein and RNA responses agree in human liver cells?](EXPERIMENTS.md#ferritin-synthesis)
+
+> Catalog note · Figure 1A summarizes protein induction across four experiments. The separate threefold estimate comes from two lanes in Figure 5. The two RNA measurements in Figure 2 use the same samples.
+
+[Measurement index and dictionary terms](MEASURES.md#ferritin-synthesis)
+
+<a id="ferritin-transcript"></a>
+### ferritin-transcript · Amount of light-chain ferritin messenger RNA
+
+**Neither RNA measurement showed an increase in total light-chain ferritin messenger RNA.** The authors give no interval for the change. Small changes cannot be excluded.
+
+- Parallel conditions · cell or tissue assay · Human HepG2 hepatoma cells · Cultured liver tumor cells
+- Index · Did the ferritin protein and RNA responses agree in human liver cells? · Cell or tissue assay · Gene expression · Liver
+- Comparison — HepG2 cells exposed to IL-1β versus untreated HepG2 cells
+- Denominator — Control and three exposure times in one cell line. Two RNA measurements used the same samples. The number of independent runs is unclear.
+- Window — 2, 6 and 14 hours
+- Limits — A stable amount of RNA can accompany changes in protein synthesis. This comparison concerns the light-chain transcript.
+
+[Rogers 1990](SOURCES.md#1696948) · PMID-1696948 · [PMID 1696948](https://pubmed.ncbi.nlm.nih.gov/1696948/)
+
+Article results and figures · Figure 2A–B and Results on light-chain ferritin RNA in HepG2 cells
+
+[Experimental comparison · Did the ferritin protein and RNA responses agree in human liver cells?](EXPERIMENTS.md#ferritin-synthesis)
+
+> Catalog note · Figure 1A summarizes protein induction across four experiments. The separate threefold estimate comes from two lanes in Figure 5. The two RNA measurements in Figure 2 use the same samples.
+
+[Measurement index and dictionary terms](MEASURES.md#ferritin-transcript)
+
+<a id="class-wells"></a>
+### class-wells · IgE and IgG subclasses in individual antibody-producing wells
+
+**The IgE-only category accounted for 15.4% and 23% in the two surface IgM experiments, compared with 12% and 29% in the first two experiments. The IgE plus IgG/IgG4 category without IgM was 7% and 4.5% in the surface IgM experiments.** Per-experiment percentages among producing wells. The paper gives no interval for the between-experiment difference.
+
+- Cell subsets · cell or tissue assay · Human B cells with activated CD4 help and IL-4 in both sets of cultures · Single B-cell cultures
+- Index · Which antibody classes appeared in clones that began with surface IgM? · Cell or tissue assay · Antibody amount or binding · Human cells or tissue
+- Comparison — Cultures started with B cells selected for surface IgM versus cultures without this additional selection
+- Denominator — Table 1 lists 267 and 228 clones analyzed in experiments 3 and 4 and 47 and 85 in experiments 1 and 2. The percentages use antibody-producing wells.
+- Window — Two weeks
+- Limits — The percentages cannot be applied to all starting cells. Wells with three classes appear in a separate row. The results do not establish a required order of switching.
+
+[Gascan 1991](SOURCES.md#1997653) · PMID-1997653 · [PMID 1997653](https://pubmed.ncbi.nlm.nih.gov/1997653/)
+
+Article and tables · Table 1, experiments 1–4, rows for IgE and IgE plus IgG/G4, and Results on surface IgM selection
+
+[Experimental comparison · Which antibody classes appeared in clones that began with surface IgM?](EXPERIMENTS.md#class-wells)
+
+> Catalog note · The T-cell comparisons and the isotype distributions among antibody-producing B-cell clones have different denominators. Table 1 separates wells containing one class, two classes or three. The abstract cannot give a joint frequency for a specific combination.
+
+[Measurement index and dictionary terms](MEASURES.md#class-wells)
+
+<a id="liver-crp-protein"></a>
+### liver-crp-protein · CRP production in primary hepatocytes
+
+**CRP production reached 22.5 times the control value with IL-6. The authors found no induction with IL-1β or TNF.** A mean relative to the control for CRP, with no interval for the contrast between cytokines.
+
+- Parallel conditions · cell or tissue assay · Adult human hepatocytes in culture · Primary hepatocyte protein synthesis and secretion
+- Index · Do all liver proteins move together in an inflammatory response? · Cell or tissue assay · Soluble marker · Liver
+- Comparison — IL-6 exposure versus parallel exposure to IL-1β or tumor necrosis factor alpha
+- Denominator — Figure 1 gives averages from six independently treated plates per value. The number of distinct donors is unclear.
+- Window — Protein synthesis after 20 hours of cytokine exposure
+- Limits — The authors also report a different response in two hepatoma lines, without showing the underlying data. The estimate applies to primary cells.
+
+[Castell 1989](SOURCES.md#2464504) · PMID-2464504 · [PMID 2464504](https://pubmed.ncbi.nlm.nih.gov/2464504/)
+
+Article results and figures · Figure 1A–C, CRP, and the Results comparing primary hepatocytes with hepatoma lines
+
+[Experimental comparison · Do all liver proteins move together in an inflammatory response?](EXPERIMENTS.md#liver-protein-panel)
+
+> Catalog note · The individual proteins were measured in primary human hepatocyte cultures. The two records share the comparison in Figure 1. The 1990 paper shares investigators and adds a transcript readout.
+
+[Measurement index and dictionary terms](MEASURES.md#liver-crp-protein)
+
+<a id="selectin-attachment"></a>
+### selectin-attachment · Neutrophils adhering per unit area
+
+**Adhesion with CL2/6 was 67.8% of the control value.** Figure 3A marks P &lt; 0.01 versus control. The text also describes two determinations with a second antibody at 69.4% of control.
+
+- Parallel conditions · cell or tissue assay · Adult human neutrophils and umbilical vein endothelial cells · Blood cells on human endothelial monolayers
+- Index · Did fewer neutrophils attach, or did fewer cross after attaching? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — CL2/6 on the endothelium versus the control antibody condition in Figure 3A
+- Denominator — Fourteen determinations with the CL2/6 antibody in each figure. The plots can share experiments and do not specify the number of donors.
+- Window — During a 10-minute observation under flow
+- Limits — The number shown here is the fraction remaining adherent relative to control. The larger inhibition cited for a different cell system cannot be transferred to human endothelium.
+
+[Abbassi 1993](SOURCES.md#7504692) · PMID-7504692 · [PMID 7504692](https://pubmed.ncbi.nlm.nih.gov/7504692/)
+
+Article results and figures · Figure 3A, single antibody on the endothelial cells, and Results comparing the two anti-E-selectin antibodies
+
+[Experimental comparison · Did fewer neutrophils attach, or did fewer cross after attaching?](EXPERIMENTS.md#adhesion-and-crossing)
+
+> Catalog note · Figures 3 and 4 use adult human neutrophils and human endothelial cells. The larger inhibition estimate in the abstract comes from a different target cell system.
+
+[Measurement index and dictionary terms](MEASURES.md#selectin-attachment)
+
+<a id="selectin-crossing"></a>
+### selectin-crossing · Fraction crossing among adherent neutrophils
+
+**Fewer neutrophils crossed per unit area, but the authors found no change in the fraction of adherent cells that crossed.** The conditional fraction is plotted without an interval for the difference. The paper does not establish equivalence.
+
+- Parallel conditions · cell or tissue assay · Adult human neutrophils and umbilical vein endothelial cells · Blood cells on human endothelial monolayers
+- Index · Did fewer neutrophils attach, or did fewer cross after attaching? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — E-selectin blockade versus the unblocked endothelial monolayer in Figure 4
+- Denominator — Fourteen determinations with the CL2/6 antibody in each figure. The plots can share experiments and do not specify the number of donors.
+- Window — During a 10-minute observation under flow
+- Limits — The denominator is the adherent population in each condition. The total number crossing also depends on how many cells first attached.
+
+[Abbassi 1993](SOURCES.md#7504692) · PMID-7504692 · [PMID 7504692](https://pubmed.ncbi.nlm.nih.gov/7504692/)
+
+Article results and figures · Figure 4, counts in the upper plot and percentage of adherent cells in the lower plot, with Results on transendothelial migration
+
+[Experimental comparison · Did fewer neutrophils attach, or did fewer cross after attaching?](EXPERIMENTS.md#adhesion-and-crossing)
+
+> Catalog note · Figures 3 and 4 use adult human neutrophils and human endothelial cells. The larger inhibition estimate in the abstract comes from a different target cell system.
+
+[Measurement index and dictionary terms](MEASURES.md#selectin-crossing)
+
+<a id="complement-biopsy"></a>
+### complement-biopsy · Perivascular infiltrate and its cellular composition
+
+**The authors report perivascular infiltrates in all examined C5a biopsies and none in the ten controls. Neutrophils made up a mean 70.15% of the infiltrating cells in the differential counts.** The standard error was 2.10 percentage points in eight volunteers. No interval was given for the difference in infiltrate frequency.
+
+- Assigned groups · noninfectious challenge · Healthy human volunteers in a skin study · Biopsies of exposed and control skin
+- Index · Which cells accumulated around skin vessels after C5a? · Noninfectious challenge · Tissue structure · Skin
+- Comparison — Skin sites exposed to human C5a versus saline and other preparation control sites
+- Denominator — Seventeen volunteers overall. Results describe biopsies of C5a sites in 12 and ten control biopsies from eight people. Table II covers eight exposed volunteers.
+- Window — 20 minutes
+- Limits — The control and exposed samples may overlap by person. The text does not give a complete paired analysis. The proportion of neutrophils describes the infiltrate only.
+
+[Yancey 1985](SOURCES.md#2982914) · PMID-2982914 · [PMID 2982914](https://pubmed.ncbi.nlm.nih.gov/2982914/)
+
+Article and tables · Results, Skin biopsies, first two paragraphs, Figure 5 and Table II, neutrophils
+
+[Experimental comparison · Which cells accumulated around skin vessels after C5a?](EXPERIMENTS.md#complement-biopsy)
+
+> Catalog note · The abstract mentions biopsies in eight people. The Results describe twelve and Table II reports differential counts in eight. The table denominator applies to the cell percentages.
+
+[Measurement index and dictionary terms](MEASURES.md#complement-biopsy)
+
+<a id="iron-cell-associated"></a>
+### iron-cell-associated · Iron label associated with the red cell preparation
+
+**The authors report 0.24 versus 2.32 micrograms of iron per milliliter of red cells, respectively.** One determination per form in the table, without an interval.
+
+- Parallel conditions · cell or tissue assay · Human red cells containing reticulocytes · Red cell preparations and their heme fraction
+- Index · Did more iron associated with red cells mean more iron in heme? · Cell or tissue assay · Red cell biochemistry · Blood or serum
+- Comparison — Labeled iron carried by human transferrin versus labeled iron supplied as ferric chloride
+- Denominator — One experiment in Table I. This is a comparison of two preparations without a donor series.
+- Window — At the incorporation measurement
+- Limits — The authors caution that mature red cells can adsorb free iron. Cell-associated label can therefore overstate the amount available for use.
+
+[Jandl 1959](SOURCES.md#13620780) · PMID-13620780 · [PMID 13620780](https://pubmed.ncbi.nlm.nih.gov/13620780/)
+
+Article and tables · Table I, iron uptake column, and Results on heme and hemoglobin in human reticulocytes
+
+[Experimental comparison · Did more iron associated with red cells mean more iron in heme?](EXPERIMENTS.md#iron-into-heme)
+
+> Catalog note · Table I compares two forms of iron in a single human red cell experiment. The paper calls the human serum carrier iron-binding protein and identifies it as transferrin in the opening footnote.
+
+[Measurement index and dictionary terms](MEASURES.md#iron-cell-associated)
+
+<a id="iron-heme-share"></a>
+### iron-heme-share · Fraction of cell-associated label recovered in heme
+
+**With transferrin, 76.5% of the red cell label was in heme, versus 5.7% with ferric chloride. The corresponding amounts were 15.6 and 10.5 micrograms per gram of heme.** The table reports a single comparison without dispersion or a confidence interval.
+
+- Parallel conditions · cell or tissue assay · Human red cells containing reticulocytes · Red cell preparations and their heme fraction
+- Index · Did more iron associated with red cells mean more iron in heme? · Cell or tissue assay · Red cell biochemistry · Blood or serum
+- Comparison — Labeled iron carried by human transferrin versus labeled iron supplied as ferric chloride
+- Denominator — One experiment in Table I. This is a comparison of two preparations without a donor series.
+- Window — At the incorporation measurement
+- Limits — The percentages use different totals of cell-associated iron. Their ratio would overstate the difference in the amounts per gram of heme.
+
+[Jandl 1959](SOURCES.md#13620780) · PMID-13620780 · [PMID 13620780](https://pubmed.ncbi.nlm.nih.gov/13620780/)
+
+Article and tables · Table I, heme incorporation and percentage of red cell label in heme, and the accompanying text on pages 169–170
+
+[Experimental comparison · Did more iron associated with red cells mean more iron in heme?](EXPERIMENTS.md#iron-into-heme)
+
+> Catalog note · Table I compares two forms of iron in a single human red cell experiment. The paper calls the human serum carrier iron-binding protein and identifies it as transferrin in the opening footnote.
+
+[Measurement index and dictionary terms](MEASURES.md#iron-heme-share)
+
+<a id="recovery-scan"></a>
+### recovery-scan · Thymic density on computed tomography
+
+**Median change was +27.5 Hounsfield units with growth hormone and −2.5 with observation alone.** Arm-specific 95% intervals were 3.0 to 81.0 and −3.0 to 24.0 Hounsfield units. P = 0.044 for the comparison.
+
+- Randomized groups · assigned treatment or comparison · Adults with HIV and incomplete CD4 recovery on stable antiretroviral therapy · Thymus on chest imaging
+- Index · Did blood T-cell recovery track the thymic measurements? · Assigned treatment or comparison · Tissue structure · Blood with paired assessment
+- Comparison — Growth hormone added to antiretroviral therapy in year one versus continued antiretroviral therapy without growth hormone in year one
+- Denominator — Six of 11 assigned growth hormone and eight of 11 assigned observation contributed imaging results.
+- Window — At 12 months, before the comparison group crossed over
+- Limits — An image can show a change in composition without establishing how many new T cells entered blood. The participants with scans and blood markers can differ.
+
+[Napolitano 2008](SOURCES.md#18292808) · PMID-18292808 · [PMID 18292808](https://pubmed.ncbi.nlm.nih.gov/18292808/)
+
+Article and tables · Table 2, thymic density at month 12, and Figure 3A
+
+[Experimental comparison · Did blood T-cell recovery track the thymic measurements?](EXPERIMENTS.md#recovery-and-output)
+
+> Catalog note · First year of a randomized open-label crossover study. Table 2 compares changes within the original arms, before any crossover data enter the estimate. The analysis omitted a control participant who developed lymphoma and used available measurements. Table 3 uses a different model.
+
+[Measurement index and dictionary terms](MEASURES.md#recovery-scan)
+
+<a id="recovery-circles"></a>
+### recovery-circles · T-cell receptor excision circle frequency in blood mononuclear cells
+
+**Median frequency changed by +62.3% with growth hormone and −3.3% with observation alone.** Arm-specific 95% intervals were 28.8% to 190.5% and −5.7% to 114.6%. P = 0.111 for the comparison.
+
+- Randomized groups · assigned treatment or comparison · Adults with HIV and incomplete CD4 recovery on stable antiretroviral therapy · Peripheral blood mononuclear cells
+- Index · Did blood T-cell recovery track the thymic measurements? · Assigned treatment or comparison · Clonal composition · Blood with paired assessment
+- Comparison — Growth hormone added to antiretroviral therapy in year one versus continued antiretroviral therapy without growth hormone in year one
+- Denominator — Four of 11 assigned growth hormone and five of 11 assigned observation contributed. Frequency uses 100,000 blood mononuclear cells.
+- Window — At 12 months, before the comparison group crossed over
+- Limits — Only nine participants contributed. A model including crossover observations gave a different estimate. Cell division can also change the frequency of excision circles.
+
+[Napolitano 2008](SOURCES.md#18292808) · PMID-18292808 · [PMID 18292808](https://pubmed.ncbi.nlm.nih.gov/18292808/)
+
+Article and tables · Table 2, PBMC TRECs at month 12, and Figure 3B. Table 3 includes crossover observations.
+
+[Experimental comparison · Did blood T-cell recovery track the thymic measurements?](EXPERIMENTS.md#recovery-and-output)
+
+> Catalog note · First year of a randomized open-label crossover study. Table 2 compares changes within the original arms, before any crossover data enter the estimate. The analysis omitted a control participant who developed lymphoma and used available measurements. Table 3 uses a different model.
+
+[Measurement index and dictionary terms](MEASURES.md#recovery-circles)
+
+<a id="recovery-naive"></a>
+### recovery-naive · Naive CD4 T-cell count in blood
+
+**The median change in the number of CD4 cells bearing CD45RA and CD62L was +96.4% with growth hormone and +17.6% with observation alone.** Arm-specific 95% intervals were 48.6% to 188.0% and −6.2% to 57.9%. P = 0.004 for the comparison.
+
+- Randomized groups · assigned treatment or comparison · Adults with HIV and incomplete CD4 recovery on stable antiretroviral therapy · Peripheral blood
+- Index · Did blood T-cell recovery track the thymic measurements? · Assigned treatment or comparison · Cell abundance · Blood with paired assessment
+- Comparison — Growth hormone added to antiretroviral therapy in year one versus continued antiretroviral therapy without growth hormone in year one
+- Denominator — Eight of 11 assigned participants in each arm contributed a naive CD4 count.
+- Window — At 12 months, before the comparison group crossed over
+- Limits — Counts can also change through expansion or redistribution. The phenotype can include memory cells. A separate analysis used an additional CD11a marker.
+
+[Napolitano 2008](SOURCES.md#18292808) · PMID-18292808 · [PMID 18292808](https://pubmed.ncbi.nlm.nih.gov/18292808/)
+
+Article and tables · Table 2, CD4+CD45RA+CD62L+ cells at month 12, and Figure 4C
+
+[Experimental comparison · Did blood T-cell recovery track the thymic measurements?](EXPERIMENTS.md#recovery-and-output)
+
+> Catalog note · First year of a randomized open-label crossover study. Table 2 compares changes within the original arms, before any crossover data enter the estimate. The analysis omitted a control participant who developed lymphoma and used available measurements. Table 3 uses a different model.
+
+[Measurement index and dictionary terms](MEASURES.md#recovery-naive)
+
+<a id="marrow-thymus-origin"></a>
+### marrow-thymus-origin · Donor HLA-A2 signal in the recipient thymus
+
+**In neither recipient did the authors find the donor marker on lymphoid cells in the thymic sections. They detected it on lymphocytes and histiocytes in skin from both.** Two informative recipients. The paper gives no detection threshold or estimate for rare donor cells.
+
+- Paired sites · reconstitution or replacement · Two recipients of partially matched marrow grafts for acute leukemia · Postmortem thymus and skin in the same two recipients
+- Index · Was the donor marker visible in the thymus when it was present in skin? · Reconstitution or replacement · Cell state or expression · Multiple sites
+- Comparison — Cells in thymic sections versus cells in skin sections from the same recipients
+- Denominator — Two of 12 graft recipients could be distinguished from their donors in this comparison. Cases 9 and 11 received marrow from HLA-A2 positive donors and lacked that marker themselves.
+- Window — At death 56 and 574 days after transplantation, respectively
+- Limits — The thymus was severely depleted and the later recipient had graft failure. Detection in skin does not imply normal marrow recovery. A negative section cannot exclude earlier entry of precursors.
+
+[Thomas 1986](SOURCES.md#3513603) · PMID-3513603 · [PMID 3513603](https://pubmed.ncbi.nlm.nih.gov/3513603/)
+
+Article and tables · Table 1, cases 9 and 11 on page 532, HLA typing of tissue sections on page 538 and Discussion on page 539
+
+[Experimental comparison · Was the donor marker visible in the thymus when it was present in skin?](EXPERIMENTS.md#marrow-thymus-origin)
+
+> Catalog note · The autopsy series included 12 marrow recipients aged 7 to 35. Cases 9 and 11 were the two informative pairs for typing thymus and skin. They differed in survival time. Both had severe illness, and the later case had graft failure.
+
+[Measurement index and dictionary terms](MEASURES.md#marrow-thymus-origin)
+
+<a id="transitional-high"></a>
+### transitional-high · Fraction of cells with high CD23 expression
+
+**A higher proportion of cells had the high-CD23 phenotype with the additional stimulus.** P = 0.0148 for this pair. The figure compares multiple conditions and gives no interval for the difference.
+
+- Parallel conditions · cell or tissue assay · Human transitional B cells from cord blood · Cord blood cells in culture
+- Index · Did more B cells acquire a mature phenotype, or did the marker become brighter? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — A TLR7/8 stimulus with IL-4 versus IL-4 alone
+- Denominator — Five independent experiments with samples from five individuals. The two measurements use the same series.
+- Window — 48 hours
+- Limits — The authors interpret the marker pattern as consistent with maturation toward a naive follicular B cell. A marker change by itself cannot establish a cell’s antigen history or future function.
+
+[McMillan 2022](SOURCES.md#36040923) · PMID-36040923 · [PMID 36040923](https://pubmed.ncbi.nlm.nih.gov/36040923/)
+
+Article results and figures · Figure 2A, B and I and Results on CD23 acquisition. Figure 3 shows the accompanying markers.
+
+[Experimental comparison · Did more B cells acquire a mature phenotype, or did the marker become brighter?](EXPERIMENTS.md#transitional-markers)
+
+> Catalog note · Figure 2 separates the fraction of cells above a CD23 threshold from the intensity of staining. The authors use additional markers to interpret the phenotype. Both readings come from the same cord blood comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#transitional-high)
+
+<a id="transitional-intensity"></a>
+### transitional-intensity · Median CD23 fluorescence intensity
+
+**The authors found no significant difference in median CD23 fluorescence intensity for the same comparison.** Figure 2J shows individual experiments without a reported exact P value for this pair. Five samples cannot establish equivalence.
+
+- Parallel conditions · cell or tissue assay · Human transitional B cells from cord blood · Cord blood cells in culture
+- Index · Did more B cells acquire a mature phenotype, or did the marker become brighter? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — A TLR7/8 stimulus with IL-4 versus IL-4 alone
+- Denominator — Five independent experiments with samples from five individuals. The two measurements use the same series.
+- Window — 48 hours
+- Limits — The intensity statistic and the proportion above a threshold can change differently even within one population.
+
+[McMillan 2022](SOURCES.md#36040923) · PMID-36040923 · [PMID 36040923](https://pubmed.ncbi.nlm.nih.gov/36040923/)
+
+Article results and figures · Figure 2J and Results comparing CD23 intensity with the high-CD23 fraction in panel I
+
+[Experimental comparison · Did more B cells acquire a mature phenotype, or did the marker become brighter?](EXPERIMENTS.md#transitional-markers)
+
+> Catalog note · Figure 2 separates the fraction of cells above a CD23 threshold from the intensity of staining. The authors use additional markers to interpret the phenotype. Both readings come from the same cord blood comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#transitional-intensity)
+
+<a id="resolution-density"></a>
+### resolution-density · Neutrophil concentration in blister fluid
+
+**Neutrophils per milliliter were lower on the treated side. Five of the six paired lines in Figure 7A slope downward from saline to treatment.** Paired P &lt; 0.05. The count of decreasing pairs is a reading of the figure. No interval for the paired difference was reported.
+
+- Paired site controls · noninfectious challenge · Healthy nonsmoking men aged 18–50 in a study of local skin inflammation · Blister fluid from opposite forearms after the same noninfectious inflammatory challenge
+- Index · Did fewer neutrophils remain after local inflammation peaked? · Noninfectious challenge · Cell abundance · Skin
+- Comparison — A mixture of pro-resolving lipid mediators at an inflamed site versus saline at the inflamed site on the opposite forearm
+- Denominator — Six paired participants in Figure 7. Each contributed a treated site and a control site.
+- Window — Hour 10 of the response, six hours after the site comparison began
+- Limits — A lower concentration at one time point cannot distinguish changes in entry, exit, dilution or local removal. The study did not follow the sites until complete recovery.
+
+[Motwani 2018](SOURCES.md#29563331) · PMID-29563331 · [PMID 29563331](https://pubmed.ncbi.nlm.nih.gov/29563331/)
+
+Article results and figures · Figure 7A, paired points and vertical axis, and Results on resolution of inflammation
+
+[Experimental comparison · Did fewer neutrophils remain after local inflammation peaked?](EXPERIMENTS.md#skin-resolution-pair)
+
+> Catalog note · The Results refer to total neutrophil numbers. Figure 7A labels the axis per milliliter and supplies paired points. These records retain the plotted units. Macrophage CD163 is a separate readout.
+
+[Measurement index and dictionary terms](MEASURES.md#resolution-density)
+
+<a id="resolution-macrophages"></a>
+### resolution-macrophages · Macrophage concentration in blister fluid
+
+**The authors found no clear difference in macrophages per milliliter.** No interval for the paired difference. The small series cannot establish equivalent concentrations.
+
+- Paired site controls · noninfectious challenge · Healthy nonsmoking men aged 18–50 in a study of local skin inflammation · Blister fluid from opposite forearms after the same noninfectious inflammatory challenge
+- Index · Did fewer neutrophils remain after local inflammation peaked? · Noninfectious challenge · Cell abundance · Skin
+- Comparison — A mixture of pro-resolving lipid mediators at an inflamed site versus saline at the inflamed site on the opposite forearm
+- Denominator — Six paired participants in Figure 7. Each contributed a treated site and a control site.
+- Window — Hour 10 of the response, six hours after the site comparison began
+- Limits — A similar concentration of macrophages leaves differences in cell function possible.
+
+[Motwani 2018](SOURCES.md#29563331) · PMID-29563331 · [PMID 29563331](https://pubmed.ncbi.nlm.nih.gov/29563331/)
+
+Article results and figures · Figure 7B, paired points, and the accompanying Results
+
+[Experimental comparison · Did fewer neutrophils remain after local inflammation peaked?](EXPERIMENTS.md#skin-resolution-pair)
+
+> Catalog note · The Results refer to total neutrophil numbers. Figure 7A labels the axis per milliliter and supplies paired points. These records retain the plotted units. Macrophage CD163 is a separate readout.
+
+[Measurement index and dictionary terms](MEASURES.md#resolution-macrophages)
+
+<a id="resolution-cd163"></a>
+### resolution-cd163 · CD163 signal on recovered macrophages
+
+**The authors found no clear difference in macrophage CD163 expression.** The paired plot gives no interval for the difference. A modest change cannot be excluded.
+
+- Paired site controls · noninfectious challenge · Healthy nonsmoking men aged 18–50 in a study of local skin inflammation · Blister fluid from opposite forearms after the same noninfectious inflammatory challenge
+- Index · Did fewer neutrophils remain after local inflammation peaked? · Noninfectious challenge · Cell state or expression · Skin
+- Comparison — A mixture of pro-resolving lipid mediators at an inflamed site versus saline at the inflamed site on the opposite forearm
+- Denominator — Six paired participants in Figure 7. Each contributed a treated site and a control site.
+- Window — Hour 10 of the response, six hours after the site comparison began
+- Limits — This surface marker is an indirect clue to removal of dying cells. The study did not count ingestion events.
+
+[Motwani 2018](SOURCES.md#29563331) · PMID-29563331 · [PMID 29563331](https://pubmed.ncbi.nlm.nih.gov/29563331/)
+
+Article results and figures · Figure 7C and Discussion of alternatives to macrophage uptake
+
+[Experimental comparison · Did fewer neutrophils remain after local inflammation peaked?](EXPERIMENTS.md#skin-resolution-pair)
+
+> Catalog note · The Results refer to total neutrophil numbers. Figure 7A labels the axis per milliliter and supplies paired points. These records retain the plotted units. Macrophage CD163 is a separate readout.
+
+[Measurement index and dictionary terms](MEASURES.md#resolution-cd163)
+
+<a id="lc-skin-division"></a>
+### lc-skin-division · Proportion of skin T cells entering division
+
+**In the illustrated experiment 16.2% divided with Langerhans cells versus 0.16% with T cells alone. The authors also report an increase across the donor series.** Percentages come from one example. Panel C plots donors separately. The P value over the two antigen-presenting cell groups does not test the comparison with T cells alone.
+
+- Parallel conditions · cell or tissue assay · Resident memory T cells and epidermal Langerhans cells obtained from the same adult skin donors · Human skin cells studied outside the body
+- Index · Did adding Langerhans cells change how many skin T cells divided? · Cell or tissue assay · Cellular activity · Skin
+- Comparison — Skin T cells with Langerhans cells from the same person versus skin T cells alone
+- Denominator — Proliferating cells as a percentage of CD3-positive skin T cells. Panel A shows one representative experiment. Each symbol in panel C denotes one individual. The legend gives no separate count for each condition.
+- Window — Day 6
+- Limits — The study added no external antigen for this comparison. It did not establish which recognition event initiated division. A separate analysis describes the CD4 fraction among cells already dividing.
+
+[Seneschal 2012](SOURCES.md#22560445) · PMID-22560445 · [PMID 22560445](https://pubmed.ncbi.nlm.nih.gov/22560445/)
+
+Article results and figures · Figure 1A and C and first Results section. Figure 2 has a different denominator.
+
+[Experimental comparison · Did adding Langerhans cells change how many skin T cells divided?](EXPERIMENTS.md#lc-skin-division)
+
+> Catalog note · Adult skin donors supplied both cell types. Figure 1 compares the fraction of skin T cells entering division. Figures 2 and 3 instead describe the cells that divided. These are different denominators from the same study.
+
+[Measurement index and dictionary terms](MEASURES.md#lc-skin-division)
+
+<a id="skin-chemokine-eosinophils"></a>
+### skin-chemokine-eosinophils · Eosinophil density across CCL5 exposures
+
+**Eosinophil counts increased across exposures, with the largest response at the highest exposure. The figure also marks increases relative to saline.** P = 0.01 for the overall comparison in Figure 1A. The caption marks separate contrasts with saline at P = 0.04 and P &lt; 0.002. It gives no confidence interval for a difference.
+
+- Assigned groups · noninfectious challenge · Adult volunteers with and without allergy from the same study as the CCL5 time course · Human forearm skin biopsies
+- Index · Did eosinophils and neutrophils accumulate together in skin? · Noninfectious challenge · Cell abundance · Skin
+- Comparison — Skin sites exposed to CCL5, also called RANTES versus saline control sites, available for a subset of participants
+- Denominator — Twenty participants overall, ten per allergy group. Only the first 13 received saline controls. Figure 1A has a different number of participants at each exposure. The denominator for the tissue density is square millimeters of skin.
+- Window — 24 hours
+- Limits — Biopsy counts include cells present at that time. They cannot establish the direction an individual cell took or whether it directly recognized the signal.
+
+[Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/)
+
+Article results and figures · Skin biopsies section, Figure 1A and legend, and Results on leukocyte recruitment
+
+[Experimental comparison · Did eosinophils and neutrophils accumulate together in skin?](EXPERIMENTS.md#skin-chemokine-counts)
+
+> Catalog note · Table I describes the 20 participants. Only the first 13 received saline control injections. Figure 1A contrasts exposures at 24 hours. Figure 1B follows a subset over time. The Results describe six allergic subjects for the early comparison. The exact 24-hour group means are in the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-chemokine-eosinophils)
+
+<a id="skin-chemokine-neutrophils"></a>
+### skin-chemokine-neutrophils · Neutrophil density across CCL5 exposures
+
+**The authors described a slight rise at the highest exposure. The overall comparison did not show a clear difference in neutrophil counts.** Figure 1A reports a nonsignificant overall test for neutrophils without a numerical P value or a difference interval.
+
+- Assigned groups · noninfectious challenge · Adult volunteers with and without allergy from the same study as the CCL5 time course · Human forearm skin biopsies
+- Index · Did eosinophils and neutrophils accumulate together in skin? · Noninfectious challenge · Cell abundance · Skin
+- Comparison — Skin sites exposed to CCL5, also called RANTES versus saline control sites, available for a subset of participants
+- Denominator — Twenty participants overall, ten per allergy group. Only the first 13 received saline controls. Figure 1A has a different number of participants at each exposure. The denominator for the tissue density is square millimeters of skin.
+- Window — 24 hours
+- Limits — A small or transient difference remains possible. These are cells in the same biopsy series as the eosinophils, not another group of volunteers.
+
+[Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/)
+
+Article results and figures · Skin biopsies section, Figure 1A and legend, and Results on leukocyte recruitment
+
+[Experimental comparison · Did eosinophils and neutrophils accumulate together in skin?](EXPERIMENTS.md#skin-chemokine-counts)
+
+> Catalog note · Table I describes the 20 participants. Only the first 13 received saline control injections. Figure 1A contrasts exposures at 24 hours. Figure 1B follows a subset over time. The Results describe six allergic subjects for the early comparison. The exact 24-hour group means are in the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-chemokine-neutrophils)
+
+<a id="cxcl12-isoform-binding"></a>
+### cxcl12-isoform-binding · Competition of two CXCL12 isoforms for CXCR4
+
+**Both forms displaced labeled ligand. The authors found no clear difference in the concentration required for half-maximal competition.** Reported 95% intervals were 114–355 nM for CXCL12γ and 60.8–154 nM for CXCL12α. The legend reports P = 0.79. These are intervals for the two concentrations, not for their difference.
+
+- Parallel conditions · cell or tissue assay · Human cell line expressing a tagged CXCR4 receptor · CXCR4 ligand competition assay
+- Index · Did the two CXCL12 isoforms differ in receptor binding? · Cell or tissue assay · Receptor binding · Human cells or tissue
+- Comparison — CXCL12γ as the competing ligand versus CXCL12α as the competing ligand
+- Denominator — The reference signal without a competing ligand was set to one. The Figure 1B legend gives intervals for the fitted concentrations without a separate count of independent preparations.
+- Window — At the binding readout
+- Limits — The binding signal comes from a cell line. A lack of clear separation does not establish equivalent binding or the same signaling in primary cells.
+
+[Lantermans 2025](SOURCES.md#39969206) · PMID-39969206 · [PMID 39969206](https://pubmed.ncbi.nlm.nih.gov/39969206/)
+
+Article results and figures · Figure 1B, legend and first Results section
+
+[Experimental comparison · Did the two CXCL12 isoforms differ in receptor binding?](EXPERIMENTS.md#cxcl12-isoform-binding)
+
+> Catalog note · Figure 1B measures ligand binding in a cell line expressing tagged CXCR4. Figure 3B includes a separate primary B-cell panel with two experiments. The two readouts use different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#cxcl12-isoform-binding)
+
+<a id="cxcl12-b-cell-surface"></a>
+### cxcl12-b-cell-surface · Surface CXCR4 after exposure to each isoform
+
+**Both conditions showed less surface receptor than untreated cells. The authors found no clear difference between isoforms in the primary B cells.** Figure 3B shows means and standard errors. The primary B-cell contrast is labeled nonsignificant. The significant comparisons in two cell lines have a different denominator.
+
+- Parallel conditions · cell or tissue assay · Primary human B cells from peripheral blood, analyzed separately from cell lines · Surface CXCR4 on primary B cells
+- Index · Did the same comparison change receptor levels on primary B cells? · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — CXCL12γ versus CXCL12α
+- Denominator — Two independent experiments, each measured in duplicate. The legend does not give the number of individual donors. Untreated surface levels were set to 100.
+- Window — 10 minutes
+- Limits — Surface availability after exposure differs from a binding measurement. This small comparison gives no estimate of cell retention in bone marrow.
+
+[Lantermans 2025](SOURCES.md#39969206) · PMID-39969206 · [PMID 39969206](https://pubmed.ncbi.nlm.nih.gov/39969206/)
+
+Article results and figures · Figure 3B, last panel and legend, and Results on endogenous CXCR4 in B cells
+
+[Experimental comparison · Did the two CXCL12 isoforms change surface CXCR4 differently on B cells?](EXPERIMENTS.md#cxcl12-b-cell-surface)
+
+> Catalog note · Figure 1B measures ligand binding in a cell line expressing tagged CXCR4. Figure 3B includes a separate primary B-cell panel with two experiments. The two readouts use different denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#cxcl12-b-cell-surface)
+
+<a id="switch-rna-aid"></a>
+### switch-rna-aid · AICDA RNA relative to ACTB
+
+**The cells exposed to IL-21 showed higher expression of the gene encoding AID.** The figure shows the mean and SE for three experiments and marks P &lt; 0.01. There is no interval for a between-condition difference.
+
+- Parallel conditions · cell or tissue assay · Activated naive B cells from healthy human donors · Human B cells studied outside the body
+- Index · Did two antibody classes show the same sign of recent switching? · Cell or tissue assay · Gene expression · Human cells or tissue
+- Comparison — IL-21 in the activated B-cell cultures versus the same background activation without added cytokine in Figure 4
+- Denominator — Three independent experiments using cells from three different donors. Each donor series contributes to the RNA panels.
+- Window — Day 4
+- Limits — RNA abundance is not a measurement of the amount or activity of AID protein. The switch circle panels have a different normalization reference.
+
+[Dullaers 2009](SOURCES.md#19144318) · PMID-19144318 · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/)
+
+Article results and figures · Figure 4A, IL-21 and no added cytokine, and Results on molecular events in switching
+
+[Experimental comparison · Did two antibody classes show the same sign of recent switching?](EXPERIMENTS.md#switch-classes-rna)
+
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#switch-rna-aid)
+
+<a id="switch-rna-igg"></a>
+### switch-rna-igg · IgG switch circle transcripts relative to the IgM reference
+
+**The IgG switch circle signal was higher with IL-21.** The figure shows the mean and SE and marks P &lt; 0.001 for the IgG signal. Technical products from one experiment do not increase the number of donors.
+
+- Parallel conditions · cell or tissue assay · Activated naive B cells from healthy human donors · Human B cells studied outside the body
+- Index · Did two antibody classes show the same sign of recent switching? · Cell or tissue assay · Gene expression · Human cells or tissue
+- Comparison — IL-21 in the activated B-cell cultures versus the same background activation without added cytokine in Figure 4
+- Denominator — Three independent experiments using cells from three different donors. Each donor series contributes to the RNA panels.
+- Window — Day 4
+- Limits — The result supports recent switching. It does not estimate how many cells switched or how much antibody they subsequently secreted.
+
+[Dullaers 2009](SOURCES.md#19144318) · PMID-19144318 · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/)
+
+Article results and figures · Figure 4C, left group of bars, IL-21 versus no added cytokine
+
+[Experimental comparison · Did two antibody classes show the same sign of recent switching?](EXPERIMENTS.md#switch-classes-rna)
+
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#switch-rna-igg)
+
+<a id="switch-rna-iga"></a>
+### switch-rna-iga · IgA switch circle transcripts relative to the IgM reference
+
+**The authors found no corresponding increase in the IgA switch circle signal with IL-21 alone. In a separate condition that also included TGF-β1 the signal increased.** No significance mark for IL-21 alone on the IgA plot. The report gives means and SEs without a difference interval. Three donors cannot establish equivalence.
+
+- Parallel conditions · cell or tissue assay · Activated naive B cells from healthy human donors · Human B cells studied outside the body
+- Index · Did two antibody classes show the same sign of recent switching? · Cell or tissue assay · Gene expression · Human cells or tissue
+- Comparison — IL-21 in the activated B-cell cultures versus the same background activation without added cytokine in Figure 4
+- Denominator — Three independent experiments using cells from three different donors. Each donor series contributes to the RNA panels.
+- Window — Day 4
+- Limits — The extra cytokine condition is a separate contrast. A change in IgA germline transcription by itself would not demonstrate completed switching.
+
+[Dullaers 2009](SOURCES.md#19144318) · PMID-19144318 · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/)
+
+Article results and figures · Figure 4C, right group of bars, and Results distinguishing germline and circle transcripts
+
+[Experimental comparison · Did two antibody classes show the same sign of recent switching?](EXPERIMENTS.md#switch-classes-rna)
+
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators.
+
+[Measurement index and dictionary terms](MEASURES.md#switch-rna-iga)
+
+<a id="switch-with-april-aid"></a>
+### switch-with-april-aid · AICDA signal on a background of APRIL
+
+**The mean AICDA signal relative to GAPDH was higher in the condition that also included IL-21.** Descriptive reading of means and SDs in Figure 2J. No separate test or interval was given for these two bars.
+
+- Parallel conditions · cell or tissue assay · Naive peripheral blood B cells from healthy human donors · B cells with the same supporting cells and APRIL in both conditions
+- Index · Did the IgA switch signal change with IL-21 when both groups received APRIL? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — IL-21 with APRIL versus APRIL without IL-21 on the same background
+- Denominator — The RNA panels each report n = 3 without separate donor counts for this contrast. The plots of surface IgA have a different denominator.
+- Window — Day 6
+- Limits — The experiment measured RNA encoding AID. It did not vary the amount of AID directly or attribute switching to this enzyme alone.
+
+[Fehres 2019](SOURCES.md#31258536) · PMID-31258536 · [PMID 31258536](https://pubmed.ncbi.nlm.nih.gov/31258536/)
+
+Article results and figures · Figure 2J, seventh and third bars from the left. RNA analysis for timing.
+
+[Experimental comparison · Did the IgA switch signal change with IL-21 when both groups received APRIL?](EXPERIMENTS.md#switch-rna-april)
+
+> Catalog note · The RNA results in Figure 2I and J are shown together with surface IgA in panel E. The sample size in the surface panel cannot be used for the transcript measurements. The comparison below keeps APRIL present on both sides.
+
+[Measurement index and dictionary terms](MEASURES.md#switch-with-april-aid)
+
+<a id="switch-with-april-iga"></a>
+### switch-with-april-iga · IgA switch circle RNA on a background of APRIL
+
+**The mean IgA switch circle signal relative to GAPDH was higher when IL-21 was also present.** Descriptive reading of Figure 2I, with mean and SD. No pairwise test or interval for this contrast is indicated.
+
+- Parallel conditions · cell or tissue assay · Naive peripheral blood B cells from healthy human donors · B cells with the same supporting cells and APRIL in both conditions
+- Index · Did the IgA switch signal change with IL-21 when both groups received APRIL? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — IL-21 with APRIL versus APRIL without IL-21 on the same background
+- Denominator — The RNA panels each report n = 3 without separate donor counts for this contrast. The plots of surface IgA have a different denominator.
+- Window — Day 6
+- Limits — The day 4 and day 6 studies used different cells, additional signals and normalization references. They do not establish that APRIL alone explains the difference.
+
+[Fehres 2019](SOURCES.md#31258536) · PMID-31258536 · [PMID 31258536](https://pubmed.ncbi.nlm.nih.gov/31258536/)
+
+Article results and figures · Figure 2I, seventh and third bars from the left. RNA analysis for timing.
+
+[Experimental comparison · Did the IgA switch signal change with IL-21 when both groups received APRIL?](EXPERIMENTS.md#switch-rna-april)
+
+> Catalog note · The RNA results in Figure 2I and J are shown together with surface IgA in panel E. The sample size in the surface panel cannot be used for the transcript measurements. The comparison below keeps APRIL present on both sides.
+
+[Measurement index and dictionary terms](MEASURES.md#switch-with-april-iga)
+
+<a id="lymphatic-crossing"></a>
+### lymphatic-crossing · Dendritic cells crossing a lymphatic endothelial layer
+
+**All four biological experiments in Figure 4I showed fewer cells crossing with CD112 blockade.** The paired experiment means are plotted with SEs. The P &lt; 0.01 mark in panel H refers to one illustrated experiment. It is not a pooled test of the four biological experiments.
+
+- Parallel conditions · cell or tissue assay · Human monocyte-derived dendritic cells and primary human dermal lymphatic endothelial cells · Dendritic cells crossing a layer of lymphatic endothelial cells
+- Index · How many dendritic cells crossed the lymphatic endothelium? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — CD112 blockade on the cells in the migration assay versus isotype control antibodies
+- Denominator — Four independent biological experiments with three to six technical replicates per condition. The single example in panel H shows six technical replicates. The caption gives no separate donor count for panel I.
+- Window — 17 hours
+- Limits — The result measures passage across human lymphatic endothelium outside the body. It cannot show delivery to a lymph node, eventual return to blood or the contribution of each cell type to the effect.
+
+[Haghayegh Jahromi 2024](SOURCES.md#38474388) · PMID-38474388 · [PMID 38474388](https://pubmed.ncbi.nlm.nih.gov/38474388/)
+
+Article results and figures · Section 2.7 for timing, Section 3.4 and Figure 4H–I for counts and biological replicates
+
+[Experimental comparison · How many dendritic cells crossed the lymphatic endothelium?](EXPERIMENTS.md#lymphatic-crossing)
+
+> Catalog note · The human experiments measure crossing of a lymphatic endothelial layer in Figure 4 and cell exit from skin in Figure 5. The marks above the bars in Figure 4H concern technical repeats of one experiment. The work in animals is outside this comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#lymphatic-crossing)
+
+<a id="lymphatic-emigration"></a>
+### lymphatic-emigration · Dendritic cells recovered after leaving skin
+
+**Fewer HLA-DR-positive, CD86-positive dendritic cells left the skin samples under blockade.** Figure 5H shows pooled values, means and SDs, with P &lt; 0.01. Several pieces can contribute to the same experiment. A donor-level interval was not reported.
+
+- Parallel conditions · cell or tissue assay · Human breast or abdominal skin obtained at surgery · Dendritic cells recovered outside skin biopsies
+- Index · Did fewer dendritic cells also leave the skin samples? · Cell or tissue assay · Movement or uptake · Skin
+- Comparison — CD112 blockade in human skin samples versus control medium or isotype control as defined in Figure 5H
+- Denominator — Five independent experiments with four to ten skin pieces per condition. The pieces are not independent people.
+- Window — 48 hours
+- Limits — Cells were counted outside the tissue. This assay cannot distinguish movement along lymphatic vessels from another route out of a cut edge.
+
+[Haghayegh Jahromi 2024](SOURCES.md#38474388) · PMID-38474388 · [PMID 38474388](https://pubmed.ncbi.nlm.nih.gov/38474388/)
+
+Article results and figures · Section 3.6 and Figure 5H, lower graph
+
+[Experimental comparison · Did fewer dendritic cells also leave the skin samples?](EXPERIMENTS.md#lymphatic-emigration)
+
+> Catalog note · The human experiments measure crossing of a lymphatic endothelial layer in Figure 4 and cell exit from skin in Figure 5. The marks above the bars in Figure 4H concern technical repeats of one experiment. The work in animals is outside this comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#lymphatic-emigration)
+
+<a id="duct-lymphocytes"></a>
+### duct-lymphocytes · Total lymphocyte count in blood
+
+**The authors reported no clear difference in the postoperative lymphocyte count between the two groups.** P > 0.05 between groups. No difference interval is given in the prose. The table values were not available for this check.
+
+- Groups as treated · treatment in clinical care · People undergoing surgery for early esophageal squamous cell carcinoma at a single hospital in China · Peripheral blood
+- Index · Did blood counts and T-cell percentages give the same answer? · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Patients reported in the thoracic duct ligation group versus patients reported in the nonligation group
+- Denominator — 64 enrolled, 60 analyzed. The Results list 28 in the ligation group and 32 in the comparison group. All percentages below use the lymphocyte population as denominator.
+- Window — First postoperative day
+- Limits — The authors describe randomization but also report exclusions based on postoperative findings and a sentence suggesting ligation in all cases. This count cannot identify the route of cell movement.
+
+[Yang 2018](SOURCES.md#30589035) · PMID-30589035 · [PMID 30589035](https://pubmed.ncbi.nlm.nih.gov/30589035/)
+
+Article results · Results accompanying Table 2, between groups, and sample collection section for timing
+
+[Experimental comparison · Did blood counts and T-cell percentages give the same answer?](EXPERIMENTS.md#duct-lymphocyte-groups)
+
+> Catalog note · The abstract calls the groups randomized. The Results describe 64 enrolled and 60 analyzed after four exclusions, including postoperative findings, and give group sizes of 28 and 32. A separate sentence describes ligation in all cases. The reported groups are kept for reading, with no credit for a controlled intervention. The estimates use the between-group text for Table 2. The table image could not be checked.
+
+[Measurement index and dictionary terms](MEASURES.md#duct-lymphocytes)
+
+<a id="duct-t-share"></a>
+### duct-t-share · CD3-positive cells among blood lymphocytes
+
+**The mean T-cell percentage was lower in the reported ligation group.** P &lt; 0.05 between groups. An absolute difference and confidence interval could not be checked.
+
+- Groups as treated · treatment in clinical care · People undergoing surgery for early esophageal squamous cell carcinoma at a single hospital in China · Peripheral blood
+- Index · Did blood counts and T-cell percentages give the same answer? · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Patients reported in the thoracic duct ligation group versus patients reported in the nonligation group
+- Denominator — 64 enrolled, 60 analyzed. The Results list 28 in the ligation group and 32 in the comparison group. All percentages below use the lymphocyte population as denominator.
+- Window — First postoperative day
+- Limits — The description of operative groups is inconsistent. A lower fraction of lymphocytes does not establish the absolute number of circulating T cells.
+
+[Yang 2018](SOURCES.md#30589035) · PMID-30589035 · [PMID 30589035](https://pubmed.ncbi.nlm.nih.gov/30589035/)
+
+Article results · Results accompanying Table 2, postoperative comparison of CD3 percentages
+
+[Experimental comparison · Did blood counts and T-cell percentages give the same answer?](EXPERIMENTS.md#duct-lymphocyte-groups)
+
+> Catalog note · The abstract calls the groups randomized. The Results describe 64 enrolled and 60 analyzed after four exclusions, including postoperative findings, and give group sizes of 28 and 32. A separate sentence describes ligation in all cases. The reported groups are kept for reading, with no credit for a controlled intervention. The estimates use the between-group text for Table 2. The table image could not be checked.
+
+[Measurement index and dictionary terms](MEASURES.md#duct-t-share)
+
+<a id="duct-cd4-share"></a>
+### duct-cd4-share · CD3-positive CD4 cells among blood lymphocytes
+
+**The reported ligation group had a lower mean percentage of CD4 T cells.** P &lt; 0.05 between groups. The size and interval of the difference could not be verified from the text.
+
+- Groups as treated · treatment in clinical care · People undergoing surgery for early esophageal squamous cell carcinoma at a single hospital in China · Peripheral blood
+- Index · Did blood counts and T-cell percentages give the same answer? · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Patients reported in the thoracic duct ligation group versus patients reported in the nonligation group
+- Denominator — 64 enrolled, 60 analyzed. The Results list 28 in the ligation group and 32 in the comparison group. All percentages below use the lymphocyte population as denominator.
+- Window — First postoperative day
+- Limits — The groups are reported inconsistently. These are fractions of all lymphocytes in the same blood comparison, not absolute CD4 counts or a separate cohort.
+
+[Yang 2018](SOURCES.md#30589035) · PMID-30589035 · [PMID 30589035](https://pubmed.ncbi.nlm.nih.gov/30589035/)
+
+Article results · Results accompanying Table 2, postoperative comparison of CD3-positive CD4 cells
+
+[Experimental comparison · Did blood counts and T-cell percentages give the same answer?](EXPERIMENTS.md#duct-lymphocyte-groups)
+
+> Catalog note · The abstract calls the groups randomized. The Results describe 64 enrolled and 60 analyzed after four exclusions, including postoperative findings, and give group sizes of 28 and 32. A separate sentence describes ligation in all cases. The reported groups are kept for reading, with no credit for a controlled intervention. The estimates use the between-group text for Table 2. The table image could not be checked.
+
+[Measurement index and dictionary terms](MEASURES.md#duct-cd4-share)
+
+<a id="duct-cd8-share"></a>
+### duct-cd8-share · CD3-positive CD8 cells among blood lymphocytes
+
+**In the same samples the mean percentage of CD8 T cells was higher in the reported ligation group.** P &lt; 0.05 between groups. The text gives no interval for the difference.
+
+- Groups as treated · treatment in clinical care · People undergoing surgery for early esophageal squamous cell carcinoma at a single hospital in China · Peripheral blood
+- Index · Did blood counts and T-cell percentages give the same answer? · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Patients reported in the thoracic duct ligation group versus patients reported in the nonligation group
+- Denominator — 64 enrolled, 60 analyzed. The Results list 28 in the ligation group and 32 in the comparison group. All percentages below use the lymphocyte population as denominator.
+- Window — First postoperative day
+- Limits — A higher percentage need not mean that CD8 cell numbers rose. The report is inconsistent about the operative groups. The paired before-and-after analysis answers a different question.
+
+[Yang 2018](SOURCES.md#30589035) · PMID-30589035 · [PMID 30589035](https://pubmed.ncbi.nlm.nih.gov/30589035/)
+
+Article results · Results accompanying Table 2, postoperative comparison of CD3-positive CD8 cells
+
+[Experimental comparison · Did blood counts and T-cell percentages give the same answer?](EXPERIMENTS.md#duct-lymphocyte-groups)
+
+> Catalog note · The abstract calls the groups randomized. The Results describe 64 enrolled and 60 analyzed after four exclusions, including postoperative findings, and give group sizes of 28 and 32. A separate sentence describes ligation in all cases. The reported groups are kept for reading, with no credit for a controlled intervention. The estimates use the between-group text for Table 2. The table image could not be checked.
+
+[Measurement index and dictionary terms](MEASURES.md#duct-cd8-share)
+
+<a id="lung-collagen-cleavage"></a>
+### lung-collagen-cleavage · Collagen cleavage rate inside phagosomes
+
+**The mean rate of collagen cleavage was lower with TGF-β. The rate is the change in relative fluorescence per minute, normalized to particle uptake.** P &lt; 0.01 by the Tukey comparison after ANOVA. The plot shows means and SDs. The authors give no numerical difference or confidence interval.
+
+- Parallel conditions · cell or tissue assay · Human lung tissue macrophages from surgical resections for lung cancer · Protein cleavage in particle-containing compartments of human lung macrophages
+- Index · How quickly did lung macrophages break down two engulfed proteins? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Macrophages exposed to TGF-β versus untreated macrophages
+- Denominator — Five donor points per condition in Figure 4D. Each point represents a person, not a particle.
+- Window — After 12 hours of exposure, during the linear part of each cleavage trace
+- Limits — This readout captures breakdown of collagen inside the cell. It cannot identify individual peptide products or say which reach the cell surface.
+
+[Fabrik 2023](SOURCES.md#36697252) · PMID-36697252 · [PMID 36697252](https://pubmed.ncbi.nlm.nih.gov/36697252/)
+
+Article results and figures · Figure 4D, filled points in the untreated and TGF-β groups, and caption
+
+[Experimental comparison · How quickly did lung macrophages break down two engulfed proteins?](EXPERIMENTS.md#lung-protein-cleavage)
+
+> Catalog note · Figure 4D and E show human lung macrophages. Panels A through C are mouse experiments. The comparison uses only the filled points for untreated cells and cells exposed to TGF-β. The albumin result in human cells in panel E differs from the mouse result in panel C.
+
+[Measurement index and dictionary terms](MEASURES.md#lung-collagen-cleavage)
+
+<a id="lung-albumin-cleavage"></a>
+### lung-albumin-cleavage · Albumin cleavage rate inside phagosomes
+
+**The mean rate of bovine serum albumin cleavage was lower with TGF-β. The rate is the change in relative fluorescence per minute, normalized to particle uptake.** P &lt; 0.01 by the Tukey comparison after ANOVA. The plot shows means and SDs. The authors give no numerical difference or confidence interval.
+
+- Parallel conditions · cell or tissue assay · Human lung tissue macrophages from surgical resections for lung cancer · Protein cleavage in particle-containing compartments of human lung macrophages
+- Index · How quickly did lung macrophages break down two engulfed proteins? · Cell or tissue assay · Cellular activity · Human cells or tissue
+- Comparison — Macrophages exposed to TGF-β versus untreated macrophages
+- Denominator — Four donor points per condition in Figure 4E. The caption does not identify overlap with the collagen panel.
+- Window — After 12 hours of exposure, during the linear part of each cleavage trace
+- Limits — Panel E shows a difference in human cells. The corresponding comparison in mouse cells in panel C is labelled nonsignificant. Absolute fluorescence rates cannot be compared across the two substrates.
+
+[Fabrik 2023](SOURCES.md#36697252) · PMID-36697252 · [PMID 36697252](https://pubmed.ncbi.nlm.nih.gov/36697252/)
+
+Article results and figures · Figure 4E, filled points in the untreated and TGF-β groups, and caption
+
+[Experimental comparison · How quickly did lung macrophages break down two engulfed proteins?](EXPERIMENTS.md#lung-protein-cleavage)
+
+> Catalog note · Figure 4D and E show human lung macrophages. Panels A through C are mouse experiments. The comparison uses only the filled points for untreated cells and cells exposed to TGF-β. The albumin result in human cells in panel E differs from the mouse result in panel C.
+
+[Measurement index and dictionary terms](MEASURES.md#lung-albumin-cleavage)
+
+<a id="node-class-lower-3"></a>
+### node-class-lower-3 · Week 3, lower dose group with detectable VRC01-class IgG germinal center B cells
+
+**6 of 16 (37.5%) versus 0 of 6 (0%). The difference from placebo was unclear.** 95% Wilson intervals were 18.5% to 61.4% and 0% to 39.0%. Two-sided Barnard test P = 0.0992 for this dose versus placebo. The table reports several comparisons. The direct comparison of dose groups was inconclusive (P = 0.2269).
+
+- Randomized groups · vaccine probe · Adult volunteers in G001 with an evaluable sample from a draining lymph node. Assignment to vaccine or placebo was randomized within each cohort. · IgG germinal center B cells from axillary lymph node aspirates
+- Index · How often did a specific B-cell receptor class appear in germinal centers? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — The lower dose vaccine group versus the pooled placebo group at the same visit
+- Denominator — 16 evaluable participants in the lower dose group and six in the pooled placebo group at week 3. Both dose comparisons use the same six controls at this visit. The trial enrolled 18 per active cohort and 12 placebo recipients.
+- Window — Week 3 (V05)
+- Limits — The authors counted a missing class assignment in a sample containing epitope-specific cells as zero. Several lineages share this receptor class. Detection cannot distinguish selective survival from recruitment, expansion or sampling.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2C, node panel, and Table S39 (B cell Report Table 47), V05, lower dose versus placebo
+
+[Experimental comparison · How often did a specific B-cell receptor class appear in germinal centers?](EXPERIMENTS.md#node-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S39, authors’ table 47 with visit counts, Wilson intervals and tests · vaccine-class-memory, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-47.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-class-lower-3)
+
+<a id="node-class-higher-3"></a>
+### node-class-higher-3 · Week 3, higher dose group with detectable VRC01-class IgG germinal center B cells
+
+**10 of 16 (62.5%) versus 0 of 6 (0%). Detection was more frequent in this vaccine group than in the placebo group.** 95% Wilson intervals were 38.6% to 81.5% and 0% to 39.0%. Two-sided Barnard test P = 0.0092 for this dose versus placebo. The table reports several comparisons. The direct comparison of dose groups was inconclusive (P = 0.2269).
+
+- Randomized groups · vaccine probe · Adult volunteers in G001 with an evaluable sample from a draining lymph node. Assignment to vaccine or placebo was randomized within each cohort. · IgG germinal center B cells from axillary lymph node aspirates
+- Index · How often did a specific B-cell receptor class appear in germinal centers? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — The higher dose vaccine group versus the pooled placebo group at the same visit
+- Denominator — 16 evaluable participants in the higher dose group and six in the pooled placebo group at week 3. Both dose comparisons use the same six controls at this visit. The trial enrolled 18 per active cohort and 12 placebo recipients.
+- Window — Week 3 (V05)
+- Limits — The authors counted a missing class assignment in a sample containing epitope-specific cells as zero. Several lineages share this receptor class. Detection cannot distinguish selective survival from recruitment, expansion or sampling.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2C, node panel, and Table S39 (B cell Report Table 47), V05, higher dose versus placebo
+
+[Experimental comparison · How often did a specific B-cell receptor class appear in germinal centers?](EXPERIMENTS.md#node-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S39, authors’ table 47 with visit counts, Wilson intervals and tests · vaccine-class-memory, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-47.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-class-higher-3)
+
+<a id="node-class-lower-11"></a>
+### node-class-lower-11 · Week 11, lower dose group with detectable VRC01-class IgG germinal center B cells
+
+**3 of 14 (21.4%) versus 0 of 6 (0%). The difference from placebo was unclear.** 95% Wilson intervals were 7.6% to 47.6% and 0% to 39.0%. Two-sided Barnard test P = 0.2888 for this dose versus placebo. The table reports several comparisons. The direct comparison of dose groups was inconclusive (P = 0.0640).
+
+- Randomized groups · vaccine probe · Adult volunteers in G001 with an evaluable sample from a draining lymph node. Assignment to vaccine or placebo was randomized within each cohort. · IgG germinal center B cells from axillary lymph node aspirates
+- Index · How often did a specific B-cell receptor class appear in germinal centers? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — The lower dose vaccine group versus the pooled placebo group at the same visit
+- Denominator — 14 evaluable participants in the lower dose group and six in the pooled placebo group at week 11. Both dose comparisons use the same six controls at this visit. The trial enrolled 18 per active cohort and 12 placebo recipients.
+- Window — Week 11 (V09)
+- Limits — Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. Missing class calls in epitope-positive samples count as zero.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2C, node panel, and Table S39 (B cell Report Table 47), V09, lower dose versus placebo
+
+[Experimental comparison · How often did a specific B-cell receptor class appear in germinal centers?](EXPERIMENTS.md#node-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S39, authors’ table 47 with visit counts, Wilson intervals and tests · vaccine-class-memory, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-47.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-class-lower-11)
+
+<a id="node-class-higher-11"></a>
+### node-class-higher-11 · Week 11, higher dose group with detectable VRC01-class IgG germinal center B cells
+
+**8 of 14 (57.1%) versus 0 of 6 (0%). Detection was more frequent in this vaccine group than in the placebo group.** 95% Wilson intervals were 32.6% to 78.6% and 0% to 39.0%. Two-sided Barnard test P = 0.0182 for this dose versus placebo. The table reports several comparisons. The direct comparison of dose groups was inconclusive (P = 0.0640).
+
+- Randomized groups · vaccine probe · Adult volunteers in G001 with an evaluable sample from a draining lymph node. Assignment to vaccine or placebo was randomized within each cohort. · IgG germinal center B cells from axillary lymph node aspirates
+- Index · How often did a specific B-cell receptor class appear in germinal centers? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — The higher dose vaccine group versus the pooled placebo group at the same visit
+- Denominator — 14 evaluable participants in the higher dose group and six in the pooled placebo group at week 11. Both dose comparisons use the same six controls at this visit. The trial enrolled 18 per active cohort and 12 placebo recipients.
+- Window — Week 11 (V09)
+- Limits — Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. Missing class calls in epitope-positive samples count as zero.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2C, node panel, and Table S39 (B cell Report Table 47), V09, higher dose versus placebo
+
+[Experimental comparison · How often did a specific B-cell receptor class appear in germinal centers?](EXPERIMENTS.md#node-receptor-class)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S39, authors’ table 47 with visit counts, Wilson intervals and tests · vaccine-class-memory, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-47.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-class-higher-11)
+
+<a id="node-share-first"></a>
+### node-share-first · Week 3 receptor-class fraction among IgG germinal center B cells
+
+**The median was 3.49% (range 2.29% to 9.51%) in the lower dose group and 3.05% (0.29% to 12.09%) in the higher dose group.** P = 0.7128 by the two-sided Wilcoxon rank-sum test. The ranges are observed minima and maxima.
+
+- Sample groups · vaccine probe · G001 vaccine recipients with VRC01-class cells detectable in germinal center samples at the specified visit · IgG germinal center B cells from axillary lymph node aspirates
+- Index · Among people with detectable cells, what share of the sample met the receptor criteria? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — Lower dose cohort with detectable cells versus higher dose cohort with detectable cells
+- Denominator — Six participants from the lower dose cohort and ten from the higher dose cohort. Within each participant the denominator was sampled IgG germinal center B cells.
+- Window — Week 3 (V05)
+- Limits — Only visits with detectable cells of the receptor class in the sampled node contributed. The subsets were selected after vaccination, so a comparison of these medians cannot estimate a dose effect among everyone assigned.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2B, node panel, and Table S41 (B cell Report Table 49), V05
+
+[Experimental comparison · Among people with detectable cells, what share of the sample met the receptor criteria?](EXPERIMENTS.md#node-class-share)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S41, authors’ table 49 with dose comparisons restricted to responders · node-share-first, node-share-second](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-49.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-share-first)
+
+<a id="node-share-second"></a>
+### node-share-second · Week 11 receptor-class fraction among IgG germinal center B cells
+
+**The median was 3.99% (range 0.04% to 8.72%) in the lower dose group and 0.73% (0.04% to 2.13%) in the higher dose group.** P = 0.4970 by the two-sided Wilcoxon rank-sum test. The ranges are observed minima and maxima.
+
+- Sample groups · vaccine probe · G001 vaccine recipients with VRC01-class cells detectable in germinal center samples at the specified visit · IgG germinal center B cells from axillary lymph node aspirates
+- Index · Among people with detectable cells, what share of the sample met the receptor criteria? · Vaccine probe · Clonal composition · Lymph node
+- Comparison — Lower dose cohort with detectable cells versus higher dose cohort with detectable cells
+- Denominator — Three participants from the lower dose cohort and eight from the higher dose cohort. Within each participant the denominator was sampled IgG germinal center B cells.
+- Window — Week 11 (V09)
+- Limits — Only visits with detectable cells of the receptor class in the sampled node contributed. The subsets were selected after vaccination, so a comparison of these medians cannot estimate a dose effect among everyone assigned. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts.
+
+[Leggat 2022](SOURCES.md#36454825) · IAVI-G001 · [PMID 36454825](https://pubmed.ncbi.nlm.nih.gov/36454825/)
+
+Article results and figures · Figure 2B, node panel, and Table S41 (B cell Report Table 49), V09
+
+[Experimental comparison · Among people with detectable cells, what share of the sample met the receptor criteria?](EXPERIMENTS.md#node-class-share)
+
+> Catalog note · The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.
+
+> Checked against · [Main article, including the response and lineage analyses · vaccine-class-memory, vaccine-class-effector, recruited-lineages, node-receptor-diversity, affinity-reference, node-class-lower-3, node-class-higher-3, node-class-lower-11, node-class-higher-11, node-share-first, node-share-second](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/#S7) · [Table S41, authors’ table 49 with dose comparisons restricted to responders · node-share-first, node-share-second](https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/tables/input/individual_tables/bcell-tab-49.tex)
+
+[Measurement index and dictionary terms](MEASURES.md#node-share-second)
+
+<a id="colon-gap-control"></a>
+### colon-gap-control · Non-inflamed sites, fraction of the gap closed
+
+**At 72 hours the layer from non-inflamed tissue closed about 90% of the gap with the mixture versus about 20% with medium alone.** Approximate means read from the graph. Bars show SEM. The authors mark P &lt; 0.001 at 72 hours after Bonferroni adjustment.
+
+- Parallel conditions · cell or tissue assay · Human fibroblasts from inflamed and non-inflamed colon biopsies in inflammatory bowel disease · Primary colon fibroblasts in culture
+- Index · Did factors released after dying cells were cleared affect closure of a gap? · Cell or tissue assay · Cellular activity · Intestine
+- Comparison — Factors released by human macrophages after they engulfed dying cells versus culture medium alone for cells from the same tissue category
+- Denominator — Panel G shows an example from three independent experiments. The caption gives no count of individual donors for this panel. Closure is relative to the starting gap in the cell layer.
+- Window — Through 72 hours
+- Limits — The comparison tested a mixture against medium. It cannot isolate the contribution of engulfment. Narrowing of a gap in a layer of fibroblasts cannot establish resolution of inflammation in a patient.
+
+[Martin-Rodriguez 2021](SOURCES.md#35003066) · PMID-35003066 · [PMID 35003066](https://pubmed.ncbi.nlm.nih.gov/35003066/)
+
+Article results and figures · Figure 3G, filled and open black circles at 72 hours, and section 3.3
+
+[Experimental comparison · Did factors released after dying cells were cleared affect closure of a gap?](EXPERIMENTS.md#fibroblast-repair)
+
+> Catalog note · The human results are confined here to Figure 3G. The related epithelial cell experiments used a mouse cell line. The participants contributed colon tissue from inflamed or non-inflamed sites. These groups are not cases versus healthy controls.
+
+[Measurement index and dictionary terms](MEASURES.md#colon-gap-control)
+
+<a id="colon-gap-inflamed"></a>
+### colon-gap-inflamed · Inflamed sites, fraction of the gap closed
+
+**At 72 hours the layer from inflamed tissue closed about 55% of the gap with the mixture versus about 30% with medium alone.** Approximate means read from the graph. Bars show SEM. The authors mark P &lt; 0.05 at 72 hours after Bonferroni adjustment.
+
+- Parallel conditions · cell or tissue assay · Human fibroblasts from inflamed and non-inflamed colon biopsies in inflammatory bowel disease · Primary colon fibroblasts in culture
+- Index · Did factors released after dying cells were cleared affect closure of a gap? · Cell or tissue assay · Cellular activity · Intestine
+- Comparison — Factors released by human macrophages after they engulfed dying cells versus culture medium alone for cells from the same tissue category
+- Denominator — Panel G shows an example from three independent experiments. The caption gives no count of individual donors for this panel. Closure is relative to the starting gap in the cell layer.
+- Window — Through 72 hours
+- Limits — The comparison tested a mixture against medium. It cannot isolate the contribution of engulfment. Narrowing of a gap in a layer of fibroblasts cannot establish resolution of inflammation in a patient. The two comparisons against medium do not test a difference between tissue types.
+
+[Martin-Rodriguez 2021](SOURCES.md#35003066) · PMID-35003066 · [PMID 35003066](https://pubmed.ncbi.nlm.nih.gov/35003066/)
+
+Article results and figures · Figure 3G, green squares at 72 hours, and section 3.3
+
+[Experimental comparison · Did factors released after dying cells were cleared affect closure of a gap?](EXPERIMENTS.md#fibroblast-repair)
+
+> Catalog note · The human results are confined here to Figure 3G. The related epithelial cell experiments used a mouse cell line. The participants contributed colon tissue from inflamed or non-inflamed sites. These groups are not cases versus healthy controls.
+
+[Measurement index and dictionary terms](MEASURES.md#colon-gap-inflamed)
+
+<a id="thymus-pc-survival"></a>
+### thymus-pc-survival · Surviving plasma cells relative to the same donor’s control
+
+**Plasma cells were almost undetectable in the exposed cultures from all six donors. Untreated counts for these donors ranged from a mean of 61 to 236 cells per well.** The authors report P &lt; 0.001. The points are wells and the horizontal bars are medians. Wells from a single donor are not independent people.
+
+- Parallel conditions · cell or tissue assay · People with early-onset myasthenia gravis who provided thymus tissue at surgery · Primary thymus cell cultures containing antibody-secreting plasma cells
+- Index · Did production of a specific antibody persist when plasma cell numbers fell? · Cell or tissue assay · Cellular activity · Thymus
+- Comparison — Bortezomib exposure in the human cell comparison versus no study drug in control cultures from the same donors
+- Denominator — Six donors, with three wells per donor and condition in Figure 2B.
+- Window — Day 14 of culture
+- Limits — The count includes cells of different specificities. The study used sustained secretion and survival in culture as evidence for a long-lived population. The cultures contained other cells. Neither an individual cell’s lifespan nor how long antibody persisted in blood was measured.
+
+[Gomez 2014](SOURCES.md#24973445) · GOMEZ-THYMUS · [PMID 24973445](https://pubmed.ncbi.nlm.nih.gov/24973445/)
+
+Article results and figures · Figure 2B and its caption, Table 2 non-irradiated cultures and results on plasma cell numbers
+
+[Experimental comparison · Did production of a specific antibody persist when plasma cell numbers fell?](EXPERIMENTS.md#thymus-antibody-output)
+
+> Catalog note · The cell count and antibody panels cover different samples. The Figure 2D legend and Table 2 place the receptor antibody readout on day 11. The results paragraph groups it with IgG on day 14. Table 1 of Gomez et al. and supplementary Table S1 of Mané-Damas et al. (PMID 40443673) match for all five donors in the later report. The later analysis refers to the earlier cultures. The later five donors match MG-4, MG-5, MG-7, MG-8 and MG-10 in the earlier report. Three contributed to its plasma-cell counts in Figure 2B. None contributed to its three-donor secretion series in Figure 2C. All five appear in its broader day 11 antibody table.
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-pc-survival)
+
+<a id="thymus-specific-output"></a>
+### thymus-specific-output · Continued secretion of autoantibody against the acetylcholine receptor
+
+**Antibody production declined to near zero with bortezomib as secretion continued in controls. In the three donors in the time series, control rates at day 11 averaged 2.8, 1.2 and 1.3 nanomoles per liter per day, respectively.** The report gives P &lt; 0.001 for the decline in the time series. The authors show standard errors without a numerical interval for the difference. The three control values are donor means.
+
+- Parallel conditions · cell or tissue assay · People with early-onset myasthenia gravis who provided thymus tissue at surgery · Primary thymus cell cultures containing antibody-secreting plasma cells
+- Index · Did production of a specific antibody persist when plasma cell numbers fell? · Cell or tissue assay · Antibody amount or binding · Thymus
+- Comparison — Bortezomib exposure in the human cell comparison versus no study drug in control cultures from the same donors
+- Denominator — Three donors in the time series, with four wells per donor and condition. The separate day 11 cross-section in panel D has additional donors.
+- Window — Time series through day 11 of culture
+- Limits — The caption excludes day 14 from the time series because measurements from different runs could not be compared. The results paragraph also mentions day 14. The table and panel labels support day 11. The study used sustained secretion and survival in culture as evidence for a long-lived population. The cultures contained other cells. Neither an individual cell’s lifespan nor how long antibody persisted in blood was measured.
+
+[Gomez 2014](SOURCES.md#24973445) · GOMEZ-THYMUS · [PMID 24973445](https://pubmed.ncbi.nlm.nih.gov/24973445/)
+
+Article results and figures · Figure 2C and legend, Table 2 anti-AChR column for MG-1 to MG-3, and results on spontaneous secretion
+
+[Experimental comparison · Did production of a specific antibody persist when plasma cell numbers fell?](EXPERIMENTS.md#thymus-antibody-output)
+
+> Catalog note · The cell count and antibody panels cover different samples. The Figure 2D legend and Table 2 place the receptor antibody readout on day 11. The results paragraph groups it with IgG on day 14. Table 1 of Gomez et al. and supplementary Table S1 of Mané-Damas et al. (PMID 40443673) match for all five donors in the later report. The later analysis refers to the earlier cultures. The later five donors match MG-4, MG-5, MG-7, MG-8 and MG-10 in the earlier report. Three contributed to its plasma-cell counts in Figure 2B. None contributed to its three-donor secretion series in Figure 2C. All five appear in its broader day 11 antibody table.
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-specific-output)
+
+<a id="thymus-ixazomib"></a>
+### thymus-ixazomib · Ixazomib and continuing acetylcholine receptor autoantibody secretion
+
+**Production fell across the tested range, reaching near zero relative to the corresponding untreated samples.** Figure 1C marks P &lt; 0.0001 across the indicated ixazomib comparison, with substantial differences between donors. No confidence interval is given for the change.
+
+- Parallel conditions · cell or tissue assay · People with early-onset myasthenia gravis who provided thymus tissue at surgery · Primary thymus cell cultures containing antibody-secreting plasma cells
+- Index · Did the antibody result depend on which treatment was compared? · Cell or tissue assay · Antibody amount or binding · Thymus
+- Comparison — Ixazomib conditions versus corresponding untreated cultures
+- Denominator — Five donors with three wells per condition averaged within each donor. All five appear in the earlier report. Three contributed to its plasma-cell counts and none to its three-donor secretion time course.
+- Window — Days 12 to 15 of culture
+- Limits — The report followed a specific antibody released by cells from five previously studied donors. Measurements over days in culture cannot predict antibody duration in the circulation or clinical benefit.
+
+[Mané-Damas 2025](SOURCES.md#40443673) · GOMEZ-THYMUS · [PMID 40443673](https://pubmed.ncbi.nlm.nih.gov/40443673/)
+
+Article results and figures · Figure 1C, left panel and caption, and human results on antibody production
+
+[Experimental comparison · Did the antibody result depend on which treatment was compared?](EXPERIMENTS.md#thymus-secretion-series)
+
+> Catalog note · Only the human tissue results in Figure 1 are used. Panel A has control cell counts for three of the five donors. The animal experiments are separate. Table 1 of Gomez et al. and supplementary Table S1 of Mané-Damas et al. (PMID 40443673) match for all five donors in the later report. The later analysis refers to the earlier cultures. The later five donors match MG-4, MG-5, MG-7, MG-8 and MG-10 in the earlier report. Three contributed to its plasma-cell counts in Figure 2B. None contributed to its three-donor secretion series in Figure 2C. All five appear in its broader day 11 antibody table.
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-ixazomib)
+
+<a id="thymus-dexamethasone"></a>
+### thymus-dexamethasone · Dexamethasone and continuing acetylcholine receptor autoantibody secretion
+
+**The authors reported no clear change in production across the dexamethasone conditions.** No exact P value or difference interval is supplied here. Individual donor results vary. This small comparison cannot establish equivalence.
+
+- Parallel conditions · cell or tissue assay · People with early-onset myasthenia gravis who provided thymus tissue at surgery · Primary thymus cell cultures containing antibody-secreting plasma cells
+- Index · Did the antibody result depend on which treatment was compared? · Cell or tissue assay · Antibody amount or binding · Thymus
+- Comparison — Dexamethasone conditions versus corresponding untreated cultures
+- Denominator — Five donors with three wells per condition averaged within each donor. All five appear in the earlier report. Three contributed to its plasma-cell counts and none to its three-donor secretion time course.
+- Window — Days 12 to 15 of culture
+- Limits — The report followed a specific antibody released by cells from five previously studied donors. Measurements over days in culture cannot predict antibody duration in the circulation or clinical benefit.
+
+[Mané-Damas 2025](SOURCES.md#40443673) · GOMEZ-THYMUS · [PMID 40443673](https://pubmed.ncbi.nlm.nih.gov/40443673/)
+
+Article results and figures · Figure 1C, right panel and caption, and human results on antibody production
+
+[Experimental comparison · Did the antibody result depend on which treatment was compared?](EXPERIMENTS.md#thymus-secretion-series)
+
+> Catalog note · Only the human tissue results in Figure 1 are used. Panel A has control cell counts for three of the five donors. The animal experiments are separate. Table 1 of Gomez et al. and supplementary Table S1 of Mané-Damas et al. (PMID 40443673) match for all five donors in the later report. The later analysis refers to the earlier cultures. The later five donors match MG-4, MG-5, MG-7, MG-8 and MG-10 in the earlier report. Three contributed to its plasma-cell counts in Figure 2B. None contributed to its three-donor secretion series in Figure 2C. All five appear in its broader day 11 antibody table.
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-dexamethasone)
+
+<a id="pet-fever"></a>
+### pet-fever · Reported fever by three hours with concurrent study of regional blood flow
+
+**The authors reported fever after the inflammatory stimulus and no fever with saline. They also described increased blood flow in several brain regions including the hypothalamus.** Abstract only. No numerical change, temperature threshold, confidence interval or test for the fever contrast is supplied. The report describes blinding and a placebo without specifying allocation or whether each person received both conditions.
+
+- Placebo control · physiology or tracer study · Healthy men aged 20 to 40 in the human part of a double-blind study · Body temperature with regional brain blood flow assessed by PET
+- Index · Was fever reported during a placebo-controlled brain imaging study? · Physiology or tracer study · Organ function · Multiple sites
+- Comparison — Experimental inflammatory stimulus versus saline placebo
+- Denominator — Ten volunteers in the imaging study. The abstract gives no group sizes, individual counts with fever or number of usable scans.
+- Window — Fever reported by three hours
+- Limits — The abstract reports no detectable biological change or symptoms at 30 minutes, yet it describes regional imaging findings. It gives no separate hypothalamic estimate against saline or individual link to temperature. The numerical metabolic results concern rats.
+
+[Pelton 2004](SOURCES.md#pii-s0197458004817810) · PELTON-P4-223 · [PII-S0197458004817810](https://linkinghub.elsevier.com/retrieve/pii/S0197458004817810)
+
+Abstract · Pelton et al., abstract P4-223, continuation at the top left of p. S539. Human experiment 2 and the fever comparison in Results.
+
+[Experimental comparison · Was fever reported during a placebo-controlled brain imaging study?](EXPERIMENTS.md#fever-with-imaging)
+
+> Catalog note · Abstract P4-223 spans pages S538 and S539 of volume 25. Read the continuation at the upper left of page S539. Experiment 2 describes the human PET study. The numerical changes in brain metabolism are from rats in experiment 1. The archived page also includes other abstracts. The DOI here identifies P4-223.
+
+[Measurement index and dictionary terms](MEASURES.md#pet-fever)
+
+<a id="baff-earliest"></a>
+### baff-earliest · T1 transitional B cells surviving in culture
+
+**About 15% survived in the BAFF condition versus about 35% in medium alone in the illustrated control sample.** The figure gives no interval or test for this pair of bars. Its asterisk concerns a different comparison after rituximab.
+
+- Parallel conditions · cell or tissue assay · Blood B cells from the control example in Figure 7C. Samples after rituximab are displayed separately. · Transitional B cells assessed outside the body
+- Index · Is the survival response the same at each transitional stage? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Condition labelled BAFF versus medium in the control panel
+- Denominator — The percentage of viable cells within the T1 subset. The figure is representative of at least three independent experiments. The donor count is not given for this contrast.
+- Window — The Figure 7C caption gives 2.5 days. The text rounds or reports it as three days.
+- Limits — The authors describe an overall survival benefit, particularly in later cells. The open T1 bars point in the opposite direction in this example. This cannot establish a harmful effect of BAFF by itself.
+
+[Palanichamy 2009](SOURCES.md#19414749) · PMID-19414749 · [PMID 19414749](https://pubmed.ncbi.nlm.nih.gov/19414749/)
+
+Article results and figures · Figure 7C, control cluster, open T1 bars for BAFF and medium. Results on survival and Figure 7 caption.
+
+[Experimental comparison · Is the survival response the same at each transitional stage?](EXPERIMENTS.md#baff-survival)
+
+> Catalog note · Figure 7C labels the last population N/T3, combining naive and late transitional cells. Its caption gives 2.5 days while the results say three days. The arms include additional stimulation. Figure 8 follows a different sorted-cell comparison.
+
+[Measurement index and dictionary terms](MEASURES.md#baff-earliest)
+
+<a id="baff-day-one"></a>
+### baff-day-one · Early transitional B-cell viability at 24 hours
+
+**The authors found no clear survival difference in T1 B cells at 24 hours. They describe modest changes by day three.** The figure gives means and SEM. No exact P value or difference interval is reported for this first-day pair.
+
+- Parallel conditions · cell or tissue assay · Healthy adult donors of human peripheral blood · Sorted T1 B cells from peripheral blood
+- Index · Did BAFF alone improve short-term survival of early transitional B cells? · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Soluble BAFF alone versus medium alone
+- Denominator — At least four independent experiments. The denominator for viability is the T1 cell population assessed in each condition. The caption does not give a separate count of donors.
+- Window — 24 hours
+- Limits — The cells were sorted before the comparison. Other studies included additional signals or used different gates. Survival does not establish maturation.
+
+[Sims 2005](SOURCES.md#15701725) · PMID-15701725 · [PMID 15701725](https://pubmed.ncbi.nlm.nih.gov/15701725/)
+
+Article results and figures · Figure 6C, 24-hour T1 comparison, and Results on improving T1 survival
+
+[Experimental comparison · Did BAFF alone improve short-term survival of early transitional B cells?](EXPERIMENTS.md#early-baff-viability)
+
+> Catalog note · Figure 6C separates the soluble BAFF comparison from the mouse stromal condition. Only the human B-cell comparison with medium is used here. The time points and cell group definitions matter.
+
+[Measurement index and dictionary terms](MEASURES.md#baff-day-one)
+
+<a id="haldar-blood"></a>
+### haldar-blood · Blood eosinophil count relative to baseline
+
+**Geometric mean counts fell by factors of 6.6 and 1.1, respectively. The authors report a 6.1-fold greater reduction with mepolizumab.** 95% CI for the ratio of changes 4.1 to 8.9, P &lt; 0.001. Each within-group factor is rounded.
+
+- Randomized groups · assigned treatment or comparison · Adults with refractory eosinophilic asthma and recurrent severe exacerbations in a randomized trial in Leicester · Blood counts and sputum cell percentages
+- Index · How did eosinophils change in blood and sputum in refractory asthma? · Assigned treatment or comparison · Cell abundance · Blood with paired assessment
+- Comparison — IL-5 blockade with mepolizumab versus placebo in refractory asthma
+- Denominator — The modified intention-to-treat population included 29 people given mepolizumab and 32 given placebo. Repeated visits do not add participants.
+- Window — Change from baseline to the average during 50 weeks of treatment
+- Limits — A lower count cannot distinguish altered cell production, survival or trafficking. This trial selected people with recurrent exacerbations.
+
+[Haldar 2009](SOURCES.md#19264686) · ISRCTN75169762 · [PMID 19264686](https://pubmed.ncbi.nlm.nih.gov/19264686/)
+
+Article results and figures · Table 1, Figure 3A and Results under Inflammatory Markers, first paragraph
+
+[Experimental comparison · How did eosinophils change in blood and sputum in refractory asthma?](EXPERIMENTS.md#il5-asthma-trial)
+
+> [Source notice](https://doi.org/10.1056/NEJMx110005) · The 2011 correction changes the sputum neutrophil P value to 0.22 and the reference to Figure 3B. It leaves the eosinophil comparisons in Figure 3A unchanged.
+
+> Catalog note · The eosinophil comparisons are ratios of changes from baseline. The correction applies to a different cell count and its figure reference. The earlier mild-asthma study recruited a different population.
+
+[Measurement index and dictionary terms](MEASURES.md#haldar-blood)
+
+<a id="haldar-sputum"></a>
+### haldar-sputum · Sputum eosinophil percentage relative to baseline
+
+**The geometric mean sputum measure fell by factors of 7.1 and 1.9, respectively. The reduction was 3.7-fold greater with mepolizumab.** 95% CI for the ratio of changes 1.6 to 8.4, P = 0.002. The published correction concerns the separate neutrophil outcome.
+
+- Randomized groups · assigned treatment or comparison · Adults with refractory eosinophilic asthma and recurrent severe exacerbations in a randomized trial in Leicester · Blood counts and sputum cell percentages
+- Index · How did eosinophils change in blood and sputum in refractory asthma? · Assigned treatment or comparison · Cell abundance · Blood with paired assessment
+- Comparison — IL-5 blockade with mepolizumab versus placebo in refractory asthma
+- Denominator — The modified intention-to-treat population included 29 people given mepolizumab and 32 given placebo. Repeated visits do not add participants. Eosinophils could be assessed in sputum at 90% of visits.
+- Window — Change from baseline to the average during 50 weeks of treatment
+- Limits — The denominator is cells in evaluable sputum samples. The percentage is distinct from eosinophils per volume of blood or per area of airway tissue.
+
+[Haldar 2009](SOURCES.md#19264686) · ISRCTN75169762 · [PMID 19264686](https://pubmed.ncbi.nlm.nih.gov/19264686/)
+
+Article results and figures · Table 1 for the sputum unit, Figure 3A and Results under Inflammatory Markers, first paragraph
+
+[Experimental comparison · How did eosinophils change in blood and sputum in refractory asthma?](EXPERIMENTS.md#il5-asthma-trial)
+
+> [Source notice](https://doi.org/10.1056/NEJMx110005) · The 2011 correction changes the sputum neutrophil P value to 0.22 and the reference to Figure 3B. It leaves the eosinophil comparisons in Figure 3A unchanged.
+
+> Catalog note · The eosinophil comparisons are ratios of changes from baseline. The correction applies to a different cell count and its figure reference. The earlier mild-asthma study recruited a different population.
+
+[Measurement index and dictionary terms](MEASURES.md#haldar-sputum)
+
+<a id="nasal-apoptotic"></a>
+### nasal-apoptotic · Apoptotic eosinophils in nasal tissue during early resolution
+
+**No apoptotic eosinophils were detected in either group.** The authors give no detection limit or interval for this result. An undetected cell type could have been present earlier or removed too rapidly to observe.
+
+- Randomized groups · noninfectious challenge · Adults aged 20 to 41 with seasonal allergic rhinitis during a pollen study outside the pollen season · Nasal mucosal biopsies collected only at the end of a randomized crossover study
+- Index · Were dying eosinophils detectable as nasal inflammation subsided? · Noninfectious challenge · Cell state or expression · Airway
+- Comparison — Nasal budesonide in the second period versus nasal placebo in the second period
+- Denominator — Twenty-one participants, ten receiving budesonide and eleven receiving placebo in period two. Each provided two biopsies at a single visit. The unit of comparison is the person.
+- Window — Day 10 of the second period, three days after the last pollen exposure. Treatment began while exposure was ongoing.
+- Limits — The authors required both eosinophil staining and signs of programmed cell death. The decrease in Figure 3A concerns all apoptotic cells, regardless of cell type. Uptake by phagocytes and the time to recovery were not measured.
+
+[Uller 2010](SOURCES.md#20459697) · PMID-20459697 · [PMID 20459697](https://pubmed.ncbi.nlm.nih.gov/20459697/)
+
+Article results and figures · Results, Apoptosis and proliferation, last sentence. Methods, identification of apoptotic eosinophils. Study design, parallel biopsy groups in period two.
+
+[Experimental comparison · Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
+
+> Catalog note · Nasal biopsies were obtained only at the end of the second treatment period. The comparison in tissue is between randomized groups, even though participants crossed over for other outcomes. The Results text reports the eosinophil-specific finding. Figure 3A counts apoptotic cells of all types.
+
+[Measurement index and dictionary terms](MEASURES.md#nasal-apoptotic)
+
+<a id="nasal-tissue-total"></a>
+### nasal-tissue-total · Eosinophil density across the nasal biopsy
+
+**Approximately 14 versus 42 eosinophils per square millimeter with budesonide and placebo, respectively.** Figure 2A marks P &lt; 0.01. The graph shows means and standard errors. Values are approximate readings from the bars. No interval for the difference is given.
+
+- Randomized groups · noninfectious challenge · Adults aged 20 to 41 with seasonal allergic rhinitis during a pollen study outside the pollen season · Nasal mucosal biopsies collected only at the end of a randomized crossover study
+- Index · Were dying eosinophils detectable as nasal inflammation subsided? · Noninfectious challenge · Cell abundance · Airway
+- Comparison — Nasal budesonide in the second period versus nasal placebo in the second period
+- Denominator — Twenty-one participants, ten receiving budesonide and eleven receiving placebo in period two. Each provided two biopsies at a single visit. The unit of comparison is the person.
+- Window — Day 10 of the second period, three days after the last pollen exposure. Treatment began while exposure was ongoing.
+- Limits — The count is a density in sections of nasal tissue. At a single visit, reduced recruitment can look like increased removal. Symptoms at this visit did not clearly differ.
+
+[Uller 2010](SOURCES.md#20459697) · PMID-20459697 · [PMID 20459697](https://pubmed.ncbi.nlm.nih.gov/20459697/)
+
+Article results and figures · Figure 2A, airway tissue eosinophilia. Table 1 for symptoms in the parallel groups.
+
+[Experimental comparison · Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
+
+> Catalog note · Nasal biopsies were obtained only at the end of the second treatment period. The comparison in tissue is between randomized groups, even though participants crossed over for other outcomes. The Results text reports the eosinophil-specific finding. Figure 3A counts apoptotic cells of all types.
+
+[Measurement index and dictionary terms](MEASURES.md#nasal-tissue-total)
+
+<a id="nasal-tissue-lining"></a>
+### nasal-tissue-lining · Eosinophils along the epithelial lining
+
+**About 0.5 versus 0.8 eosinophils per 0.1 mm on the plotted axis. The difference was unclear.** The authors report no significant difference. The graph shows means and standard errors. Values are approximate readings from the bars. No interval for the difference is given.
+
+- Randomized groups · noninfectious challenge · Adults aged 20 to 41 with seasonal allergic rhinitis during a pollen study outside the pollen season · Nasal mucosal biopsies collected only at the end of a randomized crossover study
+- Index · Were dying eosinophils detectable as nasal inflammation subsided? · Noninfectious challenge · Cell abundance · Airway
+- Comparison — Nasal budesonide in the second period versus nasal placebo in the second period
+- Denominator — Twenty-one participants, ten receiving budesonide and eleven receiving placebo in period two. Each provided two biopsies at a single visit. The unit of comparison is the person.
+- Window — Day 10 of the second period, three days after the last pollen exposure. Treatment began while exposure was ongoing.
+- Limits — Figure 2B gives a length without naming the structure measured. The methods give a tissue area of 0.1 mm². The unit remains unresolved. The counts cannot be combined with those from the deeper layer.
+
+[Uller 2010](SOURCES.md#20459697) · PMID-20459697 · [PMID 20459697](https://pubmed.ncbi.nlm.nih.gov/20459697/)
+
+Article results and figures · Figure 2B axis and caption, Results on airway tissue eosinophilia and methods on eosinophil identification.
+
+[Experimental comparison · Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
+
+> Catalog note · Nasal biopsies were obtained only at the end of the second treatment period. The comparison in tissue is between randomized groups, even though participants crossed over for other outcomes. The Results text reports the eosinophil-specific finding. Figure 3A counts apoptotic cells of all types.
+
+[Measurement index and dictionary terms](MEASURES.md#nasal-tissue-lining)
+
+<a id="nasal-tissue-below"></a>
+### nasal-tissue-below · Eosinophils below the nasal epithelium
+
+**Approximately 46 versus 138 eosinophils per square millimeter in the lamina propria.** Figure 2C marks P &lt; 0.05. The graph shows means and standard errors. Values are approximate readings from the bars. No interval for the difference is given.
+
+- Randomized groups · noninfectious challenge · Adults aged 20 to 41 with seasonal allergic rhinitis during a pollen study outside the pollen season · Nasal mucosal biopsies collected only at the end of a randomized crossover study
+- Index · Were dying eosinophils detectable as nasal inflammation subsided? · Noninfectious challenge · Cell abundance · Airway
+- Comparison — Nasal budesonide in the second period versus nasal placebo in the second period
+- Denominator — Twenty-one participants, ten receiving budesonide and eleven receiving placebo in period two. Each provided two biopsies at a single visit. The unit of comparison is the person.
+- Window — Day 10 of the second period, three days after the last pollen exposure. Treatment began while exposure was ongoing.
+- Limits — This density is specific to the tissue below the lining. A single count cannot distinguish reduced entry from increased removal.
+
+[Uller 2010](SOURCES.md#20459697) · PMID-20459697 · [PMID 20459697](https://pubmed.ncbi.nlm.nih.gov/20459697/)
+
+Article results and figures · Figure 2C and Results on airway tissue eosinophilia.
+
+[Experimental comparison · Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
+
+> Catalog note · Nasal biopsies were obtained only at the end of the second treatment period. The comparison in tissue is between randomized groups, even though participants crossed over for other outcomes. The Results text reports the eosinophil-specific finding. Figure 3A counts apoptotic cells of all types.
+
+[Measurement index and dictionary terms](MEASURES.md#nasal-tissue-below)
+
+<a id="precursor-crossing"></a>
+### precursor-crossing · Fraction of cells near the vessel lining that crossed it
+
+**The authors describe similar rates among the cell sources. About one in five cells crossed on average.** The average covers the sources together. The report gives no interval or equivalence test for marrow versus another source.
+
+- Sample groups · cell or tissue assay · Human precursor samples from marrow, cord blood and fetal liver, alongside immature cells from the thymus · A human cell model of movement across a vessel lining
+- Index · Was crossing the vessel lining specific to cells from marrow? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — CD34-positive cells from marrow versus the other cell sources in the same model
+- Denominator — Figure 1H shows cell sources, not a matched cohort. The fraction uses nearby cells as the denominator. The number of independent marrow donors is unclear.
+- Window — At 24 hours in the model
+- Limits — The comparison measures passage across an endothelial boundary. The destination in this comparison was a gel, not a human thymus.
+
+[Watson 2023](SOURCES.md#36925684) · PMID-36925684 · [PMID 36925684](https://pubmed.ncbi.nlm.nih.gov/36925684/)
+
+Article results and figures · Figure 1H, cell source comparison, and the last paragraph of section 2.1. The text calls this panel 1G. The image and caption label it H.
+
+[Experimental comparison · Was crossing the vessel lining specific to cells from marrow?](EXPERIMENTS.md#precursor-sources)
+
+> Catalog note · The marrow comparison and the thymic stroma comparison used different sets of precursor cells. Section 2.2 specifies fetal liver for the latter. For that comparison use Figure 2D in the article. The related thesis gives different replicate counts for a similar figure and adds no independent study.
+
+> Checked against · [Watson thesis, pp. 129–134, related figures with different replicate counts](https://discovery.ucl.ac.uk/id/eprint/10176160/)
+
+[Measurement index and dictionary terms](MEASURES.md#precursor-crossing)
+
+<a id="stroma-precursor-crossing"></a>
+### stroma-precursor-crossing · Percentage of nearby precursors that crossed the endothelial boundary
+
+**Approximately 31% with thymic supporting cells versus 16% without them, estimated from the bars.** Figure 2D marks P = 0.0004 for these two conditions. No confidence interval for their difference is given.
+
+- Parallel conditions · cell or tissue assay · Human fetal liver precursors, endothelial cells and supporting cells from human thymus tissue · A human cell model of movement across a vessel lining
+- Index · Did supporting cells from the thymus change precursor movement? · Cell or tissue assay · Movement or uptake · Human cells or tissue
+- Comparison — Thymic epithelial and interstitial cells present versus no thymic supporting cells
+- Denominator — Figure 2 reports 44 replicates with thymic supporting cells and 23 controls. These are experimental observations. The number of independent donors for this contrast is unclear.
+- Window — At 24 hours in the model
+- Limits — The article specifies fetal liver precursors here. The marrow samples in the earlier panel cannot supply a marrow result for this comparison. The counts and the percentages of cells crossing use different scales.
+
+[Watson 2023](SOURCES.md#36925684) · PMID-36925684 · [PMID 36925684](https://pubmed.ncbi.nlm.nih.gov/36925684/)
+
+Article results and figures · Section 2.2 on the precursor source, Figure 2D and caption. Figure 2C shows counts. The thesis reports different replicate totals on pp. 133–134.
+
+[Experimental comparison · Did supporting cells from the thymus change precursor movement?](EXPERIMENTS.md#thymic-stroma-crossing)
+
+> Catalog note · The marrow comparison and the thymic stroma comparison used different sets of precursor cells. Section 2.2 specifies fetal liver for the latter. For that comparison use Figure 2D in the article. The related thesis gives different replicate counts for a similar figure and adds no independent study.
+
+> Checked against · [Watson thesis, pp. 129–134, related figures with different replicate counts](https://discovery.ucl.ac.uk/id/eprint/10176160/)
+
+[Measurement index and dictionary terms](MEASURES.md#stroma-precursor-crossing)
+
+<a id="thymus-self-lysis"></a>
+### thymus-self-lysis · Target cell lysis by expanded cells of thymic origin
+
+**In the illustrated donor, lysis was roughly 75% to nearly 100% across the plotted series with the natural self peptide. It stayed near zero with the control peptide.** The range describes points in Figure 6A, left. There is no estimate of variation between thymus donors, confidence interval or formal comparison for this panel.
+
+- Parallel conditions · functional test on a sample · A single human thymus donor from the binding study, identified as T02 in Figure 5E · Selected CD8 single-positive thymocytes expanded in culture, then assessed against a human target cell line
+- Index · Could selected thymus cells still respond to a natural self peptide? · Functional test on a sample · Cellular activity · Thymus
+- Comparison — Target cells presenting the natural Melan-A self peptide versus the same target line with an unrelated control peptide
+- Denominator — One thymus donor. The six populations in the caption include this donor, two cord blood samples and three adult blood samples. The plotted points are assay conditions.
+- Window — Four-hour functional endpoint after selection and expansion in culture
+- Limits — The original binding probe used a modified peptide. The functional panel includes the natural peptide separately. Selection and expansion enrich rare cells and can change their activity. The study cannot establish activity in the body, tissue injury or a clinical loss of tolerance.
+
+[Zippelius 2002](SOURCES.md#11854361) · PMID-11854361 · [PMID 11854361](https://pubmed.ncbi.nlm.nih.gov/11854361/)
+
+Article results and figures · Figure 6A left, natural peptide and unrelated control. Figure 5E and Results on functional potential identify the thymus sample and the other populations in the caption.
+
+[Experimental comparison · Could selected thymus cells still respond to a natural self peptide?](EXPERIMENTS.md#thymus-self-response)
+
+> Catalog note · Figure 5E compares binding to a modified Melan-A probe with background from HLA-A2-negative donors. Figure 6A tests a natural peptide in a separate functional assay with cells from one of the nine HLA-A2-positive thymus donors. The examples from blood and the analogue peptide do not add independent thymus donors.
+
+[Measurement index and dictionary terms](MEASURES.md#thymus-self-lysis)
 
 ## PATHOGEN
 
@@ -32055,6 +36689,8 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 [Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/)
 
 Article and tables · Results, Outcomes, paragraph before Figure 3 and Figure 3 caption
+
+> Catalog note · For the kidney marker, Supplementary Table 4 gives complete-case counts. Its mean percentage changes differ from the main article’s medians.
 
 Clinical setting · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
 

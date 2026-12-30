@@ -42,7 +42,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (220, 90))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (431, 99))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,11 +54,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=210, controlled=147, unclear=45,
-                                        results=310, standalone=220, reports=148, marked=239))
+        self.assertEqual(rows[-1], dict(family="", comparisons=378, controlled=284, unclear=81,
+                                        results=530, standalone=431, reports=285, marked=358))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 210 | 147 | 45 | 310 | 148 | 239 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 378 | 284 | 81 | 530 | 285 | 358 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -69,8 +69,8 @@ class AtlasTests(unittest.TestCase):
             url = (f"index.html#compare/{r['first']},{r['second']}?link={r['source']}~{r['target']}"
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
-        self.assertIn("35 of 42 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("148 source records", guide)
+        self.assertIn("42 of 42 distinct steps", self.markdown["COVERAGE.md"])
+        self.assertIn("285 source records", guide)
 
     def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
         assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
@@ -156,7 +156,7 @@ class AtlasTests(unittest.TestCase):
             self.assertEqual(len(set(matches)), len(matches))
             anchors[name] = set(matches)
         for name, content in pages.items():
-            for filename, anchor in re.findall(r"\]\(([A-Z]*\.md|)#([a-z0-9.-]+)\)", content):
+            for filename, anchor in re.findall(r"\]\(([A-Z_]*\.md|)#([a-z0-9.-]+)\)", content):
                 self.assertIn(anchor, anchors[filename or name])
             for path in re.findall(r"\]\((?!https?:|#)([^#)]+)(?:#[^)]*)?\)", content):
                 self.assertTrue((build.ROOT / path).is_file(), path)
@@ -179,9 +179,246 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.terms["fn.release-mediators"]["parent"], "F13")
         self.assertIn("Hepatocytes", self.terms["site.liver"]["definition"])
         partial = copy.deepcopy(self.data["terms"])
-        build.index(partial)["fn.select-thymus"]["gap"]["question"] = "platelets"
-        with self.assertRaisesRegex(ValueError, "explanation linked"):
+        note = build.index(partial)["fn.select-thymus"]["measurement"]
+        note["question"] = "platelets"
+        with self.assertRaisesRegex(ValueError, "original question"):
             build.validate(dict(self.data, terms=partial))
+        note.update(question="thymic-selection", experiment="blood-spot-output")
+        with self.assertRaisesRegex(ValueError, "No input or response"):
+            build.validate(dict(self.data, terms=partial))
+
+    def test_experimental_review_preserves_the_previous_denominators(self):
+        path = build.ROOT / "data" / "experimental_baseline.json"
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
+                         "a48116fe5807b614ed90b2a9c870263d3cdeeac09f2bc4358a58044be598b74d")
+        old = json.loads(path.read_bytes())
+        review = self.data["experimental_review"]
+        rows = review["links"]
+        self.assertEqual(set(rows), set(old["arrows"]) | set(old["steps"]))
+        self.assertEqual(review["functions"], old["functions"])
+        self.assertEqual(len(review["functions"]), 6)
+        page = self.markdown["EXPERIMENTAL_REVIEW.md"]
+        by_family = re.findall(r"^\| \[(F\d+) · [^\n]+?\) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", page, re.M)
+        self.assertEqual([r[0] for r in by_family], [f["id"] for f in self.data["families"]])
+        self.assertEqual([sum(int(r[i]) for r in by_family) for i in range(1, 6)], [257, 125, 254, 113, 141])
+        for fid, total, before, now, varied, measured in by_family:
+            self.assertEqual(int(now), int(varied) + int(measured), fid)
+            self.assertLessEqual(int(now), int(total), fid)
+            self.assertGreater(int(now), int(before), fid)
+        for k, prior in old["functions"].items():
+            note = self.terms[k]["measurement"]
+            self.assertIn(build.md(prior["reason"]), page)
+            self.assertIn(build.md(note["reason"]), page)
+            self.assertIn(build.md(note["reason"]), self.markdown["DICTIONARY.md"])
+            self.assertEqual(note["question"], prior["question"])
+        for what, key in [("arrows", "arrow"), ("steps", "step")]:
+            self.assertEqual({k: r["was"] for k, r in rows.items() if r[key]}, old[what])
+        self.assertEqual(Counter(r["now"] for r in rows.values() if r["arrow"]),
+                         {"controlled input": 113, "controlled response": 141, "other design": 3})
+        for prior, counts in {"unmapped": (30, 34, 3), "related only": (16, 26, 0),
+                              "other design": (7, 16, 0)}.items():
+            current = Counter(r["now"] for r in rows.values() if r["arrow"] and r["was"] == prior)
+            self.assertEqual(tuple(current[v] for v in ("controlled input", "controlled response", "other design")),
+                             counts, prior)
+        comparisons = build.index(self.data["network"]["experiments"])
+        for k, r in rows.items():
+            x = comparisons[r["example"]]
+            b = next(b for b in x["links"] if k == b["source"] + "~" + b["target"])
+            self.assertIn(b["fit"], ("Input varied", "Response measured"))
+            self.assertEqual(x["group"] == "Controlled", r["now"].startswith("controlled"), k)
+            if r["was"].startswith("controlled"):
+                expected = "controlled input" if k == "cell.langerhans~cell.t" else r["was"]
+                self.assertEqual(r["now"], expected, k)
+            if r["arrow"] or not r["was"].startswith("controlled"):
+                self.assertIn("index.html#network/" + k + ")", page)
+                self.assertIn(build.md(b["scope"]), page)
+        # A link cannot disappear or change class by editing the derived table alone.
+        incomplete = copy.deepcopy(old)
+        incomplete["arrows"].popitem()
+        with self.assertRaisesRegex(ValueError, "every arrow"):
+            build.experiments.review(self.data["network"], incomplete, self.obs, {})
+        stale = copy.deepcopy(review)
+        stale["links"]["site.hypothalamus~fn.fever"]["now"] = "controlled input"
+        with self.assertRaisesRegex(ValueError, "Stale experimental review"):
+            build.validate(dict(self.data, experimental_review=stale))
+
+    def test_access_refers_to_the_endpoints_on_each_arrow(self):
+        data = self.data
+        links = data["experimental_review"]["links"]
+        arrows = {k: row for k, row in links.items() if row["arrow"]}
+        self.assertEqual({k for k, row in arrows.items() if row["access"] == ["Abstract"]},
+                         set())
+        self.assertEqual({k for k, r in arrows.items() if r["limited"]},
+                         {"mol.pge2~site.hypothalamus", "site.hypothalamus~fn.fever"})
+        fever = arrows["site.hypothalamus~fn.fever"]
+        self.assertEqual(fever["access"], ["Abstract", "Article results and figures"])
+        self.assertEqual(fever["current_access"], ["Abstract"])
+        self.assertEqual(fever["example"], "fever-with-imaging")
+        self.assertEqual(arrows["mol.pge2~site.hypothalamus"]["access"], ["Abstract and secondary review"])
+        bindings = build.experiments.by_link(data["network"])
+        for k, row in links.items():
+            pair = tuple(k.split("~"))
+            access = {self.obs[oid]["access"] for _, b in bindings[pair] if b["fit"] != "Related readout"
+                      for oid in b["observations"]}
+            self.assertEqual(row["access"], sorted(access), k)
+            role = {"controlled input": "Input varied", "controlled response": "Response measured"}.get(row["now"])
+            current = {self.obs[oid]["access"] for x, b in bindings[pair]
+                       if x["group"] == "Controlled" and b["fit"] == role
+                       for oid in b["observations"]} if role else access
+            self.assertEqual(row["current_access"], sorted(current), k)
+            self.assertEqual(row["limited"], bool(current) and all(
+                item.startswith("Abstract") or "excerpt" in item for item in current), k)
+        # New primary material must be accessible from the example when it fits
+        # the same category as an earlier abstract. Earlier studies stay on file.
+        for pair, example in [("site.marrow~site.thymus", "marrow-thymus-origin"),
+                              ("mol.sele~fn.recruit-cells-into-tissue", "adhesion-and-crossing"),
+                              ("fn.thymic-output~fn.rebuild-lymphocytes", "recovery-and-output"),
+                              ("fn.activate-complement~fn.trigger-inflammation", "complement-biopsy")]:
+            self.assertFalse(links[pair]["limited"])
+            self.assertIn("Abstract", links[pair]["access"])
+            self.assertEqual(links[pair]["example"], example)
+
+    def test_measurement_denominators_and_nulls_remain_distinct(self):
+        table = build.index(self.data["network"]["experiments"])
+        self.assertEqual({r["observation"]: r["direction"] for r in table["recovery-and-output"]["results"]},
+                         {"recovery-circles": "Inconclusive", "recovery-scan": "Higher", "recovery-naive": "Higher"})
+        self.assertIn("Four of 11", self.obs["recovery-circles"]["denominator"])
+        self.assertIn("Eight of 11", self.obs["recovery-naive"]["denominator"])
+        self.assertIn("Table II covers eight", self.obs["complement-biopsy"]["denominator"])
+        self.assertIn("76.5%", self.obs["iron-heme-share"]["estimate"])
+        self.assertIn("single", self.obs["iron-heme-share"]["uncertainty"])
+        self.assertEqual(table["iron-into-heme"]["links"][0]["observations"], ["iron-heme-share"])
+        self.assertIn("CL2/6", self.obs["selectin-attachment"]["contrast"])
+        self.assertIn("among adherent", self.obs["selectin-crossing"]["outcome"])
+        self.assertIn("without showing", self.obs["plasmablast-secretion"]["uncertainty"])
+        self.assertEqual(table["ferritin-synthesis"]["design"], "Parallel conditions")
+
+    def test_open_questions_follow_exactly_the_uncontrolled_arrows(self):
+        questions = build.curated("experimental_questions")
+        links = self.data["experimental_review"]["links"]
+        self.assertEqual({k: r["open_question"] for k, r in links.items() if r["open_question"]}, questions)
+        self.assertEqual(questions.keys(), {k for k, r in links.items() if r["arrow"] and r["now"] == "other design"})
+        page = self.markdown["EXPERIMENTAL_REVIEW.md"]
+        for q in questions.values():
+            self.assertIn(build.md(q), page)
+        baseline = build.curated("experimental_baseline")
+        questions.pop("site.marrow~site.thymus")
+        with self.assertRaisesRegex(ValueError, "open question"):
+            build.experiments.review(self.data["network"], baseline, self.obs, questions)
+        questions["site.hypothalamus~fn.fever"] = "Wrong link?"
+        with self.assertRaisesRegex(ValueError, "open question"):
+            build.experiments.review(self.data["network"], baseline, self.obs, questions)
+
+    def test_related_readouts_cannot_supply_a_missing_control(self):
+        net = self.data["network"]
+        support = build.experiments.by_link(net)
+        items = support["fn.limit-damage", "fn.disease-tolerance"]
+        self.assertEqual({x["id"] for x, b in items if x["group"] == "Controlled"},
+                         {"falciparum-kidney", "knowlesi-kidney"})
+        self.assertTrue(all(b["fit"] == "Related readout" for x, b in items if x["group"] == "Controlled"))
+        self.assertEqual(build.experiments.link_class(items), "other design")
+        self.assertEqual(build.experiments.link_class([(x, b) for x, b in items if x["group"] == "Controlled"]),
+                         "related only")
+        self.assertEqual(build.experiments.link_class([]), "unmapped")
+        # The controls for crossing with thymic stroma used fetal liver precursors.
+        # Marrow was a different panel and cannot be attached to those controls.
+        origin = support["site.marrow", "site.thymus"]
+        self.assertEqual(build.experiments.link_class(origin), "other design")
+        watson = {"precursor-sources", "thymic-stroma-crossing"}
+        self.assertEqual({x["id"]: b["fit"] for x, b in origin if x["id"] in watson},
+                         {k: "Related readout" for k in watson})
+        self.assertIn("fetal liver", self.obs["stroma-precursor-crossing"]["qualification"])
+        self.assertNotIn("site.marrow", self.obs["stroma-precursor-crossing"]["terms"])
+        selected = support["fn.select-thymus", "fn.self-tolerance"]
+        self.assertEqual(build.experiments.link_class(selected), "controlled response")
+        self.assertEqual([(x["id"], b["observations"]) for x, b in selected if x["group"] == "Controlled"],
+                         [("thymus-self-response", ["thymus-self-lysis"])])
+        self.assertIn("A27L", self.obs["self-binding-thymus"]["qualification"])
+        self.assertIn("Nine HLA-A2-positive", self.obs["self-binding-thymus"]["denominator"])
+        self.assertIn("One thymus donor", self.obs["thymus-self-lysis"]["denominator"])
+        self.assertIn("natural", self.obs["thymus-self-lysis"]["contrast"])
+        self.assertEqual(self.obs["thymus-self-lysis"]["study"], self.obs["self-binding-thymus"]["study"])
+        cleavage = support["fn.engulf", "fn.process"]
+        self.assertEqual(build.experiments.link_class(cleavage), "controlled response")
+        self.assertEqual(build.experiments.link_class([(x, b) for x, b in cleavage
+                                                       if x["id"] != "lung-protein-cleavage"]), "other design")
+        self.assertEqual(build.experiments.link_class(support["fn.acute-phase", "mol.ferritin"]),
+                         "controlled response")
+        self.assertEqual(build.index(net["experiments"])["rescue-iron"]["results"],
+                         [dict(observation=k, direction="No clear difference")
+                          for k in ("rescue-ferritin", "rescue-hepcidin")])
+
+    def test_cell_subsets_and_dose_comparisons_keep_their_references(self):
+        table = build.index(self.data["network"]["experiments"])
+        def directions(k):
+            return {r["observation"]: r["direction"] for r in table[k]["results"]}
+
+        # Detecting a receptor class and measuring its share among positives
+        # have different denominators even in the same lymph-node study.
+        for week, total, higher, lower, p, subset in (
+                (3, 16, 10, 6, "0.2269", "node-share-first"),
+                (11, 14, 8, 3, "0.0640", "node-share-second")):
+            for group, count, direction in [("higher", higher, "Higher"), ("lower", lower, "No clear difference")]:
+                k = f"node-class-{group}-{week}"
+                self.assertIn(f"{count} of {total}", self.obs[k]["estimate"])
+                self.assertIn("0 of 6", self.obs[k]["estimate"])
+                self.assertEqual(directions("node-receptor-class")[k], direction)
+                self.assertIn(p, self.obs[k]["uncertainty"])
+            self.assertEqual(directions("node-class-share")[subset], "No clear difference")
+        self.assertIn("Six participants", self.obs["node-share-first"]["denominator"])
+        self.assertIn("Three participants", self.obs["node-share-second"]["denominator"])
+        self.assertEqual(directions("baff-survival"), {"baff-earliest": "Lower", "baff-survival": "Higher"})
+        self.assertIn("2.5 days", self.obs["baff-survival"]["window"])
+        self.assertEqual(directions("early-baff-viability"), {"baff-day-one": "No clear difference"})
+        self.assertEqual(directions("switch-classes-rna")["switch-rna-iga"], "No clear difference")
+        self.assertEqual(directions("switch-classes-rna")["switch-rna-igg"], "Higher")
+
+    def test_tissue_assays_do_not_promote_nearby_links(self):
+        table = build.index(self.data["network"]["experiments"])
+        nasal = table["nasal-resolution"]
+        self.assertEqual(nasal["design"], "Randomized groups")
+        self.assertEqual([b["observations"] for b in nasal["links"] if b["target"] == "fn.resolve-inflammation"],
+                         [["nasal-apoptotic"]])
+        self.assertIn("No apoptotic eosinophils", self.obs["nasal-apoptotic"]["estimate"])
+        self.assertIn("ten receiving budesonide and eleven", self.obs["nasal-apoptotic"]["denominator"])
+        self.assertIn("Figure 3A", self.obs["nasal-apoptotic"]["qualification"])
+        lining = self.obs["nasal-tissue-lining"]
+        self.assertIn("per 0.1 mm on the plotted axis", lining["estimate"])
+        self.assertNotIn("basement membrane", lining["estimate"])
+        self.assertIn("length", lining["qualification"])
+        self.assertIn("0.1 mm²", lining["qualification"])
+        self.assertEqual([r["direction"] for r in nasal["results"]],
+                         ["No response detected", "Lower", "No clear difference", "Lower"])
+        self.assertIn("rat liver control", self.obs["liver-complex-capture"]["qualification"])
+        self.assertEqual({b["target"]: b["fit"] for b in table["fibroblast-repair"]["links"]},
+                         {"fn.close": "Response measured", "fn.resolve-inflammation": "Related readout",
+                          "fn.replace-loss": "Related readout"})
+        self.assertIn("Four independent biological", self.obs["lymphatic-crossing"]["denominator"])
+        self.assertIn("six technical", self.obs["lymphatic-crossing"]["denominator"])
+        for k, n in [("lung-collagen-cleavage", "Five"), ("lung-albumin-cleavage", "Four")]:
+            self.assertIn(n + " donor points", self.obs[k]["denominator"])
+        self.assertEqual(self.obs["thymus-specific-output"]["study"], self.obs["thymus-ixazomib"]["study"])
+        self.assertIn("Three donors", self.obs["thymus-specific-output"]["denominator"])
+        self.assertIn("none to its three-donor", self.obs["thymus-ixazomib"]["denominator"])
+        self.assertIn("90% of visits", self.obs["haldar-sputum"]["denominator"])
+        self.assertNotIn("90% of visits", self.obs["haldar-blood"]["denominator"])
+        self.assertIn("neutrophil", self.sources["19264686"]["notice"])
+        self.assertEqual(self.sources["19264686"]["notice_url"], "https://doi.org/10.1056/NEJMx110005")
+
+    def test_published_meeting_abstract_does_not_supply_a_regional_control(self):
+        table = build.index(self.data["network"]["experiments"])
+        fever = table["fever-with-imaging"]
+        self.assertEqual((fever["design"], fever["group"]), ("Placebo control", "Controlled"))
+        self.assertEqual([b["fit"] for b in fever["links"]], ["Response measured"])
+        self.assertIn("no separate hypothalamic estimate", self.obs["pet-fever"]["qualification"])
+        k = self.obs["pet-fever"]["source"]
+        self.assertEqual(k, "PII-S0197458004817810")
+        self.assertEqual(self.sources[k]["access"], "Abstract")
+        # The page in the archive also contains a different abstract.
+        bad = copy.deepcopy(self.data["studies"])
+        build.index(bad)[k]["doi"] = "10.1016/s0197-4580(04)81783-4"
+        with self.assertRaisesRegex(ValueError, "meeting abstract"):
+            build.validate(dict(self.data, studies=bad))
 
     def test_repeat_pairs_and_assay_only_readings_are_visible(self):
         counts = Counter((r["focus"]["host"], r["focus"]["clinical"]) for r in self.entries.values())
@@ -803,9 +1040,12 @@ class AtlasTests(unittest.TestCase):
         abstracts = {k for k, o in self.obs.items() if o["access"] == "Abstract"}
         self.assertEqual({k for k, grade in review["records"].items() if grade == "abstract"},
                          abstracts & review["records"].keys())
-        self.assertEqual(abstracts - review["records"].keys(), {"df-il2-share"})
+        later = abstracts - review["records"].keys()
+        self.assertEqual(len(later), 15)
+        self.assertIn("df-il2-share", later)
         text = self.markdown["VERIFICATION.md"]
-        self.assertIn("(EVIDENCE.md#df-il2-share)", text)
+        for k in later:
+            self.assertIn("(EVIDENCE.md#" + k.lower() + ")", text)
         for source, ids in prior["abstracts"].items():
             for k in ids:
                 self.assertEqual(self.obs[k]["source"], source)
@@ -1805,13 +2045,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2199, 969, 1251))
+                         (286, 2410, 1097, 1286))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1138, "PATHOGEN": 933, "CONTEXT": 128})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 9)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 18)
-        self.assertEqual(len(self.data["registrations"]), 293)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 369)
+                         {"HOST": 1349, "PATHOGEN": 933, "CONTEXT": 128})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 21)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
+        self.assertEqual(len(self.data["registrations"]), 304)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 379)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

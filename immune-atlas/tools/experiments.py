@@ -5,7 +5,7 @@ from collections import defaultdict
 
 # Group by the comparator of the specific estimate, even in a randomized trial.
 DESIGNS = {
-    "Controlled": ("Randomized groups", "Randomized crossover", "Assigned groups", "Parallel conditions",
+    "Controlled": ("Randomized groups", "Randomized crossover", "Assigned groups", "Placebo control", "Parallel conditions",
                    "Paired samples", "Paired site controls"),
     "Over time": ("Within person", "Within a trial arm", "Repeated sampling", "Before and after"),
     "Group comparison": ("Cell subsets", "Nested subsets", "Donor groups", "Paired sites",
@@ -60,6 +60,60 @@ def path_roles(net):
     return {k: controlled_role(support[k]) for p in net["paths"] for k in steps(p)}
 
 
+def link_class(items):
+    """One class per directed link. Never take the control and outcome from different studies."""
+    role = controlled_role(items)
+    if role:
+        return "controlled input" if role == "Input varied" else "controlled response"
+    if any(b["fit"] != "Related readout" for _, b in items):
+        return "other design"
+    return "related only" if items else "unmapped"
+
+
+def review(net, baseline, obs, questions):
+    """Follow the same functions, arrows and path steps across editions.
+
+    A path can also follow a context or observation link. Preserve membership
+    separately and keep each directed pair once, even if two paths share it.
+    """
+    arrows = {e["source"] + "~" + e["target"] for e in net["links"]
+              if e["kind"] in ("action", "restraint")}
+    guided = {"~".join(k) for p in net["paths"] for k in steps(p)}
+    if arrows != baseline["arrows"].keys() or guided != baseline["steps"].keys():
+        raise ValueError("The experimental review must account for every arrow and path step")
+
+    # A paper can give full results for one outcome and only an abstract for another.
+    def access(binding):
+        return {obs[k]["access"] for k in binding["observations"]}
+
+    def limited(labels):
+        return bool(labels) and all(v.startswith("Abstract") or "excerpt" in v for v in labels)
+
+    support = by_link(net)
+    links = {}
+    for key, was in (baseline["arrows"] | baseline["steps"]).items():
+        if key in arrows and was != baseline["arrows"][key]:
+            raise ValueError(f"Conflicting baseline for shared step {key}")
+        items = support[tuple(key.split("~"))]
+        now = link_class(items)
+        labels = {v for _, b in items if b["fit"] != "Related readout" for v in access(b)}
+        # A full account of an uncontrolled time series cannot establish the
+        # details of a placebo comparison on the same arrow. Show both sets.
+        candidates = [(x["id"], access(b)) for x, b in items if link_class([(x, b)]) == now]
+        current = {label for _, group in candidates for label in group}
+        example = min(candidates, key=lambda item: limited(item[1]), default=("", set()))[0]
+        links[key] = dict(arrow=key in arrows, step=key in guided, was=was, now=now,
+                          open_question=questions.get(key, ""),
+                          example=example, access=sorted(labels), current_access=sorted(current),
+                          limited=limited(current))
+    missing = {k for k in arrows if not links[k]["now"].startswith("controlled")}
+    if questions.keys() != missing or any(not isinstance(q, str) or not q.endswith("?")
+                                         for q in questions.values()):
+        raise ValueError("Record one open question for each arrow without a controlled comparison")
+    return dict(edition=baseline["edition"], commit=baseline["commit"],
+                functions=baseline["functions"], links=links)
+
+
 def function_coverage(net):
     """Partition the links touching each function by the strongest available role.
 
@@ -71,14 +125,9 @@ def function_coverage(net):
               for n in net["nodes"] if n["id"].startswith("fn.")}
     for link in net["links"]:
         pair = link["source"], link["target"]
-        items = support[pair]
-        role = controlled_role(items)
-        if role:
-            key = "varied" if role == "Input varied" else "response"
-        elif any(b["fit"] != "Related readout" for _, b in items):
-            key = "other"
-        else:
-            key = "related" if items else "unmapped"
+        key = {"controlled input": "varied", "controlled response": "response",
+               "other design": "other", "related only": "related", "unmapped": "unmapped"}[
+                   link_class(support[pair])]
         for k in pair:
             if k in result:
                 result[k][key] += 1

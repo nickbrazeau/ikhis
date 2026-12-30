@@ -2198,3 +2198,214 @@ track-velocity	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 motion-velocity	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 track-accuracy	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 motion-accuracy	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+thymic-single	Cell or tissue assay	Cell state or expression	Thymus	-	-	-	-	-
+thymic-naive	Cell or tissue assay	Cell state or expression	Thymus	-	-	-	-	-
+sensing-cxcl8	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+sensing-oxidant	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tonsil-clusters	Cell or tissue assay	Cellular activity	Tonsil	-	-	-	-	-
+tonsil-partner	Cell or tissue assay	Cellular activity	Tonsil	-	-	-	-	-
+four-targets-early	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+four-targets-late	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+monocyte-history-il6	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+monocyte-history-tnf	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+repeat-liver	Controlled human infection	Organ function	Blood or serum	-	-	-	-	-
+graft-origin	Reconstitution or replacement	Cell state or expression	Thymus	-	-	-	-	-
+cxcl12-binding	Cell or tissue assay	Receptor binding	Human cells or tissue	-	-	-	-	-
+icam-affinity	Cell or tissue assay	Receptor binding	Blood or serum	-	-	-	-	-
+skin-flg-protein	Cell or tissue assay	Cell state or expression	Skin	-	-	-	-	-
+skin-flg-water	Cell or tissue assay	Organ function	Skin	-	-	-	-	-
+duodenal-teer	Cell or tissue assay	Organ function	Intestine	-	-	-	-	-
+ige-receptor-plate	Functional test on a sample	Antibody activity	Human cells or tissue	-	-	-	-	-
+ige-receptor-cell	Functional test on a sample	Antibody activity	Human cells or tissue	-	-	-	-	-
+mast-granules	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+nasal-cell-pair	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+joint-danger	Cell or tissue assay	Soluble marker	Joint	-	-	-	-	-
+joint-antagonist	Cell or tissue assay	Soluble marker	Joint	-	-	-	-	-
+skin-cxcl9-rna	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+skin-cxcl9-protein	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+granulocyte-traffic	Physiology or tracer study	Movement or uptake	Blood with paired assessment	-	-	-	-	-
+two-neutrophil-sites	Noninfectious challenge	Cell abundance	Blood with paired assessment	-	-	-	-	-
+duct-and-blood	Physiology or tracer study	Cell abundance	Blood with paired assessment	-	-	-	-	-
+drainage-images	Physiology or tracer study	Movement or uptake	Lymph node	-	-	-	-	-
+cd4-class-ii	Cell or tissue assay	Receptor binding	Human cells or tissue	-	-	-	-	-
+naive-division	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+transition-to-naive	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+baff-survival	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tonsil-icos-state	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+tonsil-icos-il21	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+crystal-assembly	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+crystal-inhibition	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+naive-antigen-priming	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+vaccine-class-memory	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+vaccine-class-effector	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+recruited-lineages	Vaccine probe	Clonal composition	Multiple sites	-	-	-	-	-
+perforin-function	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+monocyte-interferon	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+hepatocyte-hepcidin	Cell or tissue assay	Gene expression	Liver	-	-	-	-	-
+self-binding-thymus	Functional test on a sample	Cell abundance	Thymus	-	-	-	-	-
+helper-differentiation	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+helper-source	Cell or tissue assay	Cell state or expression	Tonsil	-	-	-	-	-
+kupffer-receptors	Functional test on a sample	Cell state or expression	Liver	-	-	-	-	-
+red-cell-transfer	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+oxidant-compartment	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+complement-start	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+c1s-activity	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+c1s-substrate	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+classical-cleavage	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+classical-reserve	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+factor-b-fragment	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+bb-convertases	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+c3b-distribution	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+complement-skin	Noninfectious challenge	Symptoms or reactivity	Skin	-	-	-	-	-
+subclass-c1q	Functional test on a sample	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+subclass-lysis	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+aid-class-output	Cell or tissue assay	Antibody amount or binding	Blood or serum	-	-	-	-	-
+mucosal-restraint	Cell or tissue assay	Soluble marker	Intestine	-	-	-	-	-
+colon-il22-signal	Cell or tissue assay	Cell state or expression	Intestine	-	-	-	-	-
+colon-il22-flux	Cell or tissue assay	Organ function	Intestine	-	-	-	-	-
+matrix-inhibition	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+cd25-binding	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+il6-receptor-contact	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+il6-receptor-signal	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+liver-protein-panel	Cell or tissue assay	Soluble marker	Liver	-	-	-	-	-
+liver-crp	Cell or tissue assay	Multiple readouts	Liver	-	-	-	-	-
+ferroportin-availability	Assigned treatment or comparison	Red cell biochemistry	Blood or serum	-	-	-	-	-
+ferroportin-location	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+gingival-index	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
+gum-attachment	Assigned treatment or comparison	Tissue structure	Oral or salivary	-	-	-	-	-
+cargo-particles	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+cargo-proteolysis	Cell or tissue assay	Cellular activity	Lung	-	-	-	-	-
+labeled-memory	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+coated-red-cells	Cell or tissue assay	Movement or uptake	Spleen	-	-	-	-	-
+checkpoint-injury	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+checkpoint-granules	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+clone-switching	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+cd40-contact	Cell or tissue assay	Receptor binding	Human cells or tissue	-	-	-	-	-
+cd40-complex	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+local-prostaglandin	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+brain-binding	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+liver-complex-capture	Functional test on a sample	Antibody amount or binding	Liver	-	-	-	-	-
+sinusoidal-sites	Functional test on a sample	Antibody amount or binding	Liver	-	-	-	-	-
+progenitor-peak	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+mast-tryptase	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+dendritic-route	Physiology or tracer study	Movement or uptake	Lymph node	-	-	-	-	-
+peptide-contact	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+target-discrimination	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+node-receptor-diversity	Vaccine probe	Clonal composition	Blood with paired assessment	-	-	-	-	-
+alpha-precursors	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+thymus-density	Assigned treatment or comparison	Tissue structure	Blood with paired assessment	-	-	-	-	-
+thymus-circles	Assigned treatment or comparison	Cell state or expression	Blood with paired assessment	-	-	-	-	-
+thymus-naive	Assigned treatment or comparison	Cell abundance	Blood with paired assessment	-	-	-	-	-
+tethered-mucus	Cell or tissue assay	Movement or uptake	Airway	-	-	-	-	-
+endothelial-passage	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+transferrin-sites	Functional test on a sample	Movement or uptake	Human cells or tissue	-	-	-	-	-
+cd80-contacts	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+cd86-contacts	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+checkpoint-alone	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+checkpoint-regulators	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+regulate-self	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cr3-complex	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+april-binding	Functional test on a sample	Receptor binding	Human cells or tissue	-	-	-	-	-
+dendritic-interferon	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+switch-junctions	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+monocyte-maturation	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+prdm-plasma	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+plasmablast-fate	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+plasmablast-secretion	Cell or tissue assay	Antibody amount or binding	Blood or serum	-	-	-	-	-
+granzyme-target-death	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+wound-bed	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+fibroblast-deposits	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+naive-expansion	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+division-specificity	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+tetanus-recall	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tetanus-cycling	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+resident-skin-response	Noninfectious challenge	Gene expression	Skin	-	-	-	-	-
+resident-skin-fraction	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+nickel-site-memory	Noninfectious challenge	Symptoms or reactivity	Skin	-	-	-	-	-
+supply-turnover	Physiology or tracer study	Model or inferred quantity	Blood or serum	-	-	-	-	-
+skin-recruitment	Physiology or tracer study	Cell abundance	Skin	-	-	-	-	-
+skin-removal	Noninfectious challenge	Cell state or expression	Skin	-	-	-	-	-
+phagocyte-uptake	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+brain-signal	Physiology or tracer study	Organ function	Multiple sites	-	-	-	-	-
+brain-temperature	Physiology or tracer study	Organ function	Multiple sites	-	-	-	-	-
+affinity-reference	Functional test on a sample	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+exit-signal	Cell or tissue assay	Movement or uptake	Thymus	-	-	-	-	-
+duodenal-enzyme	Cell or tissue assay	Movement or uptake	Intestine	-	-	-	-	-
+duodenal-dextran	Cell or tissue assay	Movement or uptake	Intestine	-	-	-	-	-
+adhesion-blockade	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+memory-plasmablasts	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+ilc-output	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+epithelial-eotaxin	Cell or tissue assay	Soluble marker	Airway	-	-	-	-	-
+vaccine-il6	Vaccine probe	Soluble marker	Blood or serum	-	-	-	-	-
+endoc5-deposit	Cell or tissue assay	Cell state or expression	Kidney	-	-	-	-	-
+alveolar-long	Cell or tissue assay	Cellular activity	Lung	-	-	-	-	-
+alveolar-short	Cell or tissue assay	Cellular activity	Lung	-	-	-	-	-
+hepcidin-transcript	Cell or tissue assay	Gene expression	Liver	-	-	-	-	-
+nk-stat	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+airway-pair	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+blood-spot-output	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+marrow-spot-output	Cell or tissue assay	Cellular activity	Bone marrow	-	-	-	-	-
+rescue-ferritin	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+rescue-hepcidin	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+central-cycling	Assigned treatment or comparison	Cell state or expression	Blood or serum	-	-	-	-	-
+central-number	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+ferritin-synthesis	Cell or tissue assay	Cellular activity	Liver	-	-	-	-	-
+ferritin-transcript	Cell or tissue assay	Gene expression	Liver	-	-	-	-	-
+class-wells	Cell or tissue assay	Antibody amount or binding	Human cells or tissue	-	-	-	-	-
+liver-crp-protein	Cell or tissue assay	Soluble marker	Liver	-	-	-	-	-
+selectin-attachment	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+selectin-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+complement-biopsy	Noninfectious challenge	Tissue structure	Skin	-	-	-	-	-
+iron-cell-associated	Cell or tissue assay	Red cell biochemistry	Blood or serum	-	-	-	-	-
+iron-heme-share	Cell or tissue assay	Red cell biochemistry	Blood or serum	-	-	-	-	-
+recovery-scan	Assigned treatment or comparison	Tissue structure	Blood with paired assessment	-	-	-	-	-
+recovery-circles	Assigned treatment or comparison	Clonal composition	Blood with paired assessment	-	-	-	-	-
+recovery-naive	Assigned treatment or comparison	Cell abundance	Blood with paired assessment	-	-	-	-	-
+marrow-thymus-origin	Reconstitution or replacement	Cell state or expression	Multiple sites	-	-	-	-	-
+transitional-high	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+transitional-intensity	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+resolution-density	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+resolution-macrophages	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+resolution-cd163	Noninfectious challenge	Cell state or expression	Skin	-	-	-	-	-
+lc-skin-division	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+skin-chemokine-eosinophils	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+skin-chemokine-neutrophils	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+cxcl12-isoform-binding	Cell or tissue assay	Receptor binding	Human cells or tissue	-	-	-	-	-
+cxcl12-b-cell-surface	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+switch-rna-aid	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+switch-rna-igg	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+switch-rna-iga	Cell or tissue assay	Gene expression	Human cells or tissue	-	-	-	-	-
+switch-with-april-aid	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+switch-with-april-iga	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+lymphatic-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+lymphatic-emigration	Cell or tissue assay	Movement or uptake	Skin	-	-	-	-	-
+duct-lymphocytes	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+duct-t-share	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+duct-cd4-share	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+duct-cd8-share	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+lung-collagen-cleavage	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+lung-albumin-cleavage	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+node-class-lower-3	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+node-class-higher-3	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+node-class-lower-11	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+node-class-higher-11	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+node-share-first	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+node-share-second	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+colon-gap-control	Cell or tissue assay	Cellular activity	Intestine	-	-	-	-	-
+colon-gap-inflamed	Cell or tissue assay	Cellular activity	Intestine	-	-	-	-	-
+thymus-pc-survival	Cell or tissue assay	Cellular activity	Thymus	-	-	-	-	-
+thymus-specific-output	Cell or tissue assay	Antibody amount or binding	Thymus	-	-	-	-	-
+thymus-ixazomib	Cell or tissue assay	Antibody amount or binding	Thymus	-	-	-	-	-
+thymus-dexamethasone	Cell or tissue assay	Antibody amount or binding	Thymus	-	-	-	-	-
+pet-fever	Physiology or tracer study	Organ function	Multiple sites	-	-	-	-	-
+baff-earliest	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+baff-day-one	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+haldar-blood	Assigned treatment or comparison	Cell abundance	Blood with paired assessment	-	-	-	-	-
+haldar-sputum	Assigned treatment or comparison	Cell abundance	Blood with paired assessment	-	-	-	-	-
+nasal-apoptotic	Noninfectious challenge	Cell state or expression	Airway	-	-	-	-	-
+nasal-tissue-total	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+nasal-tissue-lining	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+nasal-tissue-below	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
+precursor-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+stroma-precursor-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+thymus-self-lysis	Functional test on a sample	Cellular activity	Thymus	-	-	-	-	-

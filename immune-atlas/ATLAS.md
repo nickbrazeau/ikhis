@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-29 · v0.6.0**
+**Research draft · 2026-12-30 · v0.7.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 14 families · 2199 observations · 969 source records · 1251 terms
+286 questions across 14 families · 2410 observations · 1097 source records · 1286 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 969 source records, 9 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 1097 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -335,6 +335,10 @@ In ESPRIT the additional CD4 cells did not translate into a clear reduction in i
 
 **What would change this reading?** A consistent clinical benefit across interventions with comparable count gains would support using the count to judge treatment effects.
 
+Related HOST comparisons · [Did more central memory CD4 cells show a marker of cell cycling?](EXPERIMENTS.md#central-cycling) · [Did central memory CD4 cell counts stay higher after the early response?](EXPERIMENTS.md#central-number)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · ESPRIT · SILCAAT
 
 **Shared trial** — A count can describe prognosis and still fail to predict the clinical effect of an intervention that raises it. These two trial populations appear together in one publication.
@@ -481,7 +485,7 @@ Time above a count threshold increased and the reported event rate fell. Both ly
 
 **What would change this reading?** An independently confirmed reduction in events when the two cell populations change differently would help separate their contributions.
 
-Related HOST comparisons · [Time above a circulating count threshold](EXPERIMENTS.md#cxcr4-count)
+Related HOST comparisons · [Time above a circulating count threshold](EXPERIMENTS.md#cxcr4-count) · [Did the circulating progenitor peak change with CXCR4 antagonism?](EXPERIMENTS.md#progenitor-peak)
 
 Each experiment has its own participants, reference and limits.
 
@@ -558,6 +562,10 @@ Evidence · [Infections in six-month periods](EVIDENCE.md#whim-six-clinical) · 
 The marrow proportions in three adults can fall when other populations expand. Their earlier infection histories also span more time than the treated interval.
 
 **What would change this reading?** Absolute numbers in marrow alongside blood counts would distinguish redistribution from a change in proportions. Comparable observation periods would make the illness contrast clearer.
+
+Related HOST comparisons · [Do two circulating CXCL12 forms bind the same receptor?](EXPERIMENTS.md#chemokine-binding)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00967785
 
@@ -736,6 +744,10 @@ Supporting context · [Odds of more than 100 naive CD4 cells per cubic millimete
 The first evidence of new T cells is delayed. The same children must survive to enter the later interval, when clinical care and exposure may also differ.
 
 **What would change this reading?** A decline in illness specifically after each child’s first documented recovery, with early deaths retained separately, would strengthen the temporal interpretation.
+
+Related HOST comparisons · [When did naive cells appear in blood?](EXPERIMENTS.md#graft-output) · [Whose cells populated the graft?](EXPERIMENTS.md#origin-of-thymocytes)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · DUKE-ATHYMIA · EUROPE-ATHYMIA
 
@@ -1111,7 +1123,7 @@ Only 46 of 105 children had paired counts. The six-month test falls inside the d
 
 **What would change this reading?** A comparison after the blood draw among children with similar procedures would clarify timing. The adjusted odds ratio of 2.99 has a wide interval of 0.82–15.85.
 
-Related HOST comparisons · [Recent thymic output or a changing cell mixture?](EXPERIMENTS.md#graft-circles)
+Related HOST comparisons · [Recent thymic output or a changing cell mixture?](EXPERIMENTS.md#graft-circles) · [What changes when the supporting cells differ?](EXPERIMENTS.md#thymic-maturation) · [When did naive cells appear in blood?](EXPERIMENTS.md#graft-output)
 
 Each experiment has its own participants, reference and limits.
 
@@ -1232,6 +1244,10 @@ Evidence · [Participants with a furuncle](EVIDENCE.md#p03-p8) · [At least one 
 Water loss was lower in one group, but only two people had a reported boil. Some safety follow-up also included open treatment.
 
 **What would change this reading?** Dated boils after the skin measurement, confined to the randomized period, would show whether the observations occurred in the proposed order.
+
+Related HOST comparisons · [Does lower filaggrin mean more water loss?](EXPERIMENTS.md#skin-protein-flux)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · ADRN-09
 
@@ -1995,6 +2011,10 @@ The main contrast in cytokine release separated critically ill adults from healt
 
 Worked comparison · [Healthy controls and the clinical comparison](SYNTHESIS.md#f03)
 
+Related HOST comparisons · [Does a receptor comparison give the same answer for both readouts?](EXPERIMENTS.md#two-sensing-readouts)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
 Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early) · [First morning in intensive care](FOLLOWUP.md#admission-blood)
@@ -2105,7 +2125,7 @@ The cell comparison distinguishes physical forms of urate. The gout trial record
 
 **What would change this reading?** Agreement across existing assays that distinguish physical form and prior cell history would resolve more of that dispute than a change in overall infection frequency.
 
-Related HOST comparisons · [Did the form of urate matter for all the proteins?](EXPERIMENTS.md#urate-panel) · [More precursor protein without a clear RNA increase](EXPERIMENTS.md#urate-stages) · [A different endpoint in mixed blood cells](EXPERIMENTS.md#urate-alone) · [Protein release during a change in processing](EXPERIMENTS.md#urate-processing)
+Related HOST comparisons · [Did the form of urate matter for all the proteins?](EXPERIMENTS.md#urate-panel) · [More precursor protein without a clear RNA increase](EXPERIMENTS.md#urate-stages) · [A different endpoint in mixed blood cells](EXPERIMENTS.md#urate-alone) · [Protein release during a change in processing](EXPERIMENTS.md#urate-processing) · [Do crystals change the assembly pattern in human cells?](EXPERIMENTS.md#crystal-assembly) · [How many crystal-exposed cells had a visible speck?](EXPERIMENTS.md#crystal-inhibition)
 
 Each experiment has its own participants, reference and limits.
 
@@ -2219,6 +2239,10 @@ The active schedules were pooled and only ten people received placebo. A decreas
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [How much tryptase appeared outside the mast cells?](EXPERIMENTS.md#mast-tryptase)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT04538794
 
 **Shared trial** — A provoked skin outcome, a week of symptoms and an adverse-event category capture different biological and clinical questions. Only the early spontaneous urticaria trial contributed the selected safety comparison.
@@ -2255,6 +2279,10 @@ The receptor measurements came from a two-site subset. The clinical analysis cou
 
 **What would change this reading?** Results within the sampled children that separate recorded viral detection from symptom-driven visits would clarify whether the receptor association extends to illness.
 
+Related HOST comparisons · [Do mast cells release granule contents when they recognize an allergen?](EXPERIMENTS.md#mast-granules)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01430403
 
 **Shared trial** — A response can change through receptor availability on a similar number of cells. The PROSE results also distinguish a clinical flare from illness associated with detection of a respiratory virus.
@@ -2290,6 +2318,10 @@ The biopsy comparison required evaluable tissue. The clinical comparison used th
 **What would change this reading?** A relationship with subsequent lower-airway outcomes within the paired biopsy group would better support clinical relevance of the measured tissue change.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began. The scope of a published correction remains unverified for PMID 34256031.
+
+Related HOST comparisons · [Did eosinophils rise in sputum when airway ILC2 also increased?](EXPERIMENTS.md#airway-pair)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT03688074
 
@@ -2366,6 +2398,10 @@ The two assessment days yielded different point estimates with fewer people meas
 **What would change this reading?** A time contrast in the same participants at both assessments would reduce concern about attrition. It still could not determine infection frequency from the allergic response.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT01405963
 
@@ -2555,7 +2591,7 @@ The 24-hour and 72-hour samples came from different skin sites in volunteers. In
 
 **What would change this reading?** Site-matched cell counts alongside separately adjudicated skin infections would reduce both ambiguities.
 
-Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Surface contact and the limit of an adhesion assay](EXPERIMENTS.md#vascular-adhesion)
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Surface contact and the limit of an adhesion assay](EXPERIMENTS.md#vascular-adhesion) · [Did one neutrophil subset predominate after tissue entry?](EXPERIMENTS.md#two-neutrophil-sites) · [Was crossing the vessel lining specific to cells from marrow?](EXPERIMENTS.md#precursor-sources) · [Did supporting cells from the thymus change precursor movement?](EXPERIMENTS.md#thymic-stroma-crossing)
 
 Each experiment has its own participants, reference and limits.
 
@@ -2701,7 +2737,7 @@ The local proteins changed over time in volunteers. The clinical comparison conc
 
 Worked comparison · [What reached the tissue?](SYNTHESIS.md#f04)
 
-Related HOST comparisons · [When did eosinophils accumulate in skin?](EXPERIMENTS.md#skin-kinetics) · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+Related HOST comparisons · [Which cells accumulated at skin sites exposed to eotaxins?](EXPERIMENTS.md#skin-eotaxins) · [When did eosinophils accumulate in skin?](EXPERIMENTS.md#skin-kinetics) · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups) · [Did eosinophils and neutrophils accumulate together in skin?](EXPERIMENTS.md#skin-chemokine-counts)
 
 Each experiment has its own participants, reference and limits.
 
@@ -2738,6 +2774,10 @@ Evidence · [All reported infection events](EVIDENCE.md#informs-all) · [Respira
 The drop in circulating lymphocytes compares treated participants with their own baseline. The clinical rates compare treatment with placebo in that trial, using time under observation.
 
 **What would change this reading?** Similar rates after accounting for interruptions and steroid use would strengthen the interpretation of the modest difference in clinical experience.
+
+Related HOST comparisons · [Did blood counts and T-cell percentages give the same answer?](EXPERIMENTS.md#duct-lymphocyte-groups)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00731692
 
@@ -2889,7 +2929,7 @@ Effects on antibody secretion were measured in a laboratory comparison. Children
 
 **What would change this reading?** Functional measurements in the same tonsils, interpreted with age and surgical indication, would clarify whether the observed tissue architecture predicts secretion.
 
-Related HOST comparisons · [Antibody output with follicular regulatory cells](EXPERIMENTS.md#follicular-regulation)
+Related HOST comparisons · [Antibody output with follicular regulatory cells](EXPERIMENTS.md#follicular-regulation) · [Which cells remained attached in the tonsil assay?](EXPERIMENTS.md#tonsil-adhesion) · [Does changing the adhesion partner have the same effect?](EXPERIMENTS.md#tonsil-ligand)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3409,7 +3449,7 @@ A vaccine response in volunteers and admission rates in matched treatment users 
 
 **What would change this reading?** A comparison with the same active treatment reference and measured baseline antibody would reduce two important differences between these studies.
 
-Related HOST comparisons · [T cells can also display the second signal’s ligands](EXPERIMENTS.md#cd28-ligands)
+Related HOST comparisons · [T cells can also display the second signal’s ligands](EXPERIMENTS.md#cd28-ligands) · [What happens to the first divisions when CD28 is blocked?](EXPERIMENTS.md#first-division)
 
 Each experiment has its own participants, reference and limits.
 
@@ -3518,6 +3558,10 @@ The trial measuring epidermal cells compared local treatments in 22 adults. The 
 **What would change this reading?** Recovery of a functional response alongside the cell count, with separately documented subsequent episodes, would strengthen the proposed link.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [Did adding Langerhans cells change how many skin T cells divided?](EXPERIMENTS.md#lc-skin-division)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00120523
 
@@ -3789,6 +3833,10 @@ Memory cells rose early while other B-cell populations declined. Serious infecti
 
 **What would change this reading?** Events dated after each subset measurement would clarify the sequence. A temporary rise alone cannot establish that cells moved between compartments.
 
+Related HOST comparisons · [How did circulating B-cell subsets change during BAFF inhibition?](EXPERIMENTS.md#baff-counts) · [Is the survival response the same at each transitional stage?](EXPERIMENTS.md#baff-survival) · [Did BAFF alone improve short-term survival of early transitional B cells?](EXPERIMENTS.md#early-baff-viability)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · BEL-PHASE2 · BLISS-76
 
 Study overlap · BLISS-76
@@ -3971,7 +4019,7 @@ The 17 participants represent six diagnoses. The article summarizes immunization
 
 **What would change this reading?** A comparison of class-specific responses among people with similar percentages of memory B cells would help distinguish overall frequency from the capacity to switch.
 
-Related HOST comparisons · [Where B cells come from changes the timing of division](EXPERIMENTS.md#spleen-division) · [More division with fewer IgE-positive cells](EXPERIMENTS.md#tonsil-classes) · [Does the result extend to IgG4?](EXPERIMENTS.md#tonsil-subclass)
+Related HOST comparisons · [Where B cells come from changes the timing of division](EXPERIMENTS.md#spleen-division) · [More division with fewer IgE-positive cells](EXPERIMENTS.md#tonsil-classes) · [Does the result extend to IgG4?](EXPERIMENTS.md#tonsil-subclass) · [Did two antibody classes show the same sign of recent switching?](EXPERIMENTS.md#switch-classes-rna) · [Did the IgA switch signal change with IL-21 when both groups received APRIL?](EXPERIMENTS.md#switch-rna-april)
 
 Each experiment has its own participants, reference and limits.
 
@@ -4361,7 +4409,7 @@ The same report found rapid disappearance from blood and lower retention in the 
 
 **What would change this reading?** Individual covariation of blood and organ signals would clarify redistribution. Evidence of breakdown would still be needed to establish final disposal.
 
-Related HOST comparisons · [Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution)
+Related HOST comparisons · [Does rapid disappearance from blood mean greater splenic uptake?](EXPERIMENTS.md#complex-distribution) · [Did red cells transfer antibody complexes equally to both recipient populations?](EXPERIMENTS.md#red-cell-transfer)
 
 Each experiment has its own participants, reference and limits.
 
@@ -4763,7 +4811,7 @@ The same 22 people contributed repeated measurements. The reported association w
 
 **What would change this reading?** Counts of people at risk and infections after each measurement, with allowances for repeated visits, would show how precisely a clinical association could be estimated.
 
-Related HOST comparisons · [How did LDH differ between groups of blood samples?](EXPERIMENTS.md#terminal-residual)
+Related HOST comparisons · [How did LDH differ between groups of blood samples?](EXPERIMENTS.md#terminal-residual) · [Did C5 blockade reduce terminal complement deposits on kidney endothelial cells?](EXPERIMENTS.md#glomerular-c5)
 
 Each experiment has its own participants, reference and limits.
 
@@ -5219,7 +5267,7 @@ The laboratory study counted cells showing granule release. The clinical series 
 
 **What would change this reading?** Paired activity measurements in the same recipients before follow-up would show whether distinct functions returned together.
 
-Related HOST comparisons · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
+Related HOST comparisons · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release) · [Did IL-2 change a signal inside human natural killer cells?](EXPERIMENTS.md#nk-signal)
 
 Each experiment has its own participants, reference and limits.
 
@@ -6043,7 +6091,7 @@ Higher trough IgG and fewer reported episodes occurred in the higher replacement
 
 **What would change this reading?** Reconciliation of each participant’s two periods with the episode totals would clarify the magnitude of the clinical contrast.
 
-Related HOST comparisons · [How much IgG circulates after replacement?](EXPERIMENTS.md#supplied-igg)
+Related HOST comparisons · [Do replacement periods produce different trough concentrations?](EXPERIMENTS.md#antibody-replacement) · [How much IgG circulates after replacement?](EXPERIMENTS.md#supplied-igg)
 
 Each experiment has its own participants, reference and limits.
 
@@ -6156,6 +6204,10 @@ Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p
 The study reported fewer episodes per patient in the higher trough period. The crude totals do not reproduce the paired means. Counts of people affected (37 of 41 versus 36 of 43) cannot resolve recurrence.
 
 **What would change this reading?** A paired breakdown into first and subsequent episodes over comparable time would show which participants accounted for the difference.
+
+Related HOST comparisons · [Do replacement periods produce different trough concentrations?](EXPERIMENTS.md#antibody-replacement)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · DUTCH-IVIG-DOSE
 
@@ -7141,7 +7193,7 @@ The clinical model uses day 84 antibody. The year-four and year-ten concentratio
 
 **What would change this reading?** Later illness assessed after the corresponding late blood draw would test the relevance of persistence among those still followed.
 
-Related HOST comparisons · [Do surviving cells continue to secrete antibody?](EXPERIMENTS.md#marrow-support) · [Physical contact with the marrow environment](EXPERIMENTS.md#marrow-contact) · [How much IgG does each cell contribute?](EXPERIMENTS.md#igg-cell-rate) · [Removing an existing signal from stromal fluid](EXPERIMENTS.md#stromal-il6) · [One survival signal in isolation](EXPERIMENTS.md#april-alone) · [The same signal in a different environment](EXPERIMENTS.md#april-mixture)
+Related HOST comparisons · [Which marrow subset retained a response to remote exposures?](EXPERIMENTS.md#marrow-subsets) · [Was secretion still detectable at a repeat marrow visit?](EXPERIMENTS.md#marrow-return) · [Do surviving cells continue to secrete antibody?](EXPERIMENTS.md#marrow-support) · [Physical contact with the marrow environment](EXPERIMENTS.md#marrow-contact) · [How much IgG does each cell contribute?](EXPERIMENTS.md#igg-cell-rate) · [Removing an existing signal from stromal fluid](EXPERIMENTS.md#stromal-il6) · [One survival signal in isolation](EXPERIMENTS.md#april-alone) · [The same signal in a different environment](EXPERIMENTS.md#april-mixture) · [Did blood plasmablasts still secrete IgG during MCL-1 inhibition?](EXPERIMENTS.md#blood-spot-output) · [How much IgG secretion remained detectable in a mature marrow subset?](EXPERIMENTS.md#marrow-spot-output) · [Did production of a specific antibody persist when plasma cell numbers fell?](EXPERIMENTS.md#thymus-antibody-output) · [Did the antibody result depend on which treatment was compared?](EXPERIMENTS.md#thymus-secretion-series)
 
 Each experiment has its own participants, reference and limits.
 
@@ -8255,6 +8307,10 @@ In 77 children with measles, recognition breadth fell without a clear change in 
 
 **What would change this reading?** Breadth and subsequent illness in the same children with comparable earlier healthcare use would connect the proposed explanation to the clinical finding.
 
+Related HOST comparisons · [How often did serum recognize all four targets?](EXPERIMENTS.md#four-targets)
+
+Each experiment has its own participants, reference and limits.
+
 **Separate studies** — The immune measurements provide a plausible explanation for a population association. The studies do not identify which later illness in an individual arose from a particular lost response.
 
 **Limits** — Age and exposure differ between vaccinees and cases. The laboratory cohorts may overlap. The clinical datasets did not measure pre-illness antibody repertoires and are sensitive to health care use.
@@ -8616,6 +8672,10 @@ Evidence · [At least one new infection after discharge](EVIDENCE.md#activate-fi
 The three-month sample was available in a subgroup. Earlier illness and death could prevent sampling. The interim clinical comparison covered 150 of 198 participants and began at discharge, before that blood draw.
 
 **What would change this reading?** Results restricted to later events among measured participants, with an account of missing samples, would clarify whether the response preceded illness.
+
+Related HOST comparisons · [Does a prior exposure change a later cellular response?](EXPERIMENTS.md#monocyte-history)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT03296423 · NCT04417335
 
@@ -9193,6 +9253,10 @@ The trial found different tissue remission proportions at week 52. Just one pers
 
 **What would change this reading?** Dated symptomatic infections after biopsy, reconciled across related codes, would permit a comparison by earlier tissue status.
 
+Related HOST comparisons · [Which inflammatory proteins rose when mucosal IL-10 was neutralized?](EXPERIMENTS.md#mucosal-restraint)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · VARSITY
 
 **Shared trial** — In the cohort, the adjusted hazard ratio was 1.40 for any positive test and 0.95 for symptomatic infection. Changing the definition changes the estimate. The two analyses share patients and events.
@@ -9476,6 +9540,10 @@ Evidence · [Severe infections during treatment and serious infection reports ar
 In a retrospective hospital review, 20 of 45 people had recorded ferritin normalization. A broader criterion classified 39, allowing an 80% fall even if ferritin remained high. Infection was recorded at diagnosis.
 
 **What would change this reading?** A common assessment time and subsequent clinical outcomes for both groups would clarify whether the broader rule identifies comparable recovery.
+
+Related HOST comparisons · [What happened to circulating CXCL9 during treatment?](EXPERIMENTS.md#cytokine-follow-up)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT01818492 · REAL-HLH
 
@@ -9964,6 +10032,10 @@ Supporting context · [Recent thymic emigrants and activated regulatory cells](E
 The 15 people classified as lacking autoantibodies in the history analysis cannot be reconstructed by subtracting 136 positive functional assays from 150. Eight of the 15 had prior candidiasis.
 
 **What would change this reading?** Individual assay results near the time of symptoms would distinguish a persistent exception from a change between childhood illness and later sampling.
+
+Related HOST comparisons · [Did late thymocytes bind a probe based on a self peptide?](EXPERIMENTS.md#self-binding-thymus) · [Could selected thymus cells still respond to a natural self peptide?](EXPERIMENTS.md#thymus-self-response)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · APECED-MULTICENTER · Kekäläinen APECED
 
@@ -10699,7 +10771,7 @@ In the volunteer study, fewer older donors’ phagocytes interacted with dying c
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
-Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Attachment and internalization have different denominators](EXPERIMENTS.md#skin-uptake) · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [What changes inside a macrophage after uptake?](EXPERIMENTS.md#uptake-state)
+Related HOST comparisons · [Cell numbers at two times after skin injury](EXPERIMENTS.md#blister-count) · [Attachment and internalization have different denominators](EXPERIMENTS.md#skin-uptake) · [Does a covered wound already have a normal barrier?](EXPERIMENTS.md#skin-return) · [Did macrophages classified by uptake differ in humanin-associated RNA?](EXPERIMENTS.md#uptake-state) · [Did protein staining change after exposure to dying neutrophils?](EXPERIMENTS.md#uptake-protein) · [Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages?](EXPERIMENTS.md#alveolar-removal) · [Were dying eosinophils detectable as nasal inflammation subsided?](EXPERIMENTS.md#nasal-resolution)
 
 Each experiment has its own participants, reference and limits.
 
@@ -11137,6 +11209,10 @@ Lower day-three creatinine came from a small study with baseline imbalance. The 
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
+Related HOST comparisons · [Did the early kidney marker improve during treatment for falciparum malaria?](EXPERIMENTS.md#falciparum-kidney) · [Was the early kidney marker different across the whole knowlesi trial?](EXPERIMENTS.md#knowlesi-kidney)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT01641289 · NCT03056391
 
 **Shared trial** — The malaria definitions of injury use the same marker as the blood analysis. Agreement inside a trial therefore supplies little independent confirmation of preserved organ function. The broader clinical endpoint in sepsis asks another question.
@@ -11170,6 +11246,10 @@ Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemi
 Across repeated Ugandan visits, older children had slightly lower temperatures at a given measured density after adjustment for exposure. The separate cellular substudy selected children without observed malaria.
 
 **What would change this reading?** Separating changes within children over time from differences between children would clarify what the age association represents.
+
+Related HOST comparisons · [Was liver injury less frequent at the later episode?](EXPERIMENTS.md#injury-and-burden) · [Did the early kidney marker improve during treatment for falciparum malaria?](EXPERIMENTS.md#falciparum-kidney) · [Was the early kidney marker different across the whole knowlesi trial?](EXPERIMENTS.md#knowlesi-kidney)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT00866619
 
@@ -11665,7 +11745,7 @@ The late marker comparison includes 66 of 77 children assigned after severe mala
 
 **What would change this reading?** Results at earlier common visits linked to later illness would help distinguish a prior marker difference from the effect of intervening illness.
 
-Related HOST comparisons · [When was the tracer given?](EXPERIMENTS.md#iron-timing) · [When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron) · [Which changes were visible first?](EXPERIMENTS.md#measure-times)
+Related HOST comparisons · [When was the tracer given?](EXPERIMENTS.md#iron-timing) · [When did the direction of the iron contrast change?](EXPERIMENTS.md#hepcidin-iron) · [Which changes were visible first?](EXPERIMENTS.md#measure-times) · [Did IL-6 receptor blockade change hepcidin RNA in human liver cells?](EXPERIMENTS.md#hepcidin-transcript) · [Did IL-6 inhibition change blood ferritin or hepcidin more than placebo?](EXPERIMENTS.md#rescue-iron) · [Did the ferritin protein and RNA responses agree in human liver cells?](EXPERIMENTS.md#ferritin-synthesis)
 
 Each experiment has its own participants, reference and limits.
 

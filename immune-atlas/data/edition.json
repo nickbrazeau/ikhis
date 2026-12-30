@@ -1,8 +1,8 @@
 {
   "name": "IKHIS",
   "title": "Human immune atlas",
-  "version": "0.6.0",
-  "date": "2026-12-29",
+  "version": "0.7.0",
+  "date": "2026-12-30",
   "status": "Research draft",
   "guidance": "https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/",
   "links": {

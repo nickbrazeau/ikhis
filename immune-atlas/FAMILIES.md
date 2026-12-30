@@ -2,6 +2,8 @@
 
 **IKHIS 0.6.0 · 29 December 2026 · Review of all 12 families in 0.5.0**
 
+This page records the family decisions and evidence counts at that review. For the same functions and arrows in 0.7.0, see [what changed in the experiments](EXPERIMENTAL_REVIEW.md#functions).
+
 **Keep all 12 original families, refine their boundaries and add two.**
 The [network](index.html#network) now groups **82 functions in 36 branches and 14 families**.
 The most useful split concerns a cell receiving a message, moving to a site and
@@ -104,13 +106,13 @@ can flag duplicate indexing and cannot establish independence.
   original 78 identifiers, the count moved from 39 to 51, counting the retired
   identifier as uncovered. Among the 82 current functions, another 11 touch a
   measured link only under other designs, ten have related measurements only
-  and [six have no experimental mapping](COVERAGE.md#unmapped). A study can
+  and [six lacked a comparison in 0.6.0](EXPERIMENTAL_REVIEW.md#functions). A study can
   measure the opposite endpoint on an adjacent arrow. For example, a controlled
   transcriptional response in F13 provides no measurement of receptor occupancy.
 - **The original 38 distinct guided links still have 33 controlled inputs or
-  responses.** The four new steps add two. The [full path guide](EXPERIMENTS.md#paths)
-  identifies the seven steps without a controlled input or response. Arrows do
-  not compose into a single experiment.
+  responses.** The four new steps added two. The [experimental review](EXPERIMENTAL_REVIEW.md#steps)
+  follows the seven steps that still lacked a control in 0.6.0. Each measurement
+  describes one step under the conditions of its own study.
 - **Rechecks changed the readings.** The [movement paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC3888290/)
   reports two age differences that do not reconcile with the stated means.
   Only within-age contrasts against control are mapped. The [activity comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929133/)
