@@ -1,6 +1,6 @@
 # IKHIS · Cells and tissues
 
-**Research draft · 2026-12-30 · v0.7.0**
+**Research draft · 2026-12-30 · v0.7.1**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -376,7 +376,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 17 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
-| [Dendritic cell](DICTIONARY.md#cell.dc) | 28 | 1 | 3 |
+| [Dendritic cell](DICTIONARY.md#cell.dc) | 29 | 1 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
 | [Endothelial cell](DICTIONARY.md#cell.endothelium) | 17 | 0 | 0 |
 | [Eosinophil](DICTIONARY.md#cell.eosinophil) | 28 | 1 | 0 |
@@ -401,7 +401,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
 | [Memory B cell](DICTIONARY.md#cell.memory-b) | 45 | 6 | 8 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 4 | 0 | 2 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 33 | 4 | 5 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 37 | 4 | 5 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 5 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 22 | 0 | 0 |

@@ -1,12 +1,12 @@
 # IKHIS · Human experiments on the map
 
-**Research draft · 2026-12-30 · v0.7.0**
+**Research draft · 2026-12-30 · v0.7.1**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-**378 comparisons · 530 HOST results · 285 source records**
+**381 comparisons · 535 HOST results · 286 source records**
 
 Each comparison specifies the condition and its reference. A single report can supply several measurements or comparisons. Multiple links to a measurement reuse that result. The counts do not measure independence or certainty.
 
@@ -20,7 +20,7 @@ Read higher and lower relative to the reference. Earlier and faster refer to tim
 - **Response measured** · The study measured the indicated response or feature. It may have varied a different input.
 - **Related readout** · A neighboring measurement helps interpret the link. It does not test the stated relationship.
 
-The chart marks 123 links with a varied input and 235 further links with a measured response. Another 27 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [guided paths](#paths) to read two results side by side. [Compare the evidence by arrow with the previous edition](EXPERIMENTAL_REVIEW.md).
+The chart marks 126 links with a varied input and 236 further links with a measured response. Another 27 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [guided paths](#paths) to read two results side by side. [Compare the evidence by arrow with the previous edition](EXPERIMENTAL_REVIEW.md).
 
 | Family | Comparisons | Controlled | HOST results |
 |---|---:|---:|---:|
@@ -36,7 +36,7 @@ The chart marks 123 links with a varied input and 235 further links with a measu
 | [Immune memory](#f10) | 35 | 23 | 47 |
 | [Regulation and tolerance](#f11) | 26 | 23 | 33 |
 | [Repair and recovery](#f12) | 32 | 27 | 51 |
-| [Signal exchange](#f13) | 14 | 11 | 18 |
+| [Signal exchange](#f13) | 17 | 14 | 23 |
 | [Systemic responses](#f14) | 20 | 16 | 30 |
 
 <a id="paths"></a>
@@ -11405,6 +11405,110 @@ The authors found no induction of CCL11, although eotaxin-3 increased under the 
 - Article results and figures · Figure 1 and first Results paragraph on eotaxin release
 
 - **Response measured** · [Mediator release · can include · CCL11](index.html#network/fn.release-mediators~mol.ccl11) · CCL11 was measured directly. A related chemokine changed under conditions that did not clearly increase CCL11. [epithelial-eotaxin](EVIDENCE.md#epithelial-eotaxin)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il32-myeloid"></a>
+### How did IL-32 beta change myeloid cytokine and chemokine transcripts?
+
+[Open on the network](index.html#network/experiment/hcd-il32-myeloid) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-32 beta
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+**Higher** · [Higher CXCL8 RNA](EVIDENCE.md#hcd-il32-cxcl8)
+
+CXCL8 was among the transcripts increased in the myeloid comparison. The authors report a median log₂ fold change of about +5 across the upregulated genes they discuss. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
+- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+**Lower** · [Lower CXCL10 RNA](EVIDENCE.md#hcd-il32-cxcl10)
+
+CXCL10 was among the transcripts decreased in the myeloid comparison. The authors report a median log₂ fold change of about −3.8 across the downregulated genes they discuss. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
+- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+**Higher** · [Higher IL-10 RNA](EVIDENCE.md#hcd-il32-il10)
+
+IL10 was among the IL-10-family transcripts upregulated in myeloid cells. The response in CD14 monocytes was weaker in donors with the baseline interferon signature. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
+- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+- **Input varied** · [IL-32β · RNA rises · CXCL8](index.html#network/mol.il32-beta~mol.cxcl8) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-cxcl8](EVIDENCE.md#hcd-il32-cxcl8)
+- **Input varied** · [IL-32β · RNA falls · CXCL10](index.html#network/mol.il32-beta~mol.cxcl10) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-cxcl10](EVIDENCE.md#hcd-il32-cxcl10)
+- **Input varied** · [IL-32β · RNA rises · IL-10](index.html#network/mol.il32-beta~mol.il10) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-il10](EVIDENCE.md#hcd-il32-il10)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifnb-program"></a>
+### Which antiviral RNA program responded to IFN beta in dendritic cells?
+
+[Open on the network](index.html#network/experiment/hcd-ifnb-program) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN beta
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+**Higher** · [Activity of the ViralResponse transcriptional program](EVIDENCE.md#hcd-ifnb-dc)
+
+IFN beta and IFN omega were the main positive perturbations for the program in conventional dendritic cells. The authors required at least four donors meeting their criteria and a margin of at least four between positive and negative donor votes. The figure supplies no confidence interval.
+
+- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Conventional dendritic cells in mixed blood-cell culture
+- Twelve donors in the screen. The model compared program scores with PBS within donor and cell type. The exact number contributing to this plotted contrast was not reported. · 24 hours after cytokine or PBS exposure
+- The program summarizes RNA expression. Virus restriction and the contribution of direct receptor signaling were not measured by this comparison.
+- Article results and figures · Figure 5f, Results on cytokine-induced programs and Methods, Inferring cytokine-induced immune programs.
+
+- **Input varied** · [IFN-β · triggers · Type I IFN response](index.html#network/mol.ifnb~fn.respond-to-type-i-interferon) · The measured feature is an RNA-derived program in dendritic cells within mixed cultures. [hcd-ifnb-dc](EVIDENCE.md#hcd-ifnb-dc)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-type2-similarity"></a>
+### How similar were monocyte transcript responses to IL-4 and IL-13?
+
+[Open on the network](index.html#network/experiment/hcd-type2-similarity) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-4 relative to PBS
+
+**Reference** · IL-13 relative to PBS
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+**Response detected** · [Pearson correlation across log₂ fold changes of robustly expressed genes](EVIDENCE.md#hcd-il4-il13)
+
+r = 0.94. This correlation across genes summarizes similarity. Figure 5a supplies no between-donor confidence interval.
+
+- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · CD14 monocytes in mixed blood-cell culture
+- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
+- The responses came from separate cultures. Similarity does not resolve which receptor subunits mediated each response.
+- Article results and figures · Figure 5a, Results on cytokine similarity and Supplementary Table 9.
+
+- **Response measured** · [IL-4 · similar RNA · IL-13](index.html#network/mol.il4~mol.il13) · Investigators varied each input separately and compared the resulting RNA profiles. The correlation is symmetric. [hcd-il4-il13](EVIDENCE.md#hcd-il4-il13)
 
 [Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
 

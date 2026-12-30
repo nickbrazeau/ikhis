@@ -1,12 +1,12 @@
 # IKHIS · Observation ledger
 
-**Research draft · 2026-12-30 · v0.7.0**
+**Research draft · 2026-12-30 · v0.7.1**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-1349 HOST · 933 PATHOGEN · 128 CONTEXT
+1354 HOST · 933 PATHOGEN · 128 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -30229,6 +30229,126 @@ Article results and figures · Figure 6A left, natural peptide and unrelated con
 > Catalog note · Figure 5E compares binding to a modified Melan-A probe with background from HLA-A2-negative donors. Figure 6A tests a natural peptide in a separate functional assay with cells from one of the nine HLA-A2-positive thymus donors. The examples from blood and the analogue peptide do not add independent thymus donors.
 
 [Measurement index and dictionary terms](MEASURES.md#thymus-self-lysis)
+
+<a id="hcd-il32-cxcl8"></a>
+### hcd-il32-cxcl8 · Higher CXCL8 RNA
+
+**CXCL8 was among the transcripts increased in the myeloid comparison. The authors report a median log₂ fold change of about +5 across the upregulated genes they discuss.** Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Parallel conditions · cell or tissue assay · Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- Index · How did IL-32 beta change myeloid cytokine and chemokine transcripts? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Added IL-32 beta versus PBS
+- Denominator — The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates.
+- Window — 24 hours after cytokine or PBS exposure
+- Limits — These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+
+[Oesinghaus 2025](SOURCES.md#41446101) · PMID-41446101 · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/)
+
+Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+[Experimental comparison · How did IL-32 beta change myeloid cytokine and chemokine transcripts?](EXPERIMENTS.md#hcd-il32-myeloid)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+[Measurement index and dictionary terms](MEASURES.md#hcd-il32-cxcl8)
+
+<a id="hcd-il32-cxcl10"></a>
+### hcd-il32-cxcl10 · Lower CXCL10 RNA
+
+**CXCL10 was among the transcripts decreased in the myeloid comparison. The authors report a median log₂ fold change of about −3.8 across the downregulated genes they discuss.** Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Parallel conditions · cell or tissue assay · Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- Index · How did IL-32 beta change myeloid cytokine and chemokine transcripts? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Added IL-32 beta versus PBS
+- Denominator — The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates.
+- Window — 24 hours after cytokine or PBS exposure
+- Limits — These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+
+[Oesinghaus 2025](SOURCES.md#41446101) · PMID-41446101 · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/)
+
+Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+[Experimental comparison · How did IL-32 beta change myeloid cytokine and chemokine transcripts?](EXPERIMENTS.md#hcd-il32-myeloid)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+[Measurement index and dictionary terms](MEASURES.md#hcd-il32-cxcl10)
+
+<a id="hcd-il32-il10"></a>
+### hcd-il32-il10 · Higher IL-10 RNA
+
+**IL10 was among the IL-10-family transcripts upregulated in myeloid cells. The response in CD14 monocytes was weaker in donors with the baseline interferon signature.** Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+
+- Parallel conditions · cell or tissue assay · Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
+- Index · How did IL-32 beta change myeloid cytokine and chemokine transcripts? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Added IL-32 beta versus PBS
+- Denominator — The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates.
+- Window — 24 hours after cytokine or PBS exposure
+- Limits — These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
+
+[Oesinghaus 2025](SOURCES.md#41446101) · PMID-41446101 · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/)
+
+Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+
+[Experimental comparison · How did IL-32 beta change myeloid cytokine and chemokine transcripts?](EXPERIMENTS.md#hcd-il32-myeloid)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+[Measurement index and dictionary terms](MEASURES.md#hcd-il32-il10)
+
+<a id="hcd-ifnb-dc"></a>
+### hcd-ifnb-dc · Activity of the ViralResponse transcriptional program
+
+**IFN beta and IFN omega were the main positive perturbations for the program in conventional dendritic cells.** The authors required at least four donors meeting their criteria and a margin of at least four between positive and negative donor votes. The figure supplies no confidence interval.
+
+- Parallel conditions · cell or tissue assay · Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Conventional dendritic cells in mixed blood-cell culture
+- Index · Which antiviral RNA program responded to IFN beta in dendritic cells? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Added IFN beta versus PBS
+- Denominator — Twelve donors in the screen. The model compared program scores with PBS within donor and cell type. The exact number contributing to this plotted contrast was not reported.
+- Window — 24 hours after cytokine or PBS exposure
+- Limits — The program summarizes RNA expression. Virus restriction and the contribution of direct receptor signaling were not measured by this comparison.
+
+[Oesinghaus 2025](SOURCES.md#41446101) · PMID-41446101 · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/)
+
+Article results and figures · Figure 5f, Results on cytokine-induced programs and Methods, Inferring cytokine-induced immune programs.
+
+[Experimental comparison · Which antiviral RNA program responded to IFN beta in dendritic cells?](EXPERIMENTS.md#hcd-ifnb-program)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+[Measurement index and dictionary terms](MEASURES.md#hcd-ifnb-dc)
+
+<a id="hcd-il4-il13"></a>
+### hcd-il4-il13 · Pearson correlation across log₂ fold changes of robustly expressed genes
+
+**r = 0.94.** This correlation across genes summarizes similarity. Figure 5a supplies no between-donor confidence interval.
+
+- Parallel conditions · cell or tissue assay · Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · CD14 monocytes in mixed blood-cell culture
+- Index · How similar were monocyte transcript responses to IL-4 and IL-13? · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Correlation of the two donor-consensus expression contrasts, each relative to PBS
+- Denominator — The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates.
+- Window — 24 hours after cytokine or PBS exposure
+- Limits — The responses came from separate cultures. Similarity does not resolve which receptor subunits mediated each response.
+
+[Oesinghaus 2025](SOURCES.md#41446101) · PMID-41446101 · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/)
+
+Article results and figures · Figure 5a, Results on cytokine similarity and Supplementary Table 9.
+
+[Experimental comparison · How similar were monocyte transcript responses to IL-4 and IL-13?](EXPERIMENTS.md#hcd-type2-similarity)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+[Measurement index and dictionary terms](MEASURES.md#hcd-il4-il13)
 
 ## PATHOGEN
 

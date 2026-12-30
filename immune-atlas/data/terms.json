@@ -10036,5 +10036,17 @@
     "apart": "A qualitative fever report can lack a threshold, temperature change or count of affected participants. It cannot establish the mechanism of heat production.",
     "type": "host measurement",
     "aliases": []
+  },
+  {
+    "id": "mol.il32-beta",
+    "label": "Interleukin-32 beta",
+    "definition": "An isoform of IL-32. In a human blood-cell screen, added IL-32 beta changed myeloid cytokine and chemokine RNA profiles.",
+    "apart": "The response to added IL-32 beta does not identify its receptor or the cell that releases it in tissue.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IL-32β",
+      "IL32 beta",
+      "IL-32 beta"
+    ]
   }
 ]

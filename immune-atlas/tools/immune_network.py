@@ -100,6 +100,7 @@ def validate(data):
                 f"Inconsistent network reference {k}")
     links = unique(net["links"], lambda v: (v["source"], v["target"]))
     graph = defaultdict(set)
+    experiment_links = experiments.by_link(net)
     for (a, b), edge in links.items():
         require(a in nodes and b in nodes and a != b and (b, a) not in links, f"Invalid endpoints {a}, {b}")
         require(edge["kind"] in KINDS and len(edge["verb"]) <= 19, f"Invalid relation {a}, {b}")
@@ -116,7 +117,9 @@ def validate(data):
             else:
                 require(ref in reading, f"Missing map reading {ref}")
         if edge["kind"] == "observation":
-            require(any(k.startswith("@") for k in refs), f"Missing study for {a}, {b}")
+            require(any(k.startswith("@") for k in refs) or
+                    any(binding["fit"] != "Related readout" for _, binding in experiment_links[a, b]),
+                    f"Missing study for {a}, {b}")
     experiments.validate(net["experiments"], obs, nodes, links, regions, entries)
     paths = unique(net["paths"], lambda p: p["id"])
     require(paths.keys() == regions.keys(), "Each family needs a connected reading path")

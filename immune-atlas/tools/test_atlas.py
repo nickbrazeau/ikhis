@@ -42,7 +42,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (431, 99))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (436, 99))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,11 +54,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=378, controlled=284, unclear=81,
-                                        results=530, standalone=431, reports=285, marked=358))
+        self.assertEqual(rows[-1], dict(family="", comparisons=381, controlled=287, unclear=81,
+                                        results=535, standalone=436, reports=286, marked=362))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 378 | 284 | 81 | 530 | 285 | 358 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 381 | 287 | 81 | 535 | 286 | 362 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -70,7 +70,7 @@ class AtlasTests(unittest.TestCase):
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
         self.assertIn("42 of 42 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("285 source records", guide)
+        self.assertIn("286 source records", guide)
 
     def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
         assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
@@ -2045,9 +2045,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2410, 1097, 1286))
+                         (286, 2415, 1098, 1287))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1349, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1354, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 21)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
         self.assertEqual(len(self.data["registrations"]), 304)

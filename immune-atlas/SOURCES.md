@@ -1,6 +1,6 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-30 · v0.7.0**
+**Research draft · 2026-12-30 · v0.7.1**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -9692,6 +9692,20 @@ Euro Surveill · [PMID 41788029](https://pubmed.ncbi.nlm.nih.gov/41788029/) · [
 - Study · SPAIN-2023-RSV · [First hospital admission meeting clinical and laboratory criteria for RSV](EVIDENCE.md#spain-catchup) · [First qualifying admission with a positive RSV test around hospitalization](EVIDENCE.md#spain-birth)
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · Spain
+
+<a id="41446101"></a>
+### Oesinghaus 2025 · 41446101
+
+**A single-cell cytokine dictionary of human peripheral blood**
+
+bioRxiv preprint · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/) · Article results and figures
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+
+- Study · PMID-41446101 · [Higher CXCL8 RNA](EVIDENCE.md#hcd-il32-cxcl8) · [Lower CXCL10 RNA](EVIDENCE.md#hcd-il32-cxcl10) · [Higher IL-10 RNA](EVIDENCE.md#hcd-il32-il10) · [Activity of the ViralResponse transcriptional program](EVIDENCE.md#hcd-ifnb-dc) · [Pearson correlation across log₂ fold changes of robustly expressed genes](EVIDENCE.md#hcd-il4-il13)
+- Participant groups · Adults (study description)
 
 <a id="23059788"></a>
 ### Ohuma 2012 · 23059788

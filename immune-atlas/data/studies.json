@@ -16306,5 +16306,24 @@
         "url": "https://discovery.ucl.ac.uk/id/eprint/10176160/"
       }
     ]
+  },
+  {
+    "title": "A single-cell cytokine dictionary of human peripheral blood",
+    "author": "Oesinghaus",
+    "year": "2025",
+    "journal": "bioRxiv preprint",
+    "doi": "10.64898/2025.12.12.693897",
+    "pmc": "PMC12724453",
+    "id": "41446101",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41446101/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/",
+    "catalog_note": "bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.",
+    "checks": [
+      {
+        "label": "bioRxiv version 1",
+        "url": "https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full"
+      }
+    ]
   }
 ]

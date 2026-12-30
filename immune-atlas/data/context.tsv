@@ -2409,3 +2409,8 @@ nasal-tissue-below	Noninfectious challenge	Cell abundance	Airway	-	-	-	-	-
 precursor-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
 stroma-precursor-crossing	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
 thymus-self-lysis	Functional test on a sample	Cellular activity	Thymus	-	-	-	-	-
+hcd-il32-cxcl8	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+hcd-il32-cxcl10	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+hcd-il32-il10	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+hcd-ifnb-dc	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+hcd-il4-il13	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-

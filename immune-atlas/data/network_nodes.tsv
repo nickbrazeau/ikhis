@@ -309,3 +309,4 @@ fn.incorporate-iron	F14	4	2	Iron incorporation
 mol.pge2	F14	1	3	Prostaglandin E₂
 site.hypothalamus	F14	2	3	Hypothalamus
 fn.fever	F14	3	3	Fever generation
+mol.il32-beta	F13	3	3	IL-32β

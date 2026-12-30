@@ -15738,5 +15738,112 @@
     "see_also": [
       "central-tolerance"
     ]
+  },
+  {
+    "id": "hcd-il32-myeloid",
+    "family": "F13",
+    "title": "How did IL-32 beta change myeloid cytokine and chemokine transcripts?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Added IL-32 beta",
+    "reference": "PBS vehicle",
+    "results": [
+      {
+        "observation": "hcd-il32-cxcl8",
+        "direction": "Higher"
+      },
+      {
+        "observation": "hcd-il32-cxcl10",
+        "direction": "Lower"
+      },
+      {
+        "observation": "hcd-il32-il10",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il32-beta",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "hcd-il32-cxcl8"
+        ],
+        "scope": "These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment."
+      },
+      {
+        "source": "mol.il32-beta",
+        "target": "mol.cxcl10",
+        "fit": "Input varied",
+        "observations": [
+          "hcd-il32-cxcl10"
+        ],
+        "scope": "These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment."
+      },
+      {
+        "source": "mol.il32-beta",
+        "target": "mol.il10",
+        "fit": "Input varied",
+        "observations": [
+          "hcd-il32-il10"
+        ],
+        "scope": "These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "hcd-ifnb-program",
+    "family": "F13",
+    "title": "Which antiviral RNA program responded to IFN beta in dendritic cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Added IFN beta",
+    "reference": "PBS vehicle",
+    "results": [
+      {
+        "observation": "hcd-ifnb-dc",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifnb",
+        "target": "fn.respond-to-type-i-interferon",
+        "fit": "Input varied",
+        "observations": [
+          "hcd-ifnb-dc"
+        ],
+        "scope": "The measured feature is an RNA-derived program in dendritic cells within mixed cultures."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "hcd-type2-similarity",
+    "family": "F13",
+    "title": "How similar were monocyte transcript responses to IL-4 and IL-13?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-4 relative to PBS",
+    "reference": "IL-13 relative to PBS",
+    "results": [
+      {
+        "observation": "hcd-il4-il13",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il4",
+        "target": "mol.il13",
+        "fit": "Response measured",
+        "observations": [
+          "hcd-il4-il13"
+        ],
+        "scope": "Investigators varied each input separately and compared the resulting RNA profiles. The correlation is symmetric."
+      }
+    ],
+    "see_also": []
   }
 ]

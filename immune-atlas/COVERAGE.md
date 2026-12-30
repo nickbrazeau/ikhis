@@ -1,6 +1,6 @@
 # IKHIS · Coverage and open questions
 
-**Research draft · 2026-12-30 · v0.7.0**
+**Research draft · 2026-12-30 · v0.7.1**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -26,13 +26,13 @@ The last column counts individual results supported only by an abstract. See the
 | [Memory](ATLAS.md#f10) | 42 | 42 | 183 | 156 | 18 | 147 | 2 |
 | [Regulation and tolerance](ATLAS.md#f11) | 32 | 32 | 141 | 121 | 14 | 133 | 1 |
 | [Repair and recovery](ATLAS.md#f12) | 22 | 22 | 110 | 94 | 13 | 100 | 4 |
-| [Signal exchange](ATLAS.md#f13) | 6 | 6 | 38 | 12 | 5 | 28 | 1 |
+| [Signal exchange](ATLAS.md#f13) | 6 | 6 | 43 | 12 | 5 | 29 | 1 |
 | [Systemic responses](ATLAS.md#f14) | 3 | 3 | 43 | 12 | 0 | 25 | 3 |
 
 <a id="experiments"></a>
 ## What the experimental comparisons cover
 
-The [guide](EXPERIMENTS.md) follows 530 HOST results. 431 appear only in experiments and 99 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
+The [guide](EXPERIMENTS.md) follows 535 HOST results. 436 appear only in experiments and 99 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
 
 Controlled includes paired and parallel controls as well as assigned groups. Unclear counts comparisons with at least one null or inconclusive result. These columns can overlap. Marked links have a varied input or measured response in that selection. A related measurement alone earns no marker.
 
@@ -50,9 +50,9 @@ Controlled includes paired and parallel controls as well as assigned groups. Unc
 | [Memory](EXPERIMENTS.md#f10) | 35 | 23 | 8 | 47 | 25 | 27 |
 | [Regulation and tolerance](EXPERIMENTS.md#f11) | 26 | 23 | 5 | 33 | 23 | 30 |
 | [Repair and recovery](EXPERIMENTS.md#f12) | 32 | 27 | 8 | 51 | 25 | 30 |
-| [Signal exchange](EXPERIMENTS.md#f13) | 14 | 11 | 1 | 18 | 12 | 16 |
+| [Signal exchange](EXPERIMENTS.md#f13) | 17 | 14 | 1 | 23 | 13 | 20 |
 | [Systemic responses](EXPERIMENTS.md#f14) | 20 | 16 | 5 | 30 | 19 | 20 |
-| All distinct | 378 | 284 | 81 | 530 | 285 | 358 |
+| All distinct | 381 | 287 | 81 | 535 | 286 | 362 |
 
 The [experimental review](EXPERIMENTAL_REVIEW.md) follows the action and restraint arrows from the earlier edition and [lists those lacking a controlled input or response](EXPERIMENTAL_REVIEW.md#other).
 
@@ -295,9 +295,9 @@ Count each source once per family. A report can describe several participant gro
 | [Memory](TISSUES.md#f10) | 147 | 0 | 5 | 26 | 31 | 83 | 37 | 27 | 35 |
 | [Regulation and tolerance](TISSUES.md#f11) | 133 | 1 | 0 | 13 | 44 | 86 | 28 | 28 | 37 |
 | [Repair and recovery](TISSUES.md#f12) | 100 | 0 | 2 | 20 | 27 | 64 | 17 | 15 | 25 |
-| [Signal exchange](TISSUES.md#f13) | 28 | 0 | 0 | 2 | 3 | 18 | 6 | 8 | 15 |
+| [Signal exchange](TISSUES.md#f13) | 29 | 0 | 0 | 2 | 3 | 19 | 6 | 8 | 16 |
 | [Systemic responses](TISSUES.md#f14) | 25 | 0 | 0 | 4 | 6 | 10 | 2 | 9 | 12 |
-| All distinct reports | 1097 | 2 | 23 | 161 | 270 | 638 | 227 | 267 | 373 |
+| All distinct reports | 1098 | 2 | 23 | 161 | 270 | 639 | 227 | 267 | 374 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -504,6 +504,7 @@ The main clinical or experimental setting.
 | Household exposure | 0 | 4 | 0 |
 | How did APRIL bind two human receptors? | 1 | 0 | 0 |
 | How did CD86 binding differ between the two receptors? | 1 | 0 | 0 |
+| How did IL-32 beta change myeloid cytokine and chemokine transcripts? | 3 | 0 | 0 |
 | How did binding compare with the inferred precursor form? | 1 | 0 | 0 |
 | How did eosinophils change in blood and sputum in refractory asthma? | 2 | 0 | 0 |
 | How did macrophage markers vary with culture conditions? | 1 | 0 | 0 |
@@ -519,6 +520,7 @@ The main clinical or experimental setting.
 | How often did serum recognize all four targets? | 2 | 0 | 0 |
 | How quickly did circulating iron change after ferroportin inhibition? | 1 | 0 | 0 |
 | How quickly did lung macrophages break down two engulfed proteins? | 2 | 0 | 0 |
+| How similar were monocyte transcript responses to IL-4 and IL-13? | 1 | 0 | 0 |
 | How tightly did CD80 bind each receptor? | 1 | 0 | 0 |
 | How tightly did the receptor bind the C3 fragment? | 1 | 0 | 0 |
 | How tightly does the soluble ligand bind T cells? | 1 | 0 | 0 |
@@ -596,6 +598,7 @@ The main clinical or experimental setting.
 | Where was ferroportin after exposure to hepcidin? | 1 | 0 | 0 |
 | Which B-cell populations were enriched after immunization? | 2 | 0 | 0 |
 | Which antibody classes appeared in clones that began with surface IgM? | 1 | 0 | 0 |
+| Which antiviral RNA program responded to IFN beta in dendritic cells? | 1 | 0 | 0 |
 | Which cells accumulated around skin vessels after C5a? | 1 | 0 | 0 |
 | Which cells from tonsils contained IL-21? | 1 | 0 | 0 |
 | Which cells remained attached in the tonsil assay? | 1 | 0 | 0 |
@@ -614,7 +617,7 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Assigned treatment or comparison | 311 | 0 | 0 |
-| Cell or tissue assay | 346 | 0 | 0 |
+| Cell or tissue assay | 351 | 0 | 0 |
 | Controlled human infection | 15 | 0 | 0 |
 | Functional test on a sample | 96 | 0 | 0 |
 | Noninfectious challenge | 86 | 0 | 0 |
@@ -645,7 +648,7 @@ The level of the result, from a count to a functional response or a model estima
 | Clonal composition | 35 | 0 | 4 |
 | Daily function or performance | 13 | 0 | 1 |
 | Functional challenge outcome | 15 | 0 | 0 |
-| Gene expression | 33 | 0 | 1 |
+| Gene expression | 38 | 0 | 1 |
 | Model or inferred quantity | 22 | 0 | 3 |
 | Movement or uptake | 73 | 0 | 0 |
 | Multiple readouts | 57 | 0 | 1 |
@@ -665,7 +668,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Airway | 55 | 62 | 8 |
-| Blood or serum | 650 | 37 | 49 |
+| Blood or serum | 655 | 37 | 49 |
 | Blood with paired assessment | 73 | 25 | 10 |
 | Bone marrow | 17 | 0 | 1 |
 | Cerebrospinal fluid | 4 | 0 | 0 |
@@ -802,7 +805,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 638 |
+| Adults | 639 |
 | Children and adolescents | 270 |
 | Infants and toddlers | 161 |
 | Older adults | 227 |
@@ -889,7 +892,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | United Kingdom and the Netherlands | 2 |
 | United States | 146 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 373 |
+| Unspecified in this extraction | 374 |
 
 ## Reading depth
 
@@ -923,7 +926,7 @@ A report can contain results read at different levels. The observation record sp
 | Article results | 10 | 21 |
 | Article results and abstract | 4 | 5 |
 | Article results and figure legend | 5 | 6 |
-| Article results and figures | 290 | 591 |
+| Article results and figures | 291 | 596 |
 | Article supplement | 0 | 2 |
 | Article table and abstract | 0 | 1 |
 | Author manuscript | 14 | 28 |
@@ -951,7 +954,7 @@ A definition may serve as a reference without a corresponding record. Counts of 
 | Function | 82 | 82 |
 | Host measurement | 363 | 363 |
 | Immune state | 109 | 107 |
-| Molecule or complex | 124 | 124 |
+| Molecule or complex | 125 | 125 |
 | Organism or syndrome | 50 | 48 |
 | Perturbation | 157 | 157 |
 | Study distinction | 11 | 11 |
