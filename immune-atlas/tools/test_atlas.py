@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
+import check_cell_workbooks as workbooks  # noqa: E402
 
 
 class AtlasTests(unittest.TestCase):
@@ -42,7 +43,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (761, 110))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (816, 110))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,11 +55,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=606, controlled=474, unclear=119,
-                                        results=871, standalone=761, reports=380, marked=828))
+        self.assertEqual(rows[-1], dict(family="", comparisons=643, controlled=511, unclear=128,
+                                        results=926, standalone=816, reports=400, marked=835))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 606 | 474 | 119 | 871 | 380 | 828 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 643 | 511 | 128 | 926 | 400 | 835 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -70,7 +71,44 @@ class AtlasTests(unittest.TestCase):
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
         self.assertIn("42 of 42 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("380 source records", guide)
+        self.assertIn("400 source records", guide)
+
+    def test_cell_directory_preserves_controls_and_cross_report_comparisons(self):
+        guide = self.markdown["CELLS.md"]
+        for pair, r in self.data["cell_evidence"]["links"].items():
+            url = f"view=links&pick={r['cell']}&via={r['function']}&result={r['example']}"
+            self.assertIn(url, guide)
+            if "compare" in r:
+                c = r["compare"]
+                self.assertIn(f"index.html#compare/{c['first']},{c['second']}?link={pair}", guide)
+                self.assertIn(build.md(c["note"]), guide)
+        self.assertIn("202 of 227 measured links have a control", guide)
+        self.assertEqual(self.obs["exercise-crossover-mono"]["study"], self.obs["exercise-crossover-t"]["study"])
+        self.assertIn("P = 0.071", self.obs["exercise-crossover-mono"]["uncertainty"])
+        self.assertIn("CD107a", self.obs["decidua-metabolism-cd107"]["qualification"])
+        results = {r["observation"]: r["direction"] for x in self.data["network"]["experiments"]
+                   for r in x["results"]}
+        for oid in ["th9-il-23-release", "exercise-crossover-t", "naive-primed-il10", "il10-annexin",
+                    "decidua-metabolism-cd107"]:
+            self.assertEqual(results[oid], "No clear difference")
+        self.assertEqual(results["decidua-rapamycin-cd107"], "Lower")
+        self.assertEqual(results["tt-recall-tcm"], "Response detected")
+
+    def test_cell_workbooks_match_ids_and_use_within_donor_differences(self):
+        header = ("Phenotype day 0", "Phenotype day 7", "Value", "DonorID", "Condition", "Division")
+        row = ("Tcm", "Tcm", 24, "A", "IL15 NA", "div")
+        records = workbooks.retention([header, row, row, (*row[:-1], "other")])
+        self.assertEqual(records["Tcm", "IL15 NA"], {"A": 24})
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            workbooks.retention([header, row, ("Tcm", "Tcm", 25, *row[3:])])
+        with self.assertRaisesRegex(ValueError, "No donor IDs"):
+            workbooks.paired({"A": 5}, {"B": 11})
+        # Median of differences is five, while the difference of medians is one.
+        self.assertEqual(workbooks.paired({"A": 6, "B": 7, "C": 25, "D": 99},
+                                          {"A": 1, "B": 24, "C": 6, "E": 2}), (3, 7, 6, 5))
+        self.assertIn("12.00 percentage points", self.obs["retention-il7-high"]["estimate"])
+        self.assertIn("2 donor IDs", self.obs["retention-tcr-high"]["denominator"])
+        self.assertIn("Two recorded percentages", self.obs["cd4-inhibitor-caspase"]["denominator"])
 
     def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
         assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
@@ -2052,9 +2090,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2740, 1182, 1561))
+                         (286, 2795, 1202, 1561))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1679, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1734, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 21)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
         self.assertEqual(len(self.data["registrations"]), 306)

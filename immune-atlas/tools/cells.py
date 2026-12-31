@@ -6,6 +6,66 @@ from pathlib import Path
 import experiments
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "data" / "concept_examples.tsv"
+COMPARISONS = EXAMPLES.with_name("cell_comparisons.tsv")
+
+
+def evidence(data, baseline, comparisons=None):
+    """Count sources only for results explicitly measuring this cell–function pair.
+
+    A registry and a paper can share a study ID. Different IDs still do not
+    establish that participants are independent. Keep both levels available.
+    """
+    if comparisons is None:
+        with COMPARISONS.open(encoding="utf-8", newline="") as fp:
+            comparisons = list(csv.DictReader(fp, delimiter="\t"))
+    results = {o["id"]: o for o in data["observations"]}
+    support = experiments.by_link(data["network"])
+    links = {}
+    controls = {}
+    for cell, guide in data["cell_index"].items():
+        if not cell.startswith("cell."):
+            continue
+        for pair in guide["pairs"]:
+            endpoints = pair.split("~")
+            items = [(x, b) for x, b in support[tuple(endpoints)] if b["fit"] != "Related readout"]
+            ids = {i for x, b in items for i in b["observations"]}
+            if not ids or any(results[i]["arm"] != "HOST" for i in ids):
+                raise ValueError(f"Missing HOST result for {pair}")
+            role = experiments.controlled_role(items)
+            ctrl = controls[pair] = {i for x, b in items if x["group"] == "Controlled"
+                                     for i in b["observations"]}
+            by_study = defaultdict(set)
+            for i in ids:
+                by_study[results[i]["study"]].add(results[i]["source"])
+            example = next(b["observations"][0] for x, b in items
+                           if not role or (x["group"] == "Controlled" and b["fit"] == role))
+            prior = baseline["links"].get(pair)
+            links[pair] = dict(cell=cell, function=next(k for k in endpoints if k != cell),
+                               role=role, example=example, prior=prior,
+                               reports=sorted({results[i]["source"] for i in ids}),
+                               controlled=sorted({results[i]["source"] for i in ctrl}),
+                               studies=sorted(by_study),
+                               shared=any(len(sources) > 1 for sources in by_study.values()),
+                               controlled_studies=sorted({results[i]["study"] for i in ctrl}))
+    missing = baseline["links"].keys() - links.keys()
+    if missing:
+        raise ValueError(f"Account for retired cell–function links {sorted(missing)}")
+    for row in comparisons:
+        pair, a, b = (row[k] for k in ("link", "first", "second"))
+        if (not {a, b} <= controls.get(pair, set()) or results[a]["source"] == results[b]["source"]
+                or "compare" in links[pair] or not row["note"].strip()):
+            raise ValueError(f"Expected two controlled reports on the same link for {pair}")
+        links[pair]["compare"] = dict(first=a, second=b, note=row["note"])
+    return dict(edition=baseline["edition"], commit=baseline["commit"], links=links)
+
+
+def counts(data):
+    links = list(data["cell_evidence"]["links"].values())
+    return dict(total=len(links), controlled=sum(bool(r["role"]) for r in links),
+                new=sum(1 for r in links if r["role"] and r["prior"] and not r["prior"]["role"]),
+                open=sum(not r["role"] for r in links),
+                single=sum(len(r["reports"]) == 1 for r in links),
+                multiple=sum(len(r["controlled"]) > 1 for r in links))
 
 
 def collection(data, examples=None):

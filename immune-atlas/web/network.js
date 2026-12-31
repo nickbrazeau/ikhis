@@ -117,6 +117,7 @@ const immuneMap = (() => {
         <div><span aria-hidden="true">${arrow[e.kind]}</span> ${esc(e.verb)}</div>
         ${chip(e.target)}</div>
       <p class="map-intro">${esc(e.explanation)}</p>
+      ${cellView.onMap(edgeKey(e))}
       ${cytokineView.edge(e)}
       ${evidence.forEdge(e,step)}
       ${reading.length?heading("Background reading")+join(reading,r=>`<p class="map-citation">${ext(r.url,r.topic)}<small>${esc(r.accession)}</small></p>`):""}
@@ -224,6 +225,7 @@ const immuneMap = (() => {
       <p>${linked("paths","Follow one path per family")} to check which steps have controls. Each path includes a question about two results. Choose Compare results on any link with several readings to view them side by side.</p>
       ${heading("Experiments on the chart")}
       <p>${linked("experiments","Explore human experiments")} by family, setting, comparison and endpoint. Each marker identifies the most specific comparison available for a link.</p>
+      <p>${linked("cells?view=links","Review cell and function links")} to find comparisons with and without controls, count reports and check for shared studies.</p>
       ${Object.values(data.experimental_review.links).some(row=>row.open_question)?
         detailLink("network/experiments?review=other","Which arrows still lack a controlled comparison?"):""}
       ${evidence.note}
@@ -430,15 +432,21 @@ const immuneMap = (() => {
     } else {
       const rows=net.links.map(e=>{
         const key=edgeKey(e), review=data.experimental_review, row=review.links[key]||review.introduced[key];
+        const cell=data.cell_evidence.links[key], prior=cell?.prior;
         return [e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
           e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
           e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
           ...evidence.roles.map(role=>(evidence.support.get(key)||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" ")),
           evidence.controlled(e)||"",evidence.stepNames(e).join(" "),row?.was?review.edition:"",
           row?.was||"",row?.now||"",row?.access.join(" | ")||"",row?.example||"",
-          row?.current_access.join(" | ")||"",row?.open_question||"",row?.edition||""];
+          row?.current_access.join(" | ")||"",row?.open_question||"",row?.edition||"",
+          prior?data.cell_evidence.edition:"",prior?(prior.role||"No control"):"",
+          cell?.reports.join(" ")||"",cell?.studies.join(" ")||"",
+          cell?.controlled.join(" ")||"",cell?.controlled_studies.join(" ")||"",cell?.example||"",
+          cell?.compare?[cell.compare.first,cell.compare.second].join(" "):"",cell?.compare?.note||""];
       });
-      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question,introduced_in",
+      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question,introduced_in,"+
+        "cell_baseline,cell_previous_role,cell_reports,cell_studies,cell_controlled_reports,cell_controlled_studies,cell_example,cell_compare,cell_note",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }

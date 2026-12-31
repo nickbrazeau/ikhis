@@ -17190,7 +17190,27 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/40540506/",
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12251145/",
-    "catalog_note": "The cytokine conditions have different sample counts. The analyses of division, gene expression, heavy water labeling and mathematical models use different evidence."
+    "catalog_note": "The cytokine conditions have different sample counts. The analyses of division, gene expression, heavy water labeling and mathematical models use different evidence. The counts in Figure 2A apply to conditions. Individual gates in S1 Data have different counts. IKHIS matched exact donor IDs within a gate and summarized only those pairs. The paired differences were calculated for this atlas.",
+    "checks": [
+      {
+        "label": "S1 Data · Figure 2 donor counts and matched culture comparisons",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12251145.1/pbio.3003179.s003.xlsx",
+        "results": [
+          "stem-pair-int",
+          "stem-pair-central",
+          "stem-il15-int",
+          "stem-il15-central",
+          "stem-il2-int",
+          "stem-il2-central",
+          "retention-il7-high",
+          "retention-il7-int",
+          "retention-il7-central",
+          "retention-tcr-high",
+          "retention-tcr-int",
+          "retention-tcr-central"
+        ]
+      }
+    ]
   },
   {
     "id": "28481945",
@@ -17229,7 +17249,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/29488879/",
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5844691/",
-    "catalog_note": "The responding cells were human. The target in Figure 1f was the mouse RAW 264.7 cell line. Different donors contributed to the expression and functional panels."
+    "catalog_note": "The responding cells were human. The target in Figure 1f was the mouse RAW 264.7 cell line. Different donors contributed to the expression and functional panels. Figure 1f reports three donor experiments overall. Only two values are present for the inhibitor condition in the accompanying worksheet.",
+    "checks": [
+      {
+        "label": "Figure 1 source data 1 · CD4 target assay",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5844691.1/elife-30496-fig1-data1.xlsx",
+        "results": [
+          "cd4-target-caspase",
+          "cd4-inhibitor-caspase"
+        ]
+      }
+    ]
   },
   {
     "id": "33781741",
@@ -17440,5 +17470,265 @@
     "access": "Article result excerpt",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989231/",
     "catalog_note": "The reviewed article excerpts cover the release calculation, the Results and the Figure 6 legend. The figure image and donor-level estimates were unavailable. Tissue staining and messenger RNA measurements answer separate questions."
+  },
+  {
+    "id": "20048285",
+    "pmc": "PMC2812540",
+    "author": "Avery",
+    "title": "B cell-intrinsic signaling through IL-21 receptor and STAT3 is required for establishing long-lived antibody responses in humans.",
+    "journal": "The Journal of experimental medicine",
+    "doi": "10.1084/jem.20091706",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20048285/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2812540/",
+    "catalog_note": "These comparisons use only the healthy donor series in Figure 4. The separate comparisons involving STAT3 or STAT1 variants have different denominators. The day-three analyses share a CD40 ligand reference."
+  },
+  {
+    "id": "27655849",
+    "pmc": "PMC5436500",
+    "author": "Romee",
+    "title": "Cytokine-induced memory-like natural killer cells exhibit enhanced responses against myeloid leukemia.",
+    "journal": "Science translational medicine",
+    "doi": "10.1126/scitranslmed.aaf2341",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27655849/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5436500/",
+    "catalog_note": "The comparisons here concern paired healthy donor cultures. The patient study and the animal experiments in the same report have separate designs. The people contributing to related NK reports cannot be matched by identifier."
+  },
+  {
+    "id": "27894857",
+    "pmc": "PMC5408734",
+    "author": "Wagner",
+    "title": "Cytokine-Induced Memory-Like Differentiation Enhances Unlicensed Natural Killer Cell Antileukemia and FcγRIIIa-Triggered Responses.",
+    "journal": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
+    "doi": "10.1016/j.bbmt.2016.11.018",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27894857/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408734/",
+    "catalog_note": "The groups share investigators and a donor source with related memory-like NK work. No unique donor identifiers connect the studies. A second report cannot establish independent replication."
+  },
+  {
+    "id": "28003377",
+    "pmc": "PMC5263184",
+    "author": "Brockmann",
+    "title": "IL-10 Receptor Signaling Is Essential for TR1 Cell Function In Vivo.",
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "doi": "10.4049/jimmunol.1601045",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28003377/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263184/",
+    "catalog_note": "The human comparison is Figure 7B. Most other figures use mice. The human cells sorted directly from blood and the cells differentiated in culture have different definitions and follow-up."
+  },
+  {
+    "id": "34408754",
+    "pmc": "PMC8366496",
+    "author": "Lopez",
+    "title": "Vitamin D Inhibits IL-22 Production Through a Repressive Vitamin D Response Element in the il22 Promoter.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2021.715059",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34408754/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366496/",
+    "catalog_note": "Figure 3B concerns primary T cells developing with dendritic cells. Separate panels in the paper concern a single person with a receptor disorder and a tumor cell line."
+  },
+  {
+    "id": "20421880",
+    "pmc": "PMC3090036",
+    "author": "Wong",
+    "title": "Regulation of human Th9 differentiation by type I interferons and IL-21.",
+    "journal": "Immunology and cell biology",
+    "doi": "10.1038/icb.2010.53",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20421880/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3090036/",
+    "catalog_note": "Figure 1a compares the initial cytokine conditions. Figure 3a tests additional signals on a common Th9 background. The panels have different donor counts and may share donors."
+  },
+  {
+    "id": "20498357",
+    "pmc": "PMC2936106",
+    "author": "Beriou",
+    "title": "TGF-beta induces IL-9 production from human Th17 cells.",
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "doi": "10.4049/jimmunol.1000356",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20498357/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2936106/",
+    "catalog_note": "The initial Th9 comparison used naive cells from four donors. The clone experiment started with memory cells. Clones do not count as distinct people. Donor overlap within this report and with other reports is unresolved."
+  },
+  {
+    "id": "30617301",
+    "pmc": "PMC6462229",
+    "author": "Tsuda",
+    "title": "A role for BATF3 in TH9 differentiation and T-cell-driven mucosal pathologies.",
+    "journal": "Mucosal immunology",
+    "doi": "10.1038/s41385-018-0122-4",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30617301/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462229/",
+    "catalog_note": "Only the human donor panel in Figure 1b is used. The adjacent mouse panel has a different scale. The two human time points may share donors."
+  },
+  {
+    "id": "29531163",
+    "pmc": "PMC5893381",
+    "author": "Elahi",
+    "title": "Biotin Deficiency Induces Th1- and Th17-Mediated Proinflammatory Responses in Human CD4+ T Lymphocytes via Activation of the mTOR Signaling Pathway.",
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "doi": "10.4049/jimmunol.1701200",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29531163/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893381/",
+    "catalog_note": "This comparison concerns cultures from healthy volunteers. The naive and memory fractions had different observation times. Protein released into culture and intracellular staining were measured separately."
+  },
+  {
+    "id": "27401342",
+    "pmc": "PMC4986526",
+    "author": "Ma",
+    "title": "Unique and shared signaling pathways cooperate to regulate the differentiation of human CD4+ T cells into distinct effector subsets.",
+    "journal": "The Journal of experimental medicine",
+    "doi": "10.1084/jem.20151467",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27401342/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4986526/",
+    "catalog_note": "The estimate here is from the healthy donor series in Figure 5B. The intracellular measurement and the comparisons involving gene variants use other samples or denominators."
+  },
+  {
+    "id": "11748273",
+    "pmc": "PMC2193568",
+    "author": "Geginat",
+    "title": "Cytokine-driven proliferation and differentiation of human naive, central memory, and effector memory CD4(+) T cells.",
+    "journal": "The Journal of experimental medicine",
+    "doi": "10.1084/jem.194.12.1711",
+    "year": "2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11748273/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2193568/",
+    "catalog_note": "The comparison is within the effector memory gate. The plotted trace is a representative experiment. Other work on effector memory cells compares CD8 subgroups using a different readout."
+  },
+  {
+    "id": "29133782",
+    "pmc": "PMC5684130",
+    "author": "Sintes",
+    "title": "mTOR intersects antibody-inducing signals from TACI in marginal zone B cells.",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-017-01602-4",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29133782/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5684130/",
+    "catalog_note": "Figure 6b uses human spleen. The authors identify overlapping proliferation experiments in Figure 1e. The separate mouse results are outside this comparison."
+  },
+  {
+    "id": "34187852",
+    "pmc": "PMC8416927",
+    "author": "Marin",
+    "title": "Memory-like Differentiation Enhances NK Cell Responses to Melanoma.",
+    "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+    "doi": "10.1158/1078-0432.CCR-21-0851",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34187852/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8416927/",
+    "catalog_note": "Only healthy donor assays from Figure 2 are included. The separate patient and mouse panels have other denominators. Several investigators also contributed to earlier NK reports. Anonymous donor samples cannot be matched across reports."
+  },
+  {
+    "id": "35359988",
+    "pmc": "PMC8960317",
+    "author": "Yan",
+    "title": "The mTORC1 Signaling Support Cellular Metabolism to Dictate Decidual NK Cells Function in Early Pregnancy.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2022.771732",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35359988/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960317/",
+    "catalog_note": "The authors obtained decidua from 29 healthy early pregnancies. Only four to five samples contributed to the selected assays. Some example plots recur across figures, so their counts should not be added."
+  },
+  {
+    "id": "30172948",
+    "pmc": "PMC12977291",
+    "author": "Graff",
+    "title": "β2-Adrenergic receptor signaling mediates the preferential mobilization of differentiated subsets of CD8+ T-cells, NK-cells and non-classical monocytes in response to acute exercise in humans.",
+    "journal": "Brain, behavior, and immunity",
+    "doi": "10.1016/j.bbi.2018.08.017",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30172948/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977291/",
+    "catalog_note": "Fourteen adults completed the crossover. The three conditions share participants and all included exercise. Counts at a common time answer a different question from changes within one visit. A smaller response in one condition alone cannot establish a difference between conditions."
+  },
+  {
+    "id": "27698654",
+    "pmc": "PMC5027201",
+    "author": "Maggi",
+    "title": "Dexamethasone and Monophosphoryl Lipid A-Modulated Dendritic Cells Promote Antigen-Specific Tolerogenic Properties on Naive and Memory CD4+ T Cells.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2016.00359",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27698654/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027201/",
+    "catalog_note": "This extraction uses initially naive cells in Figure 4. The studies of memory cells and of a separate responder population have different gates. The donors had received BCG vaccination."
+  },
+  {
+    "id": "28713392",
+    "pmc": "PMC5492498",
+    "author": "Tilly",
+    "title": "IL-15 Harnesses Pro-inflammatory Function of TEMRA CD8 in Kidney-Transplant Recipients.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2017.00778",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28713392/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5492498/",
+    "catalog_note": "Figure 2 follows the healthy volunteer experiments. The kidney transplant recipients in Figure 1 are a separate population. Different effector gates in the same assay share a report."
+  },
+  {
+    "id": "26857012",
+    "pmc": "PMC4746586",
+    "author": "Zhao",
+    "title": "Human monocytes undergo functional re-programming during differentiation to dendritic cell mediated by human extravillous trophoblasts.",
+    "journal": "Scientific reports",
+    "doi": "10.1038/srep20409",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26857012/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4746586/",
+    "catalog_note": "This comparison uses the directly labeled control and contact plots in Figure 4A. The Figure 1A legend names a different exposure from the main text. Neither that panel nor its donor count supplies the estimate here."
+  },
+  {
+    "id": "24945754",
+    "pmc": "PMC4063782",
+    "author": "Rakhmanov",
+    "title": "High levels of SOX5 decrease proliferative capacity of human B cells, but permit plasmablast differentiation.",
+    "journal": "PloS one",
+    "doi": "10.1371/journal.pone.0100328",
+    "year": "2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24945754/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4063782/",
+    "catalog_note": "The observations come from the primary blood B-cell cultures in Figure 4A. The dye trace and plasmablast gate come from the same experiment. The study also includes other assays."
+  },
+  {
+    "id": "15381728",
+    "pmc": "PMC2211963",
+    "author": "Rivino",
+    "title": "Chemokine receptor expression identifies Pre-T helper (Th)1, Pre-Th2, and nonpolarized cells among human CD4+ central memory T cells.",
+    "journal": "The Journal of experimental medicine",
+    "doi": "10.1084/jem.20040774",
+    "year": "2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15381728/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2211963/",
+    "catalog_note": "Only the tetanus toxoid comparison is used. The reference condition is specified in Methods and described in Results. The control distributions are not pictured. Figure 6C illustrates one donor. The frequency plot in Figure 6D selects seven responders."
   }
 ]

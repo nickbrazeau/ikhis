@@ -1,6 +1,6 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-31 · v0.9.0**
+**Research draft · 2026-12-31 · v0.10.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -664,6 +664,17 @@ J Infect Dis · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [D
 - Reported setting · United Kingdom
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
+<a id="20048285"></a>
+### Avery 2010 · 20048285
+
+**B cell-intrinsic signaling through IL-21 receptor and STAT3 is required for establishing long-lived antibody responses in humans.**
+
+The Journal of experimental medicine · [PMID 20048285](https://pubmed.ncbi.nlm.nih.gov/20048285/) · [DOI](https://doi.org/10.1084/jem.20091706) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2812540/) · Article results and figures
+
+> Catalog note · These comparisons use only the healthy donor series in Figure 4. The separate comparisons involving STAT3 or STAT1 variants have different denominators. The day-three analyses share a CD40 ligand reference.
+
+- Study · PMID-20048285 · [IL-21 and the annexin V-positive fraction of naive B cells](EVIDENCE.md#il21-annexin) · [Division profile of naive B cells with IL-21](EVIDENCE.md#il21-division-profile) · [IL-10 and the annexin V-positive fraction of naive B cells](EVIDENCE.md#il10-annexin)
+
 <a id="24412895"></a>
 ### Axelsen 2015 · 24412895
 
@@ -1148,6 +1159,17 @@ Am J Transplant · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/) ·
 - PubMed age headings · Middle Aged
 - Registered studies · [NCT01950819](#reg-nct01950819)
 
+<a id="20498357"></a>
+### Beriou 2010 · 20498357
+
+**TGF-beta induces IL-9 production from human Th17 cells.**
+
+Journal of immunology (Baltimore, Md. : 1950) · [PMID 20498357](https://pubmed.ncbi.nlm.nih.gov/20498357/) · [DOI](https://doi.org/10.4049/jimmunol.1000356) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2936106/) · Article results and figures
+
+> Catalog note · The initial Th9 comparison used naive cells from four donors. The clone experiment started with memory cells. Clones do not count as distinct people. Donor overlap within this report and with other reports is unresolved.
+
+- Study · PMID-20498357 · [IL-9 in the culture fluid across the differentiation series](EVIDENCE.md#th9-second-il4) · [IL-5 secreted by the selected Th2 clones](EVIDENCE.md#th2-clone-il5) · [Appearance of IL-9 secretion in the selected Th2 clones](EVIDENCE.md#th2-clone-il9)
+
 <a id="34805494"></a>
 ### Bertrand 2021 · 34805494
 
@@ -1569,7 +1591,7 @@ PLoS ONE · [PMID 28445506](https://pubmed.ncbi.nlm.nih.gov/28445506/) · [DOI](
 
 > Catalog note · Cytokine measurements and seven-day differentiation assays have different denominators. Some functional illustrations show two technical replicates from one subject. Those are not evidence from two people.
 
-- Study · PMID-28445506 · [TNF secretion across the panel](EVIDENCE.md#monocyte-subset-tnf) · [IL-1β secretion across the panel](EVIDENCE.md#monocyte-subset-il1) · [Dendritic features and surface markers by starting subset](EVIDENCE.md#monocyte-dc-profile)
+- Study · PMID-28445506 · [TNF secretion across the panel](EVIDENCE.md#monocyte-subset-tnf) · [IL-1β secretion across the panel](EVIDENCE.md#monocyte-subset-il1) · [Dendritic features and surface markers by starting subset](EVIDENCE.md#monocyte-dc-profile) · [Classical monocytes, IL-1β in culture fluid](EVIDENCE.md#basal-il1-classical) · [Intermediate monocytes, IL-1β in culture fluid](EVIDENCE.md#basal-il1-intermediate) · [Nonclassical monocytes, IL-1β in culture fluid](EVIDENCE.md#basal-il1-nonclassical) · [Normalized surface CD80 signal across the three starting subsets](EVIDENCE.md#monocyte-fate-surface)
 
 <a id="29097996"></a>
 ### Boyle 2017 · 29097996
@@ -1657,6 +1679,17 @@ Aging Cell · [PMID 26472076](https://pubmed.ncbi.nlm.nih.gov/26472076/) · [DOI
 
 - Study · HLA-A2-PRIMING · [Fraction of CD8 T cells binding the peptide–HLA probe after priming](EVIDENCE.md#priming-age) · [Fraction of CD8 T cells binding the peptide–HLA probe by starting subset](EVIDENCE.md#priming-subsets)
 - Participant groups · Adults, Older adults (study description)
+
+<a id="28003377"></a>
+### Brockmann 2017 · 28003377
+
+**IL-10 Receptor Signaling Is Essential for TR1 Cell Function In Vivo.**
+
+Journal of immunology (Baltimore, Md. : 1950) · [PMID 28003377](https://pubmed.ncbi.nlm.nih.gov/28003377/) · [DOI](https://doi.org/10.4049/jimmunol.1601045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5263184/) · Article results and figures
+
+> Catalog note · The human comparison is Figure 7B. Most other figures use mice. The human cells sorted directly from blood and the cells differentiated in culture have different definitions and follow-up.
+
+- Study · PMID-28003377 · [IL-10 released by the sorted Tr1 population](EVIDENCE.md#tr1-release-il10) · [IFN-γ released by the same Tr1 population](EVIDENCE.md#tr1-release-ifng)
 
 <a id="7516191"></a>
 ### Brons 1994 · 7516191
@@ -3991,6 +4024,18 @@ J Biol Chem · [PMID 22461623](https://pubmed.ncbi.nlm.nih.gov/22461623/) · [DO
 
 - Study · PMID-22461623 · [Binding of labeled CD40 ligand to BJAB cells](EVIDENCE.md#cd40-contact)
 
+<a id="29531163"></a>
+### Elahi 2018 · 29531163
+
+**Biotin Deficiency Induces Th1- and Th17-Mediated Proinflammatory Responses in Human CD4+ T Lymphocytes via Activation of the mTOR Signaling Pathway.**
+
+Journal of immunology (Baltimore, Md. : 1950) · [PMID 29531163](https://pubmed.ncbi.nlm.nih.gov/29531163/) · [DOI](https://doi.org/10.4049/jimmunol.1701200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5893381/) · Article results and figures
+
+> Catalog note · This comparison concerns cultures from healthy volunteers. The naive and memory fractions had different observation times. Protein released into culture and intracellular staining were measured separately.
+
+- Study · PMID-29531163 · [IFN-γ from initially naive CD4 cells in culture fluid](EVIDENCE.md#th1-naive-ifng) · [IFN-γ from memory CD4 cells in culture fluid](EVIDENCE.md#th1-memory-ifng) · [Intracellular IL-17 staining after restimulation](EVIDENCE.md#th17-naive-stain)
+- Reported setting · United States
+
 <a id="31641698"></a>
 ### Elias 2019 · 31641698
 
@@ -4895,7 +4940,18 @@ Cellular and Molecular Gastroenterology and Hepatology · [PMID 33781741](https:
 
 > Catalog note · The comparison is restricted to tumors with a distinct high PD-1 compartment. The survey, marker panels and functional panels differ in sample size. Other panels address blockade.
 
-- Study · PMID-33781741 · [TOX-positive fraction and fluorescence intensity](EVIDENCE.md#tumor-tox) · [Granzyme B and perforin positive fractions measured separately](EVIDENCE.md#tumor-storage) · [Interferon gamma · fraction staining positive](EVIDENCE.md#tumor-ifng) · [TNF · fraction staining positive](EVIDENCE.md#tumor-tnf)
+- Study · PMID-33781741 · [TOX-positive fraction and fluorescence intensity](EVIDENCE.md#tumor-tox) · [Granzyme B and perforin positive fractions measured separately](EVIDENCE.md#tumor-storage) · [Interferon gamma · fraction staining positive](EVIDENCE.md#tumor-ifng) · [TNF · fraction staining positive](EVIDENCE.md#tumor-tnf) · [Fold change in the dye-diluted CD8 fraction relative to the corresponding control](EVIDENCE.md#tumor-dye-checkpoints)
+
+<a id="11748273"></a>
+### Geginat 2001 · 11748273
+
+**Cytokine-driven proliferation and differentiation of human naive, central memory, and effector memory CD4(+) T cells.**
+
+The Journal of experimental medicine · [PMID 11748273](https://pubmed.ncbi.nlm.nih.gov/11748273/) · [DOI](https://doi.org/10.1084/jem.194.12.1711) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193568/) · Article results and figures
+
+> Catalog note · The comparison is within the effector memory gate. The plotted trace is a representative experiment. Other work on effector memory cells compares CD8 subgroups using a different readout.
+
+- Study · PMID-11748273 · [Division of effector memory CD4 cells by dye dilution](EVIDENCE.md#tem-cd4-division)
 
 <a id="35947323"></a>
 ### Geier 2022 · 35947323
@@ -5144,6 +5200,17 @@ PLoS One · [PMID 27828999](https://pubmed.ncbi.nlm.nih.gov/27828999/) · [DOI](
 > Catalog note · The authors call PF4V1 protein CXCL4L1. The six-day assay estimates viable cell mass from ATP. One cannot infer effects on the recruitment of circulating cells.
 
 - Study · PMID-27828999 · [ATP-dependent luminescence relative to an M-CSF culture](EVIDENCE.md#platelet-pair-atp)
+
+<a id="30172948"></a>
+### Graff 2018 · 30172948
+
+**β2-Adrenergic receptor signaling mediates the preferential mobilization of differentiated subsets of CD8+ T-cells, NK-cells and non-classical monocytes in response to acute exercise in humans.**
+
+Brain, behavior, and immunity · [PMID 30172948](https://pubmed.ncbi.nlm.nih.gov/30172948/) · [DOI](https://doi.org/10.1016/j.bbi.2018.08.017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12977291/) · Article results and figures
+
+> Catalog note · Fourteen adults completed the crossover. The three conditions share participants and all included exercise. Counts at a common time answer a different question from changes within one visit. A smaller response in one condition alone cannot establish a difference between conditions.
+
+- Study · PMID-30172948 · [Circulating NK cells immediately after exercise](EVIDENCE.md#exercise-crossover-nk) · [Total circulating CD3-positive T cells immediately after exercise](EVIDENCE.md#exercise-crossover-t) · [Circulating nonclassical monocytes immediately after exercise](EVIDENCE.md#exercise-crossover-mono)
 
 <a id="38848342"></a>
 ### Gray 2024 · 38848342
@@ -7276,9 +7343,11 @@ Clin Microbiol Infect · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/3673666
 
 PLOS Biology · [PMID 40540506](https://pubmed.ncbi.nlm.nih.gov/40540506/) · [DOI](https://doi.org/10.1371/journal.pbio.3003179) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12251145/) · Article results and figures
 
-> Catalog note · The cytokine conditions have different sample counts. The analyses of division, gene expression, heavy water labeling and mathematical models use different evidence.
+> Catalog note · The cytokine conditions have different sample counts. The analyses of division, gene expression, heavy water labeling and mathematical models use different evidence. The counts in Figure 2A apply to conditions. Individual gates in S1 Data have different counts. IKHIS matched exact donor IDs within a gate and summarized only those pairs. The paired differences were calculated for this atlas.
 
-- Study · PMID-40540506 · [IL-7 and IL-15 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-pair-int) · [IL-7 and IL-15 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-pair-central) · [IL-15 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-il15-int) · [IL-15 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-il15-central) · [IL-2 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-il2-int) · [IL-2 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-il2-central)
+> Checked against · [S1 Data · Figure 2 donor counts and matched culture comparisons · stem-pair-int, stem-pair-central, stem-il15-int, stem-il15-central, stem-il2-int, stem-il2-central, retention-il7-high, retention-il7-int, retention-il7-central, retention-tcr-high, retention-tcr-int, retention-tcr-central](https://pmc-oa-opendata.s3.amazonaws.com/PMC12251145.1/pbio.3003179.s003.xlsx)
+
+- Study · PMID-40540506 · [IL-7 and IL-15 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-pair-int) · [IL-7 and IL-15 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-pair-central) · [IL-15 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-il15-int) · [IL-15 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-il15-central) · [IL-2 · CD95 comparison of phenotype retention in the CD95-high group versus CD95-intermediate stem cell memory cells](EVIDENCE.md#stem-il2-int) · [IL-2 · TCM comparison of phenotype retention in the CD95-high group versus central memory cells](EVIDENCE.md#stem-il2-central) · [Added IL-7 · CD95-high stem cell memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-il7-high) · [Added IL-7 · CD95-intermediate stem cell memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-il7-int) · [Added IL-7 · central memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-il7-central) · [TCR signal · CD95-high stem cell memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-tcr-high) · [TCR signal · CD95-intermediate stem cell memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-tcr-int) · [TCR signal · central memory phenotype retention in divided CD8 cells](EVIDENCE.md#retention-tcr-central)
 
 <a id="31988463"></a>
 ### Kohn 2020 · 31988463
@@ -8321,6 +8390,17 @@ N Engl J Med · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [D
 - PubMed age headings · Adult
 - Registered studies · [NCT01912456](#reg-nct01912456) · [EUDRACT-2013-000916-10](#reg-eudract-2013-000916-10)
 
+<a id="34408754"></a>
+### Lopez 2021 · 34408754
+
+**Vitamin D Inhibits IL-22 Production Through a Repressive Vitamin D Response Element in the il22 Promoter.**
+
+Frontiers in immunology · [PMID 34408754](https://pubmed.ncbi.nlm.nih.gov/34408754/) · [DOI](https://doi.org/10.3389/fimmu.2021.715059) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8366496/) · Article results and figures
+
+> Catalog note · Figure 3B concerns primary T cells developing with dendritic cells. Separate panels in the paper concern a single person with a receptor disorder and a tumor cell line.
+
+- Study · PMID-34408754 · [IL-22 concentration in the Th22 culture fluid](EVIDENCE.md#th22-fluid-il22)
+
 <a id="2480603"></a>
 ### Lord 1989 · 2480603
 
@@ -8431,6 +8511,18 @@ Clin Infect Dis · [PMID 22550117](https://pubmed.ncbi.nlm.nih.gov/22550117/) ·
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT00477321](#reg-nct00477321)
+
+<a id="27401342"></a>
+### Ma 2016 · 27401342
+
+**Unique and shared signaling pathways cooperate to regulate the differentiation of human CD4+ T cells into distinct effector subsets.**
+
+The Journal of experimental medicine · [PMID 27401342](https://pubmed.ncbi.nlm.nih.gov/27401342/) · [DOI](https://doi.org/10.1084/jem.20151467) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4986526/) · Article results and figures
+
+> Catalog note · The estimate here is from the healthy donor series in Figure 5B. The intracellular measurement and the comparisons involving gene variants use other samples or denominators.
+
+- Study · PMID-27401342 · [IL-10 concentration during development of a Th2 response](EVIDENCE.md#th2-fluid-il10)
+- Reported setting · Australia
 
 <a id="39944634"></a>
 ### Macedo 2025 · 39944634
@@ -8575,6 +8667,18 @@ J Natl Compr Canc Netw · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/403411
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="27698654"></a>
+### Maggi 2016 · 27698654
+
+**Dexamethasone and Monophosphoryl Lipid A-Modulated Dendritic Cells Promote Antigen-Specific Tolerogenic Properties on Naive and Memory CD4+ T Cells.**
+
+Frontiers in immunology · [PMID 27698654](https://pubmed.ncbi.nlm.nih.gov/27698654/) · [DOI](https://doi.org/10.3389/fimmu.2016.00359) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5027201/) · Article results and figures
+
+> Catalog note · This extraction uses initially naive cells in Figure 4. The studies of memory cells and of a separate responder population have different gates. The donors had received BCG vaccination.
+
+- Study · PMID-27698654 · [Antigen-associated proliferation of initially naive CD4 cells on restimulation](EVIDENCE.md#naive-primed-division) · [IL-10 in the restimulation culture fluid](EVIDENCE.md#naive-primed-il10)
+- Reported setting · Chile
 
 <a id="24420929"></a>
 ### Maglione 2014 · 24420929
@@ -8779,6 +8883,17 @@ J Allergy Clin Immunol · [PMID 28528201](https://pubmed.ncbi.nlm.nih.gov/285282
 - Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
+<a id="34187852"></a>
+### Marin 2021 · 34187852
+
+**Memory-like Differentiation Enhances NK Cell Responses to Melanoma.**
+
+Clinical cancer research : an official journal of the American Association for Cancer Research · [PMID 34187852](https://pubmed.ncbi.nlm.nih.gov/34187852/) · [DOI](https://doi.org/10.1158/1078-0432.CCR-21-0851) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8416927/) · Article results and figures
+
+> Catalog note · Only healthy donor assays from Figure 2 are included. The separate patient and mouse panels have other denominators. Several investigators also contributed to earlier NK reports. Anonymous donor samples cannot be matched across reports.
+
+- Study · PMID-34187852 · [IFN-γ-positive NK cells after exposure to K562 cells](EVIDENCE.md#nk-history-ifng) · [Specific killing of DM6 targets by chromium release](EVIDENCE.md#nk-history-lysis)
+
 <a id="38238616"></a>
 ### Marin 2024 · 38238616
 
@@ -8981,7 +9096,7 @@ Immunity · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/) · [DOI](
 
 Ann Surg · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/) · [DOI](https://doi.org/10.1097/sla.0000000000001783) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5102824/) · Article and tables
 
-- Study · UF-SEPSIS-MYEL · [Course of the myeloid suppressor cell fraction](EVIDENCE.md#icu-myeloid-time) · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay) · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness)
+- Study · UF-SEPSIS-MYEL · [Course of the myeloid suppressor cell fraction](EVIDENCE.md#icu-myeloid-time) · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay) · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness) · [Suppression of CD4 and CD8 T-cell division relative to stimulated cells alone](EVIDENCE.md#myeloid-added-division)
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -11340,6 +11455,17 @@ J Clin Pharmacol · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) �
 - PubMed age headings · Aged, 80 and over
 - Registered studies · [NCT00973154](#reg-nct00973154)
 
+<a id="24945754"></a>
+### Rakhmanov 2014 · 24945754
+
+**High levels of SOX5 decrease proliferative capacity of human B cells, but permit plasmablast differentiation.**
+
+PloS one · [PMID 24945754](https://pubmed.ncbi.nlm.nih.gov/24945754/) · [DOI](https://doi.org/10.1371/journal.pone.0100328) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4063782/) · Article results and figures
+
+> Catalog note · The observations come from the primary blood B-cell cultures in Figure 4A. The dye trace and plasmablast gate come from the same experiment. The study also includes other assays.
+
+- Study · PMID-24945754 · [Division of blood B cells by dye dilution](EVIDENCE.md#blood-b-il21-division) · [Plasmablast phenotype among recovered cells](EVIDENCE.md#blood-b-il21-plasmablast)
+
 <a id="24395888"></a>
 ### Ramesh 2014 · 24395888
 
@@ -11349,7 +11475,7 @@ The Journal of Experimental Medicine · [PMID 24395888](https://pubmed.ncbi.nlm.
 
 > Catalog note · The Figure 1 comparisons use pools of healthy donor cells. The Th17.1 population was defined by receptors. Double cytokine staining is a separate measurement.
 
-- Study · PMID-24395888 · [IL-17A-positive fraction](EVIDENCE.md#helper-seventeen) · [Fraction staining for both IL-17A and IFN-γ](EVIDENCE.md#helper-double)
+- Study · PMID-24395888 · [IL-17A-positive fraction](EVIDENCE.md#helper-seventeen) · [Fraction staining for both IL-17A and IFN-γ](EVIDENCE.md#helper-double) · [IL-17A and IFN-γ double-positive fraction in Th17 cells](EVIDENCE.md#th17-dual-il23) · [IL-17A and IFN-γ double-positive fraction in c-Kit-positive MDR1-positive Th17.1 cells](EVIDENCE.md#th171-dual-il23) · [Total IL-17A-positive response in the Th17 gate](EVIDENCE.md#th17-il23-total)
 - Participant groups · Adults (study description)
 
 <a id="30593436"></a>
@@ -11639,6 +11765,17 @@ Blood · [PMID 19179465](https://pubmed.ncbi.nlm.nih.gov/19179465/) · [DOI](htt
 - Study · ITALY-PNH-C3 · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival)
 - Reported setting · Italy
 
+<a id="15381728"></a>
+### Rivino 2004 · 15381728
+
+**Chemokine receptor expression identifies Pre-T helper (Th)1, Pre-Th2, and nonpolarized cells among human CD4+ central memory T cells.**
+
+The Journal of experimental medicine · [PMID 15381728](https://pubmed.ncbi.nlm.nih.gov/15381728/) · [DOI](https://doi.org/10.1084/jem.20040774) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211963/) · Article results and figures
+
+> Catalog note · Only the tetanus toxoid comparison is used. The reference condition is specified in Methods and described in Results. The control distributions are not pictured. Figure 6C illustrates one donor. The frequency plot in Figure 6D selects seven responders.
+
+- Study · PMID-15381728 · [Division in central memory CD4 cells in the tetanus recall assay](EVIDENCE.md#tt-recall-tcm) · [Division in effector memory CD4 cells in the tetanus recall assay](EVIDENCE.md#tt-recall-tem)
+
 <a id="34290713"></a>
 ### Robbins 2021 · 34290713
 
@@ -11807,6 +11944,17 @@ Thrombosis and haemostasis · [PMID 36630990](https://pubmed.ncbi.nlm.nih.gov/36
 > Catalog note · Figure 3 uses ex vivo whole blood. The observational disease cohorts, separate monocyte cultures and whole blood assays have different denominators.
 
 - Study · PMID-36630990 · [Relative monocyte–platelet aggregate frequency](EVIDENCE.md#platelet-selp)
+
+<a id="27655849"></a>
+### Romee 2016 · 27655849
+
+**Cytokine-induced memory-like natural killer cells exhibit enhanced responses against myeloid leukemia.**
+
+Science translational medicine · [PMID 27655849](https://pubmed.ncbi.nlm.nih.gov/27655849/) · [DOI](https://doi.org/10.1126/scitranslmed.aaf2341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5436500/) · Article results and figures
+
+> Catalog note · The comparisons here concern paired healthy donor cultures. The patient study and the animal experiments in the same report have separate designs. The people contributing to related NK reports cannot be matched by identifier.
+
+- Study · PMID-27655849 · [Fraction of NK cells positive for intracellular IFN-γ after the later stimulus](EVIDENCE.md#nk-primed-ifng) · [Target-cell death assessed by dye uptake](EVIDENCE.md#nk-primed-lysis)
 
 <a id="3513817"></a>
 ### Rooney 1986 · 3513817
@@ -12646,9 +12794,11 @@ Med Oral Patol Oral Cir Bucal · [PMID 31880282](https://pubmed.ncbi.nlm.nih.gov
 
 eLife · [PMID 29488879](https://pubmed.ncbi.nlm.nih.gov/29488879/) · [DOI](https://doi.org/10.7554/eLife.30496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5844691/) · Article results and figures
 
-> Catalog note · The responding cells were human. The target in Figure 1f was the mouse RAW 264.7 cell line. Different donors contributed to the expression and functional panels.
+> Catalog note · The responding cells were human. The target in Figure 1f was the mouse RAW 264.7 cell line. Different donors contributed to the expression and functional panels. Figure 1f reports three donor experiments overall. Only two values are present for the inhibitor condition in the accompanying worksheet.
 
-- Study · PMID-29488879 · [Target cells with activated caspase 3 after background subtraction](EVIDENCE.md#cd4-target-caspase)
+> Checked against · [Figure 1 source data 1 · CD4 target assay · cd4-target-caspase, cd4-inhibitor-caspase](https://pmc-oa-opendata.s3.amazonaws.com/PMC5844691.1/elife-30496-fig1-data1.xlsx)
+
+- Study · PMID-29488879 · [Target cells with activated caspase 3 after background subtraction](EVIDENCE.md#cd4-target-caspase) · [Target cells with an activated caspase signal after background subtraction](EVIDENCE.md#cd4-inhibitor-caspase)
 - Participant groups · Adults (study description)
 
 <a id="37390310"></a>
@@ -12944,6 +13094,17 @@ Transplantation · [PMID 10868622](https://pubmed.ncbi.nlm.nih.gov/10868622/) ·
 > Checked against · [Shannon-Lowe, UCL thesis, p. 61, comparison citing Singhal et al. (2000) · liver-tetramer, liver-tetramer-late](https://discovery.ucl.ac.uk/id/eprint/10119954/1/out.pdf#page=62) · [Caltenco-Serrano, p. 181, references 62–63, two organ studies discussed together · Study context only](https://www.medigraphic.com/pdfs/lamicro/mi-2001/mi014e.pdf#page=6) · [Benz et al., p. 1202, introduction, sole citation 20 in the passage on primary infection · liver-tetramer-course](https://www.gastrojournal.org/article/S0016508502244984/pdf#page=2)
 
 - Study · LIVER-TETRAMER · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course) · [Proportion of CD8 cells binding the CMV probe in each group](EVIDENCE.md#liver-tetramer-late)
+
+<a id="29133782"></a>
+### Sintes 2017 · 29133782
+
+**mTOR intersects antibody-inducing signals from TACI in marginal zone B cells.**
+
+Nature communications · [PMID 29133782](https://pubmed.ncbi.nlm.nih.gov/29133782/) · [DOI](https://doi.org/10.1038/s41467-017-01602-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5684130/) · Article results and figures
+
+> Catalog note · Figure 6b uses human spleen. The authors identify overlapping proliferation experiments in Figure 1e. The separate mouse results are outside this comparison.
+
+- Study · PMID-29133782 · [Marginal zone B cells that diluted the division dye](EVIDENCE.md#mzb-april-division)
 
 <a id="nct01985126"></a>
 ### SIRIUS · NCT01985126
@@ -13717,6 +13878,17 @@ NPJ Vaccines · [PMID 34162886](https://pubmed.ncbi.nlm.nih.gov/34162886/) · [D
 - Study · TICHA-DONORS · [Donors meeting the tetanus-specific IgG secretion rule](EVIDENCE.md#tt-donor-screen) · [Class-switched memory B cells per million blood mononuclear cells](EVIDENCE.md#tt-memory-count) · [Plasma IgG binding to tetanus toxoid](EVIDENCE.md#tt-plasma-igg)
 - Reported setting · Germany
 
+<a id="28713392"></a>
+### Tilly 2017 · 28713392
+
+**IL-15 Harnesses Pro-inflammatory Function of TEMRA CD8 in Kidney-Transplant Recipients.**
+
+Frontiers in immunology · [PMID 28713392](https://pubmed.ncbi.nlm.nih.gov/28713392/) · [DOI](https://doi.org/10.3389/fimmu.2017.00778) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492498/) · Article results and figures
+
+> Catalog note · Figure 2 follows the healthy volunteer experiments. The kidney transplant recipients in Figure 1 are a separate population. Different effector gates in the same assay share a report.
+
+- Study · PMID-28713392 · [Dye dilution in CD45RA-positive effector memory CD8 cells](EVIDENCE.md#temra-division-inhibitor) · [Dye dilution in effector memory CD8 cells](EVIDENCE.md#tem-division-inhibitor)
+
 <a id="16221232"></a>
 ### Tong 2005 · 16221232
 
@@ -13862,6 +14034,17 @@ J Exp Med · [PMID 9687537](https://pubmed.ncbi.nlm.nih.gov/9687537/) · [DOI](h
 > Catalog note · Figure 6A uses HCC-1, now called CCL14. The figure identifies fresh monocytes. The methods describe the starting material as blood mononuclear cells. The THP-1 panel is separate.
 
 - Study · PMID-9687537 · [Chemotactic index in the primary cell panel](EVIDENCE.md#ccl14-migration)
+
+<a id="30617301"></a>
+### Tsuda 2019 · 30617301
+
+**A role for BATF3 in TH9 differentiation and T-cell-driven mucosal pathologies.**
+
+Mucosal immunology · [PMID 30617301](https://pubmed.ncbi.nlm.nih.gov/30617301/) · [DOI](https://doi.org/10.1038/s41385-018-0122-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6462229/) · Article results and figures
+
+> Catalog note · Only the human donor panel in Figure 1b is used. The adjacent mouse panel has a different scale. The two human time points may share donors.
+
+- Study · PMID-30617301 · [IL-9 in fluid at 48 hours](EVIDENCE.md#tl1a-fluid-48) · [IL-9 in fluid at 72 hours](EVIDENCE.md#tl1a-fluid-72)
 
 <a id="17971220"></a>
 ### Tura 2007 · 17971220
@@ -14455,6 +14638,17 @@ N Engl J Med · [PMID 25354103](https://pubmed.ncbi.nlm.nih.gov/25354103/) · [D
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Young Adult
 - Registered studies · [NCT00412360](#reg-nct00412360)
+
+<a id="27894857"></a>
+### Wagner 2017 · 27894857
+
+**Cytokine-Induced Memory-Like Differentiation Enhances Unlicensed Natural Killer Cell Antileukemia and FcγRIIIa-Triggered Responses.**
+
+Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation · [PMID 27894857](https://pubmed.ncbi.nlm.nih.gov/27894857/) · [DOI](https://doi.org/10.1016/j.bbmt.2016.11.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5408734/) · Article results and figures
+
+> Catalog note · The groups share investigators and a donor source with related memory-like NK work. No unique donor identifiers connect the studies. A second report cannot establish independent replication.
+
+- Study · PMID-27894857 · [Within-donor normalized IFN-γ-positive fraction by licensing group](EVIDENCE.md#nk-recall-licensed)
 
 <a id="31879324"></a>
 ### Wagner-Drouet 2021 · 31879324
@@ -15112,6 +15306,18 @@ Front Immunol · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/) · [
 - Study · VIENNA-HYPOGAMMA · [Response to a new vaccine antigen during replacement](EVIDENCE.md#vienna-new)
 - Reported setting · Austria
 
+<a id="20421880"></a>
+### Wong 2010 · 20421880
+
+**Regulation of human Th9 differentiation by type I interferons and IL-21.**
+
+Immunology and cell biology · [PMID 20421880](https://pubmed.ncbi.nlm.nih.gov/20421880/) · [DOI](https://doi.org/10.1038/icb.2010.53) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3090036/) · Article results and figures
+
+> Catalog note · Figure 1a compares the initial cytokine conditions. Figure 3a tests additional signals on a common Th9 background. The panels have different donor counts and may share donors.
+
+- Study · PMID-20421880 · [Released IL-9 with added IL-4 during Th9 differentiation](EVIDENCE.md#th9-extra-il4) · [IL-21 comparison of IL-9 concentration in culture fluid](EVIDENCE.md#th9-il-21-release) · [IL-23 comparison of IL-9 concentration in culture fluid](EVIDENCE.md#th9-il-23-release)
+- Reported setting · United States
+
 <a id="30289355"></a>
 ### Wray 2019 · 30289355
 
@@ -15188,6 +15394,18 @@ PLoS One · [PMID 20169197](https://pubmed.ncbi.nlm.nih.gov/20169197/) · [DOI](
 > Catalog note · The STAT3 and STAT6 blots have different time windows and experiment counts. The comparison uses untreated starting points within the IL-9 series, separately from the IL-4 control.
 
 - Study · PMID-20169197 · [STAT3 · early phosphorylation](EVIDENCE.md#il9-airway-stat3) · [STAT6 · early phosphorylation](EVIDENCE.md#il9-airway-stat6)
+
+<a id="35359988"></a>
+### Yan 2022 · 35359988
+
+**The mTORC1 Signaling Support Cellular Metabolism to Dictate Decidual NK Cells Function in Early Pregnancy.**
+
+Frontiers in immunology · [PMID 35359988](https://pubmed.ncbi.nlm.nih.gov/35359988/) · [DOI](https://doi.org/10.3389/fimmu.2022.771732) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8960317/) · Article results and figures
+
+> Catalog note · The authors obtained decidua from 29 healthy early pregnancies. Only four to five samples contributed to the selected assays. Some example plots recur across figures, so their counts should not be added.
+
+- Study · PMID-35359988 · [CD107a with rapamycin after target exposure](EVIDENCE.md#decidua-rapamycin-cd107) · [CD107a across three metabolic interventions and control after target exposure](EVIDENCE.md#decidua-metabolism-cd107)
+- Reported setting · China
 
 <a id="30583496"></a>
 ### Yanase 2018 · 30583496
@@ -15454,6 +15672,18 @@ Pathog Immun · [PMID 34988341](https://pubmed.ncbi.nlm.nih.gov/34988341/) · [D
 - Study · PMID-34988341 · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory)
 - Participant groups · Adults (study description)
 - Reported setting · Canada
+
+<a id="26857012"></a>
+### Zhao 2016 · 26857012
+
+**Human monocytes undergo functional re-programming during differentiation to dendritic cell mediated by human extravillous trophoblasts.**
+
+Scientific reports · [PMID 26857012](https://pubmed.ncbi.nlm.nih.gov/26857012/) · [DOI](https://doi.org/10.1038/srep20409) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4746586/) · Article results and figures
+
+> Catalog note · This comparison uses the directly labeled control and contact plots in Figure 4A. The Figure 1A legend names a different exposure from the main text. Neither that panel nor its donor count supplies the estimate here.
+
+- Study · PMID-26857012 · [CD1a-positive, CD14-negative population in an example culture](EVIDENCE.md#monocyte-dc-contact-gate)
+- Reported setting · China
 
 <a id="33763062"></a>
 ### Zhao 2021 · 33763062

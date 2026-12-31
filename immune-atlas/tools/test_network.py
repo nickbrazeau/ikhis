@@ -1,6 +1,7 @@
 """Check the graph's meaning, geometry and offline deliverables."""
 
 import copy
+import hashlib
 import itertools
 import json
 import math
@@ -172,6 +173,63 @@ class NetworkTests(unittest.TestCase):
         for k in ["cell.classical", "cell.intermediate", "cell.nonclassical", "cell.inkt"]:
             self.assertNotEqual(self.obs[rows[k]["observation"]]["source"], self.data["cytokines"]["source"])
 
+    def test_cell_control_baseline_and_report_counts_use_only_exact_measured_results(self):
+        path = build.ROOT / "data" / "cell_baseline.json"
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
+                         "c997085c16fb1771de2853a5047c1585408670617e9404a278de600d3d214884")
+        old = json.loads(path.read_bytes())
+        audit = self.data["cell_evidence"]
+        rows = audit["links"]
+        self.assertEqual(audit["commit"], "14049ebcd0cfe74f76fc0531c5340928314c5a35")
+        self.assertEqual(set(old["links"]), set(rows))
+        self.assertEqual(Counter(r["role"] for r in old["links"].values()),
+                         {"Input varied": 28, "Response measured": 139, "": 60})
+        self.assertEqual(sum(len(r["reports"]) == 1 for r in old["links"].values()), 180)
+        self.assertEqual(build.cells.counts(self.data),
+                         dict(total=227, controlled=202, new=35, open=25, single=157, multiple=31))
+        self.assertEqual(sum(len(r["controlled_studies"]) > 1 for r in rows.values()), 30)
+        self.assertEqual(Counter(r["role"] for r in rows.values()),
+                         {"Input varied": 29, "Response measured": 173, "": 25})
+        binding = experiments.by_link(self.net)
+        edges = {a+"~"+b: attrs for a, b, attrs in self.edges if attrs["relation"] in network.KINDS}
+        for pair, row in rows.items():
+            self.assertEqual(row["prior"], old["links"][pair])
+            self.assertTrue(set(row["prior"]["reports"]) <= set(row["reports"]), pair)
+            self.assertTrue(set(row["prior"]["controlled"]) <= set(row["controlled"]), pair)
+            matches = [(x, b) for x, b in binding[tuple(pair.split("~"))] if b["fit"] != "Related readout"]
+            chosen = [x for x, b in matches if row["example"] in b["observations"]]
+            self.assertEqual(len(chosen), 1, pair)
+            self.assertEqual(chosen[0]["group"] == "Controlled", bool(row["role"]), pair)
+            self.assertEqual(edges[pair]["cell_example"], "result." + row["example"])
+            for reports, studies in [("reports", "studies"), ("controlled", "controlled_studies")]:
+                obs = [self.obs[i] for x, b in matches if reports == "reports" or x["group"] == "Controlled"
+                       for i in b["observations"]]
+                self.assertEqual(row[reports], sorted({o["source"] for o in obs}), pair)
+                self.assertEqual(row[studies], sorted({o["study"] for o in obs}), pair)
+                key = "cell_reports" if reports == "reports" else "cell_controlled_reports"
+                self.assertEqual(edges[pair][key].split(), row[reports])
+                self.assertEqual(edges[pair]["cell_"+studies].split(), row[studies])
+        self.assertEqual(rows["cell.llpc~fn.persist"]["controlled_studies"], ["GOMEZ-THYMUS"])
+        self.assertEqual(rows["cell.hspc~fn.renew-cells"]["studies"], ["NCT02730299"])
+        self.assertFalse(rows["cell.hspc~fn.variable-assembly"]["role"])
+        self.assertEqual(rows["fn.expand~cell.plasmablast"]["reports"], ["37367734"])
+        self.assertFalse(rows["fn.expand~cell.plasmablast"]["controlled"])
+        self.assertIn("blood-b-il21-plasmablast", edges["fn.expand~cell.plasmablast"]["evidence_links"])
+
+    def test_cell_report_comparisons_require_two_sources_with_controls_on_the_same_link(self):
+        audit = self.data["cell_evidence"]
+        baseline = build.curated("cell_baseline")
+        selected = [dict(link=k, **r["compare"]) for k, r in audit["links"].items() if "compare" in r]
+        self.assertEqual(len(selected), 3)
+        self.assertEqual(build.cells.evidence(self.data, baseline, selected), audit)
+        for other in ["th9-il-23-release", "th9-extra-il4", "skin-th9-fluid", "nk-primed-ifng"]:
+            bad = dict(link="cell.th9~fn.release-mediators", first="th9-extra-il4", second=other, note="Test")
+            with self.assertRaisesRegex(ValueError, "two controlled reports"):
+                build.cells.evidence(self.data, baseline, [bad])
+        baseline["links"]["cell.hspc~fn.nonexistent"] = {}
+        with self.assertRaisesRegex(ValueError, "retired"):
+            build.cells.evidence(self.data, baseline)
+
     def test_edition_additions_cannot_replace_an_arrow_in_the_frozen_comparison(self):
         baseline = build.curated("experimental_baseline")
         questions = build.curated("experimental_questions")
@@ -211,7 +269,7 @@ class NetworkTests(unittest.TestCase):
 
     def test_link_types_and_connectivity(self):
         self.assertEqual(Counter(e["kind"] for e in self.links.values()),
-                         dict(action=261, restraint=18, context=421, observation=479))
+                         dict(action=261, restraint=18, context=421, observation=486))
         self.assertEqual(set(diagram.STYLES), network.KINDS)
         found = {next(iter(self.nodes))}
         while True:
@@ -221,7 +279,7 @@ class NetworkTests(unittest.TestCase):
             found.update(add)
         self.assertEqual(found, self.nodes.keys())
         self.assertEqual(sum(self.nodes[a]["family"] != self.nodes[b]["family"]
-                             for a, b in self.links), 518)
+                             for a, b in self.links), 522)
 
     def test_missing_repeated_and_unknown_endpoints(self):
         self.invalid(lambda g: g["nodes"].pop(), "every function")
@@ -272,13 +330,13 @@ class NetworkTests(unittest.TestCase):
     def test_experiments_cover_each_family_and_keep_comparators_separate(self):
         comparisons = self.net["experiments"]
         self.assertEqual(Counter(x["group"] for x in comparisons),
-                         {"Controlled": 474, "Over time": 51, "Group comparison": 80, "Model reference": 1})
+                         {"Controlled": 511, "Over time": 51, "Group comparison": 80, "Model reference": 1})
         self.assertEqual({x["family"] for x in comparisons if x["group"] == "Controlled"}, self.regions.keys())
         ids = [r["observation"] for x in comparisons for r in x["results"]]
-        self.assertEqual(len(ids), 871)
+        self.assertEqual(len(ids), 926)
         self.assertEqual(len(set(ids)), len(ids))
-        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 380)
-        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 375)
+        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 400)
+        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 395)
         self.assertEqual(sum(k.startswith("NCT") for k in {self.obs[k]["source"] for k in ids}), 2)
         self.assertEqual({self.obs[k]["arm"] for k in ids}, {"HOST"})
         for x in comparisons:
@@ -381,7 +439,7 @@ class NetworkTests(unittest.TestCase):
         grouped = experiments.by_link(self.net)
         ranked = experiments.markers(self.net)
         self.assertEqual(Counter(ranked.values()),
-                         {"Input varied": 378, "Response measured": 450, "Related readout": 32})
+                         {"Input varied": 386, "Response measured": 449, "Related readout": 32})
         for k in ("cascade-epithelium", "pegasus-transfusion", "hlh-assays"):
             self.assertFalse(any(k in b["observations"] for rows in grouped.values() for _, b in rows))
         self.assertEqual([x["id"] for x, _ in grouped["cell.epithelium", "mol.tslp"]], ["epithelial-tslp"])
@@ -609,7 +667,7 @@ class NetworkTests(unittest.TestCase):
         nodes = graph.findall(GM+"node")
         ids = {v.attrib["id"] for v in nodes}
         self.assertEqual(len(nodes), len(ids))
-        self.assertEqual((len(ids), len(self.edges)), (6389, 29876))
+        self.assertEqual((len(ids), len(self.edges)), (6501, 30325))
         self.assertEqual(len(ids), len(self.vertices))
         self.assertEqual(len(graph.findall(GM+"edge")), len(self.edges))
         for e in graph.findall(GM+"edge"):

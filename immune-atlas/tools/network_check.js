@@ -137,6 +137,53 @@ async function checkNetwork(){
   check(by(".cell-caution").textContent.includes("No measured cell link"),"whole person attribution");
   jump("cells?q=%3Cscript%3Ezzy");
   check(!by(".cell-row")&&!by("#cells-screen script"),"unsafe cell search");
+  const cellEvidence=data.cell_evidence.links;
+  jump("cells?view=links");
+  same(all(".cell-pair").map(a=>a.dataset.key),Object.keys(cellEvidence),"cell link inventory");
+  for(const row of all(".cell-pair")){
+    const pair=row.dataset.key, r=cellEvidence[pair], params=new URLSearchParams(row.hash.split("?")[1]);
+    check(params.get("pick")===r.cell && params.get("via")===r.function &&
+      params.get("result")===r.example && evidenceByPair.get(pair).has(r.example),"wrong link result "+pair);
+  }
+  for(const [filter,n] of [["No control",25],["New controls",35],["One report",157],
+    ["Multiple controlled reports",31],["Shared study ID",5],["Controlled",202],["Input varied",29],
+    ["Response measured",173]]){
+    jump("cells?view=links&filter="+encodeURIComponent(filter));
+    check(all(".cell-pair").length===n,"cell evidence filter "+filter);
+  }
+  jump("cells?view=links&filter=No+control");
+  check(by('.cell-pair[data-key="cell.hspc~fn.variable-assembly"]')&&
+    !by('.cell-pair[data-key="cell.hspc~fn.renew-cells"]'),"control borrowed from another HSPC link");
+  followCell('.cell-pair[data-key="fn.expand~cell.plasmablast"]');
+  check(by(".cell-on-map").hash==="#network/fn.expand~cell.plasmablast" &&
+    by(".cell-depth").textContent.includes("no controlled comparison") &&
+    !by('.cell-result a[href="#network/o/blood-b-il21-plasmablast"]'),"plasmablast related result promoted");
+  jump("cells?view=links&filter=Shared+study+ID");
+  followCell('.cell-pair[data-key="cell.llpc~fn.persist"]');
+  check(by(".cell-depth").textContent.includes("2 controlled reports · 1 study ID") &&
+    by(".cell-sources").textContent.includes("GOMEZ-THYMUS") &&
+    all(".cell-sources a").length===3,"lost shared study");
+  jump("cells?view=links&filter=New+controls&group=F13");
+  check(all(".cell-pair").length===11&&by(".cell-status b").textContent==="11 of 28"&&
+    by("#cell-filters [name=filter] option:checked").textContent==="New controls (11)",
+    "wrong function family or filtered denominator");
+  followCell('.cell-pair[data-key="cell.th9~fn.release-mediators"]');
+  check(by('.cell-result a[href="#network/o/th9-extra-il4"]') &&
+    by(".cell-compare").hash==="#compare/th9-extra-il4,th9-second-il4?link=cell.th9~fn.release-mediators",
+    "missing exact cross-report link");
+  followCell('.cell-alternate[href*="th9-il-23-release"]');
+  check(by(".cell-row[aria-current]")?.dataset.key==="cell.th9~fn.release-mediators" &&
+    by(".cell-result").textContent.includes("no significant increase"),"lost alternate with null result");
+  followCell('#map-panel a[href*="pick=fn.release-mediators&via=cell.th9"]');
+  check(by("#cell-filters").elements.filter.value==="New controls" &&
+    by("#cell-filters").elements.group.value==="F13" && by('.cell-result a[href="#network/o/th9-il-23-release"]'),
+    "switching endpoints lost result or filters");
+  jump("cells?view=links&q=20421880");
+  check(by('.cell-pair[data-key="cell.th9~fn.release-mediators"]'),"cell source search");
+  jump("cell.th9~fn.release-mediators");
+  followCell(".cell-summary");
+  check(by(".cell-compare")&&by('.cell-row[aria-current][data-key="cell.th9~fn.release-mediators"]'),
+    "no route to study comparison from map link");
   jump("cell.mait");
   check(by('#map-panel a[href="#network/cells?pick=cell.mait"]'),"missing cell guide shortcut");
   jump("cytokines");
@@ -512,6 +559,16 @@ async function checkNetwork(){
       row.example_experiment===(history?.example||"")&&row.open_question===(history?.open_question||""),
       "wrong review columns "+row.source_id);
     check(row.controlled_role===control(here),"wrong controlled role "+row.source_id);
+    const cell=cellEvidence[row.source_id+"~"+row.target_id];
+    check(row.cell_baseline===(cell?.prior?data.cell_evidence.edition:"") &&
+      row.cell_previous_role===(cell?.prior?(cell.prior.role||"No control"):"") &&
+      row.cell_example===(cell?.example||"") && row.cell_note===(cell?.compare?.note||"") &&
+      row.cell_compare===(cell?.compare?[cell.compare.first,cell.compare.second].join(" "):""),
+      "missing cell baseline or comparison "+row.source_id);
+    for(const [name,ids] of [["cell_reports",cell?.reports],["cell_studies",cell?.studies],
+      ["cell_controlled_reports",cell?.controlled],["cell_controlled_studies",cell?.controlled_studies]]){
+      check(row[name]===(ids||[]).join(" "),"wrong cell CSV "+name+" "+row.source_id);
+    }
     check(row.path_steps===stepNames({source:row.source_id,target:row.target_id}).join(" "),"wrong path metadata");
     for(const fit of ["Input varied","Response measured","Related readout"]){
       const field=fit.toLowerCase().replace(" ","_");

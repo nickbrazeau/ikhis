@@ -582,6 +582,7 @@ function coverage() {
       })}</tbody></table></div>
     <div class="legend">${join(["HOST","PATHOGEN","CONTEXT"],role)}</div>
     ${hostEvidence.coverageTable()}
+    ${cellView.coverage()}
     <h2>What was observed clinically?</h2>
     <p><a href="#questions?clinicalScope=safety">${entries.filter(q=>["trial","safety"].includes(q.clinical_limit)).length} questions</a>
       draw their clinical evidence entirely from safety reports. Of those, <a href="#questions?clinicalScope=trial">${entries.filter(q=>q.clinical_limit==="trial").length} use trial adverse events alone</a>.

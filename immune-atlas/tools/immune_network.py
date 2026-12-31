@@ -223,6 +223,19 @@ def graph_records(data):
                 tracked.update(baseline_edition=review["edition"], baseline_evidence=row["was"])
             else:
                 tracked["introduced_in"] = row["edition"]
+        cell = data["cell_evidence"]["links"].get(pair)
+        if cell:
+            if cell["prior"]:
+                tracked.update(cell_baseline=data["cell_evidence"]["edition"],
+                               cell_previous_role=cell["prior"]["role"] or "No control")
+            tracked.update(cell_reports=" ".join(cell["reports"]), cell_studies=" ".join(cell["studies"]),
+                           cell_controlled_reports=" ".join(cell["controlled"]),
+                           cell_controlled_studies=" ".join(cell["controlled_studies"]),
+                           cell_example="result." + cell["example"])
+            if "compare" in cell:
+                comparison = cell["compare"]
+                tracked.update(cell_compare=" ".join("result." + comparison[k] for k in ("first", "second")),
+                               cell_note=comparison["note"])
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
              paths=" ".join(steps[key]), **tracked,
@@ -271,7 +284,8 @@ def graphml(data):
         "screen_response and rna_readout refer to one 24-hour mixed blood-cell screen versus PBS. "
         "Only the first gives the strong-response classification. Neither denotes direct signaling. "
         "The questions field points to examples. The evidence_links field gives the role, limits and exact "
-        "results of each HOST comparison for this particular link. A related readout is indirect.")
+        "results of each HOST comparison for this particular link. A related readout is indirect. "
+        "Cell–function links list measured report and study IDs separately. Different studies can share donors.")
     for key, attrs in vertices:
         v = ET.SubElement(g, "node", id=key)
         for k, value in attrs.items():

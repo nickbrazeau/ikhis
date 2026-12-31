@@ -44,6 +44,8 @@ function selectedReading(q, comparing=false) {
 function linkResults(link,relation) {
   const {items,rows,back,url,title}=link;
   const [a,b]=items, same=a.x===b.x;
+  const pair=data.cell_evidence.links[link.key]?.compare;
+  const pairedNote=pair&&[pair.first,pair.second].every(id=>items.some(v=>v.o.id===id))?pair.note:"";
   const citation=o=>S.get(o.source).access==="Registry results"?"Registry results · "+o.source:sourceLabel(S.get(o.source));
   // On small screens a time point or comparison group at the end of a long
   // outcome may be clipped. Lead with the short role for similar names.
@@ -71,6 +73,7 @@ function linkResults(link,relation) {
     ${sectionHead("Human experiments · "+total(rows.length,"result")+" on this link",title)}
     <div class="ex-pickers pair" data-link="${link.key}">${join(items,picker)}</div>
     ${link.example?`<div class="ex-insight"><strong>${esc(link.example.question)}</strong> ${esc(link.example.reading)}</div>`:""}
+    ${pairedNote?`<div class="ex-insight cell-reading"><strong>Comparing these reports</strong> ${esc(pairedNote)}</div>`:""}
     <p class="ex-relation" role="status">${same?"Two outcomes from one comparison. Check the denominator for each.":esc(relation)}
       Directions refer to the named reference in each result.</p>
     <div class="pair ex-summaries">${join(items,summary)}</div>

@@ -1,6 +1,6 @@
 # IKHIS · Cells and tissues
 
-**Research draft · 2026-12-31 · v0.9.0**
+**Research draft · 2026-12-31 · v0.10.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -316,7 +316,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Bronchial reticular basement membrane](DICTIONARY.md#site.airway-matrix) | 3 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 4 | 3 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 16 | 1 | 2 |
-| [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
+| [Decidua](DICTIONARY.md#site.decidua) | 3 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 5 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 18 | 0 | 4 |
 | [Epidermis](DICTIONARY.md#site.epidermis) | 30 | 0 | 1 |
@@ -329,7 +329,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 25 | 19 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 4 | 6 | 0 |
-| [Liver](DICTIONARY.md#site.liver) | 9 | 2 | 4 |
+| [Liver](DICTIONARY.md#site.liver) | 10 | 2 | 4 |
 | [Lung](DICTIONARY.md#site.lung) | 15 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 2 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 13 | 0 | 0 |
@@ -337,7 +337,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 9 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 21 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 352 | 34 | 35 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 358 | 34 | 35 |
 | [Phagosome](DICTIONARY.md#site.phagosome) | 5 | 0 | 0 |
 | [Placenta](DICTIONARY.md#site.placenta) | 7 | 0 | 1 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
@@ -345,7 +345,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Saliva](DICTIONARY.md#site.saliva) | 7 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 139 | 29 | 11 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 4 | 1 | 2 |
-| [Spleen](DICTIONARY.md#site.spleen) | 15 | 13 | 9 |
+| [Spleen](DICTIONARY.md#site.spleen) | 16 | 13 | 9 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 1 | 0 | 1 |
 | [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 10 | 0 | 0 |
@@ -367,7 +367,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Alpha beta T cell](DICTIONARY.md#cell.ab) | 2 | 0 | 0 |
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 6 | 2 | 2 |
 | [Antibody-secreting cell](DICTIONARY.md#cell.asc) | 16 | 0 | 0 |
-| [B cell](DICTIONARY.md#cell.b) | 99 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 101 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 3 | 0 | 0 |
 | [Bone marrow stromal cell](DICTIONARY.md#cell.marrow-stroma) | 5 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 12 | 3 | 0 |
@@ -375,25 +375,25 @@ Each count includes observations directly tagged with the term. A record may hav
 | [CD14 monocyte](DICTIONARY.md#cell.mono14) | 28 | 0 | 0 |
 | [CD16 monocyte](DICTIONARY.md#cell.mono16) | 10 | 0 | 0 |
 | [CD34-positive CD38-negative lineage-negative blood precursors](DICTIONARY.md#cell.early-blood) | 4 | 0 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 126 | 11 | 10 |
-| [CD45RA-positive effector memory CD8 T cell](DICTIONARY.md#cell.temra) | 2 | 0 | 0 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 135 | 11 | 10 |
+| [CD45RA-positive effector memory CD8 T cell](DICTIONARY.md#cell.temra) | 3 | 0 | 0 |
 | [CD56-high natural killer cell](DICTIONARY.md#cell.nk-hi) | 12 | 0 | 0 |
 | [CD56-low natural killer cell](DICTIONARY.md#cell.nk-low) | 10 | 0 | 0 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 58 | 4 | 5 |
-| [Central memory T cell](DICTIONARY.md#cell.tcm) | 9 | 1 | 0 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 66 | 4 | 5 |
+| [Central memory T cell](DICTIONARY.md#cell.tcm) | 12 | 1 | 0 |
 | [Ciliated airway epithelial cell](DICTIONARY.md#cell.ciliated) | 3 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 5 | 0 | 0 |
 | [Class-switched memory B cell](DICTIONARY.md#cell.switched-b) | 1 | 0 | 0 |
-| [Classical monocyte](DICTIONARY.md#cell.classical) | 4 | 0 | 0 |
+| [Classical monocyte](DICTIONARY.md#cell.classical) | 6 | 0 | 0 |
 | [Common lymphoid progenitor](DICTIONARY.md#cell.clp) | 2 | 0 | 0 |
 | [Conventional dendritic cell](DICTIONARY.md#cell.cdc) | 23 | 0 | 0 |
-| [Cytokine-induced memory-like NK cell](DICTIONARY.md#cell.memory-nk) | 2 | 0 | 0 |
-| [Cytotoxic CD4 T cell](DICTIONARY.md#cell.cd4-ctl) | 1 | 0 | 0 |
+| [Cytokine-induced memory-like NK cell](DICTIONARY.md#cell.memory-nk) | 7 | 0 | 0 |
+| [Cytotoxic CD4 T cell](DICTIONARY.md#cell.cd4-ctl) | 2 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 17 | 1 | 0 |
 | [DC3 dendritic cell](DICTIONARY.md#cell.dc3) | 1 | 0 | 0 |
-| [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
-| [Dendritic cell](DICTIONARY.md#cell.dc) | 31 | 1 | 3 |
-| [Effector memory T cell](DICTIONARY.md#cell.tem) | 7 | 0 | 1 |
+| [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 3 | 0 | 3 |
+| [Dendritic cell](DICTIONARY.md#cell.dc) | 33 | 1 | 3 |
+| [Effector memory T cell](DICTIONARY.md#cell.tem) | 10 | 0 | 1 |
 | [Endothelial cell](DICTIONARY.md#cell.endothelium) | 22 | 0 | 0 |
 | [Enteroendocrine cell](DICTIONARY.md#cell.enteroendocrine) | 1 | 0 | 0 |
 | [Eosinophil](DICTIONARY.md#cell.eosinophil) | 28 | 1 | 0 |
@@ -415,7 +415,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [IgM-only memory B cell](DICTIONARY.md#cell.igm-only) | 1 | 0 | 0 |
 | [Immature B cell](DICTIONARY.md#cell.immature-b) | 2 | 0 | 0 |
 | [Innate lymphoid cell](DICTIONARY.md#cell.ilc) | 3 | 0 | 1 |
-| [Intermediate monocyte](DICTIONARY.md#cell.intermediate) | 4 | 0 | 0 |
+| [Intermediate monocyte](DICTIONARY.md#cell.intermediate) | 6 | 0 | 0 |
 | [Intestinal microfold cell](DICTIONARY.md#cell.m-cell) | 1 | 0 | 0 |
 | [Intestinal tuft cell](DICTIONARY.md#cell.tuft) | 2 | 0 | 0 |
 | [Invariant natural killer T cell](DICTIONARY.md#cell.inkt) | 2 | 0 | 0 |
@@ -424,29 +424,29 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Langerhans cell](DICTIONARY.md#cell.langerhans) | 4 | 0 | 2 |
 | [Long-lived plasma cell](DICTIONARY.md#cell.llpc) | 7 | 0 | 0 |
 | [Lymphatic endothelial cell](DICTIONARY.md#cell.lec) | 1 | 0 | 0 |
-| [Macrophage](DICTIONARY.md#cell.macrophage) | 36 | 2 | 2 |
-| [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
+| [Macrophage](DICTIONARY.md#cell.macrophage) | 37 | 2 | 2 |
+| [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 2 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 8 | 1 | 0 |
 | [Megakaryocyte](DICTIONARY.md#cell.megakaryocyte) | 3 | 0 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
 | [Memory B cell](DICTIONARY.md#cell.memory-b) | 46 | 6 | 8 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 5 | 0 | 2 |
 | [Microglial cell](DICTIONARY.md#cell.microglia) | 2 | 0 | 0 |
-| [Monocyte](DICTIONARY.md#cell.monocyte) | 46 | 4 | 5 |
-| [Monocyte-derived dendritic cell](DICTIONARY.md#cell.modc) | 2 | 0 | 0 |
+| [Monocyte](DICTIONARY.md#cell.monocyte) | 48 | 4 | 5 |
+| [Monocyte-derived dendritic cell](DICTIONARY.md#cell.modc) | 3 | 0 | 0 |
 | [Mucosal-associated invariant T cell](DICTIONARY.md#cell.mait) | 15 | 0 | 0 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 5 | 0 | 2 |
-| [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
-| [Naive B cell](DICTIONARY.md#cell.naive-b) | 24 | 0 | 0 |
-| [Naive T cell](DICTIONARY.md#cell.naive) | 20 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 40 | 6 | 3 |
+| [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 2 | 1 | 1 |
+| [Naive B cell](DICTIONARY.md#cell.naive-b) | 27 | 0 | 0 |
+| [Naive T cell](DICTIONARY.md#cell.naive) | 22 | 0 | 2 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 45 | 6 | 3 |
 | [Natural killer T cell](DICTIONARY.md#cell.nkt) | 9 | 0 | 0 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 111 | 14 | 6 |
-| [Nonclassical monocyte](DICTIONARY.md#cell.nonclassical) | 5 | 0 | 0 |
+| [Nonclassical monocyte](DICTIONARY.md#cell.nonclassical) | 8 | 0 | 0 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 1 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 14 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 26 | 0 | 4 |
-| [Plasmablast](DICTIONARY.md#cell.plasmablast) | 21 | 0 | 1 |
+| [Plasmablast](DICTIONARY.md#cell.plasmablast) | 22 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 5 | 0 | 4 |
 | [Platelet](DICTIONARY.md#cell.platelet) | 1 | 0 | 0 |
 | [Pre-B cell](DICTIONARY.md#cell.pre-b) | 4 | 0 | 0 |
@@ -458,27 +458,27 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Reticulocyte](DICTIONARY.md#cell.reticulocyte) | 3 | 0 | 0 |
 | [Salivary gland epithelial cell](DICTIONARY.md#cell.salivary) | 1 | 0 | 0 |
 | [Small intestinal crypt stem cell](DICTIONARY.md#cell.crypt-stem) | 1 | 0 | 0 |
-| [Stem cell memory CD8 T cell](DICTIONARY.md#cell.tscm) | 6 | 0 | 0 |
+| [Stem cell memory CD8 T cell](DICTIONARY.md#cell.tscm) | 10 | 0 | 0 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 6 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 40 | 2 | 8 |
-| [T helper 17 cell](DICTIONARY.md#cell.th17) | 2 | 0 | 0 |
-| [T helper 22 cell](DICTIONARY.md#cell.th22) | 1 | 0 | 0 |
-| [T helper 9 cell](DICTIONARY.md#cell.th9) | 2 | 0 | 0 |
+| [T cell](DICTIONARY.md#cell.t) | 42 | 2 | 8 |
+| [T helper 17 cell](DICTIONARY.md#cell.th17) | 5 | 0 | 0 |
+| [T helper 22 cell](DICTIONARY.md#cell.th22) | 2 | 0 | 0 |
+| [T helper 9 cell](DICTIONARY.md#cell.th9) | 8 | 0 | 0 |
 | [Tc17+1 memory CD8 T cell](DICTIONARY.md#cell.tc171) | 2 | 0 | 0 |
 | [Tc22 memory CD8 T cell](DICTIONARY.md#cell.tc22) | 3 | 0 | 0 |
-| [Th17.1 helper T cell](DICTIONARY.md#cell.th171) | 2 | 0 | 0 |
+| [Th17.1 helper T cell](DICTIONARY.md#cell.th171) | 3 | 0 | 0 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 2 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 9 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 8 | 0 | 3 |
 | [Transitional B cell](DICTIONARY.md#cell.transitional-b) | 7 | 0 | 0 |
-| [Tumor-infiltrating CD8 T cell](DICTIONARY.md#cell.tumor-cd8) | 2 | 0 | 0 |
+| [Tumor-infiltrating CD8 T cell](DICTIONARY.md#cell.tumor-cd8) | 3 | 0 | 0 |
 | [Type 1 CD8 T cell](DICTIONARY.md#cell.tc1) | 2 | 0 | 0 |
 | [Type 1 conventional dendritic cell](DICTIONARY.md#cell.cdc1) | 2 | 0 | 0 |
-| [Type 1 helper T cell](DICTIONARY.md#cell.th1) | 1 | 0 | 0 |
-| [Type 1 regulatory T cell](DICTIONARY.md#cell.tr1) | 2 | 0 | 0 |
+| [Type 1 helper T cell](DICTIONARY.md#cell.th1) | 3 | 0 | 0 |
+| [Type 1 regulatory T cell](DICTIONARY.md#cell.tr1) | 4 | 0 | 0 |
 | [Type 17 CD8 T cell](DICTIONARY.md#cell.tc17) | 2 | 0 | 0 |
 | [Type 2 CD8 T cell](DICTIONARY.md#cell.tc2) | 2 | 0 | 0 |
 | [Type 2 conventional dendritic cell](DICTIONARY.md#cell.cdc2) | 2 | 0 | 0 |
-| [Type 2 helper T cell](DICTIONARY.md#cell.th2) | 4 | 0 | 0 |
+| [Type 2 helper T cell](DICTIONARY.md#cell.th2) | 7 | 0 | 0 |
 | [Vδ1 gamma delta T cell](DICTIONARY.md#cell.vd1) | 6 | 0 | 0 |
 | [Vδ2 gamma delta T cell](DICTIONARY.md#cell.vd2) | 4 | 0 | 0 |

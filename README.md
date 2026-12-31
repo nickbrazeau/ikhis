@@ -2,7 +2,7 @@
 
 **[Open the interactive network](https://nicholasbrazeau.com/ikhis/)** · **[One-page poster](output/pdf/IKHIS-immune-network.pdf)** · [Scalable diagram](immune-atlas/network.svg) · [GraphML](immune-atlas/network.graphml)
 
-The atlas connects **574 immune concepts** through **1,179 labeled relationships** across **14 families**. Choose a family to zoom in, select a line to read what it means, or follow one of fourteen paths from a biological process to a human study.
+The atlas connects **574 immune concepts** through **1,186 labeled relationships** across **14 families**. Choose a family to zoom in, select a line to read what it means, or follow one of fourteen paths from a biological process to a human study.
 
 [![Fourteen illustrated immune families connected by 21 examples from the full network.](immune-atlas/overview.svg)](immune-atlas/network.svg)
 
@@ -18,6 +18,8 @@ Try [microglia and engulfment](https://nicholasbrazeau.com/ikhis/#network/cells?
 
 All 118 cells have a measured link. Two study-defined populations have [RNA evidence only](https://nicholasbrazeau.com/ikhis/#network/cells?filter=RNA+screen+only). [Thirteen functions](https://nicholasbrazeau.com/ikhis/#network/cells?view=functions&filter=No+measured+cell+link) have comparisons at other levels, such as serum activity and recovery in people. The guide leaves their cellular attribution open.
 
+**[Cells → Links](https://nicholasbrazeau.com/ikhis/#network/cells?view=links)** shows the evidence for each relationship. Of the 60 links without a control in v0.9.0, [35 gained one](https://nicholasbrazeau.com/ikhis/#network/cells?view=links&filter=New+controls) and [25 remain open](https://nicholasbrazeau.com/ikhis/#network/cells?view=links&filter=No+control). A control can support a null result. Compare [two reports on IL-9 release](https://nicholasbrazeau.com/ikhis/#compare/th9-extra-il4,th9-second-il4?link=cell.th9~fn.release-mediators) or see [which reports share study IDs](https://nicholasbrazeau.com/ikhis/#network/cells?view=links&filter=Shared+study+ID).
+
 ## Cytokines and related signals
 
 Open **[Cytokines](https://nicholasbrazeau.com/ikhis/#network/cytokines)** to compare 90 stimuli across 12 blood-cell populations in the [Human Cytokine Dictionary](immune-atlas/CYTOKINES.md). Choose a cell to see the authors’ RNA result after 24 hours, then follow the links to the experiment and the main map. Try [IL-22](https://nicholasbrazeau.com/ikhis/#network/cytokines?signal=mol.il22). None of the twelve blood populations met the study’s strong-response criterion. A [separate experiment in a human colon model](immune-atlas/EXPERIMENTS.md#colon-signal-flux) addressed a different question.
@@ -26,7 +28,7 @@ The [196-entry molecule index](https://nicholasbrazeau.com/ikhis/#network/cytoki
 
 ## Human experiments on the map
 
-Choose **Experiments** in the [reader](https://nicholasbrazeau.com/ikhis/#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It connects **606 comparisons** to **871 human measurements** from 380 source records across all fourteen families. A diamond beside a label means investigators varied an input. A hollow circle means they measured a response. A related measurement alone earns neither mark.
+Choose **Experiments** in the [reader](https://nicholasbrazeau.com/ikhis/#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It connects **643 comparisons** to **926 human measurements** from 400 source records across all fourteen families. A diamond beside a label means investigators varied an input. A hollow circle means they measured a response. A related measurement alone earns neither mark.
 
 Try [how airways move mucus](https://nicholasbrazeau.com/ikhis/#network/path/F02). Choose **Compare two results** to see how often the cilia beat and how fast the mucus moved in the same cultures. On [the B-cell path](https://nicholasbrazeau.com/ikhis/#network/path/F06), compare the largest clone with the clones that grew in relative frequency. Each pair includes the reference group, sample size, uncertainty and a route back to the diagram.
 
@@ -36,13 +38,13 @@ Across [all fourteen families](immune-atlas/EXPERIMENTAL_REVIEW.md#families), **
 
 [Show the three open questions on the map](https://nicholasbrazeau.com/ikhis/#network/experiments?review=other) or [read the evidence](immune-atlas/EXPERIMENTAL_REVIEW.md#other). The remaining comparisons concern precursors entering the thymus from marrow, liver macrophages clearing immune complexes and prostaglandin E₂ acting in the hypothalamus. In each case, the atlas records a measurement and identifies what a control would need to resolve.
 
-## Evidence behind the map · 0.9.0 · 31 December 2026
+## Evidence behind the map · 0.10.0 · 31 December 2026
 
 [Study questions](immune-atlas/ATLAS.md) · [Dictionary](immune-atlas/DICTIONARY.md) · [Evidence reference PDF](output/pdf/IKHIS-human-immune-atlas.pdf) · [Map key, scope and rebuild](immune-atlas/README.md)
 
 The [14 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,740 observations, 1,182 source records and 1,561 dictionary terms. Edition 0.9.0 adds 115 HOST observations, 78 comparisons and 43 source records. All 286 questions and their clinical readings remain. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,795 observations, 1,202 source records and 1,561 dictionary terms. Edition 0.10.0 adds 55 HOST observations, 37 comparisons and 20 source records. All 286 questions and their clinical readings remain. A report can contribute to several questions. The same participants can appear in multiple reports.
 
 The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in edition 0.2.0. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. The remaining 17 and 15 later observations still rely on abstracts. The [limited access list](immune-atlas/EXPERIMENTAL_REVIEW.md#limited) identifies two arrows whose current labels depend on an abstract or a supporting account. The [fever comparison](https://nicholasbrazeau.com/ikhis/#network/site.hypothalamus~fn.fever) shows why access matters. The full article describes a time course. Only a conference abstract was available for the comparison with saline.
 

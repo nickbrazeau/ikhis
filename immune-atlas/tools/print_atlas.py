@@ -514,6 +514,7 @@ class Book:
         self.family_index()
         self.function_guide()
         self.cell_guide()
+        self.cell_links()
 
     def citation_tokens(self, oids, long=False):
         for oid in oids:
@@ -1001,6 +1002,55 @@ class Book:
                          "responder or target. Groups can overlap. RNA alone does not establish a cell’s activity.")
         self.pack("Part I   /   Functions", items, heading,
                   lambda a, b: f"Cells and functions   /   Groups {a}–{b}", separation=12)
+
+    def cell_links(self):
+        """Index each measured pair once by its function's family."""
+        audit = self.data["cell_evidence"]
+        counts = build.cells.counts(self.data)
+        groups = defaultdict(list)
+        for pair, row in audit["links"].items():
+            groups[self.T[row["function"]]["parent"]].append((pair, row))
+        items = []
+        for fid, rows in sorted(groups.items()):
+            p = Panel()
+            p.rule(GREEN, 1, 2)
+            p.gap(3)
+            p.para(fid + "   /   " + self.F[fid]["name"], SERIF, 12.6, after=4)
+            for x, label in [(0, "Cell or state"), (153, "Function"), (267, "Control"),
+                             (354, "All"), (385, "Controlled"), (443, "Result"), (494, "Page")]:
+                p.at(x, p.h, label, BOLD, 8, SUB)
+            p.gap(14)
+            for pair, r in sorted(rows, key=lambda item: (self.map_names[item[1]["function"]],
+                                                         self.map_names[item[1]["cell"]])):
+                p.mark("cell-link." + pair)
+                oid = r["example"]
+                role = {"Input varied": "Input", "Response measured": "Response", "": "None"}[r["role"]]
+                if r["role"] and r["prior"] and not r["prior"]["role"]:
+                    role += "  +"
+                for x, k in [(0, r["cell"]), (153, r["function"])]:
+                    p.at(x, p.h, self.map_names[k], SANS, 8.8, GREEN, "t." + k)
+                p.at(267, p.h, role, BOLD, 8.4, GREEN if r["role"] else ORANGE,
+                     "x." + self.experiment_for[oid]["id"])
+                p.at(354, p.h, f"{len(r['reports'])} / {len(r['studies'])}", SANS, 8.6)
+                p.at(391, p.h, f"{len(r['controlled'])} / {len(r['controlled_studies'])}", SANS, 8.6)
+                p.at(443, p.h, self.obs_codes[oid], BOLD, 8.5, GREEN, "o." + oid)
+                p.ref(WIDTH, p.h, "o." + oid, 8.5)
+                p.gap(15)
+            items.append((fid, p))
+
+        def heading(page):
+            page.mark("cell-links", "Controls on cell and function links", 1)
+            page.heading("Reading the network", "Controls on individual links",
+                         f"{counts['controlled']} of {counts['total']} measured links have a controlled comparison. "
+                         f"A plus marks the {counts['new']} that gained one since v{audit['edition']}. "
+                         "Input means investigators varied the named input. Response means they measured the "
+                         "response while varying a condition. None means no control is mapped. The two count "
+                         "columns show reports / study IDs for all measurements and for controlled ones. "
+                         "Different studies can share donors. Follow the E number to the example result.")
+        def label(a, b):
+            span = a if a == b else f"{a}–{b}"
+            return f"Cell links   /   {span}   /   Counts show reports and study IDs"
+        self.pack("Part I   /   Functions", items, heading, label, separation=12)
 
     def function_guide(self):
         counts = self.data["function_coverage"]
@@ -1790,8 +1840,9 @@ class Book:
             p.line("o." + oid, f"{label}   /   {self.obs_codes[oid]}   /   {self.O[oid]['outcome']}",
                    BOLD, 8.8, ORANGE if row["screen_only"] else GREEN)
             if row["pairs"]:
-                others = [next(t for t in pair.split("~") if t != k) for pair in row["pairs"]]
-                p.tokens(((self.map_names[t], "t." + t, GREEN) for t in others), 8.5, after=3)
+                p.para("Select a partner for its link and controls", SANS, 8.5, SUB, after=2)
+                p.tokens(((self.map_names[next(t for t in pair.split("~") if t != k)],
+                           "cell-link." + pair, GREEN) for pair in row["pairs"]), 8.5, after=3)
             else:
                 p.para("This function has no measured link to a specific cell in this edition.", SANS, 9, SUB,
                        after=3)

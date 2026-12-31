@@ -126,6 +126,9 @@ function checkPages() {
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
     jump("coverage");
+    check($('a[href="#network/cells?view=links&filter=No+control"]')?.textContent.includes("25 still lack one")&&
+      $('a[href="#network/cells?view=links&filter=New+controls"]')?.textContent.includes("35 gained controls"),
+      "missing link control counts");
     const guide=all(".function-coverage a").map(a=>a.hash.slice("#network/".length));
     const functions=terms.filter(t=>t.type==="function");
     check(guide.length===functions.length&&functions.every(t=>guide.includes(t.id)),"function guide");
@@ -280,6 +283,19 @@ function checkPages() {
       const prefixes=new Set(options.map(o=>o.textContent.slice(0,20).toLowerCase()));
       check(options.length===ids.length && prefixes.size===ids.length,"ambiguous short choices "+key);
       check(options.every(o=>o.textContent.includes(O.get(o.value).outcome)),"missing outcome "+key);
+    }
+    for(const [key,r] of Object.entries(data.cell_evidence.links)){
+      if(!r.compare)continue;
+      const c=r.compare;
+      jump("compare/"+[c.first,c.second].join(",")+"?link="+key);
+      check($(".cell-reading")?.textContent.includes(c.note),"missing cell comparison note "+key);
+      jump($("[data-swap]").hash.slice(1));
+      check($(".cell-reading")?.textContent.includes(c.note),"swap lost cell comparison note "+key);
+      const other=all("[data-side='0'] option").find(o=>o.value!==c.first&&o.value!==c.second);
+      if(other){
+        jump("compare/"+[c.first,other.value].join(",")+"?link="+key);
+        check(!$(".cell-reading"),"note leaked to different pair "+key);
+      }
     }
     for(const r of net.path_examples){
       const step=r.id+"/"+(net.paths.find(p=>p.id===r.id).points.indexOf(r.source)+1);

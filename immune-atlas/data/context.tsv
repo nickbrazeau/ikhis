@@ -2611,3 +2611,58 @@ tuft-combined	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
 tuft-single	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
 iron-in-medium	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 exporter-reduced	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+basal-il1-classical	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+basal-il1-intermediate	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+basal-il1-nonclassical	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+monocyte-fate-surface	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+il21-annexin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+il21-division-profile	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+il10-annexin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-primed-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-primed-lysis	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+nk-recall-licensed	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd4-inhibitor-caspase	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tumor-dye-checkpoints	Cell or tissue assay	Cellular activity	Liver	-	-	-	-	-
+myeloid-added-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+th17-dual-il23	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+th171-dual-il23	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+th17-il23-total	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tr1-release-il10	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tr1-release-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th22-fluid-il22	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+th9-extra-il4	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th9-il-21-release	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th9-il-23-release	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th9-second-il4	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th2-clone-il5	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th2-clone-il9	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tl1a-fluid-48	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tl1a-fluid-72	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+retention-il7-high	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+retention-il7-int	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+retention-il7-central	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+retention-tcr-high	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+retention-tcr-int	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+retention-tcr-central	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+th1-naive-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th1-memory-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th17-naive-stain	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+th2-fluid-il10	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tem-cd4-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+mzb-april-division	Cell or tissue assay	Cellular activity	Spleen	-	-	-	-	-
+nk-history-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-history-lysis	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+decidua-rapamycin-cd107	Cell or tissue assay	Cellular activity	Decidua	-	-	-	-	-
+decidua-metabolism-cd107	Cell or tissue assay	Cellular activity	Decidua	-	-	-	-	-
+exercise-crossover-nk	Physiology or tracer study	Cell abundance	Blood or serum	-	-	-	-	-
+exercise-crossover-t	Physiology or tracer study	Cell abundance	Blood or serum	-	-	-	-	-
+exercise-crossover-mono	Physiology or tracer study	Cell abundance	Blood or serum	-	-	-	-	-
+naive-primed-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+naive-primed-il10	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+temra-division-inhibitor	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tem-division-inhibitor	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+monocyte-dc-contact-gate	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+blood-b-il21-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+blood-b-il21-plasmablast	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tt-recall-tcm	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tt-recall-tem	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-

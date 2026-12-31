@@ -10,9 +10,29 @@ const cellView=(()=>{
   const counterpart=(k,pair)=>pair.split("~").find(t=>t!==k);
   const nameOf=k=>T.get(k).label;
   const all=[...guide.keys()], cells=all.filter(isCell), functions=all.filter(k=>!isCell(k));
-  const pairCount=cells.reduce((n,k)=>n+guide.get(k).pairs.length,0);
-  const modeNames={cells:"Cells",functions:"Functions"};
+  const audit=data.cell_evidence, evidence=audit.links;
+  const pairs=Object.keys(evidence).sort((a,b)=>{
+    const r=evidence[a], s=evidence[b];
+    return nodes.get(r.function).family.localeCompare(nodes.get(s.function).family)||
+      nameOf(r.function).localeCompare(nameOf(s.function))||nameOf(r.cell).localeCompare(nameOf(s.cell));
+  });
+  const modeNames={cells:"Cells",functions:"Functions",links:"Links"};
+  const lists={cells,functions,links:pairs};
   const filters=["Controlled","Over time","Group comparison","RNA screen only","No measured cell link"];
+  const newControl=r=>r.prior&&!r.prior.role&&r.role;
+  const linkFilters={
+    "No control":r=>!r.role,
+    "New controls":newControl,
+    "One report":r=>r.reports.length===1,
+    "Multiple controlled reports":r=>r.controlled.length>1,
+    "Shared study ID":r=>r.shared,
+    "Controlled":r=>r.role,
+    "Input varied":r=>r.role==="Input varied",
+    "Response measured":r=>r.role==="Response measured"
+  };
+  const countLinks=keys=>Object.fromEntries(Object.entries(linkFilters).map(([f,check])=>
+    [f,keys.filter(p=>check(evidence[p])).length]));
+  const totals=countLinks(pairs);
   const normalize=s=>fold(s.replace(/[δΔ]/g," delta ")).replaceAll(" ","");
   const index=new Map(all.map(k=>{
     const r=guide.get(k), partners=unique([r.partner,...r.pairs.map(p=>counterpart(k,p))]);
@@ -33,6 +53,60 @@ const cellView=(()=>{
     return "";
   }
   const measured=pair=>support.get(pair).filter(({b})=>b.fit!=="Related readout");
+  const linkIndex=new Map(pairs.map(pair=>{
+    const r=evidence[pair], keys=[r.cell,r.function];
+    const details=measured(pair).flatMap(({x,b})=>[x.title,x.change,x.reference,
+      ...b.observations.map(id=>O.get(id).outcome)]);
+    return [pair,normalize([pair,termIndex(keys),...keys.map(label),...r.reports,...r.studies,
+      ...r.reports.map(id=>sourceLabel(S.get(id))),...details].join(" "))];
+  }));
+  const labelCount=(n,word)=>n+" "+word+(n===1?"":"s");
+  const status=r=>!r.role?"No control":newControl(r)?"New control":"Controlled";
+  const depth=r=>labelCount(r.reports.length,"report")+" · "+labelCount(r.studies.length,"study ID");
+  const lead=(r,state={view:"links"})=>url({...state,pick:r.cell,via:r.function,result:r.example});
+  function onMap(pair){
+    const r=evidence[pair];
+    if(!r)return "";
+    return `<a class="map-line cell-summary" href="${esc(lead(r))}"><span>${status(r)} · ${depth(r)}
+      <small>Inspect this cell–function link</small></span>${icon("right")}</a>`;
+  }
+  function coverage(){
+    const show=(filter,text)=>`<a href="${esc(url({view:"links",filter}))}">${text}</a>`;
+    return `<h2>Cell and function links</h2>
+      <p>Of ${show("",pairs.length+" measured links")}, ${show("Controlled",totals.Controlled+" have controls")}.
+      Investigators varied the named input on ${show("Input varied",totals["Input varied"])} and measured a response
+      on ${show("Response measured",totals["Response measured"]+" more")}.
+      ${show("New controls",totals["New controls"]+" gained controls")} since v${esc(audit.edition)}.
+      ${show("No control",totals["No control"]+" still lack one")} in this atlas.</p>
+      <p>${show("One report",totals["One report"]+" links have a single report")}.
+      ${show("Multiple controlled reports",totals["Multiple controlled reports"]+" have multiple controlled reports")}.
+      ${show("Shared study ID","Some reports share a study ID")}. Different IDs can also include the same donors.</p>`;
+  }
+  function summary(pair){
+    const r=evidence[pair];
+    if(!r)return "";
+    const c=r.compare, ids=c&&[c.first,c.second];
+    const items=measured(pair);
+    const ctrl=r.role?`${labelCount(r.controlled.length,"controlled report")} · ${labelCount(r.controlled_studies.length,"study ID")}`:
+      "This link has no controlled comparison in the atlas.";
+    return `<div class="cell-depth"><b>${depth(r)} overall</b>
+      <span>${ctrl}</span>
+      ${newControl(r)?`<span>Control added since v${esc(audit.edition)}</span>`:""}
+      ${r.shared?"<span>Some reports share a study ID.</span>":""}
+      ${r.reports.length>1?"<span>Different IDs can still include the same people.</span>":""}
+      <details class="cell-sources"><summary>Study IDs and reports</summary>
+        ${join(r.studies,study=>{
+          const rows=items.filter(({b})=>O.get(b.observations[0]).study===study);
+          const sources=unique(rows.map(({b})=>O.get(b.observations[0]).source));
+          return `<div>${esc(study)}${join(sources,id=>{
+            const controlled=rows.some(({x,b})=>x.group==="Controlled"&&O.get(b.observations[0]).source===id);
+            return `<a href="#network/s/${id}">${esc(sourceLabel(S.get(id)))} · ${controlled?"Controlled":"Other design"}</a>`;
+          })}</div>`;
+        })}
+      </details>
+      ${c?`<a class="map-line cell-compare" href="${esc(hostEvidence.linkedPair(pair,ids).url(ids))}">
+        <span>Compare two reports<small>${esc(c.note)}</small></span>${icon("right")}</a>`:""}</div>`;
+  }
   function example(k,via,result){
     const row=guide.get(k), incoming=row.pairs.find(pair=>counterpart(k,pair)===via);
     if(!incoming)return row;
@@ -47,7 +121,7 @@ const cellView=(()=>{
     const {x,b}=matches.find(({x})=>x.group==="Controlled")||matches[0];
     return {partner:via,pair:incoming,experiment:x.id,observation:b.observations[0]};
   }
-  function profile(k,via,result){
+  function profile(k,via,result,state){
     const r=guide.get(k), t=T.get(k), {partner,pair,experiment,observation}=example(k,via,result);
     const o=O.get(observation), x=X.get(experiment), e=edges.get(pair), src=S.get(o.source);
     const b=measured(pair).find(item=>item.x===x&&item.b.observations.includes(o.id)).b;
@@ -61,6 +135,7 @@ const cellView=(()=>{
       <h3>Example · ${esc(x.group)}</h3>
       <a class="map-line cell-on-map" href="#network/${pair}"><span>${esc(label(e.source))} ${hostEvidence.arrow[e.kind]} ${esc(label(e.target))}
         <small>${esc(e.verb)} · ${esc(b.fit)} · View link on map</small></span>${icon("join")}</a>
+      ${summary(pair)}
       <p>${esc(b.scope)}</p>
       <div class="cell-result">
         <p>${esc(o.contrast)}</p>
@@ -79,11 +154,11 @@ const cellView=(()=>{
         ${src.notice?`<p class="notice">${esc(src.notice)}</p>`:""}
       </div>
       ${alternate.length&&r.pairs.length?`<h3>Other comparisons on this link</h3>
-        ${join(alternate,({x,b})=>`<a class="map-line cell-alternate" href="${url({pick:k,via:partner,result:b.observations[0]})}">
+        ${join(alternate,({x,b})=>`<a class="map-line cell-alternate" href="${esc(url({...state,pick:k,via:partner,result:b.observations[0]}))}">
           <span>${esc(x.title)}<small>${esc(x.group)} · ${esc(sourceLabel(S.get(O.get(b.observations[0]).source)))}</small></span>
           ${icon("arrow")}</a>`)}`:""}
       ${related.length?`<h3>${isCell(k)?"Linked functions":"Linked cells"} <span>${related.length}</span></h3>
-        ${join(related,u=>`<a class="map-line" href="${url({pick:u,via:k,result:u===partner?observation:""})}"><span>${esc(nameOf(u))}
+        ${join(related,u=>`<a class="map-line" href="${esc(url({...(u===partner?state:{}),pick:u,via:k,result:u===partner?observation:""}))}"><span>${esc(nameOf(u))}
           <small>${u===partner?"Follow this link in reverse":"Explore this comparison"}</small></span>${icon("right")}</a>`)}`:""}
       <a class="map-open-record" href="#network/${k}">All map connections ${icon("arrow")}</a>
       <a class="map-open-record" href="#term/${k}">Dictionary and identifiers ${icon("arrow")}</a>`;
@@ -91,10 +166,14 @@ const cellView=(()=>{
   function groupOf(k){return isCell(k)?guide.get(k).group:nodes.get(k).family;}
   function render(box,params){
     const pick=guide.has(params.get("pick"))?params.get("pick"):"";
-    const view=pick?viewOf(pick):params.get("view")==="functions"?"functions":"cells";
-    const byCell=view==="cells", keys=byCell?cells:functions;
-    const groups=new Map(keys.map(k=>[groupOf(k),guide.get(k).group]));
-    const controls=filters.filter(v=>v!==(byCell?"No measured cell link":"RNA screen only"));
+    const via=params.get("via"), result=params.get("result");
+    const chosen=pick&&guide.get(pick).pairs.find(pair=>counterpart(pick,pair)===via);
+    const byLink=params.get("view")==="links"&&(!pick||!!chosen);
+    const view=byLink?"links":pick?viewOf(pick):params.get("view")==="functions"?"functions":"cells";
+    const byCell=view==="cells", keys=lists[view];
+    const groups=new Map((byCell?cells:functions).map(k=>[groupOf(k),guide.get(k).group]));
+    const section=k=>groupOf(byLink?evidence[k].function:k);
+    const controls=byLink?Object.keys(linkFilters):filters.filter(v=>v!==(byCell?"No measured cell link":"RNA screen only"));
     const state={view,q:params.get("q")||"",group:groups.has(params.get("group"))?params.get("group"):"",
       filter:controls.includes(params.get("filter"))?params.get("filter"):""};
     const active=box.querySelector("#cell-filters")?.contains(document.activeElement)?document.activeElement:null;
@@ -102,14 +181,26 @@ const cellView=(()=>{
     const same=before?.dataset.list===url(state);
     const top=same?before.scrollTop:0;
     const needle=normalize(state.q);
-    const hits=keys.filter(k=>{
+    const scope=keys.filter(k=>(!state.group||section(k)===state.group)&&
+      (!needle||(byLink?linkIndex:index).get(k).includes(needle)));
+    const counts=byLink&&scope.length!==pairs.length?countLinks(scope):totals;
+    const hits=scope.filter(k=>{
+      if(byLink)return !state.filter||linkFilters[state.filter](evidence[k]);
       const r=guide.get(k);
-      return (!state.group||groupOf(k)===state.group) && (!needle||index.get(k).includes(needle)) &&
-        (!state.filter||state.filter===X.get(r.experiment).group||
+      return (!state.filter||state.filter===X.get(r.experiment).group||
         (state.filter==="RNA screen only"&&r.screen_only)||(state.filter==="No measured cell link"&&!r.pairs.length));
     });
-    const blocks=grouped(hits,k=>[groupOf(k)]);
+    const blocks=grouped(hits,k=>[section(k)]);
     const option=(value,name,selected)=>`<option value="${esc(value)}"${value===selected?" selected":""}>${esc(name)}</option>`;
+    function linkRow(pair){
+      const r=evidence[pair], href=esc(lead(r,state));
+      return `<a class="cell-row cell-pair" data-key="${pair}" href="${href}"${chosen===pair?' aria-current="true"':""}>
+        <span class="cell-name"><b>${esc(nameOf(r.cell))}</b><small>${depth(r)}</small></span>
+        <span>${esc(nameOf(r.function))}</span>
+        <span class="cell-support"><span><b data-status="${status(r)}">${status(r)}</b>
+          <small>${r.role?esc(r.role)+" · "+labelCount(r.controlled.length,"report"):esc(measured(pair)[0].x.design)}</small></span>
+          ${icon("right")}</span></a>`;
+    }
     function row(k){
       const r=guide.get(k), sample=O.get(r.observation), x=X.get(r.experiment);
       const lead=url({...state,pick:k});
@@ -126,27 +217,29 @@ const cellView=(()=>{
     }
     box.innerHTML=`<div class="cell-heading"><h2>Cells and functions</h2>
       <nav aria-label="Start with">${join(Object.entries(modeNames),([key,name])=>
-        `<a href="${url({view:key})}"${key===view?' aria-current="true"':""}>${name} <b>${key==="cells"?cells.length:functions.length}</b></a>`)}
+        `<a href="${url({view:key})}"${key===view?' aria-current="true"':""}>${name} <b>${lists[key].length}</b></a>`)}
       </nav></div>
       <form id="cell-filters" data-view="${view}" role="search" aria-label="Cells and functions">
-        <input type="search" name="q" value="${esc(state.q)}" aria-label="Cell, function or readout" placeholder="Find a cell, function or readout" autocomplete="off">
+        <input type="search" name="q" value="${esc(state.q)}" aria-label="Cell, function or readout" placeholder="${byLink?"Find a cell, function, readout or report":"Find a cell, function or readout"}" autocomplete="off">
         <select name="group" aria-label="Group"><option value="">${byCell?"All cell groups":"All families"}</option>
           ${join([...groups],([key,name])=>option(key,name,state.group))}</select>
-        <select name="filter" aria-label="Featured comparison"><option value="">All examples</option>
-          ${join(controls,v=>option(v,v,state.filter))}</select>
+        <select name="filter" aria-label="${byLink?"Link evidence":"Featured comparison"}"><option value="">${byLink?"All evidence":"All examples"}</option>
+          ${join(controls,v=>option(v,byLink?v+" ("+counts[v]+")":v,state.filter))}</select>
       </form>
-      <div class="cell-status"><b aria-live="polite">${hits.length} of ${keys.length}</b>
-        <span>${pairCount} measured links across the map</span>
+      <div class="cell-status"><b aria-live="polite">${hits.length} of ${byLink&&state.filter?scope.length:keys.length}</b>
+        ${byLink?`<span>${scope.length===keys.length?"All links":"In selection"} · ${counts.Controlled} controlled · ${counts["New controls"]} gained controls since v${esc(audit.edition)}</span>`:
+          `<a class="cell-all-links" href="${url({view:"links"})}">Review ${pairs.length} measured links</a>`}
         ${state.filter||state.group||state.q?`<a href="${url({view})}">Clear filters</a>`:""}
       </div>
       <div class="cell-scroll" tabindex="0" data-list="${esc(url(state))}" aria-label="Measured relationships">
-        <div class="cell-columns"><span>${byCell?"Population or state":"Function"}</span>
-          <span>${byCell?"Linked functions":"Linked cells"}</span><span>Featured readout</span></div>
-        ${join([...blocks],([g,list])=>`<section><h3>${esc(groups.get(g))} <span>${list.length}</span></h3>${join(list,row)}</section>`)}
+        <div class="cell-columns${byLink?" cell-pair-head":""}"><span>${byCell||byLink?"Population or state":"Function"}</span>
+          <span>${byLink?"Function":byCell?"Linked functions":"Linked cells"}</span><span>${byLink?"Controlled comparison":"Featured readout"}</span></div>
+        ${join([...blocks],([g,list])=>`<section><h3>${esc(groups.get(g))} <span>${list.length}</span></h3>${join(list,byLink?linkRow:row)}</section>`)}
         ${!hits.length?`<p>No entries match. <a href="${url({view})}">Show all ${view}</a></p>`:""}
       </div>
-      <p class="cell-help">Choose a name to read the comparison. Follow a link to switch directions.
-        Cells may be sources, responders or targets. Groups overlap. Each link has a HOST measurement, which can include a null result.</p>`;
+      <p class="cell-help">${byLink?
+        "Each row follows one measured link. A control can test another input while measuring this response. Reports can share participants. No control means none is mapped here.":
+        "Filters apply to featured examples. Choose a name for the comparison or follow a link to switch directions. Cells can be sources, responders or targets."}</p>`;
     const panel=box.querySelector(".cell-scroll");
     function reveal(){
       panel.scrollTop=top;
@@ -161,8 +254,8 @@ const cellView=(()=>{
         if(input&&offset!=null)input.setSelectionRange(offset,offset);
       }
     }
-    return {title:pick?nameOf(pick):"",family:pick?nodes.get(pick).family:"",kind:byCell?"Cell guide":"Function guide",
-      body:pick?profile(pick,params.get("via"),params.get("result")):"",cellState:state,field,focus:panel,reveal};
+    return {title:pick?nameOf(pick):"",family:pick?nodes.get(pick).family:"",kind:byLink?"Measured link":byCell?"Cell guide":"Function guide",
+      body:pick?profile(pick,via,byLink&&!result?evidence[chosen].example:result,byLink?state:{}):"",cellState:state,field,focus:panel,reveal};
   }
   function bind(box,signal){
     const update=form=>url({view:form.dataset.view,
@@ -177,5 +270,5 @@ const cellView=(()=>{
       if(location.hash!==hash){history.replaceState(null,"",hash);route();}
     },{signal});
   }
-  return {entry,render,bind,url};
+  return {entry,render,bind,url,onMap,coverage};
 })();

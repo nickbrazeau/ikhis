@@ -900,6 +900,7 @@ def collection():
     data["network"] = net
     data["cytokines"] = screen
     data["cell_index"] = cells.collection(data)
+    data["cell_evidence"] = cells.evidence(data, curated("cell_baseline"))
     data["experiment_coverage"] = experiments.coverage(data, lookup)
     data["function_coverage"] = experiments.function_coverage(data["network"])
     data["experimental_review"] = experiments.review(data["network"], curated("experimental_baseline"),
@@ -1094,6 +1095,7 @@ def validate(data):
     immune_network.validate(data)
     cytokines.validate(data)
     require(data["cell_index"] == cells.collection(data), "Stale cell and function index")
+    require(data["cell_evidence"] == cells.evidence(data, curated("cell_baseline")), "Stale cell link evidence")
     require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
     require(data["function_coverage"] == experiments.function_coverage(data["network"]), "Stale function coverage")
     baseline = curated("experimental_baseline")
@@ -1714,6 +1716,20 @@ def function_coverage_md(data, questions, obs):
     return out
 
 
+def cell_coverage_md(data):
+    audit = data["cell_evidence"]
+    stats = cells.counts(data)
+    route = "index.html#network/cells?view=links"
+    return ["", "### Controls on cell and function links", "",
+            f"The [cell index](CELLS.md#controls) follows {stats['total']} measured links. "
+            f"{stats['controlled']} have a controlled comparison. "
+            f"[{stats['new']} gained one]({route}&filter=New+controls) since v{audit['edition']}. "
+            f"[{stats['open']} lack a control]({route}&filter=No+control) in this edition.", "",
+            f"[{stats['single']} have a single report]({route}&filter=One+report) across all designs. "
+            f"[{stats['multiple']} have more than one controlled report]({route}&filter=Multiple+controlled+reports). "
+            "Reports can share participants, even with different study IDs.", ""]
+
+
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
     out = start(data, "IKHIS · Coverage and open questions")
     out += ["## Reading these counts", "",
@@ -1759,7 +1775,7 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
             "from the earlier edition and [lists those lacking a controlled input or response](EXPERIMENTAL_REVIEW.md#other).",
             "", f"On the [{len(data['network']['paths'])} reading paths](EXPERIMENTS.md#paths), {sum(map(bool, roles.values()))} "
             f"of {len(roles)} distinct steps have a varied input or a measured response in a controlled comparison.",
-            *function_coverage_md(data, questions, obs),
+            *cell_coverage_md(data), *function_coverage_md(data, questions, obs),
             "", anchor("clinical-scope"), "## What was observed clinically?", "",
             "These lists flag questions for which all clinical observations share a limitation. "
             "A mixed collection can still include adverse events or outcomes after diagnosis. "
@@ -2286,6 +2302,7 @@ def cells_md(data, obs, studies, terms):
     out += [f"**{len(cell_ids)} cell populations and states · {len(functions)} functions · "
             f"{link_count} measured links between them**", "",
             "[Start with a cell](#cells) · [Start with a function](#functions) · "
+            "[Check the controls on each link](#controls) · "
             "[Explore the interactive map](index.html#network/cells)", "",
             "Each entry starts with one human comparison. Follow the result for its comparator, denominator, "
             "timing and uncertainty. The last column lists every cell–function link with an input varied "
@@ -2330,6 +2347,45 @@ def cells_md(data, obs, studies, terms):
                            f"{link('EXPERIMENTS.md', x['id'], x['group'])} | {partner} · {md(binding['scope'])} | "
                            + (" · ".join(links) or "No measured cell link") + " |")
             out.append("")
+    audit = data["cell_evidence"]
+    stats = cells.counts(data)
+    route = "index.html#network/cells?view=links"
+    out += [anchor("controls"), "## Controls on individual links", "",
+            f"**{stats['controlled']} of {stats['total']} measured links have a control.** "
+            f"[{stats['new']} gained a control]({route}&filter=New+controls) since "
+            f"[v{audit['edition']}](https://github.com/nickbrazeau/ikhis/tree/{audit['commit']}/immune-atlas). "
+            f"[{stats['open']} still lack one]({route}&filter=No+control). "
+            f"{stats['single']} have a single report across all designs. "
+            f"{stats['multiple']} have multiple controlled reports.", "",
+            "Each row counts only measurements attached to this cell and function. A study can measure "
+            "the response while changing a different input. A control can yield an inconclusive result. "
+            "Counts are reports / study IDs. A registry and a paper can share an ID. Different IDs can "
+            "include the same people. Neither count establishes replication.", "",
+            "### Compare reports", ""]
+    groups = defaultdict(list)
+    for pair, r in audit["links"].items():
+        groups[guide[r["function"]]["group"]].append((pair, r))
+        if "compare" in r:
+            c = r["compare"]
+            title = f"{nodes[r['cell']]['name']} · {nodes[r['function']]['name']}"
+            url = f"index.html#compare/{c['first']},{c['second']}?link={pair}"
+            out.append(f"- [{md(title)}]({url}) · {md(c['note'])}")
+    out.append("")
+    for group, rows in sorted(groups.items()):
+        out += [f"### {md(group)}", "",
+                f"| Cell and function | v{audit['edition']} | Current control | All | Controlled | Example result |",
+                "|---|---|---|---|---|---|"]
+        for pair, r in sorted(rows, key=lambda item: (nodes[item[1]["function"]]["name"],
+                                                       nodes[item[1]["cell"]]["name"])):
+            label = f"{nodes[r['cell']]['name']} · {nodes[r['function']]['name']}"
+            url = f"{route}&pick={r['cell']}&via={r['function']}&result={r['example']}"
+            before = (r["prior"]["role"] or "No control") if r["prior"] else "New link"
+            current = r["role"] or "**No control**"
+            o = obs[r["example"]]
+            out.append(f"| [{md(label)}]({url}) | {before} | {current} | {len(r['reports'])} / "
+                       f"{len(r['studies'])} | {len(r['controlled'])} / {len(r['controlled_studies'])} | "
+                       f"{link('EVIDENCE.md', o['id'], o['outcome'])} |")
+        out.append("")
     return out
 
 
