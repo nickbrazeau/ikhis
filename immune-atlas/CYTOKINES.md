@@ -1,8 +1,8 @@
 # Cytokines and related signals
 
-**Research draft · 2026-12-31 · v0.8.0**
+**Research draft · 2026-12-31 · v0.9.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -137,7 +137,7 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [IL-1β](index.html#network/mol.il1b) | IL-1-β | IL1B | 3 | [Yes](index.html#network/cytokines?signal=mol.il1b) | [26](index.html#network/cytokines?view=rna&target=mol.il1b) | [10](index.html#network/cytokines?view=index&signal=mol.il1b) |
 | [IL-1Ra](index.html#network/mol.il1ra) | IL-1Ra | IL1RN | 4 | [Yes](index.html#network/cytokines?signal=mol.il1ra) | [118](index.html#network/cytokines?view=rna&target=mol.il1ra) | [1](index.html#network/cytokines?view=index&signal=mol.il1ra) |
 | [IL-18](index.html#network/mol.il18) | IL-18 | IL18 | 5 | [Yes](index.html#network/cytokines?signal=mol.il18) | [20](index.html#network/cytokines?view=rna&target=mol.il18) | — |
-| [IL-33](index.html#network/mol.il33) | IL-33 | IL33 | 6 | [Yes](index.html#network/cytokines?signal=mol.il33) | — | — |
+| [IL-33](index.html#network/mol.il33) | IL-33 | IL33 | 6 | [Yes](index.html#network/cytokines?signal=mol.il33) | — | [1](index.html#network/cytokines?view=index&signal=mol.il33) |
 | [IL-36α](index.html#network/mol.il36a) | IL-36-α | IL36A | 7 | [Yes](index.html#network/cytokines?signal=mol.il36a) | — | [1](index.html#network/cytokines?view=index&signal=mol.il36a) |
 | [IL-36β](index.html#network/mol.il36b) | IL-36-β | IL36B | 8 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.il36b) |
 | [IL-36γ](index.html#network/mol.il36g) | IL-36-γ | IL36G | 9 | — | — | [2](index.html#network/cytokines?view=index&signal=mol.il36g) |
@@ -145,14 +145,14 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [IL-37](index.html#network/mol.il37) | IL-37 | IL37 | 11 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.il37) |
 | [IL-38](index.html#network/mol.il38) | IL-38 | IL1F10 | 12 | — | — | [2](index.html#network/cytokines?view=index&signal=mol.il38) |
 | [IL-2](index.html#network/mol.il2) | IL-2 | IL2 | 13 | [Yes](index.html#network/cytokines?signal=mol.il2) | — | [7](index.html#network/cytokines?view=index&signal=mol.il2) |
-| [IL-7](index.html#network/mol.il7) | IL-7 | IL7 | 14 | [Yes](index.html#network/cytokines?signal=mol.il7) | [39](index.html#network/cytokines?view=rna&target=mol.il7) | — |
-| [IL-9](index.html#network/mol.il9) | IL-9 | IL9 | 15 | [Yes](index.html#network/cytokines?signal=mol.il9) | — | [1](index.html#network/cytokines?view=index&signal=mol.il9) |
+| [IL-7](index.html#network/mol.il7) | IL-7 | IL7 | 14 | [Yes](index.html#network/cytokines?signal=mol.il7) | [39](index.html#network/cytokines?view=rna&target=mol.il7) | [1](index.html#network/cytokines?view=index&signal=mol.il7) |
+| [IL-9](index.html#network/mol.il9) | IL-9 | IL9 | 15 | [Yes](index.html#network/cytokines?signal=mol.il9) | — | [2](index.html#network/cytokines?view=index&signal=mol.il9) |
 | [IL-15](index.html#network/mol.il15) | IL-15 | IL15 | 16 | [Yes](index.html#network/cytokines?signal=mol.il15) | [112](index.html#network/cytokines?view=rna&target=mol.il15) | — |
 | [IL-21](index.html#network/mol.il21) | IL-21 | IL21 | 17 | [Yes](index.html#network/cytokines?signal=mol.il21) | — | [9](index.html#network/cytokines?view=index&signal=mol.il21) |
-| [IL-4](index.html#network/mol.il4) | IL-4 | IL4 | 18 | [Yes](index.html#network/cytokines?signal=mol.il4) | — | [1](index.html#network/cytokines?view=index&signal=mol.il4) |
-| [IL-13](index.html#network/mol.il13) | IL-13 | IL13 | 19 | [Yes](index.html#network/cytokines?signal=mol.il13) | — | [2](index.html#network/cytokines?view=index&signal=mol.il13) |
-| [IL-3](index.html#network/mol.il3) | IL-3 | IL3 | 20 | [Yes](index.html#network/cytokines?signal=mol.il3) | — | — |
-| [IL-5](index.html#network/mol.il5) | IL-5 | IL5 | 21 | [Yes](index.html#network/cytokines?signal=mol.il5) | — | [6](index.html#network/cytokines?view=index&signal=mol.il5) |
+| [IL-4](index.html#network/mol.il4) | IL-4 | IL4 | 18 | [Yes](index.html#network/cytokines?signal=mol.il4) | — | [3](index.html#network/cytokines?view=index&signal=mol.il4) |
+| [IL-13](index.html#network/mol.il13) | IL-13 | IL13 | 19 | [Yes](index.html#network/cytokines?signal=mol.il13) | — | [5](index.html#network/cytokines?view=index&signal=mol.il13) |
+| [IL-3](index.html#network/mol.il3) | IL-3 | IL3 | 20 | [Yes](index.html#network/cytokines?signal=mol.il3) | — | [1](index.html#network/cytokines?view=index&signal=mol.il3) |
+| [IL-5](index.html#network/mol.il5) | IL-5 | IL5 | 21 | [Yes](index.html#network/cytokines?signal=mol.il5) | — | [7](index.html#network/cytokines?view=index&signal=mol.il5) |
 | [GM-CSF](index.html#network/mol.csf2) | GM-CSF | CSF2 | 22 | [Yes](index.html#network/cytokines?signal=mol.csf2) | — | [1](index.html#network/cytokines?view=index&signal=mol.csf2) |
 | [IL-6](index.html#network/mol.il6) | IL-6 | IL6 | 23 | [Yes](index.html#network/cytokines?signal=mol.il6) | [25](index.html#network/cytokines?view=rna&target=mol.il6) | [16](index.html#network/cytokines?view=index&signal=mol.il6) |
 | [IL-11](index.html#network/mol.il11) | IL-11 | IL11 | 24 | [Yes](index.html#network/cytokines?signal=mol.il11) | — | [2](index.html#network/cytokines?view=index&signal=mol.il11) |
@@ -165,17 +165,17 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [IL-12](index.html#network/mol.il12) | IL-12 | IL12A, IL12B | 31 | [Yes](index.html#network/cytokines?signal=mol.il12) | — | — |
 | [IL-23](index.html#network/mol.il23) | IL-23 | IL23A, IL12B | 32 | [Yes](index.html#network/cytokines?signal=mol.il23) | — | — |
 | [IL-35](index.html#network/mol.il35) | IL-35 | EBI3, IL12A | 33 | [Yes](index.html#network/cytokines?signal=mol.il35) | — | — |
-| [IL-10](index.html#network/mol.il10) | IL-10 | IL10 | 34 | [Yes](index.html#network/cytokines?signal=mol.il10) | [30](index.html#network/cytokines?view=rna&target=mol.il10) | [6](index.html#network/cytokines?view=index&signal=mol.il10) |
+| [IL-10](index.html#network/mol.il10) | IL-10 | IL10 | 34 | [Yes](index.html#network/cytokines?signal=mol.il10) | [30](index.html#network/cytokines?view=rna&target=mol.il10) | [9](index.html#network/cytokines?view=index&signal=mol.il10) |
 | [IL-19](index.html#network/mol.il19) | IL-19 | IL19 | 35 | [Yes](index.html#network/cytokines?signal=mol.il19) | [9](index.html#network/cytokines?view=rna&target=mol.il19) | [1](index.html#network/cytokines?view=index&signal=mol.il19) |
 | [IL-20](index.html#network/mol.il20) | IL-20 | IL20 | 36 | [Yes](index.html#network/cytokines?signal=mol.il20) | — | [1](index.html#network/cytokines?view=index&signal=mol.il20) |
-| [IL-22](index.html#network/mol.il22) | IL-22 | IL22 | 37 | [Yes](index.html#network/cytokines?signal=mol.il22) | — | [2](index.html#network/cytokines?view=index&signal=mol.il22) |
+| [IL-22](index.html#network/mol.il22) | IL-22 | IL22 | 37 | [Yes](index.html#network/cytokines?signal=mol.il22) | — | [6](index.html#network/cytokines?view=index&signal=mol.il22) |
 | [IL-24](index.html#network/mol.il24) | IL-24 | IL24 | 38 | [Yes](index.html#network/cytokines?signal=mol.il24) | [1](index.html#network/cytokines?view=rna&target=mol.il24) | [1](index.html#network/cytokines?view=index&signal=mol.il24) |
 | [IL-26](index.html#network/mol.il26) | IL-26 | IL26 | 39 | [Yes](index.html#network/cytokines?signal=mol.il26) | [1](index.html#network/cytokines?view=rna&target=mol.il26) | — |
-| [IL-17A](index.html#network/mol.il17) | IL-17A | IL17A | 40 | [Yes](index.html#network/cytokines?signal=mol.il17) | — | [1](index.html#network/cytokines?view=index&signal=mol.il17) |
+| [IL-17A](index.html#network/mol.il17) | IL-17A | IL17A | 40 | [Yes](index.html#network/cytokines?signal=mol.il17) | — | [3](index.html#network/cytokines?view=index&signal=mol.il17) |
 | [IL-17B](index.html#network/mol.il17b) | IL-17B | IL17B | 41 | [Yes](index.html#network/cytokines?signal=mol.il17b) | — | [1](index.html#network/cytokines?view=index&signal=mol.il17b) |
 | [IL-17C](index.html#network/mol.il17c) | IL-17C | IL17C | 42 | [Yes](index.html#network/cytokines?signal=mol.il17c) | — | [1](index.html#network/cytokines?view=index&signal=mol.il17c) |
 | [IL-17D](index.html#network/mol.il17d) | IL-17D | IL17D | 43 | [Yes](index.html#network/cytokines?signal=mol.il17d) | — | [1](index.html#network/cytokines?view=index&signal=mol.il17d) |
-| [IL-25](index.html#network/mol.il25) | IL-17E | IL25 | 44 | [Yes](index.html#network/cytokines?signal=mol.il25) | — | [1](index.html#network/cytokines?view=index&signal=mol.il25) |
+| [IL-25](index.html#network/mol.il25) | IL-17E | IL25 | 44 | [Yes](index.html#network/cytokines?signal=mol.il25) | — | [2](index.html#network/cytokines?view=index&signal=mol.il25) |
 | [IL-17F](index.html#network/mol.il17f) | IL-17F | IL17F | 45 | [Yes](index.html#network/cytokines?signal=mol.il17f) | — | [1](index.html#network/cytokines?view=index&signal=mol.il17f) |
 | [IL-16](index.html#network/mol.il16) | IL-16 | IL16 | 46 | [Yes](index.html#network/cytokines?signal=mol.il16) | [110](index.html#network/cytokines?view=rna&target=mol.il16) | — |
 | [IL-32β](index.html#network/mol.il32-beta) | IL-32-β | IL32 | 47 | [Yes](index.html#network/cytokines?signal=mol.il32-beta) | — | — |
@@ -197,19 +197,19 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [IFN-ε](index.html#network/mol.ifne) | IFN-ε | IFNE | 63 | [Yes](index.html#network/cytokines?signal=mol.ifne) | — | — |
 | [IFN-κ](index.html#network/mol.ifnk) | IFN-κ | IFNK | 64 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.ifnk) |
 | [IFN-ω](index.html#network/mol.ifnw) | IFN-ω | IFNW1 | 65 | [Yes](index.html#network/cytokines?signal=mol.ifnw) | — | [1](index.html#network/cytokines?view=index&signal=mol.ifnw) |
-| [IFN-γ](index.html#network/mol.ifng) | IFN-γ | IFNG | 66 | [Yes](index.html#network/cytokines?signal=mol.ifng) | [8](index.html#network/cytokines?view=rna&target=mol.ifng) | [4](index.html#network/cytokines?view=index&signal=mol.ifng) |
+| [IFN-γ](index.html#network/mol.ifng) | IFN-γ | IFNG | 66 | [Yes](index.html#network/cytokines?signal=mol.ifng) | [8](index.html#network/cytokines?view=rna&target=mol.ifng) | [10](index.html#network/cytokines?view=index&signal=mol.ifng) |
 | [IFN-λ1](index.html#network/mol.ifnl1) | IFN-λ1 | IFNL1 | 67 | [Yes](index.html#network/cytokines?signal=mol.ifnl1) | — | — |
 | [IFN-λ2](index.html#network/mol.ifnl2) | IFN-λ2 | IFNL2 | 68 | [Yes](index.html#network/cytokines?signal=mol.ifnl2) | — | — |
 | [IFN-λ3](index.html#network/mol.ifnl3) | IFN-λ3 | IFNL3 | 69 | [Yes](index.html#network/cytokines?signal=mol.ifnl3) | — | [1](index.html#network/cytokines?view=index&signal=mol.ifnl3) |
 | [IFN-λ4](index.html#network/mol.ifnl4) | IFN-λ4 | IFNL4 | 70 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.ifnl4) |
-| [TNF](index.html#network/mol.tnf) | TNF-α | TNF | 71 | [Yes](index.html#network/cytokines?signal=mol.tnf) | [76](index.html#network/cytokines?view=rna&target=mol.tnf) | [7](index.html#network/cytokines?view=index&signal=mol.tnf) |
+| [TNF](index.html#network/mol.tnf) | TNF-α | TNF | 71 | [Yes](index.html#network/cytokines?signal=mol.tnf) | [76](index.html#network/cytokines?view=rna&target=mol.tnf) | [10](index.html#network/cytokines?view=index&signal=mol.tnf) |
 | [LTα1β2](index.html#network/mol.lt-a1b2) | LT-α1-β2 | LTA, LTB | 72 | [Yes](index.html#network/cytokines?signal=mol.lt-a1b2) | [25](index.html#network/cytokines?view=rna&target=mol.lt-a1b2) | — |
 | [LTα2β1](index.html#network/mol.lt-a2b1) | LT-α2-β1 | LTA, LTB | 73 | [Yes](index.html#network/cytokines?signal=mol.lt-a2b1) | — | — |
 | [FasL](index.html#network/mol.fasl) | FasL | FASLG | 74 | [Yes](index.html#network/cytokines?signal=mol.fasl) | [72](index.html#network/cytokines?view=rna&target=mol.fasl) | — |
 | [TRAIL](index.html#network/mol.trail) | TRAIL | TNFSF10 | 75 | [Yes](index.html#network/cytokines?signal=mol.trail) | [175](index.html#network/cytokines?view=rna&target=mol.trail) | — |
 | [CD27L](index.html#network/mol.cd70) | CD27L | CD70 | 76 | [Yes](index.html#network/cytokines?signal=mol.cd70) | [22](index.html#network/cytokines?view=rna&target=mol.cd70) | — |
 | [CD30L](index.html#network/mol.cd30l) | CD30L | TNFSF8 | 77 | [Yes](index.html#network/cytokines?signal=mol.cd30l) | [38](index.html#network/cytokines?view=rna&target=mol.cd30l) | — |
-| [CD40 ligand](index.html#network/mol.cd40l) | CD40L | CD40LG | 78 | [Yes](index.html#network/cytokines?signal=mol.cd40l) | [33](index.html#network/cytokines?view=rna&target=mol.cd40l) | [5](index.html#network/cytokines?view=index&signal=mol.cd40l) |
+| [CD40 ligand](index.html#network/mol.cd40l) | CD40L | CD40LG | 78 | [Yes](index.html#network/cytokines?signal=mol.cd40l) | [33](index.html#network/cytokines?view=rna&target=mol.cd40l) | [6](index.html#network/cytokines?view=index&signal=mol.cd40l) |
 | [OX40 ligand](index.html#network/mol.ox40l) | OX40L | TNFSF4 | 79 | [Yes](index.html#network/cytokines?signal=mol.ox40l) | [10](index.html#network/cytokines?view=rna&target=mol.ox40l) | — |
 | [4-1BBL](index.html#network/mol.4-1bbl) | 4-1BBL | TNFSF9 | 80 | [Yes](index.html#network/cytokines?signal=mol.4-1bbl) | — | — |
 | [GITRL](index.html#network/mol.gitrl) | GITRL | TNFSF18 | 81 | [Yes](index.html#network/cytokines?signal=mol.gitrl) | [7](index.html#network/cytokines?view=rna&target=mol.gitrl) | — |
@@ -217,7 +217,7 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [BAFF](index.html#network/mol.baff) | BAFF | TNFSF13B | 83 | [Yes](index.html#network/cytokines?signal=mol.baff) | [115](index.html#network/cytokines?view=rna&target=mol.baff) | [4](index.html#network/cytokines?view=index&signal=mol.baff) |
 | [LIGHT](index.html#network/mol.light) | LIGHT | TNFSF14 | 84 | [Yes](index.html#network/cytokines?signal=mol.light) | [28](index.html#network/cytokines?view=rna&target=mol.light) | — |
 | [TL1A](index.html#network/mol.tl1a) | TL1A | TNFSF15 | 85 | [Yes](index.html#network/cytokines?signal=mol.tl1a) | [7](index.html#network/cytokines?view=rna&target=mol.tl1a) | — |
-| [RANKL](index.html#network/mol.rankl) | RANKL | TNFSF11 | 86 | [Yes](index.html#network/cytokines?signal=mol.rankl) | [4](index.html#network/cytokines?view=rna&target=mol.rankl) | — |
+| [RANKL](index.html#network/mol.rankl) | RANKL | TNFSF11 | 86 | [Yes](index.html#network/cytokines?signal=mol.rankl) | [4](index.html#network/cytokines?view=rna&target=mol.rankl) | [1](index.html#network/cytokines?view=index&signal=mol.rankl) |
 | [TWEAK](index.html#network/mol.tweak) | TWEAK | TNFSF12 | 87 | [Yes](index.html#network/cytokines?signal=mol.tweak) | [33](index.html#network/cytokines?view=rna&target=mol.tweak) | — |
 | [EDA](index.html#network/mol.eda) | EDA | EDA | 88 | — | [38](index.html#network/cytokines?view=rna&target=mol.eda) | — |
 | [C1q](index.html#network/mol.c1q) | C1q | C1QA, C1QB, C1QC | 89 | — | [13](index.html#network/cytokines?view=rna&target=mol.c1q) | [4](index.html#network/cytokines?view=index&signal=mol.c1q) |
@@ -252,7 +252,7 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [VEGF-B](index.html#network/mol.vegfb) | VEGF-B | VEGFB | 118 | — | [24](index.html#network/cytokines?view=rna&target=mol.vegfb) | — |
 | [VEGF-C](index.html#network/mol.vegfc) | VEGF-C | VEGFC | 119 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.vegfc) |
 | [VEGF-D](index.html#network/mol.vegfd) | VEGF-D | VEGFD | 120 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.vegfd) |
-| [IGF-1](index.html#network/mol.igf1) | IGF-1 | IGF1 | 121 | [Yes](index.html#network/cytokines?signal=mol.igf1) | — | — |
+| [IGF-1](index.html#network/mol.igf1) | IGF-1 | IGF1 | 121 | [Yes](index.html#network/cytokines?signal=mol.igf1) | — | [2](index.html#network/cytokines?view=index&signal=mol.igf1) |
 | [IGF-2](index.html#network/mol.igf2) | IGF-2 | IGF2 | 122 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.igf2) |
 | [GDNF](index.html#network/mol.gdnf) | GDNF | GDNF | 123 | [Yes](index.html#network/cytokines?signal=mol.gdnf) | — | — |
 | [PSPN](index.html#network/mol.pspn) | PSPN | PSPN | 124 | [Yes](index.html#network/cytokines?signal=mol.pspn) | — | — |
@@ -287,7 +287,7 @@ Other tests count distinct HOST comparisons with the molecule at a measured endp
 | [CXCL17](index.html#network/mol.cxcl17) | CXCL17 | CXCL17 | 153 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.cxcl17) |
 | [CCL1](index.html#network/mol.ccl1) | CCL1 | CCL1 | 154 | — | — | [1](index.html#network/cytokines?view=index&signal=mol.ccl1) |
 | [CCL2](index.html#network/mol.ccl2) | CCL2 | CCL2 | 155 | — | [43](index.html#network/cytokines?view=rna&target=mol.ccl2) | [2](index.html#network/cytokines?view=index&signal=mol.ccl2) |
-| [CCL3](index.html#network/mol.ccl3) | CCL3 | CCL3 | 156 | — | [52](index.html#network/cytokines?view=rna&target=mol.ccl3) | — |
+| [CCL3](index.html#network/mol.ccl3) | CCL3 | CCL3 | 156 | — | [52](index.html#network/cytokines?view=rna&target=mol.ccl3) | [1](index.html#network/cytokines?view=index&signal=mol.ccl3) |
 | [CCL3L1](index.html#network/mol.ccl3l1) | CCL3L1 | CCL3L1 | 157 | — | [16](index.html#network/cytokines?view=rna&target=mol.ccl3l1) | — |
 | [CCL3L3](index.html#network/mol.ccl3l3) | CCL3L3 | CCL3L3 | 158 | — | — | — |
 | [CCL4](index.html#network/mol.ccl4) | CCL4 | CCL4 | 159 | — | [58](index.html#network/cytokines?view=rna&target=mol.ccl4) | — |

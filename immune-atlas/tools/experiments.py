@@ -80,7 +80,12 @@ def review(net, baseline, obs, questions):
     arrows = {e["source"] + "~" + e["target"] for e in net["links"]
               if e["kind"] in ("action", "restraint")}
     guided = {"~".join(k) for p in net["paths"] for k in steps(p)}
-    if arrows != baseline["arrows"].keys() or guided != baseline["steps"].keys():
+    # A new arrow has no historic evidence class. Keep an explicit, disjoint
+    # register so a lost baseline entry cannot silently become a new arrow.
+    added = {r["source"] + "~" + r["target"]: r["edition"] for r in net["additions"]}
+    if (len(added) != len(net["additions"]) or set(added).intersection(baseline["arrows"] | baseline["steps"])
+            or any(not re.fullmatch(r"\d+\.\d+\.\d+", v) for v in added.values())
+            or arrows != baseline["arrows"].keys() | added.keys() or guided != baseline["steps"].keys()):
         raise ValueError("The experimental review must account for every arrow and path step")
 
     # A paper can give full results for one outcome and only an abstract for another.
@@ -92,8 +97,9 @@ def review(net, baseline, obs, questions):
 
     support = by_link(net)
     links = {}
-    for key, was in (baseline["arrows"] | baseline["steps"]).items():
-        if key in arrows and was != baseline["arrows"][key]:
+    introduced = {}
+    for key, was in (baseline["arrows"] | baseline["steps"] | dict.fromkeys(added)).items():
+        if key in baseline["arrows"] and was != baseline["arrows"][key]:
             raise ValueError(f"Conflicting baseline for shared step {key}")
         items = support[tuple(key.split("~"))]
         now = link_class(items)
@@ -103,16 +109,19 @@ def review(net, baseline, obs, questions):
         candidates = [(x["id"], access(b)) for x, b in items if link_class([(x, b)]) == now]
         current = {label for _, group in candidates for label in group}
         example = min(candidates, key=lambda item: limited(item[1]), default=("", set()))[0]
-        links[key] = dict(arrow=key in arrows, step=key in guided, was=was, now=now,
-                          open_question=questions.get(key, ""),
-                          example=example, access=sorted(labels), current_access=sorted(current),
-                          limited=limited(current))
-    missing = {k for k in arrows if not links[k]["now"].startswith("controlled")}
+        status = dict(now=now, open_question=questions.get(key, ""), example=example,
+                      access=sorted(labels), current_access=sorted(current), limited=limited(current))
+        if key in added:
+            introduced[key] = dict(edition=added[key], **status)
+        else:
+            links[key] = dict(arrow=key in arrows, step=key in guided, was=was, **status)
+    missing = {k for k, row in (links | introduced).items()
+               if k in arrows and not row["now"].startswith("controlled")}
     if questions.keys() != missing or any(not isinstance(q, str) or not q.endswith("?")
                                          for q in questions.values()):
         raise ValueError("Record one open question for each arrow without a controlled comparison")
     return dict(edition=baseline["edition"], commit=baseline["commit"],
-                functions=baseline["functions"], links=links)
+                functions=baseline["functions"], links=links, introduced=introduced)
 
 
 def function_coverage(net):

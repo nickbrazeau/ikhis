@@ -166,9 +166,9 @@ mol.c3	mol.c5	action	via convertase	Additional C3b changes the substrate specifi
 mol.c5	fn.terminal-complement	action	C5b initiates	C5 cleavage releases C5b, the starting component for terminal complex assembly.	complement
 fn.terminal-complement	mol.terminal	action	assembles	C5b recruits further components to assemble the terminal C5b–9 complex. Soluble complex and membrane deposition are different measurements.	complement c1q-complexes
 fn.recognize-cell	fn.monitor-cellular	action	supports	Cell-mediated surveillance requires the recognition of features on a potential target. Different cell types use different recognition systems.	killing @transplant-response @cmv-strategy
-fn.recognize-cell	cell.ctl	context	TCR on	Conventional cytotoxic T cells use a T-cell receptor to recognize a particular peptide and MHC combination.	killing
+fn.recognize-cell	cell.ctl	context	TCR on	Conventional cytotoxic T cells use a T-cell receptor to recognize a particular peptide and MHC combination.	killing melanoma-readouts
 cell.cd8	cell.ctl	action	can become	Activated CD8 T cells can differentiate into cytotoxic effector cells. A CD8 count alone is not a measure of killing.	killing
-cell.melanocyte	fn.monitor-cellular	observation	studied target	In studies of vitiligo, investigators assessed T cells directed toward antigens associated with pigment-producing cells.	@skin-targets
+cell.melanocyte	fn.monitor-cellular	observation	studied target	In studies of vitiligo, investigators assessed T cells directed toward antigens associated with pigment-producing cells.	@skin-targets source-19242513
 cell.cart	cell.ctl	context	shares role	CAR T cells can have a cytotoxic role. Recognition through the introduced receptor differs from conventional recognition of peptide and MHC.	@target-remission
 cell.ctl	fn.release-granule	action	performs	A cytotoxic T cell can direct the contents of its granules toward a recognized target.	killing melanoma-readouts healthy-exocytosis fhl-assays
 cell.nk	fn.release-granule	action	performs	Natural killer cells integrate activating and inhibitory signals. Granule release is one potential response.	nk nk-events nk-antibody healthy-exocytosis
@@ -440,7 +440,7 @@ cell.gc-b	fn.affinity-maturation	context	can take part	Comparing earlier and lat
 fn.affinity-maturation	fn.bind	action	can strengthen	Some later antibodies bind more strongly to the same target. An apparent change in binding can also depend on the test, the form of the antibody and which clones were sampled.	late-node
 fn.select-clones	fn.affinity-maturation	context	can contribute	Repeated selection among related B cells can favor variants with better binding. Finding one such variant does not show how common this was across lineages.	late-node
 site.spleen	cell.phagocyte	context	contains	Several cell types in the human spleen can take up red cells. Their proportions among cells that ingest material vary with the antibody coating.	splenic-uptake
-cell.red	fn.coat	context	can carry IgG	A red cell can itself be coated with antibody and taken up. This differs from transporting an immune complex bound to the cell surface.	splenic-uptake
+cell.red	fn.coat	context	can carry IgG	A red cell can itself be coated with antibody and taken up. This differs from transporting an immune complex bound to the cell surface.	splenic-uptake source-29692344
 mol.igg	fn.coat	action	can mark cells	IgG bound to a cell can mark it for uptake. The number and identity of the cells that ingest the marked material need separate measurements.	splenic-uptake
 cell.macrophage	fn.after-uptake	action	processes material	Human macrophages can change the acidity of a particle-containing compartment. Distinct cell states can show different time courses even when both take up particles.	particle-ph
 fn.engulf	site.phagosome	action	forms	Engulfed particles enter membrane-bound compartments that can be studied separately from the uptake event.	particle-ph
@@ -498,7 +498,7 @@ fn.acute-phase	mol.crp	action	can increase	C-reactive protein often rises during
 fn.acute-phase	mol.haptoglobin	action	can increase	Haptoglobin can rise during inflammation. Consumption of the protein during hemolysis also affects its concentration.	acute measure
 fn.acute-phase	mol.ferritin	action	can increase	Inflammation can raise ferritin even when less iron is available to developing red cells.	iron measure
 mol.hepcidin	mol.ferroportin	restraint	limits export	Hepcidin binds ferroportin and can reduce iron export. A serum iron change cannot identify surface transporter abundance.	iron-transport iron
-mol.ferroportin	fn.redistribute-iron	action	exports iron	The exporter supplies circulating iron from absorptive cells and internal stores. An assay of serum iron cannot separate these sources.	iron-transport
+mol.ferroportin	fn.redistribute-iron	action	exports iron	The exporter supplies circulating iron from absorptive cells and internal stores. An assay of serum iron cannot separate these sources.	iron-transport iron-release
 mol.hepcidin	fn.redistribute-iron	action	redistributes	Hepcidin can restrict iron supply to plasma. Blocking the hormone changed serum iron differently at early and later visits in a human comparison.	iron serum-iron
 fn.redistribute-iron	mol.transferrin	context	affects load	Changing the supply of plasma iron can change transferrin saturation. The amount of carrier can also change.	iron iron-transport human-iron
 mol.transferrin	fn.incorporate-iron	action	supplies iron	Transferrin supplies developing red cells with iron. Later recovery of a tracer in blood also depends on absorption and use by these cells.	iron-transport @iron-uptake
@@ -820,3 +820,361 @@ mol.il19	site.skin	observation	thickness	The viable layers of reconstructed huma
 mol.il20	site.skin	observation	thickness	The viable layers of reconstructed human epidermis thickened after IL-20 exposure relative to medium alone. The endpoint was tissue structure.	skin-architecture
 mol.il22	site.skin	observation	thickness	The viable layers of reconstructed human epidermis thickened after IL-22 exposure relative to medium alone. The endpoint was tissue structure.	skin-architecture
 mol.il24	site.skin	observation	thickness	The viable layers of reconstructed human epidermis thickened after IL-24 exposure relative to medium alone. The endpoint was tissue structure.	skin-architecture
+cell.ciliated	cell.epithelium	context	subset of	Ciliated and mucus-producing cells can occupy the same airway surface. The proportion of each varies by site.	cilia-motion
+cell.ciliated	site.cilia	context	bears	These motile projections are part of the surface cell.	cilia-motion
+cell.ciliated	fn.ciliary-beat	observation	beat measured	Human bronchial cultures allowed both beat rate and synchrony to be measured. The study varied the mucus load over the cells.	cilia-motion neutrophil-output
+fn.ciliary-beat	fn.clear-surfaces	observation	one component	The beat rate rose as the synchronized area shrank after mucus removal. The two measures do not give a net transport rate.	cilia-motion
+cell.tec	fn.select-thymus	observation	support compared	Single-positive thymocyte fractions and naive markers differed in organoids with induced human thymic epithelium versus mouse stroma. The whole support system differed.	source-40855082
+cell.basophil	mol.ige	observation	surface binding	Anti-IgE preparations differed in their effects on IgE binding to human basophils. Surface binding leaves granule release untested.	source-31913280
+cell.fdc	cell.b	observation	adhesion tested	Isolated human tonsil B cells formed clusters with follicular dendritic cells. The effect of blocking adhesion concerns physical contact, not affinity selection.	source-1709674
+cell.fdc	fn.organize-contact	observation	clusters scored	Antibodies to LFA-1 on B cells prevented clustering with follicular dendritic cells under the study conditions.	source-1709674
+cell.mzb	fn.expand	observation	division onset	Splenic marginal zone B cells began dividing earlier than some other memory populations in the sample. This is time to division in culture.	source-33538775
+cell.ctfh	mol.icos	observation	marker measured	The ICOS-positive fraction changed after vaccination even though the overall helper-like population showed no clear change.	source-27919633
+cell.dnk	fn.release-granule	observation	marker compared	The surface CD107a response was lower in first-trimester samples than at term. These came from different pregnancies.	source-32376646
+cell.dnk	mol.cd107	observation	surface readout	A response to targets exposed CD107a. The measurement does not establish target loss or a change within one pregnancy.	source-32376646
+cell.tem	fn.recall-t	observation	recall measured	More effector memory CD4 cells produced IL-2 or TNF in the vaccine group. Only children without a recorded episode in the selection period contributed.	source-28878775
+cell.tcm	fn.recall-t	observation	also responded	Central memory cells contributed to the response. The reported increase in responders concerns the effector memory compartment.	source-28878775
+cell.melanocyte	fn.kill-cell	observation	injury scored	Melanocytes were targets in the pigmented samples. The comparison with depigmented tissue relies on a partial source and differences between the sites remain possible.	source-19242513
+cell.cart	cell.b	observation	counts followed	B cells became undetectable in the blood of the 31 evaluable recipients. Follow-up omitted three early deaths. The counts do not directly measure killing.	source-32801317
+cell.carnk	cell.b	observation	counts followed	Counts fell and later rose in most patients. Most already had low B-cell counts and had received preceding therapy. There was no parallel untreated comparison.	source-38238616
+cell.nk-low	fn.release-granule	observation	marker response	CD16 engagement increased surface CD107a in a CD56-dim population defined by flow cytometry. The blood RNA cluster need not select identical cells.	healthy-exocytosis nk-events
+cell.nk-hi	fn.receive-signal	observation	signal measured	The IL-2 comparison measured phosphorylated STAT5 in CD56-bright blood NK cells. Its flow gate and the RNA screen label are study-specific.	source-31040184
+cell.monocyte	fn.burst	observation	superoxide tested	A stimulation comparison in blood cells found no clear separation of superoxide responses. The investigators attributed this readout to monocytes.	source-21352551
+cell.macrophage	fn.burst	observation	oxidants measured	Macrophages prepared under different conditions differed in the magnitude and duration of a particle-associated oxidant response.	particle-ph
+fn.burst	site.phagosome	observation	signal localized	Imaging localized oxidant-related deposits in phagosomes. Localization does not directly measure breakdown of their contents.	particle-ph
+cell.phagocyte	fn.burst	observation	response tested	A controlled trial in chronic granulomatous disease found no clear change in superoxide production. The measurements mainly concern neutrophils.	source-1846940
+mol.oxidase	fn.burst	context	source of signal	The trial tested an intervention in people with impaired phagocyte oxidase activity. It did not isolate the contribution of each subunit.	source-1846940
+cell.neutrophil	fn.traps	observation	trap readout	The group with ulcers had a higher spontaneous signal and a smaller fold increase over baseline. The study did not establish a lower absolute signal after stimulation.	source-26740598 neutrophil-chromatin
+fn.traps	fn.engulf	context	different sites	A neutrophil can release chromatin outside the cell or take particles into the cell. A trap assay does not measure uptake.	source-26740598
+cell.switched-b	cell.memory-b	context	subset of	Switched cells are one component of circulating B-cell memory.	toxoid-culture
+cell.switched-b	fn.switch-class	context	has switched	A class switch precedes the sampled state. A blood count cannot date that switch.	toxoid-culture
+cell.switched-b	fn.recall-b	observation	counts by response	Confirmed tetanus responders had higher total switched memory B-cell counts. These counts include cells with other specificities.	toxoid-culture
+cell.lec	cell.endothelium	context	subset of	The study used a lymphatic lining from human skin.	lymph-adhesion
+cell.lec	site.lymphatic	context	lines	These specialized endothelial cells form the wall of lymphatic vessels.	lymph-adhesion
+cell.modc	cell.monocyte	context	derived from	A monocyte can acquire dendritic features in culture. This is one model of a cell that enters lymphatic vessels.	lymph-adhesion
+cell.modc	cell.dc	context	culture model	The study followed a defined monocyte-derived preparation.	lymph-adhesion
+cell.lec	fn.cross-lining	observation	passage across	ICAM-1 blockade on a stimulated human dermal lymphatic lining reduced the extra passage of dendritic cells.	lymph-adhesion
+cell.modc	fn.cross-lining	observation	passage measured	The migrating cells were human monocyte-derived dendritic cells. The experiment tracked passage across a cultured lymphatic lining.	lymph-adhesion
+fn.cross-lining	fn.recruit-cells-into-tissue	context	routes differ	Blood vessel exit can bring cells into tissue. Passage into a lymphatic vessel can take them away.	lymph-adhesion
+mol.il22	cell.paneth	observation	fraction rose	In human ileal organoids, Paneth cells appeared with IL-22 and became scarce after withdrawal. Secretion was outside this comparison.	intestinal-fates
+fn.epithelial-fates	cell.paneth	observation	reporter counted	A reporter distinguished Paneth cells in the maturing human organoids.	intestinal-fates
+mol.il22	cell.goblet	observation	fraction tested	The goblet cell fraction did not clearly change with IL-22 in this intestinal model.	intestinal-fates
+fn.epithelial-fates	cell.goblet	observation	fraction scored	The study counted this population in the same system as Paneth cells. The two responses differed.	intestinal-fates
+mol.il22	cell.enteroendocrine	observation	fraction tested	The enteroendocrine cell fraction did not clearly change with IL-22 in this intestinal model.	intestinal-fates
+fn.epithelial-fates	cell.enteroendocrine	observation	fraction scored	The study counted this population in the same system as Paneth cells. The two responses differed.	intestinal-fates
+cell.enteroendocrine	cell.epithelium	context	subset of	The enteroendocrine population belongs to the intestinal lining.	intestinal-fates
+mol.il22	cell.crypt-stem	observation	fraction vs count	The estimated count did not rise with the stem cell fraction in these organoids.	intestinal-fates
+cell.crypt-stem	fn.epithelial-fates	observation	yield estimated	A shift in composition did not establish increased production of epithelial cells.	intestinal-fates
+cell.crypt-stem	site.crypt	context	located in	In small intestine these precursors occupy crypts with specialized secretory cells.	intestinal-fates
+fn.epithelial-fates	fn.maintain-intestinal-barrier	context	one contributor	Restoring the lining also requires functional cell contacts and an intact surface. Organoid composition alone cannot test permeability.	intestinal-fates
+cell.ab	cell.t	context	subset of	Alpha beta and gamma delta refer to different T-cell receptor chains.	epidermal-t
+cell.gd	cell.t	context	subset of	The T-cell family includes cells with gamma and delta receptor chains.	epidermal-t
+cell.vd1	cell.gd	context	subset of	The Vδ1 subset supplied the epidermal gamma delta comparison.	epidermal-t
+cell.vd1	site.epidermis	context	sampled from	Investigators assessed cells from the epidermis. Tissue of sampling does not establish long-term residence.	epidermal-t
+cell.vd1	mol.igf1	observation	staining rose	In normal epidermis the IGF-1 signal in this subset increased with stimulation. The assay measured intracellular staining.	epidermal-t
+cell.gd	mol.igf1	observation	subset measured	The human epidermal assay concerned Vδ1 cells. Only that subset supports this comparison.	epidermal-t
+cell.ab	mol.igf1	observation	staining rose	In normal epidermis the IGF-1 signal in this subset increased with stimulation. The assay measured intracellular staining.	epidermal-t
+cell.ilc1	cell.ilc	context	subset of	The broader category covers multiple populations. The study separated them by phenotype before assessing secreted proteins.	blood-innate-subsets
+cell.ilc2	cell.ilc	context	subset of	The broader category covers multiple populations. The study separated them by phenotype before assessing secreted proteins.	blood-innate-subsets
+cell.ilc3	cell.ilc	context	subset of	The broader category covers multiple populations. The study separated them by phenotype before assessing secreted proteins.	blood-innate-subsets
+cell.ilc1	mol.ifng	action	can release	Sorted blood ILC1s released interferon gamma after combined stimulation. The fold change depends on a low baseline.	blood-innate-subsets
+cell.ilc1	fn.release-mediators	observation	output measured	The investigators measured extracellular protein in the sorted population.	blood-innate-subsets
+cell.ilc3	mol.il22	observation	output tested	IL-22 showed no clear difference after stimulation of the blood fraction. A fold change alone cannot settle the comparison.	blood-innate-subsets
+cell.ilc3	mol.il17	observation	output tested	IL-17A showed no clear difference after stimulation of the blood fraction. A fold change alone cannot settle the comparison.	blood-innate-subsets
+cell.ilc3	fn.release-mediators	observation	two readouts	The protein assays for IL-22 and IL-17A used the same sorted population. Neither response was statistically clear.	blood-innate-subsets
+mol.il10	cell.ilc1	observation	output tested	Added IL-10 had no clear effect on IFN-γ or TNF release from this activated population.	blood-innate-subsets
+mol.il10	cell.ilc2	restraint	limits output	Added IL-10 reduced both IL-5 and IL-13 in the tested human ILC2 cultures. The contrast concerns this pair of secreted proteins.	blood-innate-subsets
+cell.ilc2	mol.il13	observation	release compared	The investigators measured IL-13 in the same cultures used for IL-5.	blood-innate-subsets
+cell.ilc2	mol.il5	action	can release	Human blood-derived ILC2s released IL-5 after IL-33 exposure. The authors distinguished the source from a separate nasal tissue population.	source-28474861
+mol.il33	cell.ilc2	observation	release tested	The IL-33 comparison assessed secreted IL-5 in cells from blood. It did not determine eosinophil survival.	source-28474861
+cell.ilc2	cell.eosinophil	observation	counts compared	Both populations were enriched in nasal samples after challenge in allergic participants. The between-group comparison cannot establish that one recruited the other.	source-28085492
+cell.classical	cell.monocyte	context	subset of	Blood studies can partition monocytes by surface CD14 and CD16. The thresholds and timing affect the result.	source-28606987
+cell.classical	fn.renew-cells	observation	return followed	The classical population began to reappear by four hours. Counts after a transient fall reflect both movement and supply.	source-28606987
+cell.intermediate	cell.monocyte	context	subset of	Blood studies can partition monocytes by surface CD14 and CD16. The thresholds and timing affect the result.	source-28606987
+cell.intermediate	fn.renew-cells	observation	return followed	The intermediate population returned later than the classical population. Counts after a transient fall reflect both movement and supply.	source-28606987
+cell.nonclassical	cell.monocyte	context	subset of	Blood studies can partition monocytes by surface CD14 and CD16. The thresholds and timing affect the result.	source-28606987
+cell.nonclassical	fn.renew-cells	observation	return followed	The nonclassical population returned later than the classical population. Counts after a transient fall reflect both movement and supply.	source-28606987
+cell.classical	fn.release-mediators	observation	secretion tested	The same assay compared TNF and IL-1β output in three defined monocyte subsets. The rank depended on the signal.	monocyte-subsets
+cell.classical	mol.tnf	observation	protein measured	Classical and intermediate cells gave broadly similar TNF responses.	monocyte-subsets
+cell.intermediate	fn.release-mediators	observation	secretion tested	The same assay compared TNF and IL-1β output in three defined monocyte subsets. The rank depended on the signal.	monocyte-subsets
+cell.intermediate	mol.tnf	observation	protein measured	TNF from the intermediate population resembled the classical response in this panel.	monocyte-subsets
+cell.nonclassical	fn.release-mediators	observation	secretion tested	The same assay compared TNF and IL-1β output in three defined monocyte subsets. The rank depended on the signal.	monocyte-subsets
+cell.nonclassical	mol.tnf	observation	protein measured	The nonclassical subset generally gave a smaller TNF response.	monocyte-subsets
+cell.intermediate	cell.mono16	context	marker in common	This surface-defined population can express CD16. The cytokine screen did not report it separately within its CD16 group.	monocyte-subsets
+cell.nonclassical	cell.mono16	context	marker in common	This surface-defined population can express CD16. The cytokine screen did not report it separately within its CD16 group.	monocyte-subsets
+cell.classical	cell.mono14	context	marker in common	High surface CD14 is characteristic of classical cells. The single-cell RNA group uses a different definition.	monocyte-subsets
+cell.classical	fn.myeloid-fate	observation	fate compared	The investigators compared survival, morphology and surface phenotype after starting with this sorted monocyte population.	monocyte-subsets
+cell.intermediate	fn.myeloid-fate	observation	fate compared	The investigators compared survival, morphology and surface phenotype after starting with this sorted monocyte population.	monocyte-subsets
+cell.nonclassical	fn.myeloid-fate	observation	fate compared	The investigators compared survival, morphology and surface phenotype after starting with this sorted monocyte population.	monocyte-subsets
+fn.myeloid-fate	cell.modc	observation	phenotype scored	The classical population showed the clearest monocyte-derived dendritic phenotype under these conditions.	monocyte-subsets
+cell.cdc1	cell.cdc	context	subset of	A defined CD141-positive population was examined separately here. The cytokine screen grouped conventional dendritic cells.	xc-dc
+mol.xcl1	cell.cdc1	observation	migration tested	The comparison concerns the CD141-positive blood cells in the source. Other cells expressing CD141 may not match this selection.	xc-dc
+cell.cdc1	fn.respond-chemokine	observation	movement tested	The study measured movement toward XCL1 in its CD141-positive subset.	xc-dc
+cell.cdc1	fn.cross-present	action	can cross-present	A CD8 clone responded to soluble protein presented by the study’s CD141-positive blood cells. This subset comparison used one restricting HLA type.	xc-dc
+cell.cd8	fn.cross-present	observation	clone readout	A responding CD8 clone gave a functional readout of the presenter. The responding clone is not the cross-presenting cell.	xc-dc
+cell.cdc2	cell.cdc	context	subset of	Conventional type 2 cells can be distinguished from the pooled conventional category.	source-31072818
+cell.cdc2	cell.tfh	observation	markers induced	Tonsil cDC2s supported acquisition of a helper-like phenotype by naive CD4 cells. Macrophages showed a similar frequency by the next day.	source-31072818
+cell.cdc2	fn.differentiate	observation	markers tested	The endpoint was acquisition of CXCR5 and PD-1 together, not direct help to B cells.	source-31072818
+cell.dc3	cell.dc	context	population of	The study separated DC3 from conventional type 2 cells and monocytes before comparing T-cell responses.	dc3-t
+cell.dc3	cell.cdc2	context	shares CD1c	Both populations express CD1c in this analysis. Additional markers distinguished them.	dc3-t
+cell.dc3	cell.cd8	observation	marker induced	More CD8 cells acquired CD103 with DC3s in this system. The marker alone does not demonstrate residence.	dc3-t
+cell.dc3	fn.differentiate	observation	state measured	The comparison measured a cell-surface phenotype after five days of contact.	dc3-t
+cell.th1	cell.cd4	context	helper state	The reported state was studied within the CD4 compartment. The marker panels used to select it vary.	allergen-tr1
+cell.th2	cell.cd4	context	helper state	The reported state was studied within the CD4 compartment. The marker panels used to select it vary.	allergen-tr1
+cell.tr1	cell.cd4	context	regulatory state	The reported state was studied within the CD4 compartment. The marker panels used to select it vary.	allergen-tr1
+cell.th1	mol.ifng	observation	release measured	The Th1-like cells showed relatively high IFN-γ after expansion. The study selected starting populations by cytokine secretion.	allergen-tr1
+cell.th2	mol.il4	observation	release measured	The Th2-like cells showed relatively high IL-4 after expansion. The study selected starting populations by cytokine secretion.	allergen-tr1
+cell.th2	mol.il5	observation	release measured	The Th2-like cells showed relatively high IL-5 after expansion. The study selected starting populations by cytokine secretion.	allergen-tr1
+cell.th2	mol.il13	observation	release measured	The Th2-like cells showed relatively high IL-13 after expansion. The study selected starting populations by cytokine secretion.	allergen-tr1
+cell.tr1	mol.il10	observation	release measured	The Tr1-like cells showed relatively high IL-10 after expansion. The study selected starting populations by cytokine secretion.	allergen-tr1
+cell.th1	fn.release-mediators	observation	profile compared	The study compared release into culture fluid by allergen-responsive CD4 populations after expansion.	allergen-tr1
+cell.th2	fn.release-mediators	observation	profile compared	The study compared release into culture fluid by allergen-responsive CD4 populations after expansion.	allergen-tr1
+cell.tr1	fn.release-mediators	observation	profile compared	The study compared release into culture fluid by allergen-responsive CD4 populations after expansion.	allergen-tr1
+cell.tr1	fn.dampen-proliferation	action	can impose	Added Tr1-like cells limited proliferation to the matched allergen. The effect did not extend to an unrelated challenge.	allergen-tr1
+cell.tr1	cell.th2	observation	tested together	The study measured proliferation in a mixed population enriched for allergen-responsive IL-4 producers. It did not isolate a two-cell mechanism.	allergen-tr1
+fn.dampen-proliferation	fn.regulatory	context	one form of	Division is one of several activities that regulatory cells can change.	allergen-tr1
+cell.breg	cell.b	context	functional state	Different B-cell populations can show regulatory activity in a functional assay.	cord-breg
+cell.breg	cell.transitional-b	context	can overlap	The enriched cord blood phenotype overlaps a transitional population. Neither label establishes the other.	cord-breg
+cell.breg	fn.regulatory	action	can provide	An enriched cord B-cell population reduced two T-cell cytokine ratios. The IL-17 response was inconclusive.	cord-breg
+cell.breg	cell.t	restraint	can restrain	In a human cord blood assay the added B cells reduced T-cell IFN-γ and IL-4 stimulation ratios. This concerns the tested B-cell fraction.	cord-breg
+cell.th17	cell.cd4	context	helper state	These helper populations were resolved within human CD4 memory cells by a panel of chemokine receptors.	helper-overlap
+cell.th171	cell.cd4	context	helper state	These helper populations were resolved within human CD4 memory cells by a panel of chemokine receptors.	helper-overlap
+cell.th17	mol.il17	observation	protein stained	Th17 cells were more often IL-17A positive in this comparison. Intracellular staining is distinct from secreted concentration.	helper-overlap
+cell.th171	mol.il17	observation	protein stained	Some Th17.1 cells stained for both IL-17A and IFN-γ. The overall fraction positive for IL-17A was lower than in Th17 cells.	helper-overlap
+cell.th171	mol.ifng	observation	dual staining	The investigators measured IFN-γ in the same cells as IL-17A.	helper-overlap
+cell.th17	cell.th171	observation	profiles compared	The receptor gates separated two overlapping response profiles. They do not establish which came first.	helper-overlap
+cell.th9	cell.cd4	context	helper state	IL-9-producing cells were studied within memory CD4 cells. The surface homing phenotype is broader than the responsive fraction.	skin-th9
+cell.th9	mol.il9	observation	output tracked	IL-9 staining peaked early. A separate measurement detected released protein later in a population enriched for responders.	skin-th9
+cell.th9	fn.release-mediators	observation	fluid measured	Day-four supernatants pooled the output of skin-homing cells with different cytokine profiles.	skin-th9
+cell.th22	cell.cd4	context	helper state	The study enriched this population from CD4 memory cells. It reported two descriptions of its CXCR3 status.	memory-tc
+cell.tc1	cell.cd8	context	CD8 state	This population was defined within the CD45RA-negative CD8 memory compartment. A memory phenotype and a cytotoxic function are distinct.	memory-tc
+cell.tc2	cell.cd8	context	CD8 state	This population was defined within the CD45RA-negative CD8 memory compartment. A memory phenotype and a cytotoxic function are distinct.	memory-tc
+cell.tc17	cell.cd8	context	CD8 state	This population was defined within the CD45RA-negative CD8 memory compartment. A memory phenotype and a cytotoxic function are distinct.	memory-tc
+cell.tc171	cell.cd8	context	CD8 state	This population was defined within the CD45RA-negative CD8 memory compartment. A memory phenotype and a cytotoxic function are distinct.	memory-tc
+cell.tc22	cell.cd8	context	CD8 state	This population was defined within the CD45RA-negative CD8 memory compartment. A memory phenotype and a cytotoxic function are distinct.	memory-tc
+cell.th22	mol.il22	observation	release measured	Th22 cultures released IL-22. The conclusion applies to the study-defined gate.	memory-tc
+cell.th22	fn.release-mediators	observation	protein in fluid	The IL-22 measurement used sorted cultures after activation. Other populations can produce the same signal.	memory-tc
+cell.tc22	mol.il22	observation	release measured	Tc22 cultures released IL-22. The conclusion applies to the study-defined gate.	memory-tc
+cell.tc22	fn.release-mediators	observation	protein in fluid	The IL-22 measurement used sorted cultures after activation. Other populations can produce the same signal.	memory-tc
+cell.tc1	fn.store-granules	observation	stores compared	Both proteins were detected together in a fraction of this population. The study measured resting cells.	memory-tc
+cell.tc171	fn.store-granules	observation	stores compared	Both proteins were detected together in a fraction of this population. The study measured resting cells.	memory-tc
+cell.tc2	fn.store-granules	observation	stores compared	Few cells in this population stained for both granzyme B and perforin. The study measured resting cells.	memory-tc
+cell.tc17	fn.store-granules	observation	stores compared	Few cells in this population stained for both granzyme B and perforin. The study measured resting cells.	memory-tc
+cell.tc22	fn.store-granules	observation	stores compared	Few cells in this population stained for both granzyme B and perforin. The study measured resting cells.	memory-tc
+fn.store-granules	mol.perforin	observation	stained together	The assay scored cells positive for both perforin and granzyme B.	memory-tc gamma-delta-target
+fn.store-granules	mol.gzmb	observation	stained together	The reported fraction concerns both granzyme B and perforin.	memory-tc gamma-delta-target
+fn.store-granules	fn.release-granule	context	precedes release	The amount stored before stimulation cannot tell us whether granules will be released.	memory-tc
+cell.tc1	mol.cd40l	observation	marker measured	After activation, this CD8 population had a lower marker-positive fraction in the comparison. This panel did not test helper function.	memory-tc
+cell.tc171	mol.cd40l	observation	marker measured	After activation, this CD8 population had a lower marker-positive fraction in the comparison. This panel did not test helper function.	memory-tc
+cell.tc2	mol.cd40l	observation	marker measured	After activation, this CD8 population had a higher marker-positive fraction in the comparison. This panel did not test helper function.	memory-tc
+cell.tc17	mol.cd40l	observation	marker measured	After activation, this CD8 population had a higher marker-positive fraction in the comparison. This panel did not test helper function.	memory-tc
+cell.tc22	mol.cd40l	observation	marker measured	After activation, this CD8 population had a higher marker-positive fraction in the comparison. This panel did not test helper function.	memory-tc
+cell.inkt	cell.ab	context	receptor type	The invariant population has a characteristic alpha chain and restricted beta-chain usage.	lipid-display
+cell.inkt	cell.nkt	context	labels differ	The blood screen’s NKT annotation is broader than the invariant, CD1d-responsive population tested in a separate study. Its receptor composition is unresolved.	lipid-display cytokine-dictionary
+fn.lipid-display	fn.display	context	cargo differs	Lipids on CD1 and peptides on classical MHC are different forms of presentation.	lipid-display
+mol.cd1d	fn.lipid-display	action	can display	Human NKT clones responded to a selected lipid on CD1d. Free lipid did not reproduce this response.	lipid-display
+fn.lipid-display	cell.inkt	observation	clones responded	The assay used selected responsive clones. It does not estimate the fraction of responders among all NKT cells.	lipid-display
+mol.cd1d	cell.inkt	observation	blocking test	CD1d blockade reduced the response of the tested clones relative to control antibody.	lipid-display
+fn.metabolite-display	fn.display	context	cargo differs	This class I related molecule can display metabolites instead of the peptide cargo studied in conventional presentation assays.	mait-display
+cell.mait	cell.ab	context	receptor family	The study examined a CD8 population with a MAIT phenotype. Other studies may use direct ligand-binding reagents.	mait-display
+cell.mait	mol.tnf	observation	protein measured	The cellular TNF signal was sensitive to MR1 blockade. Intracellular detection does not quantify protein released.	mait-display
+cell.mait	mol.ccl3	observation	protein measured	The cellular CCL3 signal was sensitive to MR1 blockade. Intracellular detection does not quantify protein released.	mait-display
+mol.mr1	fn.metabolite-display	observation	blockade tested	A blocking antibody reduced a responder-cell signal. The assay did not identify the bound ligand.	mait-display
+fn.metabolite-display	cell.mait	observation	response tested	MAIT-cell staining changed with MR1 blockade. These readouts are distinct from the mixed culture closure assay.	mait-display
+cell.cd8	fn.close	observation	fluid transferred	A mixed CD8 culture supplied the fluid for the human epithelial assay. The readout was area remaining over time.	mait-display
+cell.mait	fn.close	context	mixed culture	The cultures contained MAIT cells. A change with MR1 blockade does not assign epithelial closure solely to those cells.	mait-display
+cell.vd2	cell.gd	context	subset of	The Vδ2 variable region distinguishes these cells from the Vδ1 population.	gamma-delta-target
+cell.vd1	fn.release-granule	observation	surface marker	The authors report no clear induction of surface CD107a in Vδ1 cells. This surface marker describes granule exposure, distinct from intracellular protein staining.	gamma-delta-target
+cell.vd2	fn.release-granule	observation	surface marker	Surface CD107a increased in Vδ2 cells upon target exposure. This surface marker describes granule exposure, distinct from intracellular protein staining.	gamma-delta-target
+cell.vd1	fn.kill-cell	action	can kill targets	The viable fraction of lymphoma targets fell in this culture. The data do not isolate which pathway caused the loss.	gamma-delta-target
+cell.vd2	fn.kill-cell	action	can kill targets	The viable fraction of lymphoma targets fell in this culture. The data do not isolate which pathway caused the loss.	gamma-delta-target
+cell.microglia	cell.macrophage	context	resident lineage	Microglia are resident macrophages in the central nervous system. They differ in developmental history and tissue context from circulating monocytes.	brain-myelin
+cell.microglia	fn.engulf	action	take up myelin	Primary brain microglia took up labeled myelin. The source of myelin changed the intensity of the uptake signal without a clear change in the positive fraction.	brain-myelin
+fn.traps	mol.elastase	observation	co-localization	Images show elastase associated with extracellular DNA. They do not establish that the enzyme caused release.	neutrophil-chromatin
+cell.mast	fn.granule-secretion	action	release granules	Sensitized human mast cells released granule material in response to allergen. This assay measures a cellular response.	source-29518421
+fn.granule-secretion	mol.tryptase	observation	released protein	Tryptase measured outside stimulated human mast cells provides one readout of granule secretion.	source-15912140
+cell.basophil	fn.granule-secretion	action	release histamine	Human blood basophils released histamine during the IgE assay. Surface IgE binding alone would leave this question open.	basophil-output
+mol.il3	fn.granule-secretion	action	augments release	Adding IL-3 enhanced histamine release in the basophil comparison. The effect was measured during IgE exposure.	basophil-output
+fn.granule-secretion	fn.release-granule	context	delivery differs	Release into the medium and delivery at a cytotoxic cell contact both involve granules. One assay does not establish the other.	basophil-output
+cell.neutrophil	fn.granule-secretion	action	secrete granules	Experiments on blood neutrophils measured material released from more than one granule population.	neutrophil-output
+fn.granule-secretion	mol.elastase	observation	enzyme activity	Elastase activity in culture fluid changed with oxygen exposure under matched stimulation.	neutrophil-output
+fn.granule-secretion	mol.ltf	observation	released protein	Investigators measured lactoferrin released by stimulated neutrophils. The assay did not test iron handling.	neutrophil-output
+mol.ltf	fn.redistribute-iron	context	binds iron	Lactoferrin can bind iron locally. The circulating iron response has a different scale and requires separate evidence.	neutrophil-output
+cell.neutrophil	fn.ciliary-beat	observation	fluid comparison	Fluid from neutrophil cultures reduced ciliary beat frequency relative to medium alone. The active component was unresolved.	neutrophil-output
+cell.megakaryocyte	site.marrow	context	usual location	Platelet-producing megakaryocytes are associated with the marrow. This comparison used cells differentiated from blood.	platelet-production
+fn.proplatelets	cell.platelet	context	developmental step	Proplatelet extensions precede platelet release. A count of extensions does not specify the circulating platelet count.	platelet-production
+cell.megakaryocyte	fn.proplatelets	observation	extension count	A lower proportion of cells formed proplatelets in suspension in patient cultures. On fibrinogen the proportions were similar despite differences in shape.	platelet-production
+cell.platelet	mol.selp	context	surface receptor	Activated platelets can expose P-selectin on their surface. Endothelium can supply the same molecule in other settings.	platelet-monocyte
+fn.platelet-contact	fn.organize-contact	context	binding partners	Platelet binding to a leukocyte represents one type of cell contact in the circulation.	platelet-monocyte
+mol.selp	fn.platelet-contact	action	supports contact	Blocking P-selectin reduced the proportion of monocyte events bearing a platelet marker in stimulated whole blood.	platelet-monocyte
+cell.platelet	fn.platelet-contact	observation	platelet marker	The assay used a platelet marker to identify aggregates in a monocyte population. The denominator was monocytes.	platelet-monocyte
+cell.monocyte	fn.platelet-contact	observation	contact frequency	The investigators counted gated monocytes carrying a platelet marker. The gate does not describe every leukocyte.	platelet-monocyte
+cell.hspc	cell.clp	context	earlier pool	The starting cord blood population contains precursors that can enter lymphoid development. The study did not trace individual clones.	early-b-lineage
+cell.clp	cell.pro-b	context	lineage context	The progenitor gate precedes B-lineage commitment in the study’s model. Marker counts alone cannot establish a parent–daughter relationship.	early-b-lineage
+cell.pro-b	cell.pre-b	context	stage sequence	The pro-B and pre-B gates distinguish early populations within the same developmental scheme.	early-b-lineage
+cell.pre-b	cell.immature-b	context	stage sequence	The appearance of a mature surface receptor helps distinguish the immature stage from pre-B populations.	early-b-lineage
+cell.immature-b	cell.transitional-b	context	maturing B cells	Transitional populations connect early B-cell development to peripheral maturation. The reported cultures did not trace this transition.	early-b-lineage
+cell.immature-b	cell.b	context	lineage	This early B cell belongs to the B lineage even before it enters the mature circulating pool.	early-b-lineage
+fn.b-development	fn.differentiate	context	different stages	Formation of a B cell from a progenitor precedes changes such as becoming an antibody-secreting cell.	early-b-lineage
+fn.variable-assembly	fn.switch-class	context	different DNA joins	Variable region assembly concerns receptor specificity. Class switching changes which heavy-chain constant region is used.	early-b-lineage
+fn.variable-assembly	fn.b-development	context	developmental step	Heavy-chain gene rearrangement accompanies early B-cell development. A DNA fragment alone leaves cell function unresolved.	early-b-lineage
+cell.clp	fn.b-development	observation	stage measured	The fraction in the common lymphoid progenitor gate declined in this cord blood culture series.	early-b-lineage precursor-window
+cell.pro-b	fn.b-development	observation	stage measured	A small population met the study’s early pro-B marker criteria. The time series did not establish the fate of each cell.	early-b-lineage precursor-window
+cell.pre-b	fn.b-development	observation	stage measured	The study resolved early and later pre-B populations in serial samples. Most CD19-positive cells at the last time point were pre-B II cells.	early-b-lineage precursor-window
+cell.immature-b	fn.b-development	observation	stage measured	A small fraction of cells met the study’s immature B-cell criteria by the last observation.	early-b-lineage precursor-window
+cell.immature-b	mol.igm	observation	surface marker	A small fraction of developing B cells carried the IgM marker at the end of the observation period. Secretion was not the endpoint.	early-b-lineage
+cell.hspc	fn.variable-assembly	observation	descendant assay	DNA from descendants of cord blood progenitors showed signs of D–J joining. The starting progenitors served as a negative control.	early-b-lineage
+cell.unswitched-b	cell.memory-b	context	subset of	The study grouped IgM and IgD double-positive cells with CD27 among blood memory B populations.	b-variable
+cell.igm-only	cell.memory-b	context	subset of	This memory phenotype retains IgM without detectable surface IgD.	b-variable
+cell.unswitched-b	cell.switched-b	context	isotype differs	A memory phenotype can coexist with IgM and IgD or with an antibody of a switched class.	b-variable
+cell.unswitched-b	cell.mzb	context	overlap possible	Blood cells bearing IgM, IgD and CD27 can resemble a marginal-zone population. Their markers do not specify their anatomical origin.	b-variable
+fn.hypermutation	fn.affinity-maturation	context	creates variation	Changes in a variable region provide variation for selection. Stronger binding requires a separate test.	b-variable
+fn.hypermutation	fn.variable-assembly	context	timing differs	Somatic mutation changes an already assembled variable region. Gene segment joining first assembles the receptor.	b-variable
+cell.unswitched-b	fn.hypermutation	observation	mutated sequences	Many rearrangements in the IgM and IgD double-positive CD27-positive gate carried mutations. The assay read their sequences.	b-variable
+cell.unswitched-b	mol.cd27	observation	sorting marker	CD27 distinguished two IgM and IgD double-positive populations compared for sequence variation.	b-variable
+cell.igm-only	fn.hypermutation	observation	mutated sequences	Variable-region mutations were also seen in IgM-only cells. Their mean frequency was close to that in the other IgM memory population in one donor.	b-variable
+fn.division	fn.expand	context	cell gain	Division produces additional cells. Net expansion also depends on loss, entry and exit.	source-19414749
+fn.survival	fn.expand	context	cell retention	Keeping cells alive can contribute to an increase in numbers even when measured division is unchanged.	source-19414749
+cell.transitional-b	fn.survival	observation	viable fraction	Two transitional B-cell gates showed different survival patterns in the same illustrated control. The accompanying stimuli limit attribution to BAFF.	source-19414749 source-15701725
+cell.naive-b	fn.division	observation	division compared	Fewer low-IgM naive B cells completed a division under the same stimulation than cells with intermediate IgM.	b-low-igm
+cell.naive-b	fn.survival	observation	viability compared	The same B-cell comparison found no clear difference in the live fraction during culture.	b-low-igm
+cell.naive-b	fn.anergy	context	possible state	Lower division with similar viability is compatible with hyporesponsiveness. Low surface IgM also changes the stimulus a cell receives.	b-low-igm
+cell.cd4	fn.anergy	observation	donor specificity	The CD4 response was reduced on re-encountering the original donor, without a clear reduction against a different donor.	allo-response
+cell.cd8	fn.anergy	observation	donor specificity	The CD8 response was reduced on re-encountering the original donor, without a clear reduction against a different donor.	allo-response
+fn.anergy	fn.division	restraint	limits division	The anergy induction comparison reduced division upon re-encounter with the original donor. The reduction did not clearly extend to another donor.	allo-response
+cell.tscm	cell.memory-t	context	memory state	CD95 helps distinguish these memory cells from naive-looking cells with otherwise similar markers.	stem-memory
+cell.tscm	cell.cd8	context	subset of	The stem cell memory comparison used the CD8 lineage. Analogous terminology is also used in the CD4 lineage.	stem-memory
+fn.retain-state	fn.division	context	depends on division	Only cells that had divided entered the denominator for phenotype retention.	stem-memory
+fn.retain-state	fn.persist	context	different times	The persistence of a population can depend on turnover. A week of marker retention leaves the long-term balance open.	stem-memory
+cell.tscm	fn.retain-state	observation	phenotype retained	Among divided stem memory CD8 cells, the CD95-high fraction retained its phenotype more often than the intermediate fraction with IL-7 plus IL-15 or IL-15. The IL-2 result was less certain.	stem-memory
+cell.tcm	fn.retain-state	observation	retention compared	The CD95-high stem memory group showed greater phenotype retention than central memory cells with IL-7 plus IL-15. The other two contrasts were inconclusive.	stem-memory
+cell.temra	cell.tem	context	related phenotype	Some studies keep CD45RA-positive and CD45RA-negative effector memory cells in separate gates. The comparison here distinguishes both.	temra-response
+cell.temra	cell.cd8	context	subset of	This entry concerns the CD8 gate. CD45RA expression alone does not define a cytotoxic function.	temra-response
+cell.temra	fn.division	observation	DNA synthesis	CD57-positive CD45RA-positive effector memory cells incorporated less label into DNA. The result leaves successful division and long-term persistence unresolved.	temra-response
+cell.temra	mol.ifng	observation	released protein	Interferon gamma release was lower for CD57-positive cells within the CD45RA-positive group.	temra-response
+cell.tem	fn.division	observation	DNA synthesis	CD57-positive CD45RA-negative effector memory cells incorporated less label into DNA. The result leaves successful division and long-term persistence unresolved.	temra-response
+cell.tem	mol.ifng	observation	released protein	Interferon gamma release was numerically lower with CD57 in the CD45RA-negative gate. The difference was uncertain.	temra-response
+cell.memory-nk	cell.nk	context	induced state	The enriched NK population was identified within previously activated cultures using several surface markers. Exposure did not put every NK cell into this state.	nk-memory
+cell.memory-nk	fn.innate-recall	observation	later response	A selected NK population showed a greater interferon gamma response on later stimulation. Its phenotype and history both differed from the comparison cells.	nk-memory
+cell.memory-nk	mol.ifng	observation	cytokine response	Interferon gamma production differed between NK populations on restimulation.	nk-memory
+cell.memory-nk	fn.kill-cell	observation	reporter assay	A separate experiment measured killing of a leukemia cell line. Enhanced killing also occurred outside the enriched population.	nk-memory
+cell.cd4-ctl	cell.cd4	context	subset of	The study selected a differentiated subset within the CD4 population. Cytotoxicity is one possible function within that lineage.	cd4-damage
+cell.cd4-ctl	cell.ctl	context	functional class	The population illustrates that cytotoxic T cells can include CD4 cells.	cd4-damage
+cell.cd4-ctl	fn.kill-cell	observation	target death signal	Selected human CD4 cells increased the caspase signal in mouse target cells in a redirected assay. This does not identify their natural targets.	cd4-damage
+cell.cd4-ctl	mol.cd28	observation	subset marker	The study used loss of CD28 to enrich for differentiated CD4 cells before a separate functional test. This gate is not a universal definition of cytotoxicity.	cd4-damage
+cell.exhausted	cell.cd8	context	cell state	These are selected cells within the CD8 compartment. Exhaustion is a functional and differentiation state.	checkpoint-comparison
+cell.exhausted	fn.anergy	context	distinct states	A response altered by sustained antigen exposure and selective nonresponse after an initial encounter can look similar in a single assay. Their histories differ.	checkpoint-comparison
+cell.exhausted	fn.checkpoint	context	often co-occurs	The checkpoint-rich phenotype accompanied impaired responses in selected liver tumors. A receptor signal is only one part of the evidence.	checkpoint-comparison
+cell.exhausted	mol.tox	observation	nuclear marker	The selected high PD-1 group showed greater TOX staining. The assay did not vary TOX.	checkpoint-comparison
+cell.exhausted	mol.tigit	context	gating marker	TIGIT was present in both groups compared here. The comparison cannot identify an effect of blocking it.	checkpoint-comparison
+cell.exhausted	fn.store-granules	observation	stored proteins	Fewer cells in the high PD-1 subset stained for granzyme B or perforin than in the intermediate PD-1 subset with the same TIGIT status.	checkpoint-comparison
+cell.exhausted	mol.ifng	observation	positive fraction	Fewer cells produced interferon gamma in the high PD-1 gate under the same stimulation in the liver tumor assay.	checkpoint-comparison
+cell.exhausted	mol.tnf	observation	positive fraction	Fewer cells produced TNF in the high PD-1 gate under the same stimulation in the liver tumor assay.	checkpoint-comparison
+cell.exhausted	mol.pd1	observation	gates compared	In these selected liver tumors high PD-1 within the TIGIT-positive compartment coincided with weaker cytokine responses than intermediate PD-1.	checkpoint-comparison
+cell.tumor-cd8	cell.exhausted	context	some enter state	A subset with a high checkpoint profile and impaired responses was identified in selected liver tumors. Other tumor CD8 cells can retain responses.	checkpoint-comparison
+cell.tumor-cd8	cell.cd8	context	sampled subset	Tumor tissue describes where these CD8 cells were recovered. Antigen specificity requires additional evidence.	checkpoint-comparison
+cell.tumor-cd8	fn.polyfunction	observation	outputs per cell	In breast tumor CD8 cells, a combined cytokine index did not clearly differ by PD-1 positivity. Individual cells were scored for three cytokines.	tumor-retained
+mol.pd1	fn.polyfunction	observation	subsets compared	The breast tumor study found no clear loss in a three-cytokine index with PD-1 positivity. PD-1 was used to group cells, not experimentally blocked.	tumor-retained
+fn.polyfunction	fn.release-mediators	context	single-cell scale	The combined response was counted within single cells. Bulk secretion does not establish that one cell supplied every measured protein.	tumor-retained
+cell.tumor-cd8	fn.division	observation	dye dilution	Two CD8 populations from kidney tumors differed in division after stimulation. Neither population is defined by location alone.	kidney-division
+cell.tumor-cd8	cell.tscm	context	labels differ	The stem-like population in kidney tumors and the blood stem cell memory population come from different gates and compartments.	kidney-division stem-memory
+cell.marrow-stroma	cell.stromal	context	tissue subset	This entry focuses on marrow stromal cells. The assay used an adherent population from marrow.	marrow-niche
+cell.marrow-stroma	site.marrow	context	tissue source	The stromal cells were isolated from the bone marrow environment. Culturing them changes that environment.	marrow-niche
+fn.support-asc	fn.persist	context	possible support	Sustained local support is relevant to ongoing antibody production. A short culture cannot establish antibody persistence in a person.	marrow-niche
+cell.marrow-stroma	fn.support-asc	action	support survival	Marrow stromal cells increased recovery of viable marrow plasma cells. A separate assay followed antibody output.	marrow-niche marrow-support
+cell.plasma	fn.survival	observation	cells recovered	Investigators followed live plasma cells with and without stromal support. Antibody output was a separate measurement.	marrow-niche
+fn.support-asc	fn.secrete	observation	output measured	Antibody output was initially similar with and without stromal cells and later diverged. This measures total output, not secretion per cell.	marrow-niche
+fn.support-asc	cell.plasma	observation	direct contact	Separating marrow plasma cells from the supporting layer reduced day 7 recovery of live cells.	marrow-niche
+fn.support-asc	cell.asc	observation	functional spots	The blood cell assay compared IgG-secreting cells with and without a divider. It does not establish survival of each individual cell.	marrow-support
+cell.fibroblast	fn.matrix	observation	deposited fibrils	Investigators saw extracellular collagen-containing fibrils after treating control skin fibroblasts. The starting pattern differed in scleroderma cultures.	source-2710030
+fn.matrix	fn.replace-loss	context	repair component	Replacing lost tissue may involve new matrix. Excess deposition can accompany fibrosis.	source-2710030
+fn.matrix	site.airway-matrix	observation	protein staining	Three matrix stains changed less under treatment than placebo. The contrast in change does not show that every stain declined within the treatment group.	il5-tissue
+mol.inflammasome	fn.inflammasome-assembly	observation	cluster formation	Images and protein analysis showed assembly in a human monocytic line after a crystal stimulus. The assay does not identify every sensor involved.	source-34603026
+mol.urate	fn.inflammasome-assembly	action	can trigger	Urate crystals induced ASC clusters and higher-order complexes in a human cell line. This was a comparison with an untreated condition.	source-34603026
+fn.kill-cell	fn.apoptosis	observation	target readout	The checkpoint comparison measured apoptotic changes in colorectal tumor targets. The result depended on the target model.	source-28761354
+cell.monocyte	fn.apoptosis	observation	staining measured	Fewer CD14-selected monocytes showed apoptotic staining with CX3CL1 in a short culture. This experiment did not measure recruitment.	fractalkine
+fn.apoptosis	fn.survival	context	separate readouts	Apoptotic markers can help explain cell loss. Survival also depends on other modes of death.	fractalkine
+fn.apoptosis	fn.efferocytosis	context	cells remaining	Fewer early apoptotic neutrophils accumulated in blister fluid. This measures the balance of death and removal, not an isolated rate of uptake.	source-32251403
+cell.reticulocyte	fn.incorporate-iron	observation	iron uptake	Human reticulocytes took up iron from the two sites on transferrin in similar proportions. This comparison concerns entry, with subsequent use in heme unresolved.	source-13868
+cell.reticulocyte	cell.red	context	developing cell	A reticulocyte is a young red cell still able to incorporate iron during hemoglobin synthesis.	source-13868
+cell.reticulocyte	mol.transferrin	context	mixed cell assay	A preparation containing reticulocytes and mature red cells showed a larger fraction of labeled iron in heme with transferrin than with free iron. The mature cells could adsorb iron.	source-13620780
+cell.vd1	fn.store-granules	observation	protein staining	The authors reported no induction of either intracellular protein in Vδ1 cells.	gamma-delta-target
+cell.vd2	fn.store-granules	observation	protein staining	The authors reported induction of granzyme B with no clear change in perforin in Vδ2 cells.	gamma-delta-target
+cell.myeloid-progenitor	fn.myeloid-fate	observation	marker time course	CD66b became common as the progenitor markers declined in the cultures. Changes in composition can contribute to the pattern.	cord-phenotype precursor-output
+cell.early-blood	fn.expand	observation	cell yield	Total yield varied with the growth factor and exposure in cultures started from selected early progenitors. It includes cells that changed phenotype.	blood-precursors
+cell.eosinophil	fn.recruit-cells-into-tissue	observation	biopsy counts	Eosinophils accumulated in skin after the eotaxin comparison. The biopsies do not show individual trajectories.	source-12193745 source-9300720
+cell.pdc	fn.release-mediators	observation	soluble interferon	Cultures of plasmacytoid dendritic cells released detectable interferon alpha with the stimulus. This does not identify the entire source in blood.	source-32503683
+cell.langerhans	fn.division	observation	T-cell response	Adding Langerhans cells increased division of skin T cells. The study counted dividing T cells, not dividing Langerhans cells.	source-22560445 source-1512470
+cell.cdc	fn.respond-chemokine	observation	subset migration	A CD141-positive conventional dendritic subset migrated toward XCL1. The finding does not apply to the entire class.	xc-dc
+cell.mono14	fn.survival	observation	viability proxy	In a CD14-selected preparation the ATP signal differed between two chemokine conditions. Metabolic changes and live cell numbers can both affect this signal. The RNA label is a separate definition.	platelet-pair
+cell.ilc	fn.release-mediators	observation	ILC2 secretion	The tested population was the group 2 subset. Detection of IL-5 in these cultures does not extend to every innate lymphoid population.	source-28474861
+cell.ilc2	fn.release-mediators	observation	secreted IL-5	The assay detected IL-5 released from a defined group 2 innate lymphoid population in blood.	source-28474861 blood-innate-subsets
+fn.protein-response	fn.release-mediators	context	different readouts	A protein detected inside a stimulated cell may later be released. Detection outside the cell needs separate evidence.	epidermal-t
+cell.gd	fn.protein-response	observation	growth factor	Skin Vδ1 cells, one gamma delta subset, showed a larger intracellular IGF-1 signal after activation.	epidermal-t
+cell.ab	fn.protein-response	observation	growth factor	The skin alpha beta population had more intracellular IGF-1 after activation. The assay did not test all alpha beta populations.	epidermal-t
+cell.th17	fn.protein-response	observation	intracellular IL-17	A larger fraction of the Th17 gate stained for IL-17A than in the Th17.1 gate. This assay did not measure protein in culture fluid.	helper-overlap
+cell.th171	fn.polyfunction	observation	two proteins	In this comparison, more of the Th17.1 cells were positive for both IL-17A and interferon gamma. The groups overlapped.	helper-overlap
+cell.th17	fn.polyfunction	observation	dual fraction	The Th17 group had a lower double-positive fraction than Th17.1 even with a higher overall IL-17A-positive fraction.	helper-overlap
+cell.tfh	fn.protein-response	observation	IL-21 expression	A lower fraction of follicular helper cells expressed IL-21 under ICOS blockade in adult tonsil samples.	source-41727083 source-31072818
+cell.exhausted	fn.protein-response	observation	cytokine fractions	Within TIGIT-positive lymphocytes, smaller fractions in the high PD-1 group produced each of two intracellular cytokines than in the intermediate group.	checkpoint-comparison
+cell.cart	fn.kill-cell	action	can lyse targets	The CD19-directed CAR T preparation increased lysis of CD19-positive targets above the matched T cell background. A small increase remained in the nominal knockout preparation.	car-targets
+cell.carnk	fn.kill-cell	action	can lyse targets	The CD19-directed CAR NK preparation increased lysis of CD19-positive targets above the matched NK cell background. The increase was unclear in the nominal knockout preparation.	car-targets
+cell.cart	cell.carnk	observation	outputs differed	CAR T cells had higher overall interferon gamma and lower overall lysis than CAR NK cells in this comparison. The receptor-associated increment in lysis had the opposite ordering.	car-targets
+cell.ctfh	fn.b-help	action	can aid B cells	Memory B-cell cultures with circulating CXCR5-positive CD4 cells had a larger plasmablast fraction than cultures with the negative fraction.	circulating-help
+fn.b-help	cell.plasmablast	observation	fraction measured	The fraction meeting the plasmablast criteria differed between the two T-cell conditions. Secreted antibody was a separate question.	circulating-help
+cell.memory-b	fn.b-help	observation	response tested	Sorted memory B cells were the responding population in the blood helper comparison.	circulating-help
+cell.tfh	fn.b-help	context	functional role	Follicular helper T cells can support B-cell responses in lymphoid tissue. The circulating helper-like comparison is a separate blood assay.	circulating-help
+fn.b-help	fn.differentiate	context	possible outcome	The experiment counted plasmablast-like cells. Other consequences of helper signals require different readouts.	circulating-help
+cell.nkt	fn.receive-signal	observation	RNA response	The IL-33 comparison in the Human Cytokine Dictionary met the strong RNA criterion in this mixed-culture population. This does not establish direct receptor signaling or a change in cell behavior.	cytokine-dictionary
+cell.mono16	fn.receive-signal	observation	RNA response	The IL-1α comparison in the Human Cytokine Dictionary met the strong RNA criterion in this mixed-culture population. This does not establish direct receptor signaling or a change in cell behavior.	cytokine-dictionary
+fn.release-marrow	cell.neutrophil	observation	estimated transit	The study estimated faster transit from marrow to blood during growth factor treatment. A blood count on its own would not establish the transit time.	source-8704192
+cell.tem	fn.maintain-repertoire	observation	sequence overlap	Fewer earlier CD4 effector memory receptor sequences were detected at month 12 than at early follow-up by the median overlap measure. Overlap cannot identify the fate of an individual cell.	source-36322629
+cell.monocyte	fn.sense-microbial	observation	outputs differed	The blood-cell comparison attributed responses to monocytes. Interference with TLR4 changed IL-8 release but did not clearly change the earlier oxidant signal.	source-21352551
+cell.macrophage	fn.distinguish-repeated	observation	later release	Cells differentiated from monocytes showed different cytokine output on a later test according to their earlier exposure. The intervening differentiation matters.	source-30723479
+cell.fibroblast	fn.sense-injury	observation	joint cell response	Human synovial fibroblasts released more IL-6 and IL-8 with the HMGB1 complex than with IL-1α alone. This study did not compare all forms of tissue injury.	source-21871094
+cell.dc	fn.respond-to-type-i-interferon	observation	RNA program	The study measured an RNA program in conventional dendritic cells after interferon exposure in a mixed culture. The name of the program does not establish an antiviral outcome.	cytokine-dictionary
+cell.t	fn.circulate	observation	counts over time	The measured blood count rose immediately after exercise in this small series. The within-visit contrast does not use the resting visit as its reference or locate the source of the cells.	source-36158229
+cell.nk	fn.circulate	observation	counts over time	The measured blood count rose immediately after exercise in this small series. The within-visit contrast does not use the resting visit as its reference or locate the source of the cells.	source-36158229
+cell.nonclassical	fn.circulate	observation	recovery count	The circulating CD16-positive CD14-dim fraction declined in count during recovery. This is a within-visit comparison and does not identify a tissue destination.	source-36158229
+cell.naive	fn.costimulate	observation	response to CD28	Fewer naive T cells were proliferating after CD28 blockade during a primary response. The assay measured the responder population.	source-28979262
+cell.cd4	fn.costimulate	observation	ligand expression	Initially CD25-negative CD4 cells showed greater upregulation of two ligands in the CD28 condition. This assay measured the responder cells.	cd80-tcell
+fn.display	cell.cd4	observation	peptide response	Blocking a particular peptide–HLA complex reduced proliferation of responsive CD4 clones. It did not quantify the number of complexes on the presenting cell.	gluten-complex
+fn.filter	cell.red	observation	spleen retention	Red cells with greater surface area loss showed higher retention in the splenic comparison. This assay did not measure all causes of red cell removal.	source-22510876
+fn.terminal-complement	cell.red	observation	target lysis	In a matched antibody comparison with human complement, IgG1 lysed red cell targets more efficiently than IgG3. The binding measurement had a different ordering.	source-3260935
+cell.ctl	fn.monitor-cellular	observation	target comparison	Primed CD8 cells lysed selected melanoma targets with little comparable lysis in control targets. The assay addresses discrimination in culture.	source-11104796
+cell.nk	fn.antibody-cell	observation	granule readouts	Resting human NK cells exposed to antibody-coated model targets displayed CD107a and released granzyme B. Neither measure alone gives a target death rate.	nk-events
+cell.nk	fn.polarize-granules	observation	granule direction	Granules in human NK cells more often faced the contact with ICAM-1 on an insect target. Orientation alone does not show release.	nk-events
+cell.gc-b	fn.produce-and-deploy-antibodies	observation	culture antibody	The assay began with germinal center B cells. IgG output per cell differed with the cytokine condition, without a test of protection.	tonsil-fates
+cell.gc-b	fn.bind	observation	lineage antibodies	Investigators measured antibody binding across 13 germinal center lineages from two people. The early versus late difference was inconclusive.	late-node
+cell.memory-b	fn.recall-antigen	observation	recall secretion	Antigen-specific IgG secretion among circulating memory B cells increased relative to baseline after a booster.	booster-cells
+cell.treg	fn.limit-activation	observation	division inhibited	The CD4 and CD25-selected population suppressed division of responding T cells. The gate can also include activated conventional cells.	human-restraint
+cell.neutrophil	fn.regulate-intestinal-inflammation	observation	biopsy density	No clear reduction in neutrophil density was resolved within either arm. The biopsy measured a local response to treatment, not a regulatory action by neutrophils.	selno-blood
+cell.naive-b	fn.switch-class	observation	switch circles	In activated naive human B cells, adding IL-21 increased the IgG switch circle signal. The IgA signal showed no corresponding increase in this comparison. These are markers of recent switching.	b-traffic
+cell.b	fn.switch-class	observation	switch junctions	A human monoclonal B-cell line showed recombination products after CD40 ligand exposure. This measures DNA junctions in a line. The naive B-cell comparison used primary cells and a different readout.	source-9498752
+cell.fibroblast	fn.trigger-inflammation	observation	local PGE₂	Cervical fibroblasts produced more PGE₂ in response to IL-1β. This local mediator measurement does not establish fever.	source-12529415
+cell.keratinocyte	fn.maintain-skin-barrier	observation	water loss	The mature skin models containing keratinocytes showed no clear difference in mean outward water loss with reduced filaggrin. The measurement concerns the whole organoid.	source-31641698
+cell.epithelium	fn.maintain-intestinal-barrier	observation	tracer flux	The colon model with primary human epithelium showed increased permeability and disruption of the epithelial layer with IL-22. The model also contained endothelial cells.	source-34284165
+mol.il7	fn.b-development	observation	counts by stage	IL-7 increased early precursor recovery. Later, more pre-BI cells and fewer immature cells accompanied a similar overall count. The population and the day change the interpretation.	precursor-window
+cell.thymocyte	fn.variable-assembly	observation	beta chain joins	A human T-cell receptor beta segment had detectable rearrangements in both arms of a mixed-species organ culture. Only the queried segment and joining regions were tested.	thymus-rearrangement
+cell.hspc	fn.retain-state	observation	marker retention	At a given division number, cord blood progenitors retained more CD34 with stromal support. One marker gives a narrower test than retention of a complete phenotype.	support-phenotype
+cell.marrow-stroma	fn.retain-state	observation	support compared	The comparison varied the presence of marrow stromal cells and measured marker retention in the progenitors. It did not measure stromal cell self-renewal.	support-phenotype
+cell.thymocyte	mol.tcr	observation	beta chain signal	Intracellular beta-chain staining was high under both conditions among double-positive thymocytes. This signal does not establish assembly of a complete surface receptor.	thymus-rearrangement
+cell.b	fn.hypermutation	observation	variable genes	The investigators compared variable gene changes in two populations of blood B cells separated by a membrane. More changes were reported on the side containing activated helper cells. Counts were unavailable in the reviewed excerpt.	mutation-contact
+cell.cd4	fn.hypermutation	observation	contact condition	Access to activated CD4 cells differed between chambers. The variable gene readout was in B cells. This does not show that the T-cell receptor itself underwent somatic hypermutation.	mutation-contact
+cell.cd4	fn.polyfunction	observation	same-cell signals	The between-group comparisons of cells positive for multiple cytokines were inconclusive. A separate within-vaccine comparison showed an early rise from baseline.	dual-cd4
+cell.mono14	fn.inflammasome-assembly	observation	ASC speck count	More blood monocytes per unit volume had a visible ASC cluster in the stimulated cultures. The study used a CD14 protein gate. The comparison did not require assignment to an RNA cluster.	primary-specks
+cell.plasma	fn.local-antibody	observation	mucosal IgA	IgA secretion varied among intestinal plasma cell populations. This samples a local source of antibody. Transport to a surface is a separate step.	mucosal-plasma
+cell.plasma	mol.iga	observation	secretion share	The contribution of each intestinal plasma cell population was expressed as a share of the total measured in that person.	mucosal-plasma
+cell.salivary	fn.secrete-surface	observation	organoid swelling	A human salivary epithelial model showed swelling with a secretory stimulus. Saliva collected from a person measures a different level of function.	gland-swelling
+cell.salivary	cell.epithelium	context	specialized lining	Glandular epithelia include the cells that form secretory structures and ducts.	gland-swelling
+cell.salivary	site.saliva	context	glandular source	Salivary glands contribute fluid and proteins to the mouth. An organoid is a model of part of that system.	gland-swelling
+cell.m-cell	fn.sample-lumen	observation	particles imaged	Inert particles appeared in cells bearing the M-cell marker GP2. The count compared whole epithelial fields and does not quantify passage through the lining.	intestinal-sampling
+mol.rankl	fn.sample-lumen	observation	lining compared	The two human epithelial preparations differed in RANKL exposure and cell composition. An effect specific to one cell type cannot be isolated from the field counts.	intestinal-sampling
+cell.m-cell	cell.epithelium	context	specialized lining	Microfold cells form part of the intestinal lining and can take up particles from its exposed surface.	intestinal-sampling
+fn.sample-lumen	site.lumen	context	material source	Luminal material encounters the epithelial surface before reaching underlying immune cells.	intestinal-sampling
+fn.epithelial-fates	cell.tuft	observation	tuft cell share	The proportion of tuft cells increased with combined IL-4 and IL-13. Individual tuft cells could also divide, so the shift need not represent new differentiation alone.	tuft-frequency
+mol.il4	cell.tuft	observation	joint exposure	The two cytokines were varied together in this comparison. The result cannot be assigned to either cytokine alone.	tuft-frequency
+mol.il13	cell.tuft	observation	joint exposure	The two cytokines were varied together in this comparison. The result cannot be assigned to either cytokine alone.	tuft-frequency
+cell.tuft	site.crypt	context	intestinal site	Human small intestinal sections showed tuft cells in the crypt region. The organoid experiment measured how their frequency changed.	tuft-frequency
+mol.il25	cell.tuft	observation	fraction compared	A separate condition with IL-25 alone yielded no clear change in the tuft cell proportion in the human epithelial model.	tuft-frequency
+cell.macrophage	fn.redistribute-iron	observation	iron release	The fraction of total iron in the medium rose in a defined macrophage preparation. Changes in serum iron integrate additional sources and sinks.	iron-release

@@ -1,0 +1,229 @@
+concept	group	partner	observation
+cell.hspc	Blood development and platelets	fn.maintain-neutrophil-supply	cord-expanded-anc
+cell.early-blood	Blood development and platelets	fn.expand	bmp4-lower-yield
+cell.myeloid-progenitor	Blood development and platelets	fn.myeloid-fate	rar-colonies
+cell.clp	Blood development and platelets	fn.b-development	b-early-fractions
+cell.megakaryocyte	Blood development and platelets	fn.proplatelets	proplatelets-surface
+cell.platelet	Blood development and platelets	fn.platelet-contact	platelet-selp
+cell.reticulocyte	Blood development and platelets	fn.incorporate-iron	transferrin-sites
+cell.red	Blood development and platelets	fn.coat	coated-red-cells
+cell.neutrophil	Granulocytes and mast cells	fn.release-marrow	marrow-transit
+cell.eosinophil	Granulocytes and mast cells	fn.recruit-cells-into-tissue	skin-chemokine-eosinophils
+cell.basophil	Granulocytes and mast cells	fn.granule-secretion	basophil-histamine
+cell.mast	Granulocytes and mast cells	fn.recognize-allergen	mast-granules
+cell.monocyte	Monocytes and phagocytes	fn.burst	sensing-oxidant
+cell.mono14	Monocytes and phagocytes	fn.inflammasome-assembly	mono-specks
+cell.mono16	Monocytes and phagocytes	fn.receive-signal	hcd-breadth-il1a
+cell.classical	Monocytes and phagocytes	fn.release-mediators	monocyte-subset-tnf
+cell.intermediate	Monocytes and phagocytes	fn.renew-cells	monocyte-return
+cell.nonclassical	Monocytes and phagocytes	fn.circulate	exercise-monocytes
+cell.phagocyte	Monocytes and phagocytes	fn.engulf	serum-macrophage
+cell.macrophage	Monocytes and phagocytes	fn.efferocytosis	dying-uptake
+cell.alveolar	Monocytes and phagocytes	fn.efferocytosis	alveolar-short
+cell.kupffer	Monocytes and phagocytes	fn.complex-disposal	liver-complex-capture
+cell.microglia	Monocytes and phagocytes	fn.engulf	myelin-amount
+cell.mdsc	Monocytes and phagocytes	fn.regulatory	icu-myeloid-assay
+cell.apc	Antigen presentation	fn.process	birch-present
+cell.dc	Antigen presentation	fn.prime	dc-new
+cell.cdc	Antigen presentation	fn.respond-chemokine	xcl1-cdc-move
+cell.cdc1	Antigen presentation	fn.cross-present	blood-display-ifng
+cell.cdc2	Antigen presentation	fn.differentiate	helper-differentiation
+cell.pdc	Antigen presentation	fn.release-mediators	dendritic-interferon
+cell.dc3	Antigen presentation	fn.differentiate	dc3-cd103
+cell.modc	Antigen presentation	fn.cross-lining	lymph-passage
+cell.langerhans	Antigen presentation	fn.division	lc-skin-division
+cell.ilc	Innate lymphoid and NK cells	fn.release-mediators	ilc-output
+cell.ilc1	Innate lymphoid and NK cells	fn.release-mediators	ilc1-ifng
+cell.ilc2	Innate lymphoid and NK cells	fn.release-mediators	ilc2-il10-il5
+cell.ilc3	Innate lymphoid and NK cells	fn.release-mediators	ilc3-il22
+cell.nk	Innate lymphoid and NK cells	fn.polarize-granules	granule-location
+cell.nk-hi	Innate lymphoid and NK cells	fn.receive-signal	nk-stat
+cell.nk-low	Innate lymphoid and NK cells	fn.release-granule	nk-second-signal
+cell.dnk	Innate lymphoid and NK cells	fn.release-granule	decidua-release
+cell.memory-nk	Innate lymphoid and NK cells	fn.innate-recall	nk-state-ifng
+cell.t	T cell development and memory	fn.expand	birch-division
+cell.thymocyte	T cell development and memory	fn.thymic-output	exit-signal
+cell.naive	T cell development and memory	fn.expand	naive-division
+cell.ab	T cell development and memory	fn.protein-response	skin-ab-igf
+cell.memory-t	T cell development and memory	fn.recall-t	tetanus-recall
+cell.tscm	T cell development and memory	fn.retain-state	stem-pair-int
+cell.tcm	T cell development and memory	fn.retain-state	stem-pair-central
+cell.tem	T cell development and memory	fn.recall-t	rtss-tcells
+cell.temra	T cell development and memory	fn.division	temra-cd57-brdu
+cell.trm	T cell development and memory	fn.tissue-memory	resident-skin-response
+cell.cd4	Helper and regulatory T cells	fn.recall-t	tetanus-recall
+cell.th1	Helper and regulatory T cells	fn.release-mediators	allergen-th1-ifng
+cell.th2	Helper and regulatory T cells	fn.release-mediators	allergen-th2-il4
+cell.th9	Helper and regulatory T cells	fn.release-mediators	skin-th9-fluid
+cell.th17	Helper and regulatory T cells	fn.protein-response	helper-seventeen
+cell.th171	Helper and regulatory T cells	fn.polyfunction	helper-double
+cell.th22	Helper and regulatory T cells	fn.release-mediators	il22-th22
+cell.tfh	Helper and regulatory T cells	fn.protein-response	tonsil-icos-il21
+cell.ctfh	Helper and regulatory T cells	fn.b-help	circulating-help-fraction
+cell.treg	Helper and regulatory T cells	fn.regulatory	regulator-division
+cell.tfr	Helper and regulatory T cells	fn.secrete	tfr-igg
+cell.tr1	Helper and regulatory T cells	fn.dampen-proliferation	tr1-matched
+cell.cd8	CD8 and cytotoxic T cells	fn.prime	naive-antigen-priming
+cell.ctl	CD8 and cytotoxic T cells	fn.kill-cell	mart-damage
+cell.cd4-ctl	CD8 and cytotoxic T cells	fn.kill-cell	cd4-target-caspase
+cell.tc1	CD8 and cytotoxic T cells	fn.store-granules	tc-memory-contents
+cell.tc2	CD8 and cytotoxic T cells	fn.store-granules	tc-memory-contents
+cell.tc17	CD8 and cytotoxic T cells	fn.store-granules	tc-memory-contents
+cell.tc171	CD8 and cytotoxic T cells	fn.store-granules	tc-memory-contents
+cell.tc22	CD8 and cytotoxic T cells	fn.release-mediators	il22-tc22
+cell.tumor-cd8	CD8 and cytotoxic T cells	fn.polyfunction	breast-cytokine-index
+cell.exhausted	CD8 and cytotoxic T cells	fn.protein-response	tumor-tnf
+cell.gd	Unconventional T cells	fn.protein-response	skin-vd1-igf
+cell.vd1	Unconventional T cells	fn.release-granule	delta-vd1-response
+cell.vd2	Unconventional T cells	fn.kill-cell	delta-target-viability
+cell.mait	Unconventional T cells	fn.metabolite-display	mait-tnf
+cell.nkt	Unconventional T cells	fn.receive-signal	hcd-breadth-il33
+cell.inkt	Unconventional T cells	fn.lipid-display	lipid-display-signal
+cell.b	B cells and antibody secretion	fn.select-clones	vaccine-class-memory
+cell.pro-b	B cells and antibody secretion	fn.b-development	b-early-fractions
+cell.pre-b	B cells and antibody secretion	fn.b-development	b-early-fractions
+cell.immature-b	B cells and antibody secretion	fn.b-development	b-late-fractions
+cell.transitional-b	B cells and antibody secretion	fn.survival	baff-earliest
+cell.naive-b	B cells and antibody secretion	fn.division	b-weak-division
+cell.mzb	B cells and antibody secretion	fn.expand	spleen-division
+cell.gc-b	B cells and antibody secretion	fn.produce-and-deploy-antibodies	tonsil-igg
+cell.breg	B cells and antibody secretion	fn.regulatory	cord-b-ifng
+cell.memory-b	B cells and antibody secretion	fn.differentiate	tonsil-memory
+cell.unswitched-b	B cells and antibody secretion	fn.hypermutation	b-igd-mutations
+cell.igm-only	B cells and antibody secretion	fn.hypermutation	b-igm-only-mutations
+cell.switched-b	B cells and antibody secretion	fn.recall-b	tt-memory-count
+cell.asc	B cells and antibody secretion	fn.secrete	april-support
+cell.plasmablast	B cells and antibody secretion	fn.secrete	blood-spot-output
+cell.plasma	B cells and antibody secretion	fn.secrete	marrow-output
+cell.llpc	B cells and antibody secretion	fn.persist	thymus-specific-output
+cell.epithelium	Barrier cells	fn.hydrate	surface-purines
+cell.ciliated	Barrier cells	fn.ciliary-beat	ciliary-fluid-rate
+cell.goblet	Barrier cells	fn.clear-surfaces	tethered-mucus
+cell.crypt-stem	Barrier cells	fn.epithelial-fates	il22-crypt-stem
+cell.paneth	Barrier cells	fn.epithelial-fates	il22-paneth
+cell.enteroendocrine	Barrier cells	fn.epithelial-fates	il22-enteroendocrine
+cell.tuft	Barrier cells	fn.epithelial-fates	tuft-combined
+cell.m-cell	Barrier cells	fn.sample-lumen	surface-particles
+cell.salivary	Barrier cells	fn.secrete-surface	gland-volume
+cell.keratinocyte	Barrier cells	fn.close	foot-closure
+cell.melanocyte	Barrier cells	fn.kill-cell	vitiligo-target
+cell.tec	Stroma and other tissue cells	fn.select-thymus	thymic-single
+cell.stromal	Stroma and other tissue cells	fn.organize-contact	tonsil-clusters
+cell.fdc	Stroma and other tissue cells	fn.organize-contact	tonsil-clusters
+cell.marrow-stroma	Stroma and other tissue cells	fn.support-asc	marrow-viability
+cell.fibroblast	Stroma and other tissue cells	fn.close	foot-closure
+cell.endothelium	Stroma and other tissue cells	fn.recruit-cells-into-tissue	flowless-adhesion
+cell.lec	Stroma and other tissue cells	fn.cross-lining	lymph-passage
+cell.hepatocyte	Stroma and other tissue cells	fn.acute-phase	liver-protein-panel
+cell.cart	Engineered cells	fn.kill-cell	cart-positive
+cell.carnk	Engineered cells	fn.kill-cell	carnk-positive
+fn.b-development	-	cell.pre-b	late-precursor-count
+fn.renew-cells	-	cell.classical	monocyte-return
+fn.survival	-	cell.plasma	marrow-viability
+fn.rebuild-lymphocytes	-	cell.cd4	bmt0201-circles
+fn.release-marrow	-	cell.neutrophil	marrow-transit
+fn.myeloid-fate	-	cell.myeloid-progenitor	rar-colonies
+fn.maintain-neutrophil-supply	-	cell.hspc	cord-expanded-anc
+fn.proplatelets	-	cell.megakaryocyte	proplatelets-surface
+fn.variable-assembly	-	cell.thymocyte	thymocyte-vdj
+fn.maintain-repertoire	-	cell.tem	adult-overlap
+fn.thymic-output	-	cell.thymocyte	exit-signal
+fn.select-thymus	-	cell.tec	thymic-single
+fn.ciliary-beat	-	cell.ciliated	ciliary-fluid-rate
+fn.epithelial-fates	-	cell.paneth	il22-paneth
+fn.maintain-intestinal-barrier	-	cell.epithelium	colon-il22-flux
+fn.local-antibody	-	cell.plasma	mucosal-iga
+fn.hydrate	-	cell.epithelium	surface-purines
+fn.maintain-skin-barrier	-	cell.keratinocyte	skin-flg-water
+fn.clear-surfaces	-	cell.goblet	tethered-mucus
+fn.secrete-surface	-	cell.salivary	gland-volume
+fn.sample-lumen	-	cell.m-cell	surface-particles
+fn.recognize-allergen	-	cell.mast	mast-granules
+fn.inflammasome-assembly	-	cell.mono14	mono-specks
+fn.granule-secretion	-	cell.mast	mast-granules
+fn.trigger-inflammation	-	cell.fibroblast	local-prostaglandin
+fn.sense-injury	-	cell.fibroblast	joint-danger
+fn.sense-microbial	-	cell.monocyte	sensing-cxcl8
+fn.distinguish-repeated	-	cell.macrophage	monocyte-history-il6
+fn.organize-contact	-	cell.stromal	tonsil-clusters
+fn.respond-chemokine	-	cell.cdc1	xcl1-cdc-move
+fn.circulate	-	cell.t	exercise-lymphocytes
+fn.cross-lining	-	cell.lec	lymph-passage
+fn.retain-and-organize-cells-at-a-site	-	cell.trm	resident-skin-fraction
+fn.recruit-cells-into-tissue	-	cell.neutrophil	flowless-transit
+fn.process	-	cell.apc	birch-present
+fn.costimulate	-	cell.cd4	cd28-ligands
+fn.cross-present	-	cell.cdc1	blood-display-ifng
+fn.lipid-display	-	cell.inkt	lipid-display-signal
+fn.metabolite-display	-	cell.mait	mait-tnf
+fn.display	-	cell.cd4	gluten-block-division
+fn.prime	-	cell.dc	dc-new
+fn.affinity-maturation	-	cell.gc-b	node-affinity
+fn.division	-	cell.temra	temra-cd57-brdu
+fn.switch-class	-	cell.naive-b	switch-rna-igg
+fn.expand	-	cell.naive	naive-expansion
+fn.select-clones	-	cell.b	vaccine-class-memory
+fn.differentiate	-	cell.memory-b	tonsil-memory
+fn.b-help	-	cell.ctfh	circulating-help-fraction
+fn.hypermutation	-	cell.unswitched-b	b-igd-mutations
+fn.filter	-	cell.red	spleen-filter
+fn.after-uptake	-	cell.macrophage	particle-ph
+fn.activate-complement	-	mol.c1q	serum-c3
+fn.complex-disposal	-	cell.red	red-cell-transfer
+fn.efferocytosis	-	cell.phagocyte	isolated-c1q
+fn.engulf	-	cell.phagocyte	serum-macrophage
+fn.traps	-	cell.neutrophil	chromatin-serum
+fn.coat	-	cell.red	coated-red-cells
+fn.burst	-	cell.monocyte	sensing-oxidant
+fn.terminal-complement	-	cell.red	subclass-lysis
+fn.apoptosis	-	cell.monocyte	cx3cl1-apoptosis
+fn.recognize-cell	-	cell.ctl	melanoma-cd107
+fn.monitor-cellular	-	cell.ctl	target-discrimination
+fn.store-granules	-	cell.vd1	delta-vd1-gzmb
+fn.release-granule	-	cell.nk	nk-cd107
+fn.antibody-cell	-	cell.nk	nk-cd107
+fn.polarize-granules	-	cell.nk	granule-location
+fn.kill-cell	-	cell.carnk	carnk-positive
+fn.produce-and-deploy-antibodies	-	cell.gc-b	tonsil-igg
+fn.secrete	-	cell.plasma	marrow-output
+fn.bind	-	cell.gc-b	node-all-lineages
+fn.transfer	-	mol.igg	prepare-transfer
+fn.neutralize	-	fn.bind	dhaka-milk
+fn.supplement	-	mol.igg	P05-H1
+fn.support-asc	-	cell.marrow-stroma	marrow-viability
+fn.recall-antigen	-	cell.memory-b	booster-memory-b
+fn.recall-b	-	cell.memory-b	menc-six-day
+fn.innate-recall	-	cell.memory-nk	nk-state-ifng
+fn.tissue-memory	-	cell.trm	resident-skin-response
+fn.memory-breadth	-	fn.maintain-repertoire	four-targets-early
+fn.persist	-	cell.llpc	thymus-specific-output
+fn.retain-state	-	cell.tscm	stem-pair-int
+fn.recall-t	-	cell.cd4	booster-memory-t
+fn.allergen	-	fn.recognize-allergen	grass-eye
+fn.checkpoint	-	cell.ctl	checkpoint-injury
+fn.dampen-proliferation	-	cell.tr1	tr1-matched
+fn.regulate-intestinal-inflammation	-	cell.neutrophil	selno-neutrophils
+fn.block-ige	-	mol.igg4	matic-igg4
+fn.regulatory	-	cell.treg	regulator-division
+fn.limit-activation	-	cell.treg	regulator-division
+fn.anergy	-	cell.cd4	donor-cd4-division
+fn.protease-control	-	mol.c1inh	hae-protein
+fn.self-tolerance	-	cell.treg	regulate-self
+fn.disease-tolerance	-	fn.limit-damage	repeat-liver
+fn.regain	-	site.lung	uganda-walk
+fn.matrix	-	cell.fibroblast	fibroblast-deposits
+fn.restore-organ	-	site.nasal	waypoint-identify
+fn.resolve-inflammation	-	cell.neutrophil	blister-share-24
+fn.limit-damage	-	fn.resolve-inflammation	gingival-index
+fn.replace-loss	-	cell.fibroblast	wound-bed
+fn.close	-	cell.fibroblast	foot-closure
+fn.protein-response	-	cell.tfh	tonsil-icos-il21
+fn.release-mediators	-	cell.mast	mast-il13
+fn.polyfunction	-	cell.cd4	cd4-two-auc
+fn.receive-signal	-	cell.nk-hi	nk-stat
+fn.respond-to-type-i-interferon	-	cell.dc	hcd-ifnb-dc
+fn.acute-phase	-	cell.hepatocyte	liver-protein-panel
+fn.fever	-	site.hypothalamus	pet-fever
+fn.redistribute-iron	-	cell.macrophage	iron-in-medium
+fn.incorporate-iron	-	cell.red	iron-tracer
+fn.platelet-contact	-	cell.platelet	platelet-selp

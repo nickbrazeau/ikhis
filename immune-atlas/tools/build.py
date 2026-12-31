@@ -14,6 +14,7 @@ import immune_network  # noqa: E402
 import diagram  # noqa: E402
 import experiments  # noqa: E402
 import cytokines  # noqa: E402
+import cells  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
@@ -898,6 +899,7 @@ def collection():
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
     data["network"] = net
     data["cytokines"] = screen
+    data["cell_index"] = cells.collection(data)
     data["experiment_coverage"] = experiments.coverage(data, lookup)
     data["function_coverage"] = experiments.function_coverage(data["network"])
     data["experimental_review"] = experiments.review(data["network"], curated("experimental_baseline"),
@@ -1091,6 +1093,7 @@ def validate(data):
     require(data["verification"] == evidence_review(data), "Stale evidence review")
     immune_network.validate(data)
     cytokines.validate(data)
+    require(data["cell_index"] == cells.collection(data), "Stale cell and function index")
     require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
     require(data["function_coverage"] == experiments.function_coverage(data["network"]), "Stale function coverage")
     baseline = curated("experimental_baseline")
@@ -1154,7 +1157,7 @@ def start(data, title):
     info = data["edition"]
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
-            "[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
+            "[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
             "[Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
@@ -1549,7 +1552,7 @@ def experiment_review_md(data, questions, obs, studies, terms):
             "[Families](#families) · [Functions](#functions) · [Path steps](#steps) · "
             "[Other designs](#other) · [Limited access](#limited) · "
             "[Previously unmapped arrows](#unmapped) · [Previously related only](#related) · "
-            "[All other arrows](#remaining)", "",
+            "[Other original arrows](#remaining) · [Added arrows](#added)", "",
             "The unit is a directed link. A **controlled input** means the study varied the named input and "
             "measured a relevant response. A **controlled response** can follow a different intervention. "
             "Both require a control in that same comparison. A response can include a null result. "
@@ -1562,24 +1565,31 @@ def experiment_review_md(data, questions, obs, studies, terms):
                           if r["was"] == v}) for v in levels], ("All path steps", paths)]:
         counts = Counter(r["now"] for r in group.values())
         out.append(f"| {label} | {len(group)} | " + " | ".join(str(counts[v]) for v in levels) + " |")
-    out += ["", anchor("families"), "## Which arrows have controls in each family?", "",
-            "Count each action or restraint once, in the family where the arrow starts. The two columns "
-            "with edition numbers count arrows with a control. The last three columns divide all the "
-            "arrows by the comparison available now. An arrow can be studied in another family’s experiment.",
-            "", f"| Starting family | Arrows | With control in {old} | With control in v{data['edition']['version']} "
-            "| Controlled input | Controlled response | Still without a control |",
-            "|---|---:|---:|---:|---:|---:|---:|"]
+    added = list(review["introduced"].items())
+    current = arrows | review["introduced"]
+    out += ["", f"The [additional {len(added)} arrows](#added) bring the map to "
+            f"{len(arrows) + len(added)} action and restraint arrows. All historical counts here "
+            f"use the same {old} set throughout.", "",
+            anchor("families"), "## Which arrows have controls in each family?", "",
+            "Each arrow counts once, in the family where it starts. The first three numbers follow the "
+            f"original arrows from {old}. The last three columns include the additions. An experiment "
+            "can contribute evidence to arrows in several families.", "",
+            "| Starting family | Original arrows | With control then | With control now on original arrows "
+            "| Added arrows | All arrows | Controlled input | Controlled response | Still without a control |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for reg in sorted(net["regions"], key=lambda r: r["id"]):
         fid = reg["id"]
-        group = {k: r for k, r in arrows.items() if nodes[edges[k]["source"]]["family"] == fid}
-        prior = sum(r["was"].startswith("controlled") for r in group.values())
+        group = {k: r for k, r in current.items() if nodes[edges[k]["source"]]["family"] == fid}
+        original = [r for k, r in group.items() if k in arrows]
+        prior = sum(r["was"].startswith("controlled") for r in original)
+        updated = sum(r["now"].startswith("controlled") for r in original)
         now = Counter(r["now"] for r in group.values())
         ni, nr = now["controlled input"], now["controlled response"]
         missing = [f"[{md(nodes[edges[k]['source']]['name'])} → {md(nodes[edges[k]['target']]['name'])}]"
                    f"(index.html#network/{k})" for k, r in group.items() if r["open_question"]]
         remaining = " · ".join(missing) or "—"
-        out.append(f"| [{fid} · {md(reg['title'])}](index.html#network/region/{fid}) | {len(group)} | "
-                   f"{prior} | {ni + nr} | {ni} | {nr} | {remaining} |")
+        out.append(f"| [{fid} · {md(reg['title'])}](index.html#network/region/{fid}) | {len(original)} | "
+                   f"{prior} | {updated} | {len(group)-len(original)} | {len(group)} | {ni} | {nr} | {remaining} |")
     out += ["", anchor("functions"), "## What changed for the functions", "",
             "Each example measures one feature of a link touching the function. Read the earlier question "
             "alongside the new finding to see which parts remain open.", ""]
@@ -1602,12 +1612,14 @@ def experiment_review_md(data, questions, obs, studies, terms):
         if not items:
             out.extend(["No links in this group.", ""])
             return
-        out.extend([f"| Map link | {old} | Current | Comparison and design | Result and source | Scope |",
+        heading = "First edition" if anchor_id == "added" else old
+        out.extend([f"| Map link | {heading} | Current | Comparison and design | Result and source | Scope |",
                     "|---|---|---|---|---|---|"])
         for key, row in items:
             a, b = key.split("~")
             label = f"{nodes[a]['name']} · {edges[key]['verb']} · {nodes[b]['name']}"
-            cells = [f"[{md(label)}](index.html#network/{key})", row["was"], row["now"]]
+            prior = row.get("was") or ("v" + row["edition"] if anchor_id == "added" else "—")
+            cells = [f"[{md(label)}](index.html#network/{key})", prior, row["now"]]
             if row["example"]:
                 x = comparisons[row["example"]]
                 binding = next(v for v in x["links"] if (v["source"], v["target"]) == (a, b))
@@ -1625,11 +1637,14 @@ def experiment_review_md(data, questions, obs, studies, terms):
             out.append("| " + " | ".join(cells) + " |")
         out.append("")
 
+    table_of_links("added", "Arrows added after the baseline", added,
+                   "Each of these links first appeared after the frozen comparison set. "
+                   "The edition column records when it entered the map.")
     table_of_links("steps", "Path steps that previously lacked a controlled input or response",
                    [(k, r) for k, r in paths.items() if not r["was"].startswith("controlled")])
     table_of_links("other", "Arrows still without a controlled input or response",
-                   [(k, r) for k, r in arrows.items() if not r["now"].startswith("controlled")])
-    limited = [(k, r) for k, r in arrows.items() if r["limited"]]
+                   [(k, r) for k, r in current.items() if not r["now"].startswith("controlled")])
+    limited = [(k, r) for k, r in current.items() if r["limited"]]
     table_of_links("limited", "Arrows with limited access to the original evidence", limited,
                    "For these arrows every result supporting the current category relies on an abstract, "
                    "excerpt or supporting account. A full paper about a time course cannot supply missing "
@@ -1655,6 +1670,7 @@ def function_coverage_md(data, questions, obs):
         ("unmapped", "No mapped comparison")) if tally[k]]
     rest = " · ".join(limits) + ". " if limits else ""
     out = ["", anchor("functions"), "## Where experiments meet the diagram", "",
+           "The [cell guide](CELLS.md) lists the specific populations linked to each function.", "",
            f"Of {len(rows)} functions, **{tally['varied'] + tally['response']}** touch a link with a varied input "
            f"or measured response in a controlled comparison. {rest}Follow a function to see which endpoint was measured. "
            "A count here cannot establish the entire function or exclude evidence elsewhere.", "",
@@ -2256,6 +2272,67 @@ def paths_md(net, nodes, links):
     return out
 
 
+def cells_md(data, obs, studies, terms):
+    """Print a two-way directory while preserving each map link's direction."""
+    guide = data["cell_index"]
+    net = data["network"]
+    comparisons, nodes = (index(net[k]) for k in ("experiments", "nodes"))
+    cell_ids = [k for k in guide if k.startswith("cell.")]
+    functions = [k for k in guide if k.startswith("fn.")]
+    n = sum(bool(guide[k]["pairs"]) for k in functions)
+    link_count = sum(len(guide[k]["pairs"]) for k in cell_ids)
+    screen = [link("CELLS.md", k, terms[k]["label"]) for k in cell_ids if guide[k]["screen_only"]]
+    out = start(data, "IKHIS · Cells and functions")
+    out += [f"**{len(cell_ids)} cell populations and states · {len(functions)} functions · "
+            f"{link_count} measured links between them**", "",
+            "[Start with a cell](#cells) · [Start with a function](#functions) · "
+            "[Explore the interactive map](index.html#network/cells)", "",
+            "Each entry starts with one human comparison. Follow the result for its comparator, denominator, "
+            "timing and uncertainty. The last column lists every cell–function link with an input varied "
+            "or a response measured in a HOST comparison. A study may contribute to multiple entries. "
+            "The groups are navigation aids. Cell labels can overlap.", "",
+            f"All {len(cell_ids)} cell entries have at least one such link. "
+            f"For {', '.join(screen)}, mapped comparisons come only from the "
+            "[Human Cytokine Dictionary](CYTOKINES.md). The readout is RNA in a mixed culture. "
+            "Keep its NKT label distinct from invariant NKT cells and its CD16 label distinct from "
+            "monocyte subsets defined by surface proteins.", "",
+            f"For {n} functions, a study links the function with a specific cell on the map. "
+            f"The other {len(functions)-n} entries give a comparison at a different level. "
+            "A cell can supply a signal, respond to it or be a target. A measured relationship alone "
+            "cannot establish which cell caused a tissue or patient outcome.", ""]
+    for section, title, keys in (("cells", "Start with a cell", cell_ids),
+                                 ("functions", "Start with a function", functions)):
+        out += [anchor(section), "## " + title, ""]
+        groups = defaultdict(list)
+        for k in keys:
+            groups[guide[k]["group"]].append(k)
+        for group, members in groups.items():
+            out += [f"### {md(group)}", "",
+                    "| Map entry | Example and comparator | What this link measures | "
+                    + ("Connected functions" if section == "cells" else "Connected cells") + " |",
+                    "|---|---|---|---|"]
+            for k in members:
+                row = guide[k]
+                o = obs[row["observation"]]
+                x = comparisons[row["experiment"]]
+                src = studies[o["source"]]
+                binding = next(b for b in x["links"] if b["source"]+"~"+b["target"] == row["pair"])
+                label = f"[{md(terms[k]['label'])}](index.html#network/cells?pick={k})"
+                record = link("EVIDENCE.md", o["id"], o["outcome"])
+                source = link("SOURCES.md", src["id"], f"{src['author']} {src['year']}")
+                partner = f"[{md(nodes[row['partner']]['name'])}](index.html#network/{row['pair']})"
+                links = []
+                for pair in row["pairs"]:
+                    other = next(t for t in pair.split("~") if t != k)
+                    links.append(f"[{md(nodes[other]['name'])}](#{other})")
+                note = " · **RNA screen only**" if row["screen_only"] else ""
+                out.append(f"| {anchor(k)}{label}{note} | {record} · {md(o['contrast'])} · {source} · "
+                           f"{link('EXPERIMENTS.md', x['id'], x['group'])} | {partner} · {md(binding['scope'])} | "
+                           + (" · ".join(links) or "No measured cell link") + " |")
+            out.append("")
+    return out
+
+
 def cytokines_md(data):
     sc = data["cytokines"]
     names = {n["id"]: n["name"] for n in data["network"]["nodes"]}
@@ -2487,7 +2564,7 @@ def markdown(data):
         atlas.append(f"- **{name}** — {note}")
     for f in data["families"]:
         atlas += ["", anchor(f["id"]), f"## {f['id']} · {f['name']}", "",
-                  f"**{f['capability']}**", "", f"Keep distinct — {f['distinction'].lower()}.", ""]
+                  f"**{f['capability']}**", "", f"Keep distinct — {f['distinction']}.", ""]
         ch = chapters[f["id"]]
         worked = syntheses[f["id"]]
         worked_link = "Worked comparison · " + link("SYNTHESIS.md", f["id"], worked["title"])
@@ -2625,6 +2702,9 @@ def markdown(data):
             book += [anchor("fn.limit-injury")]
         book += [anchor(k), f"### {md(t['label'])}", "",
                  f"*{t['type'].capitalize()} · {t['origin']}* · `{k}`", "", md(t["definition"]), ""]
+        if k in data["cell_index"]:
+            book += [link("CELLS.md", k, "Cells and functions") + " · "
+                     f"[Explore measured links](index.html#network/cells?pick={k})", ""]
         if k in data["function_coverage"]:
             book += [f"[View this function](index.html#network/{k}) · "
                      "[Compare coverage](COVERAGE.md#functions)", ""]
@@ -2683,6 +2763,7 @@ def markdown(data):
         if history[k]:
             book += ["Prior inventory · " + ", ".join(link("INVENTORY.md", rs, rs) for rs in history[k]), ""]
     ledgers = {
+        "CELLS.md": cells_md(data, obs, studies, terms),
         "CYTOKINES.md": cytokines_md(data),
         "EXPERIMENTS.md": experiments_md(data, obs, studies),
         "EXPERIMENTAL_REVIEW.md": experiment_review_md(data, questions, obs, studies, terms),
@@ -2709,10 +2790,10 @@ def offline(data, sheet=None):
     html = read(ROOT / "web/index.html")
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     scripts = ("app.js", "guides.js", "references.js", "explore.js", "experiments.js",
-               "cytokines.js", "focus.js", "network.js", "navigation.js")
+               "cytokines.js", "cells.js", "focus.js", "network.js", "navigation.js")
     javascript = "\n".join(read(ROOT / "web" / name) for name in scripts)
     style = "\n".join(read(ROOT / "web" / name)
-                      for name in ("style.css", "network.css", "experiments.css", "cytokines.css"))
+                      for name in ("style.css", "network.css", "experiments.css", "cytokines.css", "cells.css"))
     for marker, body in (("STYLE", style), ("NETWORK", diagram.templates(data, sheet or diagram.poster(data))),
                          ("SCRIPT", javascript), ("CATALOG", encoded)):
         token = f"/*{marker}*/"

@@ -1,5 +1,5 @@
 /* Keep the study as another view of the same map and its reading panel. */
-#map-shell.map-cytokines :is(.map-stage,.map-bottom,.map-zoom,#map-context,#map-hover) { display:none; }
+#map-shell.map-directory :is(.map-stage,.map-bottom,.map-zoom,#map-context,#map-hover) { display:none; }
 .map-tools,.map-field,.map-modes { min-width:0; }
 #map-shell .map-modes { flex:none; }
 #map-shell .map-tools { column-gap:clamp(6px,1.2vw,18px); }
@@ -119,10 +119,10 @@
 @media (max-width:495px) {
   #map-shell .map-modes { width:100%; justify-content:space-around; }
   #map-shell .map-modes a { font-size:12px; padding:5px 4px; }
-  #map-shell:not(.map-cytokines) .map-tools #map-context {
+  #map-shell:not(.map-directory) .map-tools #map-context {
     display:block; flex:1; width:auto; order:initial; text-align:left; padding-left:6px; font-size:11px;
   }
-  #map-shell:not(.map-cytokines) .map-tools #map-context a span { display:none; }
+  #map-shell:not(.map-directory) .map-tools #map-context a span { display:none; }
 }
 @media (max-width:355px) {
   #map-shell .map-tools .map-modes a { padding-inline:2px; font-size:11.5px; }
@@ -174,6 +174,6 @@
   .cy-grid .cy-dot.hit { width:12px; height:12px; }
 }
 @media (max-width:760px), (max-height:600px) {
-  .map-cytokines .map-body:has(#map-panel:not([hidden])) :is(.cy-header,#cy-filters,.cy-foot) { display:none!important; }
-  #map-shell.map-cytokines .map-body:has(#map-panel:not([hidden])) #cy-screen { padding-block:5px; gap:4px; }
+  .map-directory .map-body:has(#map-panel:not([hidden])) :is(.cy-header,#cy-filters,.cy-foot) { display:none!important; }
+  #map-shell.map-directory .map-body:has(#map-panel:not([hidden])) #cy-screen { padding-block:5px; gap:4px; }
 }

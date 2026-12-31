@@ -5,7 +5,9 @@
       "functions": [
         "fn.renew-cells",
         "fn.maintain-neutrophil-supply",
-        "fn.release-marrow"
+        "fn.release-marrow",
+        "fn.myeloid-fate",
+        "fn.proplatelets"
       ],
       "reading": "A blood count can rise by release from marrow or by slower loss."
     },
@@ -21,9 +23,18 @@
       "title": "Reconstitution",
       "functions": [
         "fn.rebuild-lymphocytes",
-        "fn.maintain-repertoire"
+        "fn.maintain-repertoire",
+        "fn.survival"
       ],
       "reading": "Cell numbers can recover before the repertoire does."
+    },
+    {
+      "title": "Early B-cell development",
+      "functions": [
+        "fn.b-development",
+        "fn.variable-assembly"
+      ],
+      "reading": "Marker-defined stages can change in frequency while precursors rearrange receptor genes. The relative abundance of a stage cannot identify the ancestry of a single mature cell."
     }
   ],
   "F02": [
@@ -40,9 +51,11 @@
       "functions": [
         "fn.hydrate",
         "fn.clear-surfaces",
-        "fn.secrete-surface"
+        "fn.secrete-surface",
+        "fn.ciliary-beat",
+        "fn.sample-lumen"
       ],
-      "reading": "How much fluid is secreted and how far mucus moves can diverge."
+      "reading": "Follow fluid secretion, ciliary movement and uptake from the lumen separately. Transport into a cell need not mean transport across the lining."
     },
     {
       "title": "Antibodies at surfaces",
@@ -50,6 +63,13 @@
         "fn.local-antibody"
       ],
       "reading": "A secretory antibody concentration does not tell us which organisms it coats."
+    },
+    {
+      "title": "Renewing the lining",
+      "functions": [
+        "fn.epithelial-fates"
+      ],
+      "reading": "A growing fraction of one cell population can accompany a fall in total live cells. Compare the count, the fraction and the function of the cells separately."
     }
   ],
   "F03": [
@@ -66,7 +86,9 @@
       "title": "First and later responses",
       "functions": [
         "fn.trigger-inflammation",
-        "fn.distinguish-repeated"
+        "fn.distinguish-repeated",
+        "fn.granule-secretion",
+        "fn.inflammasome-assembly"
       ],
       "reading": "A changed response on repeat exposure has several possible explanations, including changes in cell mixture."
     }
@@ -77,7 +99,8 @@
       "functions": [
         "fn.circulate",
         "fn.respond-chemokine",
-        "fn.recruit-cells-into-tissue"
+        "fn.recruit-cells-into-tissue",
+        "fn.cross-lining"
       ],
       "reading": "A chemokine can change cell behavior. Directed migration requires evidence about movement."
     },
@@ -107,6 +130,14 @@
         "fn.prime"
       ],
       "reading": "A response depends on more than the presence of antigen."
+    },
+    {
+      "title": "Lipids and small molecules",
+      "functions": [
+        "fn.lipid-display",
+        "fn.metabolite-display"
+      ],
+      "reading": "The identity of the presenting molecule changes the question. A response to a purified lipid and inhibition of a mixed cell response give different evidence about the ligand."
     }
   ],
   "F06": [
@@ -114,7 +145,8 @@
       "title": "Selection and cell number",
       "functions": [
         "fn.select-clones",
-        "fn.expand"
+        "fn.expand",
+        "fn.division"
       ],
       "reading": "The share of a clone in a sample is not its absolute size."
     },
@@ -123,7 +155,9 @@
       "functions": [
         "fn.differentiate",
         "fn.switch-class",
-        "fn.affinity-maturation"
+        "fn.affinity-maturation",
+        "fn.hypermutation",
+        "fn.b-help"
       ],
       "reading": "A change of class can occur without an increase in affinity."
     }
@@ -151,7 +185,9 @@
       "functions": [
         "fn.engulf",
         "fn.efferocytosis",
-        "fn.after-uptake"
+        "fn.after-uptake",
+        "fn.burst",
+        "fn.traps"
       ],
       "reading": "Engulfing a dying cell connects this family to the resolution of inflammation."
     }
@@ -171,7 +207,9 @@
       "functions": [
         "fn.polarize-granules",
         "fn.release-granule",
-        "fn.kill-cell"
+        "fn.kill-cell",
+        "fn.store-granules",
+        "fn.apoptosis"
       ],
       "reading": "Granule positioning, exposure at the cell surface and the death of a target require distinct observations."
     }
@@ -181,7 +219,8 @@
       "title": "Production",
       "functions": [
         "fn.produce-and-deploy-antibodies",
-        "fn.secrete"
+        "fn.secrete",
+        "fn.support-asc"
       ],
       "reading": "Serum antibody reflects supply and removal together."
     },
@@ -208,7 +247,8 @@
       "functions": [
         "fn.persist",
         "fn.memory-breadth",
-        "fn.tissue-memory"
+        "fn.tissue-memory",
+        "fn.retain-state"
       ],
       "reading": "Persistence, location and the diversity of targets recognized can change independently."
     },
@@ -237,7 +277,9 @@
         "fn.limit-activation",
         "fn.checkpoint",
         "fn.protease-control",
-        "fn.regulate-intestinal-inflammation"
+        "fn.regulate-intestinal-inflammation",
+        "fn.dampen-proliferation",
+        "fn.anergy"
       ],
       "reading": "Counting regulatory cells, measuring suppression and observing tissue injury are different tests."
     },
@@ -263,7 +305,8 @@
       "functions": [
         "fn.resolve-inflammation",
         "fn.close",
-        "fn.replace-loss"
+        "fn.replace-loss",
+        "fn.matrix"
       ],
       "reading": "Surface closure can precede recovery of barrier function."
     },
@@ -288,7 +331,9 @@
     {
       "title": "Production and release",
       "functions": [
-        "fn.release-mediators"
+        "fn.release-mediators",
+        "fn.polyfunction",
+        "fn.protein-response"
       ],
       "reading": "A concentration in fluid can change through release, distribution or removal."
     },
@@ -323,6 +368,13 @@
         "fn.fever"
       ],
       "reading": "Thermometry records the outcome. The human comparison here did not measure the neural pathway."
+    },
+    {
+      "title": "Platelet contacts in blood",
+      "functions": [
+        "fn.platelet-contact"
+      ],
+      "reading": "A platelet can bind a leukocyte in blood. A count of those pairs does not measure the formation of a clot or the passage of the leukocyte into tissue."
     }
   ]
 }

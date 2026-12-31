@@ -124,7 +124,7 @@ function familyPage(f) {
       ${workedLink(Synthesis.get(f.id))}
       <div class="open"><div class="eyebrow">Open question</div><p>${esc(chapter.open)}</p></div>
       <section id="family-questions" tabindex="-1"><h2>Questions in ${esc(f.name.toLowerCase())}</h2>
-        <p>${esc(f.capability)}. Distinguish ${esc(f.distinction.toLowerCase())}.</p>
+        <p>${esc(f.capability)}. Keep distinct — ${esc(f.distinction)}.</p>
         ${join(qs,q=>rowLink("q/"+q.id,q.question,q.name+" · "+q.link))}</section>
       <section class="after"><h2>Capabilities in the dictionary</h2>
         ${join(f.branches,b=>`<h3>${esc(b.title)}</h3><p>${esc(b.reading)}</p>${chips(b.functions)}`)}</section>

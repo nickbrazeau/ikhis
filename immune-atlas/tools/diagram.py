@@ -167,7 +167,7 @@ def badge(marker, x, y, scale=1):
 
 # Keep the vertical lanes outside each heading open for cross-family
 # connections. The full-width heading and its hit area share one inset.
-HEADER_INSET = 270
+HEADER_INSET = 540
 
 
 def geometry(net):
@@ -261,12 +261,12 @@ def detail(data):
         color = "#"+r["color"]
         desc = next(f["capability"] for f in data["families"] if f["id"] == k)
         h = box(x+HEADER_INSET, y+43, W-2*HEADER_INSET, 88, "transparent", 16)
-        h += stamp(k, x+173, y+86, .82)
-        h += word(x+239, y+86, r["title"], 39, color, True, True, "start")
-        h += word(x+240, y+118, desc, min(21, 701*21/text_width(desc, 21)), SUB, align="start")
-        h += word(x+W-136, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
+        h += stamp(k, x+HEADER_INSET+60, y+86, .82)
+        h += word(x+HEADER_INSET+126, y+86, r["title"], 39, color, True, True, "start")
+        h += word(x+HEADER_INSET+127, y+118, desc, min(21, 701*21/text_width(desc, 21)), SUB, align="start")
+        h += word(x+W-HEADER_INSET-40, y+82, f'{k}   /   {selections[k]} EXPERIMENTS   /   {counts[k]} QUESTIONS', 16,
                   color, True, align="end", letter_spacing=1)
-        h += word(x+W-136, y+113, r["examples"], 19, SUB, align="end")
+        h += word(x+W-HEADER_INSET-40, y+113, r["examples"], 19, SUB, align="end")
         groups.append(f'<g data-region="{k}" class="m-header">{h}</g>')
     for (a, b), row in links.items():
         source, target = nodes[a]["family"], nodes[b]["family"]

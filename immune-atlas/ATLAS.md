@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-31 · v0.8.0**
+**Research draft · 2026-12-31 · v0.9.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 14 families · 2625 observations · 1139 source records · 1465 terms
+286 questions across 14 families · 2740 observations · 1182 source records · 1561 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 1139 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 1182 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -49,13 +49,13 @@ Each question highlights two results. The relationship beside them refers to tha
 
 **Supply and maintain immune cells**
 
-Keep distinct — cell production, survival, movement and measured abundance.
+Keep distinct — Cell production, survival, movement and measured abundance.
 
 [Explore F01 in the network](index.html#network/region/F01) · [Experimental comparisons](EXPERIMENTS.md#f01)
 
 **Production and release** · A blood count can rise by release from marrow or by slower loss.
 
-[Renew a circulating cell population](DICTIONARY.md#fn.renew-cells) · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Release cells from marrow](DICTIONARY.md#fn.release-marrow)
+[Renew a circulating cell population](DICTIONARY.md#fn.renew-cells) · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Release cells from marrow](DICTIONARY.md#fn.release-marrow) · [Generate specialized myeloid cells](DICTIONARY.md#fn.myeloid-fate) · [Extend processes that give rise to platelets](DICTIONARY.md#fn.proplatelets)
 
 **Development in the thymus** · Following new cells and testing which clones pass selection are different tasks.
 
@@ -63,7 +63,11 @@ Keep distinct — cell production, survival, movement and measured abundance.
 
 **Reconstitution** · Cell numbers can recover before the repertoire does.
 
-[Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+[Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Keep individual cells alive](DICTIONARY.md#fn.survival)
+
+**Early B-cell development** · Marker-defined stages can change in frequency while precursors rearrange receptor genes. The relative abundance of a stage cannot identify the ancestry of a single mature cell.
+
+[Produce developing B cells](DICTIONARY.md#fn.b-development) · [Rearrange antigen receptor gene segments](DICTIONARY.md#fn.variable-assembly)
 
 ### When does a higher count mean recovery?
 
@@ -783,6 +787,10 @@ The series reports both new T-cell counts and febrile neutropenia. An early feve
 
 **What would change this reading?** Dated events after recovery of absolute counts would test the proposed sequence. A restored percentage alone would leave the denominator unresolved.
 
+Related HOST comparisons · [How much of the earlier effector memory repertoire remained detectable?](EXPERIMENTS.md#memory-overlap)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · MS-CULL-AUTO
 
 **Shared cohort** — Restoration of a percentage, expansion of an existing clone and generation of a new repertoire are separate observations. Measuring the denominator changes the apparent timing of recovery.
@@ -1147,7 +1155,7 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracki
 
 **Maintain physical and chemical barriers**
 
-Keep distinct — physical integrity, local secretions, colonization and disease.
+Keep distinct — Physical integrity, local secretions, colonization and disease.
 
 [Explore F02 in the network](index.html#network/region/F02) · [Experimental comparisons](EXPERIMENTS.md#f02)
 
@@ -1155,13 +1163,17 @@ Keep distinct — physical integrity, local secretions, colonization and disease
 
 [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
 
-**Secretions and transport** · How much fluid is secreted and how far mucus moves can diverge.
+**Secretions and transport** · Follow fluid secretion, ciliary movement and uptake from the lumen separately. Transport into a cell need not mean transport across the lining.
 
-[Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+[Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface) · [Coordinate movement of motile cilia](DICTIONARY.md#fn.ciliary-beat) · [Sample material at the intestinal surface](DICTIONARY.md#fn.sample-lumen)
 
 **Antibodies at surfaces** · A secretory antibody concentration does not tell us which organisms it coats.
 
 [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+
+**Renewing the lining** · A growing fraction of one cell population can accompany a fall in total live cells. Compare the count, the fraction and the function of the cells separately.
+
+[Generate specialized epithelial cells](DICTIONARY.md#fn.epithelial-fates)
 
 ### What changes at a body surface?
 
@@ -1879,7 +1891,7 @@ Related questions · [Intestinal injury during treatment](#gut-injury) · [Growt
 
 **Detect change and initiate inflammation**
 
-Keep distinct — sensor abundance, recognition, inflammatory output and durable memory.
+Keep distinct — Sensor abundance, recognition, inflammatory output and durable memory.
 
 [Explore F03 in the network](index.html#network/region/F03) · [Experimental comparisons](EXPERIMENTS.md#f03)
 
@@ -1889,7 +1901,7 @@ Keep distinct — sensor abundance, recognition, inflammatory output and durable
 
 **First and later responses** · A changed response on repeat exposure has several possible explanations, including changes in cell mixture.
 
-[Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated)
+[Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated) · [Release inflammatory granule contents](DICTIONARY.md#fn.granule-secretion) · [Assemble an inflammasome](DICTIONARY.md#fn.inflammasome-assembly)
 
 ### Which part of a response has been measured?
 
@@ -2495,13 +2507,13 @@ Related questions · [Blood responses in critical illness](#blood-responsiveness
 
 **Position cells in the body**
 
-Keep distinct — a chemokine gradient, directed movement, local abundance and residence.
+Keep distinct — A chemokine gradient, directed movement, local abundance and residence.
 
 [Explore F04 in the network](index.html#network/region/F04) · [Experimental comparisons](EXPERIMENTS.md#f04)
 
 **Circulation and entry** · A chemokine can change cell behavior. Directed migration requires evidence about movement.
 
-[Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respond to a chemokine](DICTIONARY.md#fn.respond-chemokine) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
+[Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respond to a chemokine](DICTIONARY.md#fn.respond-chemokine) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Cross an endothelial lining](DICTIONARY.md#fn.cross-lining)
 
 **Residence and contact** · A persisting population need not contain the same cells at every visit.
 
@@ -2815,7 +2827,7 @@ Eight participants supplied the acute exercise comparison. A longer training pro
 
 **What would change this reading?** An association between the acute change and later independently documented illness within the training cohort would connect the two timescales.
 
-Related HOST comparisons · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
+Related HOST comparisons · [Which lymphocyte counts changed immediately after exercise?](EXPERIMENTS.md#exercise-counts) · [What happened to the monocyte count during recovery?](EXPERIMENTS.md#exercise-recovery) · [Does movement become faster or better directed?](EXPERIMENTS.md#track-motion) · [Can direction change without a clear difference in speed?](EXPERIMENTS.md#motion-groups)
 
 Each experiment has its own participants, reference and limits.
 
@@ -2981,7 +2993,7 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Local sign
 
 **Capture, process and present antigen**
 
-Keep distinct — abundance of machinery, displayed material and functional recognition.
+Keep distinct — Abundance of machinery, displayed material and functional recognition.
 
 [Explore F05 in the network](index.html#network/region/F05) · [Experimental comparisons](EXPERIMENTS.md#f05)
 
@@ -2992,6 +3004,10 @@ Keep distinct — abundance of machinery, displayed material and functional reco
 **Priming** · A response depends on more than the presence of antigen.
 
 [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime)
+
+**Lipids and small molecules** · The identity of the presenting molecule changes the question. A response to a purified lipid and inhibition of a mixed cell response give different evidence about the ligand.
+
+[Present a lipid antigen to a T cell](DICTIONARY.md#fn.lipid-display) · [Present small metabolites through MR1](DICTIONARY.md#fn.metabolite-display)
 
 ### What did an antigen-presenting cell actually show?
 
@@ -3581,17 +3597,17 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Cos
 
 **Select, expand and differentiate responding cells**
 
-Keep distinct — relative frequency, absolute expansion, lineage and specificity.
+Keep distinct — Relative frequency, absolute expansion, lineage and specificity.
 
 [Explore F06 in the network](index.html#network/region/F06) · [Experimental comparisons](EXPERIMENTS.md#f06)
 
 **Selection and cell number** · The share of a clone in a sample is not its absolute size.
 
-[Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand)
+[Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Divide in response to stimulation](DICTIONARY.md#fn.division)
 
 **Cell fate and antibody change** · A change of class can occur without an increase in affinity.
 
-[Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Improve antibody affinity during a B-cell response](DICTIONARY.md#fn.affinity-maturation)
+[Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Improve antibody affinity during a B-cell response](DICTIONARY.md#fn.affinity-maturation) · [Introduce mutations in antibody variable regions](DICTIONARY.md#fn.hypermutation) · [Help B cells differentiate and produce antibody](DICTIONARY.md#fn.b-help)
 
 ### Which cells account for a response?
 
@@ -3945,7 +3961,7 @@ Only some expanding sequences had independent evidence of recognition in a vacci
 
 **What would change this reading?** A verified antigen-specific sequence present before the episode would strengthen a claim about recognition already present at baseline.
 
-Related HOST comparisons · [How did receptor diversity change after grafting?](EXPERIMENTS.md#graft-diversity)
+Related HOST comparisons · [How did receptor diversity change after grafting?](EXPERIMENTS.md#graft-diversity) · [How much of the earlier effector memory repertoire remained detectable?](EXPERIMENTS.md#memory-overlap)
 
 Each experiment has its own participants, reference and limits.
 
@@ -4237,7 +4253,7 @@ The H1N1 analyses cover the same seasons. Illness counted from day 14, before th
 
 **What would change this reading?** Outcomes starting after the blood draw among participants actually tested would clarify whether the precise antibody contrast carried forward to later illness.
 
-Related HOST comparisons · [Does the early antibody difference last for a year?](EXPERIMENTS.md#titer-duration)
+Related HOST comparisons · [Did vaccine dose affect the activated fraction of circulating helper-like T cells?](EXPERIMENTS.md#blood-helper-activation) · [Does the early antibody difference last for a year?](EXPERIMENTS.md#titer-duration)
 
 Each experiment has its own participants, reference and limits.
 
@@ -4261,7 +4277,7 @@ Related questions · [Tracking T-cell clones](#tracking-clones) · [Cellular mem
 
 **Mark, ingest and clear extracellular material**
 
-Keep distinct — complement activity, deposition, uptake and completed clearance.
+Keep distinct — Complement activity, deposition, uptake and completed clearance.
 
 [Explore F07 in the network](index.html#network/region/F07) · [Experimental comparisons](EXPERIMENTS.md#f07)
 
@@ -4275,7 +4291,7 @@ Keep distinct — complement activity, deposition, uptake and completed clearanc
 
 **Uptake and disposal** · Engulfing a dying cell connects this family to the resolution of inflammation.
 
-[Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Process material after engulfment](DICTIONARY.md#fn.after-uptake)
+[Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Process material after engulfment](DICTIONARY.md#fn.after-uptake) · [Generate a rapid burst of oxidants](DICTIONARY.md#fn.burst) · [Release extracellular chromatin traps](DICTIONARY.md#fn.traps)
 
 ### Where does the material go?
 
@@ -5005,6 +5021,10 @@ Fewer treated participants had a serious infection without a clear increase in t
 
 **What would change this reading?** A reproducible within-person change preceding the clinical difference would strengthen the case that this assay measures part of the treatment effect.
 
+Related HOST comparisons · [Did assigned interferon gamma increase phagocyte superoxide production?](EXPERIMENTS.md#phagocyte-superoxide)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · CGD-IFNG
 
 Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
@@ -5167,7 +5187,7 @@ Related questions · [Antibody-assisted clearance](#opsonic-vaccine) · [Antibod
 
 **Recognize and remove abnormal cells**
 
-Keep distinct — expression of effector molecules, measured activity and tissue outcome.
+Keep distinct — Expression of effector molecules, measured activity and tissue outcome.
 
 [Explore F08 in the network](index.html#network/region/F08) · [Experimental comparisons](EXPERIMENTS.md#f08)
 
@@ -5177,7 +5197,7 @@ Keep distinct — expression of effector molecules, measured activity and tissue
 
 **Delivery and damage** · Granule positioning, exposure at the cell surface and the death of a target require distinct observations.
 
-[Orient cytotoxic granules toward a contact](DICTIONARY.md#fn.polarize-granules) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
+[Orient cytotoxic granules toward a contact](DICTIONARY.md#fn.polarize-granules) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Maintain cytotoxic granule contents](DICTIONARY.md#fn.store-granules) · [Undergo apoptotic cell death](DICTIONARY.md#fn.apoptosis)
 
 ### What counts as restored cellular control?
 
@@ -5415,7 +5435,7 @@ The referral study compared laboratory results with genetic categories in differ
 
 **What would change this reading?** A paired comparison in the 276 with all three results against a common genetic reference would show whether the differences persist.
 
-Related HOST comparisons · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface) · [Can T cells release granules while causing little target damage?](EXPERIMENTS.md#fhl-separate-assays) · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
+Related HOST comparisons · [How did the decidual NK-cell response differ across pregnancy samples?](EXPERIMENTS.md#decidua-granules) · [Granules can move without a detectable release signal](EXPERIMENTS.md#position-release) · [The membrane marker and a released protein](EXPERIMENTS.md#nk-contents) · [A second contact signal changes the responding fraction](EXPERIMENTS.md#nk-second-signal) · [Recognition, secretion and damage in a melanoma assay](EXPERIMENTS.md#melanoma-readouts) · [An antibody-dependent marker varies among donors](EXPERIMENTS.md#rituximab-surface) · [Can T cells release granules while causing little target damage?](EXPERIMENTS.md#fhl-separate-assays) · [Does degranulation recover similarly across graft groups?](EXPERIMENTS.md#nk-recovery-release)
 
 Each experiment has its own participants, reference and limits.
 
@@ -5635,6 +5655,10 @@ The trial assessed facial pigmentation by assignment. The respiratory analysis c
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Were pigment cells damaged in the human skin assay?](EXPERIMENTS.md#skin-target-injury)
+
+Each experiment has its own participants, reference and limits.
+
 Study overlap · NCT04052425 · NCT04057573
 
 **Overlapping trials** — The two randomized comparisons concern tissue appearance. The safety analysis includes changing exposure, and the earlier cell experiment is separate.
@@ -5705,6 +5729,10 @@ Thirty-one of 37 people already had low B-cell counts before infusion. Clinical 
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
+Related HOST comparisons · [Did blood B-cell counts fall and recover after CAR NK-cell therapy?](EXPERIMENTS.md#carnk-b-count)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT03056339
 
 Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
@@ -5742,6 +5770,10 @@ The marker peaked early and remained detectable for up to 15 days. The safety su
 **What would change this reading?** Dated marker loss, tumor assessments and adverse events in the same recipients would separate measurable persistence from duration of clinical response.
 
 > The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+Related HOST comparisons · [Did blood B-cell counts fall and recover after CAR NK-cell therapy?](EXPERIMENTS.md#carnk-b-count)
+
+Each experiment has its own participants, reference and limits.
 
 Shared study labels · NCT03056339 · NCT04245722
 
@@ -5983,13 +6015,13 @@ Related questions · [Delivery and target loss](#granule-release) · [Expansion 
 
 **Produce and deploy antibodies**
 
-Keep distinct — endogenous production, passive replacement, binding and measured function.
+Keep distinct — Endogenous production, passive replacement, binding and measured function.
 
 [Explore F09 in the network](index.html#network/region/F09) · [Experimental comparisons](EXPERIMENTS.md#f09)
 
 **Production** · Serum antibody reflects supply and removal together.
 
-[Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+[Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Sustain antibody-secreting cells in a tissue niche](DICTIONARY.md#fn.support-asc)
 
 **External supply** · Transfer or replacement changes what is present without requiring the recipient to make it.
 
@@ -7233,6 +7265,10 @@ IgM became undetectable in more participants than IgA. The seven people with lat
 
 **What would change this reading?** Individual isotype trajectories before each event, with the duration of observation, would clarify whether loss preceded illness.
 
+Related HOST comparisons · [When did circulating B cells fall below detection after CAR T-cell therapy?](EXPERIMENTS.md#cart-b-count)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · BARCELONA-CART19
 
 **Shared cohort** — The time courses of circulating B cells, secreted antibody and clinical illness differ. Marrow cells offer a biological explanation for continued production of some pre-existing antibodies.
@@ -7501,13 +7537,13 @@ Related questions · [Sustaining antibody production](#secretion-persistence) ·
 
 **Maintain and recall a response**
 
-Keep distinct — a response at one visit, persistence, recall and clinical protection.
+Keep distinct — A response at one visit, persistence, recall and clinical protection.
 
 [Explore F10 in the network](index.html#network/region/F10) · [Experimental comparisons](EXPERIMENTS.md#f10)
 
 **Persistence and breadth** · Persistence, location and the diversity of targets recognized can change independently.
 
-[Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory)
+[Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Retain a cell phenotype through division](DICTIONARY.md#fn.retain-state)
 
 **Adaptive recall** · A response after re-exposure differs from a positive test at a single visit.
 
@@ -8343,6 +8379,10 @@ The 179 children selected for cellular analysis had no observed malaria over the
 
 **What would change this reading?** Measurements in a sample selected independently of later illness would permit a comparison of children who did and did not have episodes.
 
+Related HOST comparisons · [Which CD4 memory subsets responded to a vaccine component?](EXPERIMENTS.md#vaccinee-effector-memory)
+
+Each experiment has its own participants, reference and limits.
+
 Shared study labels · NCT00866619
 
 **Shared trial** — Clinical benefit in the trial and immune activity in a subset can coexist without establishing which immune feature accounted for the difference.
@@ -9125,13 +9165,13 @@ Related questions · [Immune recognition, symptoms and timing](#tb-diagnosis) ·
 
 **Set limits on immune activation**
 
-Keep distinct — broad restraint, antigen-specific tolerance and preserved tissue function.
+Keep distinct — Broad restraint, antigen-specific tolerance and preserved tissue function.
 
 [Explore F11 in the network](index.html#network/region/F11) · [Experimental comparisons](EXPERIMENTS.md#f11)
 
 **Restraint of activity** · Counting regulatory cells, measuring suppression and observing tissue injury are different tests.
 
-[Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control) · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation)
+[Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control) · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Limit proliferation of responding lymphocytes](DICTIONARY.md#fn.dampen-proliferation) · [Remain less responsive to a particular stimulus](DICTIONARY.md#fn.anergy)
 
 **Tolerance to self** · Self-reactive cells may be removed during development or restrained later.
 
@@ -10419,13 +10459,13 @@ Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [C
 
 **Limit damage and restore tissue function**
 
-Keep distinct — falling inflammatory markers, reduced infection burden and functional recovery.
+Keep distinct — Falling inflammatory markers, reduced infection burden and functional recovery.
 
 [Explore F12 in the network](index.html#network/region/F12) · [Experimental comparisons](EXPERIMENTS.md#f12)
 
 **Resolution and tissue repair** · Surface closure can precede recovery of barrier function.
 
-[Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss)
+[Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Remodel the extracellular matrix](DICTIONARY.md#fn.matrix)
 
 **Limiting injury during illness** · Disease tolerance concerns health at a given burden. It differs from tolerance of an antigen.
 
@@ -11247,7 +11287,7 @@ Across repeated Ugandan visits, older children had slightly lower temperatures a
 
 **What would change this reading?** Separating changes within children over time from differences between children would clarify what the age association represents.
 
-Related HOST comparisons · [Was liver injury less frequent at the later episode?](EXPERIMENTS.md#injury-and-burden) · [Did the early kidney marker improve during treatment for falciparum malaria?](EXPERIMENTS.md#falciparum-kidney) · [Was the early kidney marker different across the whole knowlesi trial?](EXPERIMENTS.md#knowlesi-kidney)
+Related HOST comparisons · [Which CD4 memory subsets responded to a vaccine component?](EXPERIMENTS.md#vaccinee-effector-memory) · [Was liver injury less frequent at the later episode?](EXPERIMENTS.md#injury-and-burden) · [Did the early kidney marker improve during treatment for falciparum malaria?](EXPERIMENTS.md#falciparum-kidney) · [Was the early kidney marker different across the whole knowlesi trial?](EXPERIMENTS.md#knowlesi-kidney)
 
 Each experiment has its own participants, reference and limits.
 
@@ -11323,6 +11363,10 @@ Among 52 people with amputations, 12 also had documented healing of the index ul
 
 **What would change this reading?** Repeated local measurements linked to each lesion and its perfusion would help distinguish wound-specific changes from overall health.
 
+Related HOST comparisons · [How did baseline and induced trap signals compare in circulating neutrophils?](EXPERIMENTS.md#ulcer-traps)
+
+Each experiment has its own participants, reference and limits.
+
 **Related observations** — A cell, a local measurement, a wound and the person carrying it are different units of observation. Death and amputation can prevent observation of healing, while recurrence requires earlier healing.
 
 **Limits** — The clinical cohort did not test the proposed neutrophil mechanism. Perfusion, other lesions, treatment and incomplete follow-up matter. Clinical infection at enrollment does not establish that infection caused every subsequent event.
@@ -11339,13 +11383,13 @@ Related questions · [Resolving sterile inflammation](#skin-resolution) · [Woun
 
 **Send and receive immune signals**
 
-Keep distinct — rna in the producer, secreted protein, receptor binding and recipient response.
+Keep distinct — RNA in the producer, secreted protein, receptor binding and recipient response.
 
 [Explore F13 in the network](index.html#network/region/F13) · [Experimental comparisons](EXPERIMENTS.md#f13)
 
 **Production and release** · A concentration in fluid can change through release, distribution or removal.
 
-[Release mediators](DICTIONARY.md#fn.release-mediators)
+[Release mediators](DICTIONARY.md#fn.release-mediators) · [Produce several cytokines in the same cell](DICTIONARY.md#fn.polyfunction) · [Produce a signaling protein within a cell](DICTIONARY.md#fn.protein-response)
 
 **Response in another cell** · Supplying a signal directly bypasses its production. Recipient cell types can differ in their responses.
 
@@ -11629,7 +11673,7 @@ Related questions · [Cell-specific signal reception](#interferon-response) · [
 
 **Adjust blood proteins, iron availability and body temperature**
 
-Keep distinct — blood concentrations, subsequent use of iron, a temperature reading and recovery of function.
+Keep distinct — Blood concentrations, subsequent use of iron, a temperature reading and recovery of function.
 
 [Explore F14 in the network](index.html#network/region/F14) · [Experimental comparisons](EXPERIMENTS.md#f14)
 
@@ -11644,6 +11688,10 @@ Keep distinct — blood concentrations, subsequent use of iron, a temperature re
 **Body temperature** · Thermometry records the outcome. The human comparison here did not measure the neural pathway.
 
 [Generate a febrile response](DICTIONARY.md#fn.fever)
+
+**Platelet contacts in blood** · A platelet can bind a leukocyte in blood. A count of those pairs does not measure the formation of a clot or the passage of the leukocyte into tissue.
+
+[Form platelet–leukocyte aggregates](DICTIONARY.md#fn.platelet-contact)
 
 ### What changes throughout the body?
 

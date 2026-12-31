@@ -28,7 +28,7 @@ def read_table(name):
 
 def collection():
     net = {name: read_table(name) for name in
-           ("nodes", "regions", "links", "overview", "reading", "paths", "path_examples")}
+           ("nodes", "regions", "links", "overview", "reading", "paths", "path_examples", "additions")}
     for row in net["nodes"] + net["regions"]:
         for field in ("col", "row"):
             row[field] = int(row[field])
@@ -187,7 +187,14 @@ def graph_records(data):
         vertex(f["id"], f["name"], "family", detail=f["capability"])
     for t in data["terms"]:
         k = t["id"]
-        vertex(k, t["label"], t["type"], detail=t["definition"], region=bio.get(k, {}).get("family", ""))
+        example = data["cell_index"].get(k)
+        guide = {}
+        if example:
+            guide = dict(guide_group=example["group"], guide_link=example["pair"],
+                         guide_result="result." + example["observation"],
+                         guide_experiment="experiment." + example["experiment"])
+        vertex(k, t["label"], t["type"], detail=t["definition"],
+               region=bio.get(k, {}).get("family", ""), **guide)
         if t.get("parent"):
             edge(k, t["parent"], "index", "dictionary parent")
     steps = defaultdict(list)
@@ -204,14 +211,18 @@ def graph_records(data):
         key = l["source"], l["target"]
         sources = [refs[k] for k in l["reading"] if not k.startswith("@")]
         examples = [k[1:] for k in l["reading"] if k.startswith("@")]
-        row = review["links"].get("~".join(key))
+        pair = "~".join(key)
+        row = review["links"].get(pair) or review["introduced"].get(pair)
         tracked = {}
         if row:
-            tracked = dict(baseline_edition=review["edition"], baseline_evidence=row["was"],
-                           current_evidence=row["now"], measured_access=" | ".join(row["access"]),
+            tracked = dict(current_evidence=row["now"], measured_access=" | ".join(row["access"]),
                            current_access=" | ".join(row["current_access"]),
                            open_question=row["open_question"],
                            example_experiment="experiment." + row["example"] if row["example"] else "")
+            if "was" in row:
+                tracked.update(baseline_edition=review["edition"], baseline_evidence=row["was"])
+            else:
+                tracked["introduced_in"] = row["edition"]
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
              paths=" ".join(steps[key]), **tracked,

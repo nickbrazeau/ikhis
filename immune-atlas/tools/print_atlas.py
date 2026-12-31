@@ -304,6 +304,7 @@ class Book:
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
         self.experiments = idx(data["network"]["experiments"])
+        self.map_names = {n["id"]: n["name"] for n in data["network"]["nodes"]}
         self.experiment_for = {r["observation"]: x for x in self.experiments.values() for r in x["results"]}
         self.profiles = idx(data["settings"])
         self.topics = idx(data["topics"])
@@ -451,13 +452,13 @@ class Book:
         page = Page("Reader’s guide", "Edition " + self.info["version"])
         page.mark("contents", "Contents", 0)
         page.heading("Reader’s guide", "Contents",
-                     "Start with a function, an illness or a laboratory measurement. Follow the page "
-                     "numbers in print, or select a linked title in the PDF.")
+                     "Choose a linked title or follow the page number in print.")
         page.gap(4)
         sections = (
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", f"The {len(self.F)} families", "Anatomy, physiology and a worked comparison in each chapter"),
+            ("cell-guide", "Cells and functions", "Find a measured example for each cell population and state"),
             ("experiments", "Human experiments", f"{len(self.experiments)} HOST comparisons and the map links they inform"),
             ("cytokines", "Cytokine responses", "A grid of 90 stimuli across twelve human blood-cell populations"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
@@ -474,8 +475,8 @@ class Book:
             ("notes", "Scope and credits", "Evidence review, withheld reports, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
-            page.line(key, title, SERIF, 12.4, after=.2)
-            page.para(detail, SANS, 9.2, SUB)
+            page.line(key, title, SERIF, 12, after=0)
+            page.para(detail, SANS, 9.2, SUB, leading=12)
             page.rule(pad=.4)
         page.gap(7)
         page.para("This is a research draft for education and review. It summarizes selected public "
@@ -512,6 +513,7 @@ class Book:
         self.store(page)
         self.family_index()
         self.function_guide()
+        self.cell_guide()
 
     def citation_tokens(self, oids, long=False):
         for oid in oids:
@@ -807,7 +809,7 @@ class Book:
 
     def experimental_review(self, section, names, verbs):
         review = self.data["experimental_review"]
-        arrows = {k: v for k, v in review["links"].items() if v["arrow"]}
+        arrows = {k: v for k, v in review["links"].items() if v["arrow"]} | review["introduced"]
         counts = Counter(r["now"] for r in arrows.values())
         limited = {k: r for k, r in arrows.items() if r["limited"]}
         items = []
@@ -961,6 +963,45 @@ class Book:
                "chapter for its tissue guide and worked comparison.", SANS, 10, SUB)
         self.store(p)
 
+    def cell_guide(self):
+        groups = defaultdict(list)
+        index = self.data["cell_index"]
+        for k, row in index.items():
+            if k.startswith("cell."):
+                groups[row["group"]].append(k)
+        items = []
+        for number, (group, keys) in enumerate(groups.items(), 1):
+            p = Panel()
+            p.rule(GREEN, 1, 2)
+            p.gap(3)
+            p.para(group, SERIF, 12.6, after=4)
+            for x, label in [(0, "Cell or state"), (181, "Example function"), (324, "Comparison"),
+                             (436, "Result"), (494, "Page")]:
+                p.at(x, p.h, label, BOLD, 8, SUB)
+            p.gap(13)
+            for k in keys:
+                row = index[k]
+                target, oid = row["partner"], row["observation"]
+                xid = row["experiment"]
+                p.mark("cell-guide." + k)
+                p.at(0, p.h, self.map_names[k], BOLD, 9, GREEN, "t." + k)
+                p.at(181, p.h, self.map_names[target], SANS, 9.2, GREEN, "t." + target)
+                design = "RNA screen only" if row["screen_only"] else self.experiments[xid]["group"]
+                p.at(324, p.h, design, SANS, 8.6, ORANGE if row["screen_only"] else GREEN, "x." + xid)
+                p.at(436, p.h, self.obs_codes[oid], BOLD, 8.8, GREEN, "o." + oid)
+                p.ref(WIDTH, p.h, "o." + oid, 8.8)
+                p.gap(15.5)
+            items.append((str(number), p))
+
+        def heading(page):
+            page.mark("cell-guide", "Cells and functions", 1)
+            page.heading("Reading the network", "Cells and functions",
+                         "Choose a cell or function for its definition, the design for the comparison or the "
+                         "E number for the exact result. Each row is one example. A cell can be a source, "
+                         "responder or target. Groups can overlap. RNA alone does not establish a cell’s activity.")
+        self.pack("Part I   /   Functions", items, heading,
+                  lambda a, b: f"Cells and functions   /   Groups {a}–{b}", separation=12)
+
     def function_guide(self):
         counts = self.data["function_coverage"]
         names = {n["id"]: n["name"] for n in self.data["network"]["nodes"]}
@@ -1075,7 +1116,7 @@ class Book:
         p = Page("Part I   /   Functions", label)
         p.mark("summary." + k, "Evidence overview", 2)
         p.heading(k + "   /   Reading the evidence", f["capability"], size=21)
-        p.para("Distinguish " + f["distinction"][:1].lower() + f["distinction"][1:] + ".",
+        p.para("Keep distinct — " + f["distinction"] + ".",
                SANS, 10.1, SUB, after=9)
         # Keep a section and its linked sources together. Prefer a single overview,
         # then break between sections if it would require smaller body text.
@@ -1740,6 +1781,20 @@ class Book:
         p.para(t["label"], HEAVY, 11.35, leading=14, after=2)
         p.para("   /   ".join((t["type"].upper(), t["origin"], k)), BOLD, 7.75, GREEN, after=3)
         p.para(t["definition"], SANS, 9.75, after=3)
+        if k in self.data["cell_index"]:
+            row = self.data["cell_index"][k]
+            oid = row["observation"]
+            if k.startswith("cell."):
+                p.pair("Cell guide", row["group"], link="cell-guide." + k, color=GREEN)
+            label = "RNA screen only" if row["screen_only"] else "HOST result"
+            p.line("o." + oid, f"{label}   /   {self.obs_codes[oid]}   /   {self.O[oid]['outcome']}",
+                   BOLD, 8.8, ORANGE if row["screen_only"] else GREEN)
+            if row["pairs"]:
+                others = [next(t for t in pair.split("~") if t != k) for pair in row["pairs"]]
+                p.tokens(((self.map_names[t], "t." + t, GREEN) for t in others), 8.5, after=3)
+            else:
+                p.para("This function has no measured link to a specific cell in this edition.", SANS, 9, SUB,
+                       after=3)
         if k == "fn.limit-damage":
             p.pair("Earlier entry", "Injury limitation also covered restraint of activation. "
                    "The two need separate measurements.", link="t.fn.limit-activation", color=GREEN)

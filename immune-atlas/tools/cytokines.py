@@ -97,6 +97,11 @@ def other_comparisons(screen, net, obs):
     return pairs
 
 
+# Two curated examples for cell labels defined by this study. Do not extend
+# the mark to a receptor-defined subset, a protein measurement or every hit.
+CELL_EXAMPLES = {"mol.il1a": "cell.mono16", "mol.il33": "cell.nkt"}
+
+
 def assign(screen, net, observations):
     """Add a profile to each PBS comparison, reusing the study and earlier results."""
     items = {x["id"]: x for x in net["experiments"]}
@@ -149,6 +154,12 @@ def assign(screen, net, observations):
             qualification=LIMIT, locator=f'Supplementary Tables 2, 3 and 4, row {row["row"]} ({name}).'))
         x["results"].append(dict(observation=oid, direction="Threshold met" if count else "Below threshold"))
         x["links"].append(dict(source=key, target=sample, fit="Input varied", observations=[oid], scope=scope))
+        if key in CELL_EXAMPLES:
+            check(sample == CELL_EXAMPLES[key] and match["strong"], f"changed RNA example for {key}")
+            observations[-1]["terms"].append("fn.receive-signal")
+            x["links"].append(dict(source=sample, target="fn.receive-signal", fit="Response measured",
+                                   observations=[oid], scope=f"{name} versus PBS. {scope} "
+                                   "This mixed culture cannot separate direct and indirect responses."))
         for r in examples[key]:
             marker, t, cell = r["result"], r["target"], r["cell"]
             gene = targets[t]

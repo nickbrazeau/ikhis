@@ -5,14 +5,14 @@ For the remaining links we minimize distance, turns, crossings and shared ink.
 This layout never changes the identity or meaning of a relationship.
 """
 from bisect import bisect_left, bisect_right
-from collections import defaultdict
+from collections import Counter, defaultdict
 from functools import lru_cache
 from heapq import heappop, heappush
 from math import hypot
 
-COLUMNS, MAX_ROWS = 6, 7
+COLUMNS, MAX_ROWS = 6, 9
 # Leave space for labeled local links and a vertical route on either side.
-DX, DY = 330, 166
+DX, DY = 426, 214
 # A half-region offset for the short row must preserve the routing lattice.
 W, H = (COLUMNS+2) * DX, MAX_ROWS * DY + 306
 REGION_ROWS = (5, 5, 4)
@@ -20,8 +20,10 @@ WIDTH, HEIGHT = max(REGION_ROWS) * W, len(REGION_ROWS) * H
 LEFT, TOP = 3 * DX // 2, 272
 HALF_W, HALF_H = 79, 28
 HORIZONTAL, VERTICAL = 1, 2
-# Keep ports apart from the diagonal links that enter at ±56.
-VERTICAL_PORTS = (0, 21, -21, 42, -42)
+# Diagonal links enter at x ±66. Reserve the outermost north/south ports
+# on that same pitch so the arrowheads still have separate landing points.
+VERTICAL_PORTS = (0, 13, -13, 26, -26, 39, -39, 52, -52, 65, -65)
+SIDE_PORTS = (0, 12, -12, 24, -24)
 
 
 def left(region):
@@ -79,13 +81,42 @@ def between(values, low, high):
     return values[bisect_left(values, low):bisect_right(values, high)]
 
 
+class Obstructions:
+    """Index labels and line segments by their grid cells for local collision tests."""
+
+    def __init__(self):
+        self.bins = defaultdict(dict)
+
+    @staticmethod
+    def cells(box, margin=0):
+        x, y, r, b = box
+        for i in range(int((x-margin)//DX), int((r+margin)//DX)+1):
+            for j in range(int((y-margin)//DY), int((b+margin)//DY)+1):
+                yield i, j
+
+    def place(self, key, box, value):
+        for cell in self.cells(box):
+            self.bins[cell][key] = value
+
+    def remove(self, key, box):
+        for cell in self.cells(box):
+            del self.bins[cell][key]
+
+    def near(self, box):
+        matches = {}
+        for cell in self.cells(box, 3):
+            matches.update(self.bins[cell])
+        return matches.values()
+
+
 class Router:
-    def __init__(self, centers, headers):
+    def __init__(self, centers, headers, busy):
         self.centers = centers
+        self.busy = busy
         self.plates = [rectangle(p, HALF_W+2, HALF_H+1) for p in centers.values()] + headers
-        self.captions = []
-        self.tracks = []
-        self.occupied = {}
+        self.labels = Obstructions()
+        self.tracks = Obstructions()
+        self.occupied = set()
         self.ink = defaultdict(int)
         self.ports = set()
         self.used_steps = set()
@@ -94,27 +125,30 @@ class Router:
         # Continue the same pitch through the wider gutters. A separate grid
         # there would cross arrowheads in the staggered bottom row.
         self.xs = sorted({x+offset for x in range(DX//2, WIDTH, DX)
-                          for offset in (-165, -153, -141, -129, -117, -104, -94, *VERTICAL_PORTS,
-                                         94, 104, 117, 129, 141, 153, 165)
-                          if 0 < x+offset < WIDTH})
+                          for offset in (-213, -201, -189, -177, -165, -153, -141, -129, -117, -104, -94, *VERTICAL_PORTS[:5],
+                                         94, 104, 117, 129, 141, 153, 165, 177, 189, 201, 213)
+                          if 0 < x+offset < WIDTH}
+                         | {x+i for x, y in busy for i in VERTICAL_PORTS})
         self.ys = sorted({y+offset for x, y in centers.values()
-                          for offset in (-120, -108, -96, -83, -70, -58, -46, -15, 0, 15,
-                                         46, 58, 70, 83, 96, 108, 120)}
+                          for offset in (-168, -156, -144, -132, -120, -107, -94, -82, -70, -58, -46, *SIDE_PORTS[:3],
+                                         46, 58, 70, 82, 94, 107, 120, 132, 144, 156, 168)}
+                         | {y+i for x, y in busy for i in SIDE_PORTS}
                          | {m*H+i for m in range(len(REGION_ROWS)+1) for i in range(-72, 31, 12)
                             if 0 < m*H+i < HEIGHT})
         for rect in self.plates:
-            self.reserve(rect, 0)
+            self.reserve(rect)
+            self.labels.place(rect, rect, (rect, 3))
 
-    def reserve(self, rect, weight):
+    def reserve(self, rect):
         x, y, right, bottom = rect
         for u in between(self.xs, x-4, right+4):
             for v in between(self.ys, y-4, bottom+4):
-                if not weight or (u, v) not in self.occupied:
-                    self.occupied[u, v] = weight
+                self.occupied.add((u, v))
 
-    def mark(self, points):
-        for (u, v), (x, y) in zip(points, points[1:]):
-            self.tracks.append(((u, v), (x, y)))
+    def mark(self, key, points):
+        for i, ((u, v), (x, y)) in enumerate(zip(points, points[1:])):
+            rect = min(x, u), min(y, v), max(x, u), max(y, v)
+            self.tracks.place((key, i), rect, (key, (u, v), (x, y)))
             # Reserve segments in both directions. Two lines can cross at a
             # bend, but sharing even one lattice step obscures their identity.
             if x == u or y == v:
@@ -135,20 +169,21 @@ class Router:
         self.steps = {}
         for i, x in enumerate(self.xs):
             for j, y in enumerate(self.ys):
-                if self.occupied.get((x, y)) == 0:
+                if (x, y) in self.occupied:
                     continue
                 candidates = ((u, y, HORIZONTAL, abs(u-x)) for u in self.xs[max(0, i-1):i+2] if u != x)
                 moves = list(candidates) + [(x, v, VERTICAL, abs(v-y))
                                              for v in self.ys[max(0, j-1):j+2] if v != y]
                 self.steps[x, y] = [((u, v), k, d) for u, v, k, d in moves
-                                    if self.occupied.get((u, v)) != 0]
+                                    if (u, v) not in self.occupied]
 
     def approaches(self, point):
         x, y = point
+        busy = point in self.busy
         for sign in (1, -1):
-            for off in (0, 15, -15):
+            for off in SIDE_PORTS if busy else SIDE_PORTS[:3]:
                 yield ((x+94*sign, y+off), HORIZONTAL), (x+83*sign, y+off)
-            for off in VERTICAL_PORTS:
+            for off in VERTICAL_PORTS if busy else VERTICAL_PORTS[:5]:
                 # The short run into a north/south port crosses one grid step.
                 # It is outside the search loop, so check it at both ends here.
                 if ((x+off, y+58*sign), (x+off, y+46*sign)) in self.used_steps:
@@ -158,25 +193,26 @@ class Router:
     def route(self, a, b):
         to = dict(self.approaches(b))
         start = dict(self.approaches(a))
-        costs, prev, queue = {}, {}, []
+        costs, prev, queue, settled = {}, {}, [], set()
         tx, ty = b
 
         def push(k, parent, cost):
-            if cost >= costs.get(k, float("inf")):
+            if cost >= costs.get(k, float("inf")) or k in settled:
                 return
             (x, y), axis = k
             costs[k], prev[k] = cost, parent
-            # Lower bound on the remaining distance to any port.
+            # A weighted Manhattan heuristic favors a short route through
+            # the gutters. Geometry and port constraints remain mandatory.
             remain = max(0, abs(tx-x)-94) + max(0, abs(ty-y)-58)
-            heappush(queue, (cost+remain, cost, k))
+            heappush(queue, (cost+1.6*remain, cost, k))
 
         def penalty(point, axis):
             ink = self.ink.get(point, 0)
-            return self.occupied.get(point, 0) + (1350 if ink & axis else 48 if ink else 0)
+            return 25 if ink & axis else 12 if ink else 0
 
         for k, port in start.items():
             point, axis = k
-            if point in self.steps and port not in self.ports:
+            if point in self.steps and point not in self.occupied and port not in self.ports:
                 push(k, None, penalty(point, axis))
         best = float("inf")
         end = None
@@ -186,6 +222,7 @@ class Router:
                 break
             if cost > costs[k]:
                 continue
+            settled.add(k)
             (x, y), axis = k
             for terminal_axis in (HORIZONTAL, VERTICAL):
                 port = to.get(((x, y), terminal_axis))
@@ -194,7 +231,7 @@ class Router:
                     if value < best:
                         best, end = value, (k, port)
             for point, direction, d in self.steps[x, y]:
-                if (k[0], point) in self.used_steps:
+                if point in self.occupied or (k[0], point) in self.used_steps:
                     continue
                 step = d + (52 if direction != axis else 0) + penalty(point, direction)
                 push((point, direction), k, cost + step)
@@ -211,7 +248,7 @@ class Router:
         self.ports.update((points[0], points[-1]))
         return points
 
-    def label(self, points, width, *, reflow=False):
+    def label(self, key, points, width, *, reflow=False):
         """Reserve a horizontal name, avoiding all node labels and earlier verbs."""
         options = []
         w = width + 11
@@ -231,7 +268,7 @@ class Router:
                              for sign in (1, -1))
             for f in fractions:
                 x, y = round(a[0]+dx*f), round(a[1]+dy*f)
-                if not .49 <= f <= .51 and length*min(f, 1-f) < room*.50 + 10:
+                if not .49 <= f <= .51 and length*min(f, 1-f) < (12 if reflow else room*.50 + 10):
                     continue
                 score = base + abs(f-.5)*45
                 for sx, sy, move in ([(0, -13, 0), (0, 14, 3), (0, 0, 12)] if horiz else
@@ -240,63 +277,69 @@ class Router:
                     rect = rectangle(c, w/2, 10)
                     if rect[0] < 5 or rect[1] < 5 or rect[2] > WIDTH-5 or rect[3] > HEIGHT-5:
                         continue
-                    if any(overlap(rect, r, 3) for r in self.plates):
-                        continue
-                    if any(overlap(rect, r, 2) for r in self.captions):
+                    if any(overlap(rect, r, space) for r, space in self.labels.near(rect)):
                         continue
                     # Avoid covering the end of a shaft or the elbow of a different line.
-                    cuts = 0
-                    for u, v in self.tracks:
-                        left, right = sorted((u[0], v[0]))
-                        top, bottom = sorted((u[1], v[1]))
-                        if overlap(rect, (left, top, right, bottom), 1) and cuts_box(u, v, rect):
-                            cuts += 1
+                    cuts = sum(1 for other, u, v in self.tracks.near(rect)
+                               if other != key and cuts_box(u, v, rect))
                     options.append((cuts, score + move, c, rect))
                     if (reflow and not cuts) or options[-1][:2] == (0, 0):
-                        return self.place(c, rect)
+                        return self.place(key, c, rect)
         if not options:
             raise ValueError(f"No room for a label of width {width} on {points}")
-        return self.place(*min(options)[2:])
+        return self.place(key, *min(options)[2:])
 
-    def place(self, center, rect):
-        self.reserve(rect, 9000)
-        self.captions.append(rect)
+    def place(self, key, center, rect):
+        self.reserve(rect)
+        self.labels.place(key, rect, (rect, 2))
         return center
 
 
 @lru_cache(maxsize=4)
 def layout(coordinates, headers, pairs):
     centers = dict(coordinates)
-    router = Router(centers, list(headers))
+    degree = Counter(k for key, _ in pairs for k in key)
+    router = Router(centers, list(headers), {centers[k] for k, n in degree.items() if n >= 8})
+    for k, n in degree.items():
+        if n >= 16:
+            rect = rectangle(centers[k], 117, 76)
+            router.labels.place(k, rect, (rect, 3))
     routes = {}
     indirect = []
+    diagonals = set()
     for key, width in pairs:
         a, b = [centers[k] for k in key]
         dx, dy = abs(b[0]-a[0]), abs(b[1]-a[1])
-        if dx <= DX and dy <= DY:
+        midpoint = (a[0]+b[0], a[1]+b[1])
+        if dx <= DX and dy <= DY and midpoint not in diagonals:
             path = [inset(a, b), inset(b, a)]
             router.ports.update(path)
-            routes[key] = path, router.label(path, width)
-            router.mark(path)
+            if dx and dy:
+                diagonals.add(midpoint)
+                # A diagonal lands one pixel from the last vertical port.
+                for (x, y), (u, v) in zip((a, b), path):
+                    router.ports.add((x+(65 if u > x else -65), v))
+            routes[key] = path, router.label(key, path, width)
+            router.mark(key, path)
         else:
-            indirect.append((dx+dy, key, width))
+            # Give busy nodes early access to a port, but leave local
+            # comparisons room for labels before long cross-region tracks.
+            hub = max(degree[k] for k in key) >= 20
+            indirect.append(((dx+dy) * (1 if hub else 3), key, width))
     router.build()
     for _, key, width in sorted(indirect):
         a, b = [centers[k] for k in key]
         points = router.route(a, b)
-        routes[key] = points, router.label(points, width)
-        router.mark(points)
+        routes[key] = points, router.label(key, points, width)
+        router.mark(key, points)
     # A later long route can cross a previously chosen caption. Reposition
     # that caption after every track is fixed, without moving its endpoints.
-    all_tracks = [(k, a, b) for k, (p, _) in routes.items() for a, b in zip(p, p[1:])]
     widths = dict(pairs)
-    for i, (key, (points, center)) in enumerate(routes.items()):
-        rect = router.captions[i]
-        if any(k != key and cuts_box(a, b, rect) for k, a, b in all_tracks):
-            router.tracks = [(a, b) for k, a, b in all_tracks if k != key]
-            router.captions[i] = (0, 0, 0, 0)
-            routes[key] = points, router.label(points, widths[key], reflow=True)
-            router.captions[i] = router.captions.pop()
+    for key, (points, center) in routes.items():
+        rect = rectangle(center, (widths[key]+11)/2, 10)
+        if any(k != key and cuts_box(a, b, rect) for k, a, b in router.tracks.near(rect)):
+            router.labels.remove(key, rect)
+            routes[key] = points, router.label(key, points, widths[key], reflow=True)
     return routes
 
 

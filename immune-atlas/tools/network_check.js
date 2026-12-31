@@ -4,9 +4,11 @@ async function checkNetwork(){
   const all=(s)=>[...main.querySelectorAll(s)], edgeId=e=>e.source+"~"+e.target;
   const sizeChecks=new Set(), links=new Set(), errors=[];
   const check=(value,why)=>{ if(!value)throw new Error(why); };
+  const same=(values,expected,label)=>check(values.length===expected.length &&
+    values.every(v=>expected.includes(v)) && unique(values).length===values.length,"wrong "+label);
   const keys=new Set();
   function checkSize(k){
-    for(const s of ["#map-shell",".map-top",".map-tools","#map-reading",".map-panel-bar",".map-zoom","#map-files"]){
+    for(const s of ["#map-shell",".map-top",".map-tools","#map-reading",".map-panel-bar",".map-zoom","#map-files","#cells-screen",".cell-scroll"]){
       const a=by(s);
       if(a && a.clientWidth && a.scrollWidth>a.clientWidth+2 && !sizeChecks.has(s)){
         sizeChecks.add(s);errors.push(k+" has "+s+" overflow "+a.scrollWidth+"/"+a.clientWidth);
@@ -57,7 +59,86 @@ async function checkNetwork(){
     ["IgA","mol.iga"],["γδ T cell","cell.gd"],["PMID 16421365","s/16421365"],
     ["C3a and C5a","fn.activate-complement~fn.trigger-inflammation"],["IFN-β","mol.ifnb"],
     ["RANTES","mol.ccl5"],["IL-17E","mol.il25"],["CSF2","mol.csf2"],["IFNL3","mol.ifnl3"],
-    ["Cytokine Dictionary","cytokines"]])search(s,k);
+    ["Cytokine Dictionary","cytokines"],["Cell guide","cells"]])search(s,k);
+  jump("cells");
+  const directory=data.cell_index;
+  const cellKeys=Object.keys(directory).filter(k=>k.startsWith("cell."));
+  check(all(".cell-row").length===cellKeys.length && all(".cell-links a").length===227,"incomplete cell directory");
+  for(const key of cellKeys){
+    const row=by('.cell-row[data-key="'+key+'"]');
+    check(row.querySelector(".cell-name").textContent.includes(T.get(key).label),"wrong name "+key);
+    same([...row.querySelectorAll(".cell-links a")].map(a=>new URLSearchParams(a.hash.split("?")[1]).get("pick")),
+      directory[key].pairs.map(p=>p.split("~").find(t=>t!==key)),"guide links "+key);
+  }
+  // Visit both endpoints. A cell and a function may feature different results
+  // for the same pair, but following a link must preserve the starting example.
+  const evidenceByPair=new Map();
+  for(const x of net.experiments)for(const b of x.links){
+    if(b.fit==="Related readout")continue;
+    if(!evidenceByPair.has(edgeId(b)))evidenceByPair.set(edgeId(b),new Set());
+    for(const id of b.observations)evidenceByPair.get(edgeId(b)).add(id);
+  }
+  function checkProfile(key,pair,via,expected){
+    const path="cells?pick="+key+(via?"&via="+via:"");
+    jump(path);
+    const id=by(".cell-result a.map-line")?.hash.split("/").pop(), result=O.get(id);
+    const details=by(".cell-sample")?.textContent, copy=by("#map-copy");
+    check(by(".cell-row[aria-current]")?.dataset.key===key && by(".cell-on-map")?.hash==="#network/"+pair,
+      "guide lost its selected concept or direction "+path);
+    check(evidenceByPair.get(pair)?.has(id) && (!expected||id===expected) && result?.arm==="HOST" &&
+      details?.includes(result.denominator) && details.includes(result.window) &&
+      by('.cell-paper[href="#network/s/'+result.source+'"]'),"guide lost the measurement or source "+path);
+    check(copy.scrollWidth<=copy.clientWidth+2,"guide profile overflow "+path);
+  }
+  let followed=0;
+  for(const [key,row] of Object.entries(directory)){
+    checkProfile(key,row.pair,"",row.observation);
+    for(const pair of row.pairs){
+      const other=pair.split("~").find(k=>k!==key);
+      checkProfile(other,pair,key,row.pair===pair?row.observation:"");
+      followed++;
+    }
+    if(followed%13<3)await new Promise(resolve=>setTimeout(resolve,0));
+  }
+  check(followed===454,"wrong number of reciprocal cell and function links");
+  jump("cells?filter=RNA+screen+only");
+  same(all(".cell-row").map(r=>r.dataset.key),["cell.nkt","cell.mono16"],"screen only");
+  jump("cells?q=MAIT");
+  check(by('.cell-row[data-key="cell.mait"]'),"cell alias search failed");
+  jump("cells?view=functions&filter=No+measured+cell+link");
+  check(all(".cell-row").length===13&&by('.cell-row[data-key="fn.regain"]')&&!by(".cell-links a"),"ungrounded cell assignment");
+  jump("cells?pick=cell.microglia");
+  check(by('#map-copy a[href="#network/o/myelin-amount"]')&&
+    by('#map-copy a[href="#network/cell.microglia~fn.engulf"]'),"missing microglia measurement");
+  jump("cells?pick=fn.engulf&via=cell.microglia");
+  check(by('#map-copy a[href="#network/o/myelin-amount"]')&&
+    by('#map-copy a[href="#network/experiment/'+directory["cell.microglia"].experiment+'"]'),"reverse link changed assay");
+  // These two profiles highlight different observations on the same link.
+  jump("cells?pick=cell.pre-b&via=fn.b-development");
+  check(by('.cell-result a[href="#network/o/late-precursor-count"]'),"reverse route lost the precursor comparison");
+  const lateB=O.get("late-precursor-count"), sample=by(".cell-sample").textContent;
+  check(sample.includes(lateB.window)&&sample.includes(lateB.denominator),"missing timing or denominator");
+  const followCell=selector=>jump(by(selector).hash.slice("#network/".length));
+  followCell('#map-copy a[href*="pick=fn.b-development&via=cell.pre-b&result=late-precursor-count"]');
+  check(by('.cell-result a[href="#network/o/late-precursor-count"]'),"round trip lost the precursor comparison");
+  jump("cells?pick=cell.tuft");
+  followCell(".cell-alternate");
+  check(by('.cell-result a[href="#network/o/tuft-single"]'),"missing null comparison on tuft cell link");
+  followCell('#map-copy a[href*="pick=fn.epithelial-fates&via=cell.tuft&result=tuft-single"]');
+  check(by('.cell-result a[href="#network/o/tuft-single"]'),"lost alternate on a reverse link");
+  jump("cells?pick=cell.tuft&via=fn.epithelial-fates&result=mono-specks");
+  check(by('.cell-result a[href="#network/o/tuft-combined"]')&&!by('.cell-result a[href="#network/o/mono-specks"]'),
+    "a result from another link was displayed");
+  jump("cells?pick=fn.receive-signal&via=cell.mono16");
+  check(by(".cell-caution").textContent.includes("RNA screen only"),"RNA limitation was lost on reverse link");
+  jump("cells?pick=cell.nkt");
+  check(by(".cell-caution").textContent.includes("RNA screen only"),"unspecified NKT mechanism");
+  jump("cells?pick=fn.regain");
+  check(by(".cell-caution").textContent.includes("No measured cell link"),"whole person attribution");
+  jump("cells?q=%3Cscript%3Ezzy");
+  check(!by(".cell-row")&&!by("#cells-screen script"),"unsafe cell search");
+  jump("cell.mait");
+  check(by('#map-panel a[href="#network/cells?pick=cell.mait"]'),"missing cell guide shortcut");
   jump("cytokines");
   check(all(".cy-grid tbody .cy-dot").length===1080 && all(".cy-grid tbody .hit").length===349,
     "cytokine matrix has missing or misclassified pairs");
@@ -180,8 +261,6 @@ async function checkNetwork(){
     }
     check(!immuneMap.valid(key+"/"+p.points.length),"accepted a missing step");
   }
-  const same=(values,expected,label)=>check(values.length===expected.length &&
-    values.every(v=>expected.includes(v)) && unique(values).length===values.length,"wrong "+label);
   const marked=bindings=>{
     const expected=unique(bindings.filter(b=>b.fit!=="Related readout").map(edgeId));
     same(all(".m-edge.lit").map(a=>a.dataset.link),expected,"highlighted evidence");
@@ -212,8 +291,8 @@ async function checkNetwork(){
   }
   verifyList("?unclear=1",tests.filter(x=>x.results.some(nullResult)),
     (b,x)=>x.results.some(r=>nullResult(r)&&b.observations.includes(r.observation)));
-  const reviewed=data.experimental_review.links;
-  for(const [filter,expected] of [["arrows",257],["inputs",113],["responses",141],["other",3],
+  const reviewed={...data.experimental_review.links,...data.experimental_review.introduced};
+  for(const [filter,expected] of [["arrows",279],["added",22],["inputs",127],["responses",149],["other",3],
                                   ["unmapped",67],["related",42],["steps",7],["limited",2]]){
     const role=filter==="inputs"?"Input varied":filter==="responses"?"Response measured":"";
     const current=(b,x)=>{
@@ -224,6 +303,7 @@ async function checkNetwork(){
       const key=edgeId(e), r=reviewed[key];
       if(filter==="steps")return stepNames(e).length&&!r.was.startsWith("controlled");
       if(e.kind!=="action"&&e.kind!=="restraint")return false;
+      if(filter==="added")return !!r.edition;
       if(role)return control(bindings.filter(({b})=>edgeId(b)===key))===role;
       if(filter==="other")return !control(bindings.filter(({b})=>edgeId(b)===key));
       if(filter==="limited"){
@@ -425,7 +505,8 @@ async function checkNetwork(){
   for(const row of relations){
     const here=bindings.filter(({b})=>b.source===row.source_id&&b.target===row.target_id);
     const history=reviewed[row.source_id+"~"+row.target_id];
-    check(row.baseline_edition===(history?data.experimental_review.edition:"")&&
+    check(row.baseline_edition===(history?.was?data.experimental_review.edition:"")&&
+      row.introduced_in===(history?.edition||"")&&
       row.baseline_evidence===(history?.was||"")&&row.current_evidence===(history?.now||"")&&
       row.measured_access===(history?.access.join(" | ")||"")&&row.current_access===(history?.current_access.join(" | ")||"")&&
       row.example_experiment===(history?.example||"")&&row.open_question===(history?.open_question||""),
@@ -454,7 +535,7 @@ async function checkNetwork(){
   route("#functions");check(!document.body.classList.contains("map-open"),"reader did not remount");
   jump("");
   check(!errors.length,errors.join(" / "));
-  return keys.size+" network views, "+links.size+" links, "+tests.length+" experiments and "+associations.length+" exported matches, search and keyboard";
+  return keys.size+" network views, "+links.size+" links, "+followed+" cell guide routes, "+tests.length+" experiments and "+associations.length+" exported matches, search and keyboard";
 }
 
 (async()=>{

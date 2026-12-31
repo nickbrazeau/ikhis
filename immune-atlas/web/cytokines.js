@@ -260,7 +260,7 @@ const cytokineView=(()=>{
     }
     const title=!picked?"":rnaMode?label(picked.stimulus)+" → "+label(picked.target)+" RNA":label(s.signal);
     const body=!picked?"":gridMode?profile(s,picked):rnaMode?readout(picked):indexEntry(picked);
-    return {title,body,kind:tabNames[s.view],cyState:s,cyControl:!!field,reveal};
+    return {title,body,kind:tabNames[s.view],cyState:s,field,focus:container,reveal};
   }
   function bind(box,signal){
     const update=form=>{

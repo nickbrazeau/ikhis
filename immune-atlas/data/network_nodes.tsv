@@ -13,15 +13,15 @@ mol.cd52	F01	0	2	CD52
 fn.rebuild-lymphocytes	F01	1	2	Lymphocyte recovery
 fn.renew-cells	F01	2	2	Cell renewal
 site.thymus	F01	4	2	Thymus
-fn.maintain-repertoire	F01	0	3	Repertoire diversity
-fn.thymic-output	F01	2	3	Thymic output
-cell.thymocyte	F01	3	3	Thymocyte
-site.thymic-cortex	F01	4	3	Thymic cortex
-cell.naive	F01	0	4	Naive T cell
-fn.select-thymus	F01	1	4	Thymic selection
-site.thymic-medulla	F01	2	4	Thymic medulla
-cell.tec	F01	3	4	Thymic epithelium
-mol.aire	F01	4	4	AIRE
+fn.maintain-repertoire	F01	0	4	Repertoire diversity
+fn.thymic-output	F01	2	4	Thymic output
+cell.thymocyte	F01	3	4	Thymocyte
+site.thymic-cortex	F01	4	4	Thymic cortex
+cell.naive	F01	0	5	Naive T cell
+fn.select-thymus	F01	1	5	Thymic selection
+site.thymic-medulla	F01	2	5	Thymic medulla
+cell.tec	F01	3	5	Thymic epithelium
+mol.aire	F01	4	5	AIRE
 site.nasal	F02	0	0	Nasal mucosa
 site.airway	F02	1	0	Respiratory tract
 site.bronchial	F02	2	0	Bronchial lining
@@ -37,16 +37,16 @@ site.skin	F02	1	2	Skin
 cell.epithelium	F02	2	2	Epithelial cell
 cell.goblet	F02	3	2	Goblet cell
 fn.local-antibody	F02	4	2	Mucosal antibody
-site.epidermis	F02	0	3	Epidermis
-cell.keratinocyte	F02	1	3	Keratinocyte
-site.intestine	F02	2	3	Gut mucosa
-site.crypt	F02	3	3	Intestinal crypt
-cell.paneth	F02	4	3	Paneth cell
-fn.maintain-skin-barrier	F02	0	4	Skin barrier
-mol.flg	F02	1	4	Filaggrin
-fn.maintain-intestinal-barrier	F02	2	4	Gut barrier
-site.enterocyte	F02	3	4	Absorptive lining
-site.jejunum	F02	4	4	Jejunum
+site.epidermis	F02	0	4	Epidermis
+cell.keratinocyte	F02	1	4	Keratinocyte
+site.intestine	F02	2	4	Gut mucosa
+site.crypt	F02	3	4	Intestinal crypt
+cell.paneth	F02	4	4	Paneth cell
+fn.maintain-skin-barrier	F02	0	5	Skin barrier
+mol.flg	F02	1	5	Filaggrin
+fn.maintain-intestinal-barrier	F02	2	5	Gut barrier
+site.enterocyte	F02	3	5	Absorptive lining
+site.jejunum	F02	4	5	Jejunum
 mol.ige	F03	1	0	IgE
 mol.fcer1	F03	2	0	FcεRI
 cell.basophil	F03	3	0	Basophil
@@ -61,38 +61,38 @@ fn.sense-microbial	F03	1	2	Microbial sensing
 fn.distinguish-repeated	F03	2	2	Repeat response
 cell.pdc	F03	3	2	Plasmacytoid DC
 mol.bdca2	F03	4	2	BDCA2
-mol.hmgb1	F03	0	3	HMGB1
-fn.sense-injury	F03	1	3	Injury sensing
-fn.trigger-inflammation	F03	2	3	Inflammation
-mol.crp	F14	3	0	CRP
-mol.pct	F14	4	0	Procalcitonin
-mol.urate	F03	0	4	Urate
-mol.inflammasome	F03	1	4	Inflammasome
-mol.il1b	F03	2	4	IL-1β
-mol.il1	F03	3	4	IL-1
-mol.il1ra	F03	4	4	IL-1Ra
-mol.ifna	F13	2	1	IFN-α
-fn.respond-to-type-i-interferon	F13	1	2	Type I IFN response
-mol.ifnb	F13	2	2	IFN-β
+mol.hmgb1	F03	0	4	HMGB1
+fn.sense-injury	F03	1	4	Injury sensing
+fn.trigger-inflammation	F03	2	4	Inflammation
+mol.crp	F14	3	1	CRP
+mol.pct	F14	4	1	Procalcitonin
+mol.urate	F03	0	5	Urate
+mol.inflammasome	F03	1	5	Inflammasome
+mol.il1b	F03	2	5	IL-1β
+mol.il1	F03	3	5	IL-1
+mol.il1ra	F03	4	5	IL-1Ra
+mol.ifna	F13	2	2	IFN-α
+fn.respond-to-type-i-interferon	F13	1	3	Type I IFN response
+mol.ifnb	F13	2	3	IFN-β
 fn.circulate	F04	1	0	Circulation
-fn.release-mediators	F13	1	3	Mediator release
-mol.ifng	F13	4	2	IFN-γ
-mol.cxcl9	F13	3	3	CXCL9
-mol.cxcl10	F13	4	3	CXCL10
-mol.chemokine	F13	4	4	Chemokine
-mol.il6	F13	0	5	IL-6
-mol.tnf	F13	2	4	TNF
+fn.release-mediators	F13	1	4	Mediator release
+mol.ifng	F13	4	3	IFN-γ
+mol.cxcl9	F13	3	4	CXCL9
+mol.cxcl10	F13	4	4	CXCL10
+mol.chemokine	F13	4	5	Chemokine
+mol.il6	F13	0	6	IL-6
+mol.tnf	F13	2	5	TNF
 mol.icam1	F04	2	1	ICAM-1
 fn.recruit-cells-into-tissue	F04	3	1	Recruitment
 fn.respond-chemokine	F04	4	1	Chemokine response
-site.tendon-sheath	F04	0	3	Tendon sheath
-site.synovium	F04	1	3	Synovium
+site.tendon-sheath	F04	0	4	Tendon sheath
+site.synovium	F04	1	4	Synovium
 mol.integrin	F04	2	2	Integrin
 mol.cd11a	F04	1	2	CD11a
 mol.cd18	F04	3	2	CD18
-mol.ox40l	F04	4	3	OX40 ligand
-fn.organize-contact	F04	3	3	Cell contact
-cell.stromal	F04	2	3	Stromal cell
+mol.ox40l	F04	4	4	OX40 ligand
+fn.organize-contact	F04	3	4	Cell contact
+cell.stromal	F04	2	4	Stromal cell
 site.lymphatic	F04	3	0	Lymphatic vessel
 cell.langerhans	F05	0	0	Langerhans cell
 cell.dc	F05	1	0	Dendritic cell
@@ -107,15 +107,15 @@ fn.cross-present	F05	0	2	Cross-presentation
 fn.process	F05	1	2	Antigen processing
 fn.display	F05	2	2	Peptide display
 fn.prime	F05	4	2	T-cell priming
-mol.mhci	F05	0	3	MHC class I
-mol.tcr	F05	1	3	T-cell receptor
-mol.mhcii	F05	2	3	MHC class II
-mol.cd4	F05	3	3	CD4 coreceptor
-cell.cd4	F05	4	3	CD4 T cell
-site.prostate	F05	0	4	Prostate
-cell.t	F05	1	4	T cell
-mol.hladr	F05	2	4	HLA-DR
-mol.hladq	F05	3	4	HLA-DQ
+mol.mhci	F05	0	4	MHC class I
+mol.tcr	F05	1	4	T-cell receptor
+mol.mhcii	F05	2	4	MHC class II
+mol.cd4	F05	3	4	CD4 coreceptor
+cell.cd4	F05	4	4	CD4 T cell
+site.prostate	F05	0	5	Prostate
+cell.t	F05	1	5	T cell
+mol.hladr	F05	2	5	HLA-DR
+mol.hladq	F05	3	5	HLA-DQ
 fn.expand	F06	1	0	Clonal expansion
 fn.select-clones	F06	2	0	Clonal selection
 fn.differentiate	F06	3	0	Differentiation
@@ -129,116 +129,116 @@ mol.cd19	F06	1	2	CD19
 cell.fdc	F06	2	2	Follicular DC
 site.gc	F06	3	2	Germinal center
 site.tonsil	F06	4	2	Tonsil
-cell.mzb	F06	1	3	Marginal zone B cell
-cell.tfh	F06	3	3	Follicular helper T cell
-cell.ctfh	F06	4	3	Circulating Tfh-like cell
-mol.cd40l	F06	1	4	CD40 ligand
-mol.il21	F06	2	4	IL-21
-mol.icos	F06	3	4	ICOS
-site.liver	F14	0	0	Liver
-cell.kupffer	F07	1	0	Kupffer cell
-fn.complex-disposal	F07	2	0	Complex clearance
-cell.red	F07	3	0	Red blood cell
-site.red-pulp	F07	0	1	Red pulp
-fn.filter	F07	1	1	Blood filtration
-site.spleen	F07	2	1	Spleen
-site.splenic-marginal	F07	3	1	Marginal zone
-mol.complement	F07	4	1	Complement
-cell.phagocyte	F07	0	2	Phagocyte
-fn.engulf	F07	1	2	Engulfment
-fn.coat	F07	2	2	Opsonization
-fn.activate-complement	F07	3	2	Complement activation
-mol.c1q	F07	4	2	C1q
-fn.after-uptake	F07	0	3	Cargo processing
-mol.oxidase	F07	1	3	NADPH oxidase
-mol.c3	F07	2	3	C3
-mol.c4	F07	3	3	C4
-mol.c1s	F07	4	3	C1s
-mol.terminal	F07	0	4	Terminal complex
-fn.terminal-complement	F07	1	4	Terminal pathway
-mol.c5	F07	2	4	C5
-mol.cfb	F07	3	4	Factor B
-mol.cfd	F07	4	4	Factor D
-cell.melanocyte	F08	0	0	Melanocyte
-cell.cd8	F08	2	0	CD8 T cell
-fn.monitor-cellular	F08	0	1	Cell surveillance
-fn.recognize-cell	F08	1	1	Cell recognition
-cell.ctl	F08	2	1	Cytotoxic T cell
-cell.cart	F08	3	1	CAR T cell
-fn.kill-cell	F08	0	2	Target cell killing
-mol.perforin	F08	1	2	Perforin
-fn.release-granule	F08	2	2	Degranulation
-mol.cd107	F08	3	2	CD107a
-fn.antibody-cell	F08	4	2	Fc recruitment
-mol.cd56	F08	1	3	CD56
-cell.nk	F08	2	3	NK cell
-mol.cd16	F08	3	3	CD16
-mol.slamf7	F08	4	3	SLAMF7
-site.decidua	F08	1	4	Decidua
-cell.dnk	F08	2	4	Decidual NK cell
-mol.nkg2c	F08	3	4	NKG2C
-cell.carnk	F08	4	4	CAR NK cell
-fn.supplement	F09	0	0	Passive supply
-fn.produce-and-deploy-antibodies	F09	1	0	Antibody production
-fn.switch-class	F06	2	5	Class switching
-mol.aid	F09	3	0	AID
-cell.plasmablast	F09	4	0	Plasmablast
-fn.neutralize	F09	0	1	Neutralization
-fn.bind	F09	1	1	Antigen binding
-mol.antibody	F09	2	1	Antibody
-fn.secrete	F09	3	1	Antibody secretion
-cell.plasma	F09	4	1	Plasma cell
-mol.fcg	F09	0	2	Fcγ receptor
-mol.fc	F09	1	2	Fc region
-mol.igg	F09	2	2	IgG
-mol.igm	F09	3	2	IgM
-mol.cd38	F09	4	2	CD38
-mol.igg4	F09	0	3	IgG4
-fn.transfer	F09	2	3	Maternal transfer
-mol.iga	F09	3	3	IgA
-mol.igd	F09	4	3	IgD
-site.cord	F09	1	4	Cord blood
-site.placenta	F09	2	4	Placenta
-site.milk	F09	3	4	Human milk
-fn.memory-breadth	F10	0	0	Memory breadth
-fn.recall-antigen	F10	1	0	Antigen recall
-cell.memory-b	F10	2	0	Memory B cell
-fn.recall-b	F10	3	0	B-cell recall
-cell.llpc	F10	4	0	Long-lived plasma cell
-fn.recall-t	F10	1	1	T-cell recall
-fn.persist	F10	3	1	Persistence
-mol.bcl2	F10	4	1	BCL2
-cell.gd	F10	0	2	γδ T cell
-cell.memory-t	F10	1	2	Memory T cell
-cell.tem	F10	2	2	Effector memory T cell
-cell.tcm	F10	3	2	Central memory T cell
-fn.retain-and-organize-cells-at-a-site	F04	2	4	Local retention
-cell.trm	F10	1	3	Resident memory T cell
-fn.tissue-memory	F10	2	3	Local memory
-fn.innate-recall	F10	2	4	Innate memory
-cell.monocyte	F10	3	4	Monocyte
-mol.hepcidin	F14	1	1	Hepcidin
-mol.ferritin	F14	0	1	Ferritin
-mol.il10	F11	3	0	IL-10
-fn.regulate-intestinal-inflammation	F11	4	0	Gut regulation
-mol.c1inh	F11	0	1	C1 inhibitor
-fn.protease-control	F11	1	1	Protease control
-fn.limit-activation	F11	2	1	Inflammation control
-mol.il17	F11	3	1	IL-17A
-site.colon	F11	4	1	Colon
-mol.il2	F11	0	2	IL-2
-mol.foxp3	F11	1	2	FOXP3
-fn.regulatory	F11	2	2	Immune restraint
-mol.il22	F11	3	2	IL-22
-cell.mdsc	F11	4	2	Suppressor myeloid cells
-cell.treg	F11	1	3	Regulatory T cell
-cell.tfr	F11	2	3	Follicular regulatory T cell
-fn.checkpoint	F11	3	3	Checkpoint control
-mol.ctla4	F11	4	3	CTLA-4
-fn.allergen	F11	0	4	Allergen tolerance
-fn.self-tolerance	F11	1	4	Self-tolerance
-mol.autoantibody	F11	2	4	Autoantibody
-mol.pd1	F11	4	4	PD-1
+cell.mzb	F06	1	4	Marginal zone B cell
+cell.tfh	F06	3	4	Follicular helper T cell
+cell.ctfh	F06	4	4	Circulating Tfh-like cell
+mol.cd40l	F06	1	5	CD40 ligand
+mol.il21	F06	2	5	IL-21
+mol.icos	F06	3	5	ICOS
+site.liver	F14	0	1	Liver
+cell.kupffer	F07	1	1	Kupffer cell
+fn.complex-disposal	F07	2	1	Complex clearance
+cell.red	F07	3	1	Red blood cell
+site.red-pulp	F07	0	2	Red pulp
+fn.filter	F07	1	2	Blood filtration
+site.spleen	F07	2	2	Spleen
+site.splenic-marginal	F07	3	2	Marginal zone
+mol.complement	F07	4	2	Complement
+cell.phagocyte	F07	0	3	Phagocyte
+fn.engulf	F07	1	3	Engulfment
+fn.coat	F07	2	3	Opsonization
+fn.activate-complement	F07	3	3	Complement activation
+mol.c1q	F07	4	3	C1q
+fn.after-uptake	F07	0	4	Cargo processing
+mol.oxidase	F07	1	4	NADPH oxidase
+mol.c3	F07	2	4	C3
+mol.c4	F07	3	4	C4
+mol.c1s	F07	4	4	C1s
+mol.terminal	F07	0	5	Terminal complex
+fn.terminal-complement	F07	1	5	Terminal pathway
+mol.c5	F07	2	5	C5
+mol.cfb	F07	3	5	Factor B
+mol.cfd	F07	4	5	Factor D
+cell.melanocyte	F08	0	1	Melanocyte
+cell.cd8	F08	2	1	CD8 T cell
+fn.monitor-cellular	F08	0	2	Cell surveillance
+fn.recognize-cell	F08	1	2	Cell recognition
+cell.ctl	F08	2	2	Cytotoxic T cell
+cell.cart	F08	3	2	CAR T cell
+fn.kill-cell	F08	0	3	Target cell killing
+mol.perforin	F08	1	3	Perforin
+fn.release-granule	F08	2	3	Degranulation
+mol.cd107	F08	3	3	CD107a
+fn.antibody-cell	F08	4	3	Fc recruitment
+mol.cd56	F08	1	4	CD56
+cell.nk	F08	2	4	NK cell
+mol.cd16	F08	3	4	CD16
+mol.slamf7	F08	4	4	SLAMF7
+site.decidua	F08	1	5	Decidua
+cell.dnk	F08	2	5	Decidual NK cell
+mol.nkg2c	F08	3	5	NKG2C
+cell.carnk	F08	4	5	CAR NK cell
+fn.supplement	F09	0	1	Passive supply
+fn.produce-and-deploy-antibodies	F09	1	1	Antibody production
+fn.switch-class	F06	2	7	Class switching
+mol.aid	F09	3	1	AID
+cell.plasmablast	F09	4	1	Plasmablast
+fn.neutralize	F09	0	2	Neutralization
+fn.bind	F09	1	2	Antigen binding
+mol.antibody	F09	2	2	Antibody
+fn.secrete	F09	3	2	Antibody secretion
+cell.plasma	F09	4	2	Plasma cell
+mol.fcg	F09	0	3	Fcγ receptor
+mol.fc	F09	1	3	Fc region
+mol.igg	F09	2	3	IgG
+mol.igm	F09	3	3	IgM
+mol.cd38	F09	4	3	CD38
+mol.igg4	F09	0	4	IgG4
+fn.transfer	F09	2	4	Maternal transfer
+mol.iga	F09	3	4	IgA
+mol.igd	F09	4	4	IgD
+site.cord	F09	1	5	Cord blood
+site.placenta	F09	2	5	Placenta
+site.milk	F09	3	5	Human milk
+fn.memory-breadth	F10	0	1	Memory breadth
+fn.recall-antigen	F10	1	1	Antigen recall
+cell.memory-b	F10	2	1	Memory B cell
+fn.recall-b	F10	3	1	B-cell recall
+cell.llpc	F10	4	1	Long-lived plasma cell
+fn.recall-t	F10	1	2	T-cell recall
+fn.persist	F10	3	2	Persistence
+mol.bcl2	F10	4	2	BCL2
+cell.gd	F10	0	3	γδ T cell
+cell.memory-t	F10	1	3	Memory T cell
+cell.tem	F10	2	3	Effector memory T cell
+cell.tcm	F10	3	3	Central memory T cell
+fn.retain-and-organize-cells-at-a-site	F04	2	5	Local retention
+cell.trm	F10	1	4	Resident memory T cell
+fn.tissue-memory	F10	2	4	Local memory
+fn.innate-recall	F10	2	5	Innate memory
+cell.monocyte	F10	3	5	Monocyte
+mol.hepcidin	F14	1	2	Hepcidin
+mol.ferritin	F14	0	2	Ferritin
+mol.il10	F11	3	1	IL-10
+fn.regulate-intestinal-inflammation	F11	4	1	Gut regulation
+mol.c1inh	F11	0	2	C1 inhibitor
+fn.protease-control	F11	1	2	Protease control
+fn.limit-activation	F11	2	2	Inflammation control
+mol.il17	F11	3	2	IL-17A
+site.colon	F11	4	2	Colon
+mol.il2	F11	0	3	IL-2
+mol.foxp3	F11	1	3	FOXP3
+fn.regulatory	F11	2	3	Immune restraint
+mol.il22	F11	3	3	IL-22
+cell.mdsc	F11	4	3	Suppressor myeloid cells
+cell.treg	F11	1	4	Regulatory T cell
+cell.tfr	F11	2	4	Follicular regulatory T cell
+fn.checkpoint	F11	3	4	Checkpoint control
+mol.ctla4	F11	4	4	CTLA-4
+fn.allergen	F11	0	5	Allergen tolerance
+fn.self-tolerance	F11	1	5	Self-tolerance
+mol.autoantibody	F11	2	5	Autoantibody
+mol.pd1	F11	4	5	PD-1
 site.edge	F12	0	0	Wound edge
 fn.close	F12	1	0	Wound closure
 cell.fibroblast	F12	2	0	Fibroblast
@@ -250,240 +250,326 @@ mol.timp1	F12	2	1	TIMP-1
 fn.restore-organ	F12	4	1	Organ recovery
 site.csf	F12	0	2	Cerebrospinal fluid
 fn.resolve-inflammation	F12	1	2	Resolution
-fn.efferocytosis	F07	0	0	Efferocytosis
+fn.efferocytosis	F07	0	1	Efferocytosis
 fn.limit-damage	F12	3	2	Tissue protection
 fn.regain	F12	4	2	Functional recovery
-mol.hsd1	F12	0	3	11β-HSD1
-cell.macrophage	F12	1	3	Macrophage
-cell.alveolar	F12	2	3	Alveolar macrophage
-fn.disease-tolerance	F12	3	3	Disease tolerance
-mol.fabp2	F12	0	4	I-FABP
-site.alveoli	F12	2	4	Alveolar space
-site.lung	F12	3	4	Lung
-mol.csf3	F01	1	3	G-CSF
+mol.hsd1	F12	0	4	11β-HSD1
+cell.macrophage	F12	1	4	Macrophage
+cell.alveolar	F12	2	4	Alveolar macrophage
+fn.disease-tolerance	F12	3	4	Disease tolerance
+mol.fabp2	F12	0	5	I-FABP
+site.alveoli	F12	2	5	Alveolar space
+site.lung	F12	3	5	Lung
+mol.csf3	F01	1	4	G-CSF
 mol.rara	F01	3	2	RARα
-mol.il13	F13	0	3	IL-13
+mol.il13	F13	0	4	IL-13
 mol.sele	F04	0	1	E-selectin
 cell.endothelium	F04	1	1	Endothelial cell
 mol.cd80	F05	0	1	CD80
-mol.il21r	F06	2	3	IL-21R
+mol.il21r	F06	2	4	IL-21R
 mol.stat3	F06	4	0	STAT3
-mol.cd40	F06	0	4	CD40
-mol.prdm1	F09	1	3	Blimp-1
-mol.cr3	F07	4	0	CR3
-mol.gzmb	F08	3	0	Granzyme B
-mol.cd244	F08	0	3	2B4
-fn.polarize-granules	F08	1	0	Granule orientation
-cell.asc	F09	0	4	Antibody-secreting cell
-mol.sdc1	F09	4	4	CD138
-mol.april	F10	0	1	APRIL
-mol.bcma	F10	0	4	BCMA
-mol.cd27	F10	2	1	CD27
-mol.il2ra	F11	0	3	CD25
-mol.hbegf	F12	1	4	HB-EGF
+mol.cd40	F06	0	5	CD40
+mol.prdm1	F09	1	4	Blimp-1
+mol.cr3	F07	4	1	CR3
+mol.gzmb	F08	3	1	Granzyme B
+mol.cd244	F08	0	4	2B4
+fn.polarize-granules	F08	1	1	Granule orientation
+cell.asc	F09	0	5	Antibody-secreting cell
+mol.sdc1	F09	4	5	CD138
+mol.april	F10	0	2	APRIL
+mol.bcma	F10	0	5	BCMA
+mol.cd27	F10	2	2	CD27
+mol.il2ra	F11	0	4	CD25
+mol.hbegf	F12	1	5	HB-EGF
 mol.tgfb1	F12	3	1	TGF-β1
-mol.humanin	F12	4	4	Humanin
+mol.humanin	F12	4	5	Humanin
 mol.il4	F06	0	0	IL-4
-mol.cd34	F01	2	5	CD34
-mol.thpo	F01	1	5	Thrombopoietin
-mol.il5	F13	1	4	IL-5
-mol.ccl11	F13	3	4	CCL11
-mol.cxcl8	F13	4	5	CXCL8
-site.phagosome	F07	0	5	Phagosome
-cell.gc-b	F06	4	4	GC B cell
-fn.affinity-maturation	F06	0	3	Affinity maturation
-fn.block-ige	F11	3	4	IgE competition
-site.airway-matrix	F12	4	3	Airway matrix
-mol.il31	F13	0	4	IL-31
-mol.nlrp3	F03	1	5	NLRP3
-site.lumen	F02	2	5	Gut lumen
-mol.il6r	F13	1	5	IL-6 receptor α
-fn.receive-signal	F13	2	5	Signal reception
-cell.hepatocyte	F14	1	0	Hepatocyte
-fn.acute-phase	F14	2	0	Acute-phase response
-mol.haptoglobin	F14	3	1	Haptoglobin
-mol.ferroportin	F14	1	2	Ferroportin
-fn.redistribute-iron	F14	2	2	Iron availability
-mol.transferrin	F14	3	2	Transferrin
-fn.incorporate-iron	F14	4	2	Iron incorporation
-mol.pge2	F14	1	3	Prostaglandin E₂
-site.hypothalamus	F14	2	3	Hypothalamus
-fn.fever	F14	3	3	Fever generation
-mol.il32-beta	F13	3	5	IL-32β
-cell.mait	F02	5	6	MAIT cell
-cell.nkt	F08	5	0	NKT cell
-cell.nk-hi	F13	0	6	NK · CD56 high
-cell.nk-low	F08	5	1	NK · CD56 low
-cell.cdc	F05	0	5	Conventional DC
-cell.mono14	F13	3	6	CD14 monocyte
-cell.mono16	F03	4	6	CD16 monocyte
-mol.il3	F01	0	6	IL-3
-mol.csf2	F01	0	5	GM-CSF
-mol.kitlg	F01	3	5	SCF
+mol.cd34	F01	2	7	CD34
+mol.thpo	F01	1	7	Thrombopoietin
+mol.il5	F13	1	5	IL-5
+mol.ccl11	F13	3	5	CCL11
+mol.cxcl8	F13	4	6	CXCL8
+site.phagosome	F07	0	6	Phagosome
+cell.gc-b	F06	4	5	GC B cell
+fn.affinity-maturation	F06	0	4	Affinity maturation
+fn.block-ige	F11	3	5	IgE competition
+site.airway-matrix	F12	4	4	Airway matrix
+mol.il31	F13	0	5	IL-31
+mol.nlrp3	F03	1	7	NLRP3
+site.lumen	F02	2	7	Gut lumen
+mol.il6r	F13	1	6	IL-6 receptor α
+fn.receive-signal	F13	2	6	Signal reception
+cell.hepatocyte	F14	1	1	Hepatocyte
+fn.acute-phase	F14	2	1	Acute-phase response
+mol.haptoglobin	F14	3	2	Haptoglobin
+mol.ferroportin	F14	1	3	Ferroportin
+fn.redistribute-iron	F14	2	3	Iron availability
+mol.transferrin	F14	3	3	Transferrin
+fn.incorporate-iron	F14	4	3	Iron incorporation
+mol.pge2	F14	1	4	Prostaglandin E₂
+site.hypothalamus	F14	2	4	Hypothalamus
+fn.fever	F14	3	4	Fever generation
+mol.il32-beta	F13	3	6	IL-32β
+cell.mait	F02	5	8	MAIT cell
+cell.nkt	F08	5	1	NKT cell
+cell.nk-hi	F13	0	7	NK · CD56 high
+cell.nk-low	F08	5	2	NK · CD56 low
+cell.cdc	F05	0	7	Conventional DC
+cell.mono14	F13	3	7	CD14 monocyte
+cell.mono16	F03	4	8	CD16 monocyte
+mol.il3	F01	0	8	IL-3
+mol.csf2	F01	0	7	GM-CSF
+mol.kitlg	F01	3	7	SCF
 mol.flt3lg	F01	5	1	FLT3L
 mol.epo	F01	5	2	EPO
-mol.igf1	F01	2	6	IGF-1
-mol.igf2	F01	3	6	IGF-2
-mol.gdf5	F01	5	5	GDF5
-mol.bmp2	F01	4	6	BMP2
-mol.bmp4	F01	5	6	BMP4
-mol.bmp7	F01	1	6	BMP7
-mol.il36a	F02	5	4	IL-36α
-mol.il36b	F02	5	3	IL-36β
+mol.igf1	F01	2	8	IGF-1
+mol.igf2	F01	3	8	IGF-2
+mol.gdf5	F01	5	7	GDF5
+mol.bmp2	F01	4	8	BMP2
+mol.bmp4	F01	5	8	BMP4
+mol.bmp7	F01	1	8	BMP7
+mol.il36a	F02	5	5	IL-36α
+mol.il36b	F02	5	4	IL-36β
 mol.il36g	F02	5	2	IL-36γ
 mol.il36ra	F02	5	0	IL-36Ra
-mol.il19	F02	5	5	IL-19
-mol.il20	F02	3	5	IL-20
-mol.il24	F02	4	6	IL-24
-mol.il17c	F02	2	6	IL-17C
-mol.il17f	F02	1	6	IL-17F
-mol.ifnk	F02	3	6	IFN-κ
-mol.eda	F02	4	5	EDA
+mol.il19	F02	5	7	IL-19
+mol.il20	F02	3	7	IL-20
+mol.il24	F02	4	8	IL-24
+mol.il17c	F02	2	8	IL-17C
+mol.il17f	F02	1	8	IL-17F
+mol.ifnk	F02	3	8	IFN-κ
+mol.eda	F02	4	7	EDA
 mol.ccl20	F02	5	1	CCL20
-mol.ccl25	F02	1	5	CCL25
-mol.ccl27	F02	0	6	CCL27
-mol.ccl28	F02	0	5	CCL28
-mol.il1a	F03	3	6	IL-1α
-mol.il18	F03	0	6	IL-18
-mol.il33	F03	4	5	IL-33
-mol.il25	F03	5	6	IL-25
-mol.il17b	F03	0	5	IL-17B
-mol.il17d	F03	1	6	IL-17D
-mol.il32	F03	2	6	IL-32
-mol.cxcl1	F03	3	5	CXCL1
-mol.cxcl2	F03	3	3	CXCL2
-mol.cxcl3	F03	2	5	CXCL3
-mol.cxcl5	F03	5	3	CXCL5
+mol.ccl25	F02	1	7	CCL25
+mol.ccl27	F02	0	8	CCL27
+mol.ccl28	F02	0	7	CCL28
+mol.il1a	F03	3	8	IL-1α
+mol.il18	F03	0	8	IL-18
+mol.il33	F03	4	7	IL-33
+mol.il25	F03	5	8	IL-25
+mol.il17b	F03	0	7	IL-17B
+mol.il17d	F03	1	8	IL-17D
+mol.il32	F03	2	8	IL-32
+mol.cxcl1	F03	3	7	CXCL1
+mol.cxcl2	F03	3	4	CXCL2
+mol.cxcl3	F03	2	7	CXCL3
+mol.cxcl5	F03	5	4	CXCL5
 mol.cxcl6	F03	5	2	CXCL6
-mol.cxcl7	F03	5	4	CXCL7
-mol.ccl3	F03	5	5	CCL3
+mol.cxcl7	F03	5	5	CXCL7
+mol.ccl3	F03	5	7	CCL3
 mol.ccl3l1	F03	5	1	CCL3L1
 mol.ccl3l3	F03	5	0	CCL3L3
-mol.il16	F04	4	6	IL-16
-mol.vegfa	F04	5	6	VEGF-A
+mol.il16	F04	4	8	IL-16
+mol.vegfa	F04	5	8	VEGF-A
 mol.vegfb	F04	0	0	VEGF-B
-mol.vegfc	F04	5	3	VEGF-C
+mol.vegfc	F04	5	4	VEGF-C
 mol.vegfd	F04	5	2	VEGF-D
-mol.cxcl4	F04	4	4	CXCL4
-mol.cxcl4v1	F04	5	4	CXCL4V1
-mol.cxcl11	F04	2	5	CXCL11
-mol.cxcl14	F04	3	4	CXCL14
+mol.cxcl4	F04	4	5	CXCL4
+mol.cxcl4v1	F04	5	5	CXCL4V1
+mol.cxcl11	F04	2	7	CXCL11
+mol.cxcl14	F04	3	5	CXCL14
 mol.cxcl16	F04	4	2	CXCL16
-mol.cxcl17	F04	0	5	CXCL17
-mol.ccl1	F04	0	6	CCL1
-mol.ccl2	F04	1	4	CCL2
+mol.cxcl17	F04	0	7	CXCL17
+mol.ccl1	F04	0	8	CCL1
+mol.ccl2	F04	1	5	CCL2
 mol.ccl5	F04	2	0	CCL5
-mol.ccl7	F04	5	5	CCL7
-mol.ccl8	F04	2	6	CCL8
+mol.ccl7	F04	5	7	CCL7
+mol.ccl8	F04	2	8	CCL8
 mol.ccl13	F04	5	1	CCL13
-mol.ccl14	F04	4	5	CCL14
-mol.ccl15	F04	3	5	CCL15
-mol.ccl16	F04	3	6	CCL16
+mol.ccl14	F04	4	7	CCL14
+mol.ccl15	F04	3	7	CCL15
+mol.ccl16	F04	3	8	CCL16
 mol.ccl23	F04	0	2	CCL23
-mol.ccl24	F04	1	5	CCL24
-mol.ccl26	F04	1	6	CCL26
-mol.cx3cl1	F04	0	4	CX3CL1
-mol.il12	F05	1	5	IL-12
-mol.il23	F05	2	5	IL-23
-mol.il27	F05	0	6	IL-27
-mol.il30	F05	1	6	IL-30
-mol.rankl	F05	2	6	RANKL
-mol.ccl19	F05	3	5	CCL19
-mol.ccl21	F05	3	6	CCL21
-mol.xcl1	F05	4	4	XCL1
-mol.xcl2	F05	4	5	XCL2
+mol.ccl24	F04	1	7	CCL24
+mol.ccl26	F04	1	8	CCL26
+mol.cx3cl1	F04	0	5	CX3CL1
+mol.il12	F05	1	7	IL-12
+mol.il23	F05	2	7	IL-23
+mol.il27	F05	0	8	IL-27
+mol.il30	F05	1	8	IL-30
+mol.rankl	F05	2	8	RANKL
+mol.ccl19	F05	3	7	CCL19
+mol.ccl21	F05	3	8	CCL21
+mol.xcl1	F05	4	5	XCL1
+mol.xcl2	F05	4	7	XCL2
 mol.ccl17	F05	5	0	CCL17
 mol.ccl22	F05	3	2	CCL22
-mol.il9	F06	0	6	IL-9
-mol.4-1bbl	F06	1	6	4-1BBL
-mol.cd30l	F06	2	6	CD30L
-mol.light	F06	0	5	LIGHT
-mol.tl1a	F06	1	5	TL1A
+mol.il9	F06	0	8	IL-9
+mol.4-1bbl	F06	1	8	4-1BBL
+mol.cd30l	F06	2	8	CD30L
+mol.light	F06	0	7	LIGHT
+mol.tl1a	F06	1	7	TL1A
 mol.cxcl13	F06	5	0	CXCL13
-mol.c3a	F07	5	3	C3a
-mol.c4a-isotype	F07	3	5	C4A isotype
-mol.c4b-isotype	F07	3	6	C4B isotype
-mol.c5a	F07	5	0	C5a
-mol.cfp	F07	5	1	Properdin
-mol.csf1	F07	1	5	M-CSF
-mol.il34	F07	1	6	IL-34
-mol.fasl	F08	4	0	FasL
-mol.trail	F08	4	1	TRAIL
-mol.il26	F08	5	2	IL-26
-mol.ccl4	F08	5	3	CCL4
-mol.ccl4l1	F08	5	5	CCL4L1
-mol.ccl4l2	F08	5	4	CCL4L2
-mol.lt-a1b2	F09	0	6	LTα1β2
-mol.lt-a2b1	F09	5	0	LTα2β1
-mol.prl	F09	5	1	PRL
-mol.cd70	F10	1	4	CD27L
-mol.il7	F10	0	5	IL-7
-mol.il15	F10	0	3	IL-15
-mol.il35	F11	5	0	IL-35
-mol.il37	F11	2	0	IL-37
-mol.il38	F11	5	2	IL-38
-mol.gitrl	F11	5	1	GITRL
-mol.tgfb2	F11	0	0	TGF-β2
-mol.tgfb3	F11	1	0	TGF-β3
-mol.il11	F12	5	4	IL-11
-mol.egf	F12	5	6	EGF
-mol.tgfa	F12	4	5	TGF-α
-mol.fgf1	F12	2	5	FGF1
-mol.fgf2	F12	3	5	FGF2
-mol.fgf7	F12	1	5	FGF7
-mol.fgf9	F12	1	6	FGF9
+mol.c3a	F07	5	4	C3a
+mol.c4a-isotype	F07	3	6	C4A isotype
+mol.c4b-isotype	F07	3	7	C4B isotype
+mol.c5a	F07	5	1	C5a
+mol.cfp	F07	5	2	Properdin
+mol.csf1	F07	1	6	M-CSF
+mol.il34	F07	1	7	IL-34
+mol.fasl	F08	4	1	FasL
+mol.trail	F08	4	2	TRAIL
+mol.il26	F08	5	3	IL-26
+mol.ccl4	F08	5	4	CCL4
+mol.ccl4l1	F08	5	6	CCL4L1
+mol.ccl4l2	F08	5	5	CCL4L2
+mol.lt-a1b2	F09	0	7	LTα1β2
+mol.lt-a2b1	F09	5	1	LTα2β1
+mol.prl	F09	5	2	PRL
+mol.cd70	F10	1	5	CD27L
+mol.il7	F10	0	6	IL-7
+mol.il15	F10	0	4	IL-15
+mol.il35	F11	5	1	IL-35
+mol.il37	F11	2	1	IL-37
+mol.il38	F11	5	3	IL-38
+mol.gitrl	F11	5	2	GITRL
+mol.tgfb2	F11	0	1	TGF-β2
+mol.tgfb3	F11	1	1	TGF-β3
+mol.il11	F12	5	5	IL-11
+mol.egf	F12	5	8	EGF
+mol.tgfa	F12	4	7	TGF-α
+mol.fgf1	F12	2	7	FGF1
+mol.fgf2	F12	3	7	FGF2
+mol.fgf7	F12	1	7	FGF7
+mol.fgf9	F12	1	8	FGF9
 mol.hgf	F12	2	2	HGF
 mol.pdgfa	F12	5	0	PDGF-AA
 mol.pdgfb	F12	5	1	PDGF-BB
 mol.pdgfc	F12	5	2	PDGF-CC
-mol.pdgfd	F12	4	6	PDGF-DD
-mol.mydgf	F12	2	6	MYDGF
-mol.nog	F12	3	6	Noggin
-mol.dcn	F12	5	5	Decorin
-mol.ccl18	F12	5	3	CCL18
-mol.tweak	F12	0	5	TWEAK
-mol.ifna1	F13	2	3	IFN-α1
-mol.ifna2	F13	0	0	IFN-α2
-mol.ifna4	F13	1	0	IFN-α4
-mol.ifna5	F13	2	0	IFN-α5
-mol.ifna6	F13	3	0	IFN-α6
-mol.ifna7	F13	4	0	IFN-α7
-mol.ifna8	F13	5	0	IFN-α8
-mol.ifna10	F13	0	1	IFN-α10
-mol.ifna13	F13	1	1	IFN-α13
-mol.ifna14	F13	0	2	IFN-α14
-mol.ifna16	F13	3	1	IFN-α16
-mol.ifna17	F13	4	1	IFN-α17
-mol.ifna21	F13	5	1	IFN-α21
-mol.ifne	F13	4	6	IFN-ε
-mol.ifnw	F13	5	6	IFN-ω
-mol.ifnl1	F13	5	2	IFN-λ1
-mol.ifnl2	F13	5	3	IFN-λ2
-mol.ifnl3	F13	5	4	IFN-λ3
-mol.ifnl4	F13	5	5	IFN-λ4
-mol.osm	F14	5	0	OSM
-mol.lif	F14	5	6	LIF
-mol.ctf1	F14	4	1	CT-1
-mol.bmp6	F14	5	1	BMP6
-mol.gdf15	F14	5	2	GDF15
-mol.fgf21	F14	0	5	FGF21
-mol.gdnf	F14	5	3	GDNF
-mol.pspn	F14	5	5	PSPN
-mol.lep	F14	5	4	Leptin
-mol.retn	F14	0	2	Resistin
-mol.stat1	F13	2	6	STAT1
-mol.mx1	F13	1	6	MX1
-cell.early-blood	F01	4	5	Early precursors
-mol.txlna	F06	3	6	α-taxilin
-mol.il39	F05	4	6	IL-39 · proposed
-mol.il40	F06	4	6	IL-40
-mol.metrnl	F13	3	2	Meteorin-like
-mol.adipoq	F14	0	4	Adiponectin
-mol.il18bp	F11	1	5	IL-18BP
-mol.lta3	F09	0	5	LTα3
-mol.mif	F10	2	5	MIF
-mol.ddt	F10	3	5	MIF-2
-mol.xcr1	F05	5	5	XCR1
-mol.camp	F03	4	3	Cathelicidin
-mol.stat6	F06	4	5	STAT6
-mol.il17af	F11	3	5	IL-17A/F
+mol.pdgfd	F12	4	8	PDGF-DD
+mol.mydgf	F12	2	8	MYDGF
+mol.nog	F12	3	8	Noggin
+mol.dcn	F12	5	7	Decorin
+mol.ccl18	F12	5	4	CCL18
+mol.tweak	F12	0	7	TWEAK
+mol.ifna1	F13	2	4	IFN-α1
+mol.ifna2	F13	0	1	IFN-α2
+mol.ifna4	F13	1	1	IFN-α4
+mol.ifna5	F13	2	1	IFN-α5
+mol.ifna6	F13	3	1	IFN-α6
+mol.ifna7	F13	4	1	IFN-α7
+mol.ifna8	F13	5	1	IFN-α8
+mol.ifna10	F13	0	2	IFN-α10
+mol.ifna13	F13	1	2	IFN-α13
+mol.ifna14	F13	0	3	IFN-α14
+mol.ifna16	F13	3	2	IFN-α16
+mol.ifna17	F13	4	2	IFN-α17
+mol.ifna21	F13	5	2	IFN-α21
+mol.ifne	F13	4	7	IFN-ε
+mol.ifnw	F13	5	7	IFN-ω
+mol.ifnl1	F13	5	3	IFN-λ1
+mol.ifnl2	F13	5	4	IFN-λ2
+mol.ifnl3	F13	5	5	IFN-λ3
+mol.ifnl4	F13	5	6	IFN-λ4
+mol.osm	F14	5	1	OSM
+mol.lif	F14	5	7	LIF
+mol.ctf1	F14	4	2	CT-1
+mol.bmp6	F14	5	2	BMP6
+mol.gdf15	F14	5	3	GDF15
+mol.fgf21	F14	0	6	FGF21
+mol.gdnf	F14	5	4	GDNF
+mol.pspn	F14	5	6	PSPN
+mol.lep	F14	5	5	Leptin
+mol.retn	F14	0	3	Resistin
+mol.stat1	F13	2	7	STAT1
+mol.mx1	F13	1	7	MX1
+cell.early-blood	F01	4	7	Early precursors
+mol.txlna	F06	3	8	α-taxilin
+mol.il39	F05	4	8	IL-39 · proposed
+mol.il40	F06	4	8	IL-40
+mol.metrnl	F13	3	3	Meteorin-like
+mol.adipoq	F14	0	5	Adiponectin
+mol.il18bp	F11	1	6	IL-18BP
+mol.lta3	F09	0	6	LTα3
+mol.mif	F10	2	6	MIF
+mol.ddt	F10	3	6	MIF-2
+mol.xcr1	F05	5	7	XCR1
+mol.camp	F03	4	4	Cathelicidin
+mol.stat6	F06	4	7	STAT6
+mol.il17af	F11	3	6	IL-17A/F
+fn.ciliary-beat	F02	1	3	Ciliary beating
+cell.ciliated	F02	2	3	Ciliated airway cell
+fn.burst	F07	0	7	Respiratory burst
+fn.traps	F07	2	0	Extracellular traps
+cell.switched-b	F10	3	0	Switched memory B
+cell.lec	F04	2	3	Lymphatic endothelium
+cell.modc	F05	1	3	Monocyte-derived DC
+fn.cross-lining	F04	3	3	Endothelial transit
+cell.crypt-stem	F02	3	3	Intestinal stem cell
+cell.enteroendocrine	F02	1	6	Enteroendocrine cell
+fn.epithelial-fates	F02	2	6	Epithelial renewal
+cell.ab	F05	3	3	αβ T cell
+cell.vd1	F12	5	6	Vδ1 T cell
+cell.ilc1	F03	4	3	ILC1
+cell.ilc2	F03	4	6	ILC2
+cell.ilc3	F02	5	3	ILC3
+cell.classical	F03	5	3	Classical monocyte
+cell.intermediate	F03	3	6	Intermediate monocyte
+cell.nonclassical	F03	5	6	Nonclassical monocyte
+fn.myeloid-fate	F01	0	3	Myeloid maturation
+cell.cdc1	F05	0	3	cDC1
+cell.cdc2	F05	0	6	cDC2
+cell.dc3	F05	1	6	DC3
+cell.th1	F06	2	3	Th1 cell
+cell.th2	F06	0	3	Th2 cell
+cell.th17	F06	2	6	Th17 cell
+cell.th171	F06	1	6	Th17.1 cell
+cell.th9	F02	5	6	Th9 cell
+cell.th22	F02	4	6	Th22 cell
+cell.tr1	F11	3	0	Tr1 cell
+cell.breg	F11	4	0	Regulatory B cell
+fn.dampen-proliferation	F11	2	0	Division restraint
+cell.tc1	F08	3	0	Tc1 cell
+cell.tc2	F08	3	6	Tc2 cell
+cell.tc17	F08	2	7	Tc17 cell
+cell.tc171	F08	2	8	Tc17+1 cell
+cell.tc22	F08	2	0	Tc22 cell
+fn.store-granules	F08	2	6	Cytotoxic stores
+cell.inkt	F05	4	3	Invariant NKT cell
+mol.cd1d	F05	5	3	CD1d
+mol.mr1	F05	2	6	MR1
+fn.lipid-display	F05	5	2	Lipid display
+fn.metabolite-display	F05	2	3	Metabolite display
+cell.vd2	F08	1	6	Vδ2 T cell
+cell.microglia	F07	1	0	Microglia
+fn.granule-secretion	F03	3	3	Granule secretion
+mol.ltf	F03	2	3	Lactoferrin
+cell.megakaryocyte	F01	2	3	Megakaryocyte
+cell.platelet	F14	2	5	Platelet
+fn.proplatelets	F01	1	3	Proplatelets
+mol.selp	F14	2	7	P-selectin
+fn.platelet-contact	F14	2	6	Platelet contacts
+cell.clp	F01	5	3	Lymphoid progenitor
+cell.pro-b	F01	5	4	Pro-B cell
+cell.pre-b	F01	5	6	Pre-B cell
+cell.immature-b	F01	4	6	Immature B cell
+fn.b-development	F01	5	5	B-cell development
+fn.variable-assembly	F01	3	3	Receptor assembly
+fn.division	F06	1	3	Cell division
+fn.survival	F01	1	6	Cell survival
+fn.hypermutation	F06	0	6	Variable mutations
+cell.unswitched-b	F10	2	0	Unswitched memory B
+cell.igm-only	F10	4	0	IgM-only memory B
+fn.anergy	F11	5	0	Lymphocyte anergy
+cell.tscm	F10	1	6	Stem memory CD8 T
+cell.temra	F10	1	0	TEMRA CD8 T
+fn.retain-state	F10	3	4	State retention
+cell.memory-nk	F10	2	7	Memory-like NK
+cell.cd4-ctl	F08	1	0	Cytotoxic CD4 T
+cell.exhausted	F11	5	5	Exhausted CD8 T
+mol.tigit	F11	5	6	TIGIT
+mol.tox	F11	5	7	TOX
+cell.tumor-cd8	F11	5	4	Tumor CD8 T
+fn.polyfunction	F13	1	8	Multiple cytokines
+cell.marrow-stroma	F09	5	4	Marrow stroma cell
+fn.support-asc	F09	5	3	Plasma cell support
+fn.matrix	F12	3	3	Matrix remodeling
+fn.inflammasome-assembly	F03	0	6	Complex assembly
+fn.apoptosis	F08	0	5	Apoptosis
+cell.reticulocyte	F14	4	4	Reticulocyte
+fn.protein-response	F13	2	8	Mediator production
+fn.b-help	F06	3	3	T-cell help for B
+cell.salivary	F02	4	3	Salivary epithelium
+cell.m-cell	F02	0	3	Gut M cell
+fn.sample-lumen	F02	0	6	Luminal sampling
+cell.tuft	F02	3	6	Intestinal tuft cell

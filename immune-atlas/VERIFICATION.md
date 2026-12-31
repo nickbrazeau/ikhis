@@ -1,8 +1,8 @@
 # IKHIS · Evidence review
 
-**Research draft · 2026-12-31 · v0.8.0**
+**Research draft · 2026-12-31 · v0.9.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -75,6 +75,7 @@ The original review includes reports with warnings and reports withheld in the e
 | [PMID 30765242](SOURCES.md#withheld) | Withheld | The indexed 2020 correction could be identified but its scope was unresolved. This article contributed no numerical result. The registry, a country analysis and a separate analysis of the antibody association are identified individually. |
 | [PMID 14962793](SOURCES.md#withheld) | Withheld | The journal lists a corrigendum on page 220 of volume 113. Its scope could not be verified. No result from this paper enters the family comparison. |
 | [PMID 21237715](SOURCES.md#21237715) | Restored | The erratum on p. 159 adds an omitted acknowledgment of support for PB from the NIHR Biomedical Centre in Oxford. The archive includes that sentence. The notice changes no analysis or result. |
+| [PMID 18813111](SOURCES.md#18813111) | Later warning | PubMed identifies a dosage error in the article text, corrected in Transplantation 93, e44 (2012). The exact amended wording was unavailable. This entry reports the group comparisons in Figure 2A and uses no dosage claim. |
 | [PMID 34256031](SOURCES.md#34256031) | Later warning | Page 1299 identifies the version corrected on 2 November 2021. The indexed notice does not establish what changed. We use this corrected version for the absolute biopsy changes and for the authors’ statement about severe infection, which conflicts with the regulatory account. The trial registers are separate records of the same participants. |
 
 <a id="article"></a>

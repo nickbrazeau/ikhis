@@ -2,10 +2,10 @@
 
 **IKHIS 0.6.0 · 29 December 2026 · Review of all 12 families in 0.5.0**
 
-This page records the family decisions and evidence counts at that review. For the same functions and arrows in 0.7.0, see [what changed in the experiments](EXPERIMENTAL_REVIEW.md#functions).
+This page records the family decisions and evidence counts at that review. For current coverage, see the [function table](COVERAGE.md#functions), [cells and functions](CELLS.md) and [experimental review](EXPERIMENTAL_REVIEW.md#families).
 
 **Keep all 12 original families, refine their boundaries and add two.**
-The [network](index.html#network) now groups **82 functions in 36 branches and 14 families**.
+The 0.6.0 [network](index.html#network) grouped **82 functions in 36 branches and 14 families**.
 The most useful split concerns a cell receiving a message, moving to a site and
 participating in a response elsewhere in the body. A different observation can
 answer each of those questions.

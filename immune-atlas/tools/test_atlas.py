@@ -42,7 +42,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (646, 99))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (761, 110))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -54,11 +54,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=528, controlled=431, unclear=99,
-                                        results=745, standalone=646, reports=327, marked=580))
+        self.assertEqual(rows[-1], dict(family="", comparisons=606, controlled=474, unclear=119,
+                                        results=871, standalone=761, reports=380, marked=828))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 528 | 431 | 99 | 745 | 327 | 580 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 606 | 474 | 119 | 871 | 380 | 828 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -70,7 +70,7 @@ class AtlasTests(unittest.TestCase):
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
         self.assertIn("42 of 42 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("327 source records", guide)
+        self.assertIn("380 source records", guide)
 
     def test_host_examples_keep_the_analysis_population_and_readout_distinct(self):
         assigned, treated = (self.obs[k] for k in ("cord-expanded-anc", "cord-expanded-treated"))
@@ -198,13 +198,16 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(review["functions"], old["functions"])
         self.assertEqual(len(review["functions"]), 6)
         page = self.markdown["EXPERIMENTAL_REVIEW.md"]
-        by_family = re.findall(r"^\| \[(F\d+) · [^\n]+?\) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", page, re.M)
+        by_family = re.findall(r"^\| \[(F\d+) · [^\n]+?\) \|" + r" (\d+) \|" * 7, page, re.M)
         self.assertEqual([r[0] for r in by_family], [f["id"] for f in self.data["families"]])
-        self.assertEqual([sum(int(r[i]) for r in by_family) for i in range(1, 6)], [257, 125, 254, 113, 141])
-        for fid, total, before, now, varied, measured in by_family:
-            self.assertEqual(int(now), int(varied) + int(measured), fid)
-            self.assertLessEqual(int(now), int(total), fid)
-            self.assertGreater(int(now), int(before), fid)
+        self.assertEqual([sum(int(r[i]) for r in by_family) for i in range(1, 8)],
+                         [257, 125, 254, 22, 279, 127, 149])
+        for fid, *numbers in by_family:
+            original, before, now, added, total, varied, measured = map(int, numbers)
+            self.assertEqual(original + added, total, fid)
+            self.assertEqual(now + added, varied + measured, fid)
+            self.assertLessEqual(now, original, fid)
+            self.assertGreater(now, before, fid)
         for k, prior in old["functions"].items():
             note = self.terms[k]["measurement"]
             self.assertIn(build.md(prior["reason"]), page)
@@ -538,7 +541,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_correction_scope_and_same_trial_verification(self):
         pending = {s["id"] for s in self.sources.values() if s.get("pending_correction")}
-        self.assertEqual(pending, {"34256031", "31522849", "7510813"})
+        self.assertEqual(pending, {"34256031", "31522849", "7510813", "18813111"})
         for key in pending:
             self.assertIn(self.sources[key]["notice"][:35], self.markdown["SOURCES.md"])
         for key in ("29227470", "32870250", "33730455", "35120656"):
@@ -977,8 +980,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 612)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 920)
+        self.assertEqual(len(mapped), 697)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 1011)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -1840,7 +1843,7 @@ class AtlasTests(unittest.TestCase):
         earlier = {r["source"] for r in review["notices"]}
         self.assertEqual(len(earlier), 8)
         self.assertNotIn("34256031", earlier)
-        self.assertEqual({r["source"] for r in review["later_notices"]}, {"34256031"})
+        self.assertEqual({r["source"] for r in review["later_notices"]}, {"34256031", "18813111"})
         for row in review["later_notices"]:
             source = row["source"]
             self.assertTrue(self.sources[source]["pending_correction"])
@@ -2043,15 +2046,19 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(text, self.obs[oid]["denominator"])
         self.assertIn("16 of 50", self.entries["meningococcal-recall"]["host"])
 
+    def test_family_distinctions_keep_scientific_capitalization(self):
+        for family in self.data["families"]:
+            self.assertIn("Keep distinct — " + family["distinction"], self.markdown["ATLAS.md"])
+
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2625, 1139, 1465))
+                         (286, 2740, 1182, 1561))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1564, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1679, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 21)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
-        self.assertEqual(len(self.data["registrations"]), 305)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 380)
+        self.assertEqual(len(self.data["registrations"]), 306)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 381)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

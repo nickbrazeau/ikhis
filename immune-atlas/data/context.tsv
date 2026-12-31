@@ -2496,3 +2496,118 @@ il19-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
 il20-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
 il22-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
 il24-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+il22-paneth	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+il22-goblet	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+il22-enteroendocrine	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+il22-crypt-stem	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+skin-vd1-igf	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+skin-ab-igf	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+wound-vd1-igf	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+wound-ab-igf	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+ilc1-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc3-il22	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc3-il17	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc1-il10-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc1-il10-tnf	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc2-il10-il5	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ilc2-il10-il13	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+monocyte-subset-tnf	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+monocyte-subset-il1	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+monocyte-dc-profile	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+blood-display-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+dc3-cd103	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+allergen-th1-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+allergen-th2-il4	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+allergen-th2-il5	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+allergen-th2-il13	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+allergen-tr1-il10	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tr1-matched	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cord-b-ifng	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cord-b-il4	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cord-b-il17	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+helper-seventeen	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+helper-double	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+skin-th9-peak	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+skin-th9-fluid	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+il22-th22	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+il22-tc22	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tc-memory-contents	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tc-cd40l	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+lipid-display-signal	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+lipid-block-response	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+mait-tnf	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+mait-ccl3	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+mait-gap-area	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+delta-vd1-response	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+delta-vd2-response	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+delta-target-viability	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+myelin-amount	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+myelin-fraction	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+chromatin-serum	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+basophil-histamine	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+neutrophil-elastase-output	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+neutrophil-lactoferrin	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+ciliary-fluid-rate	Cell or tissue assay	Cellular activity	Airway	-	-	-	-	-
+proplatelets-suspension	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+proplatelets-fibrinogen	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+proplatelets-surface	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+platelet-selp	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+b-early-fractions	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+b-late-fractions	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+b-dj-products	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+b-igd-mutations	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+b-igm-only-mutations	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+b-weak-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+b-weak-viability	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+donor-cd4-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+donor-cd8-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+other-donor-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+stem-pair-int	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+stem-pair-central	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+stem-il15-int	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+stem-il15-central	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+stem-il2-int	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+stem-il2-central	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+temra-cd57-brdu	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+temra-cd57-ifng	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tem-cd57-brdu	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tem-cd57-ifng	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+nk-state-ifng	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+nk-state-target	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cd4-target-caspase	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+tumor-tox	Cell or tissue assay	Cell state or expression	Liver	-	-	-	-	-
+tumor-storage	Cell or tissue assay	Cell state or expression	Liver	-	-	-	-	-
+tumor-ifng	Cell or tissue assay	Cellular activity	Liver	-	-	-	-	-
+tumor-tnf	Cell or tissue assay	Cellular activity	Liver	-	-	-	-	-
+breast-cytokine-index	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+tumor-division-rate	Cell or tissue assay	Cellular activity	Kidney	-	-	-	-	-
+blood-stroma-igg	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+delta-vd1-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+delta-vd1-perforin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+delta-vd2-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+delta-vd2-perforin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cart-positive	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+cart-control	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+carnk-positive	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+carnk-control	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+car-output-groups	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+car-lysis-groups	Cell or tissue assay	Cellular activity	Human cells or tissue	-	-	-	-	-
+circulating-help-fraction	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+early-lymphoid-count	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+late-precursor-count	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+lymphoid-total	Cell or tissue assay	Cell abundance	Human cells or tissue	-	-	-	-	-
+thymocyte-vdj	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+thymocyte-internal	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+retained-cd34	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+contact-mutations	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+cd4-two-auc	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+cd4-three-auc	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+cd4-two-early	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+mono-specks	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+mucosal-iga	Cell or tissue assay	Antibody amount or binding	Intestine	-	-	-	-	-
+gland-volume	Cell or tissue assay	Cellular activity	Oral or salivary	-	-	-	-	-
+surface-particles	Cell or tissue assay	Movement or uptake	Intestine	-	-	-	-	-
+tuft-combined	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+tuft-single	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+iron-in-medium	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+exporter-reduced	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-

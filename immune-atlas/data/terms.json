@@ -10091,8 +10091,8 @@
     "id": "cell.nk-hi",
     "label": "CD56-high natural killer cell",
     "type": "cell or cell state",
-    "definition": "A blood natural killer cell assigned to the higher CD56 group in the study. The authors kept these cells separate from the CD56-low group.",
-    "apart": "The expression label does not give a protein threshold for another study or a measurement of cytotoxic activity.",
+    "definition": "A blood natural killer cell in the higher CD56 group within a study. The Cytokine Dictionary used transcript profiles. Separate studies classified cells by surface staining.",
+    "apart": "The groups can differ in composition across studies. Relative CD56 expression alone establishes neither killing nor cytokine release.",
     "aliases": [
       "NK CD56hi",
       "CD56hi NK",
@@ -10104,8 +10104,8 @@
     "id": "cell.nk-low",
     "label": "CD56-low natural killer cell",
     "type": "cell or cell state",
-    "definition": "A blood natural killer cell assigned to the lower CD56 group in this screen.",
-    "apart": "The study label does not identify an NKT cell or establish killing activity. Definitions based on other markers can differ.",
+    "definition": "A blood natural killer cell in the lower CD56 group within a study. The Cytokine Dictionary used transcript profiles. Separate studies classified cells by surface staining.",
+    "apart": "The groups can differ in composition across studies. Relative CD56 expression alone establishes neither killing nor cytokine release.",
     "aliases": [
       "NK CD56low",
       "CD56low NK",
@@ -10128,7 +10128,7 @@
     "id": "cell.mono14",
     "label": "CD14 monocyte",
     "type": "cell or cell state",
-    "definition": "A blood monocyte in the study’s CD14 group. This label distinguishes a population in the single-cell analysis.",
+    "definition": "A monocyte in a study’s CD14 group. This can be a population assigned from blood RNA profiles or cells selected for surface CD14 in a separate assay.",
     "apart": "An RNA cluster and a protein gate need not include the same cells. Some monocytes express both CD14 and CD16.",
     "aliases": [
       "CD14 Mono",
@@ -12175,5 +12175,1156 @@
       "IL-17A–F",
       "IL17A/F"
     ]
+  },
+  {
+    "id": "fn.ciliary-beat",
+    "label": "Coordinate movement of motile cilia",
+    "type": "function",
+    "definition": "Generate repeated strokes and coordinate them across a patch of airway epithelium.",
+    "apart": "Beat frequency, the size of a synchronized patch and displacement of mucus can change differently.",
+    "aliases": [
+      "Ciliary beat",
+      "Metachrony"
+    ],
+    "parent": "F02"
+  },
+  {
+    "id": "cell.ciliated",
+    "label": "Ciliated airway epithelial cell",
+    "type": "cell or cell state",
+    "definition": "An epithelial cell with motile projections that can help move surface material along the airway.",
+    "apart": "Cilia are structures on these cells. Motion in a patch of epithelium need not reflect a change in the number of ciliated cells.",
+    "aliases": [
+      "Multiciliated airway cell",
+      "Ciliated epithelial cell"
+    ]
+  },
+  {
+    "id": "fn.burst",
+    "label": "Generate a rapid burst of oxidants",
+    "type": "function",
+    "definition": "Phagocytes can rapidly form reactive oxygen species through the activity of the NADPH oxidase complex.",
+    "apart": "The amount and location of an oxidant signal depend on the readout. Uptake, oxidant production and completed disposal are separable.",
+    "aliases": [
+      "Phagocyte respiratory burst",
+      "Generate reactive oxygen species",
+      "Oxidative activity"
+    ],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.traps",
+    "label": "Release extracellular chromatin traps",
+    "type": "function",
+    "definition": "Neutrophils can release networks of chromatin associated with cellular proteins into their surroundings.",
+    "apart": "Free DNA alone cannot identify its cell of origin, the mode of release or whether an intact network formed. Trapping, killing and tissue injury require different evidence.",
+    "aliases": [
+      "NET formation",
+      "Neutrophil extracellular traps",
+      "NET release",
+      "NETosis"
+    ],
+    "parent": "F07"
+  },
+  {
+    "id": "cell.switched-b",
+    "label": "Class-switched memory B cell",
+    "type": "cell or cell state",
+    "definition": "A memory B cell that has changed the constant region of its antibody heavy chain.",
+    "apart": "A surface phenotype can identify a switched population without establishing recall to a particular antigen.",
+    "aliases": [
+      "Switched memory B cell",
+      "Class switched B cell"
+    ]
+  },
+  {
+    "id": "cell.lec",
+    "label": "Lymphatic endothelial cell",
+    "type": "cell or cell state",
+    "definition": "A cell lining a lymphatic vessel, where cells in tissue can enter a drainage pathway.",
+    "apart": "The lining of a blood vessel and that of a lymphatic vessel expose migrating cells to different settings.",
+    "aliases": [
+      "Lymphatic endothelial cells",
+      "LEC"
+    ]
+  },
+  {
+    "id": "cell.modc",
+    "label": "Monocyte-derived dendritic cell",
+    "type": "cell or cell state",
+    "definition": "A cell with dendritic features derived from a monocyte, often studied in a human cell culture.",
+    "apart": "This preparation does not identify a conventional dendritic lineage in tissue.",
+    "aliases": [
+      "moDC",
+      "mo-DC"
+    ]
+  },
+  {
+    "id": "fn.cross-lining",
+    "label": "Cross an endothelial lining",
+    "type": "function",
+    "definition": "Move from one side of a vessel lining to the other. Both the vessel type and direction of travel matter.",
+    "apart": "A cell sticking to an endothelial layer need not complete passage through it. A cell recovered below a layer has not necessarily arrived at a lymph node.",
+    "aliases": [
+      "Transendothelial migration",
+      "Diapedesis",
+      "Transmigration"
+    ],
+    "parent": "F04"
+  },
+  {
+    "id": "cell.crypt-stem",
+    "label": "Small intestinal crypt stem cell",
+    "type": "cell or cell state",
+    "definition": "A cell in a small intestinal crypt that can renew itself and give rise to several epithelial populations.",
+    "apart": "Enrichment among the cells recovered from an organoid can occur while its total viable cell yield falls.",
+    "aliases": [
+      "Intestinal stem cell",
+      "Crypt stem cell"
+    ]
+  },
+  {
+    "id": "cell.enteroendocrine",
+    "label": "Enteroendocrine cell",
+    "type": "cell or cell state",
+    "definition": "A sensory epithelial cell that releases signaling products in the gut. Different subtypes make different hormones.",
+    "apart": "Reporter-positive cell frequency does not measure hormone output, target engagement or a systemic response.",
+    "aliases": [
+      "EEC",
+      "Gut endocrine cell"
+    ]
+  },
+  {
+    "id": "fn.epithelial-fates",
+    "label": "Generate specialized epithelial cells",
+    "type": "function",
+    "definition": "Maintain distinct cell populations in a lining by renewing precursors and producing differentiated cells.",
+    "apart": "Marker-defined fractions can reflect changes in survival or sampling alongside differentiation. They do not give a direct rate of tissue renewal.",
+    "aliases": [
+      "Epithelial differentiation",
+      "Epithelial lineage choice"
+    ],
+    "parent": "F02"
+  },
+  {
+    "id": "read.epithelial-share",
+    "label": "Epithelial population fraction",
+    "type": "host measurement",
+    "definition": "Cells meeting the study definition divided by the epithelial cells included in the analysis.",
+    "apart": "A shift in composition need not imply a change in absolute cell number. Check the denominator and how cells were recovered.",
+    "aliases": []
+  },
+  {
+    "id": "cell.ab",
+    "label": "Alpha beta T cell",
+    "type": "cell or cell state",
+    "definition": "A T lymphocyte expressing a receptor made of alpha and beta chains. This receptor class includes populations with diverse antigen restrictions.",
+    "apart": "A receptor family does not specify antigen, coreceptor, residence or memory.",
+    "aliases": [
+      "Alpha-beta T cell",
+      "Alpha beta T lymphocyte",
+      "αβ T cell",
+      "TCRαβ"
+    ]
+  },
+  {
+    "id": "cell.vd1",
+    "label": "Vδ1 gamma delta T cell",
+    "type": "cell or cell state",
+    "definition": "A gamma delta T cell using the Vδ1 variable segment in the delta chain. Human skin contains members of this population.",
+    "apart": "The receptor segment does not define where an individual cell developed or whether it supports repair.",
+    "aliases": [
+      "Vdelta1 T cell",
+      "Vδ1+",
+      "TRDV1",
+      "V delta 1"
+    ]
+  },
+  {
+    "id": "cell.ilc1",
+    "label": "Group 1 helper-like innate lymphoid cell",
+    "type": "cell or cell state",
+    "definition": "An innate lymphoid population often studied for interferon gamma production. Human studies use several definitions to separate these cells from NK cells.",
+    "apart": "A circulating marker panel cannot resolve every tissue state. The wider group 1 category can also include conventional NK cells.",
+    "aliases": [
+      "ILC1",
+      "Group 1 ILC",
+      "Type 1 innate lymphoid cell"
+    ]
+  },
+  {
+    "id": "cell.ilc2",
+    "label": "Group 2 innate lymphoid cell",
+    "type": "cell or cell state",
+    "definition": "A population of innate lymphocytes that can release IL-5 and IL-13 in response to signals from a tissue.",
+    "apart": "A change in ILC2 number need not be a change in output per cell. Adaptive type 2 helper cells can release some of the same signals.",
+    "aliases": [
+      "ILC2",
+      "Group 2 ILC",
+      "Type 2 innate lymphoid cell"
+    ]
+  },
+  {
+    "id": "cell.ilc3",
+    "label": "Group 3 innate lymphoid cell",
+    "type": "cell or cell state",
+    "definition": "An innate lymphoid population studied for barrier-associated signals including IL-22 and IL-17. Its composition differs across sites.",
+    "apart": "A sorted circulating population can include immature cells and need not reproduce the response of mature intestinal cells.",
+    "aliases": [
+      "ILC3",
+      "Group 3 ILC",
+      "Type 3 innate lymphoid cell"
+    ]
+  },
+  {
+    "id": "cell.classical",
+    "label": "Classical monocyte",
+    "type": "cell or cell state",
+    "definition": "A circulating monocyte population. Typically CD14-high with little or no surface CD16.",
+    "apart": "Study gates can overlap. The two RNA groups in the blood cytokine screen do not resolve the three conventional subsets.",
+    "aliases": [
+      "CD14++ CD16−",
+      "CD14++CD16-",
+      "Classical blood monocyte"
+    ]
+  },
+  {
+    "id": "cell.intermediate",
+    "label": "Intermediate monocyte",
+    "type": "cell or cell state",
+    "definition": "A circulating monocyte population. Typically high in CD14 with detectable surface CD16.",
+    "apart": "Study gates can overlap. The two RNA groups in the blood cytokine screen do not resolve the three conventional subsets.",
+    "aliases": [
+      "CD14++ CD16+",
+      "CD14++CD16+",
+      "Intermediate blood monocyte"
+    ]
+  },
+  {
+    "id": "cell.nonclassical",
+    "label": "Nonclassical monocyte",
+    "type": "cell or cell state",
+    "definition": "A circulating monocyte population. Often defined by lower CD14 and high surface CD16.",
+    "apart": "Study gates can overlap. The two RNA groups in the blood cytokine screen do not resolve the three conventional subsets.",
+    "aliases": [
+      "CD14dim CD16++",
+      "CD14+CD16++",
+      "Non-classical monocyte",
+      "Patrolling monocyte"
+    ]
+  },
+  {
+    "id": "fn.myeloid-fate",
+    "label": "Generate specialized myeloid cells",
+    "type": "function",
+    "definition": "Acquire the characteristics and functions of a more differentiated myeloid population.",
+    "apart": "Morphology, surface markers and activity can change independently. Culture results cannot establish an obligatory lineage in a person.",
+    "aliases": [
+      "Myeloid cell differentiation",
+      "Myeloid cell maturation"
+    ],
+    "parent": "F01"
+  },
+  {
+    "id": "cell.cdc1",
+    "label": "Type 1 conventional dendritic cell",
+    "type": "cell or cell state",
+    "definition": "A conventional dendritic population often identified in human blood by high CD141 together with features such as XCR1. It can present external material to CD8 T cells.",
+    "apart": "CD141 expression alone need not isolate the same cells in every tissue. The single conventional DC column in the blood screen pools cells.",
+    "aliases": [
+      "Conventional dendritic cell 1",
+      "cDC1",
+      "CD141+ DC",
+      "BDCA3",
+      "BDCA-3",
+      "DC1"
+    ]
+  },
+  {
+    "id": "cell.cdc2",
+    "label": "Type 2 conventional dendritic cell",
+    "type": "cell or cell state",
+    "definition": "A conventional dendritic population often identified by CD1c together with other markers. It can participate in CD4 T-cell responses.",
+    "apart": "A single CD1c gate can also include DC3s. Read the cell definition for each comparison.",
+    "aliases": [
+      "Conventional dendritic cell 2",
+      "cDC2",
+      "CD1c+ DC",
+      "BDCA-1",
+      "DC2"
+    ]
+  },
+  {
+    "id": "cell.dc3",
+    "label": "DC3 dendritic cell",
+    "type": "cell or cell state",
+    "definition": "A human CD1c-positive dendritic population distinguished from monocytes and conventional type 2 cells by a combination of markers including CD163 in the source study.",
+    "apart": "DC3 is not a synonym for cDC2 or a third maturation stage. CD1c alone cannot resolve these populations.",
+    "aliases": [
+      "DC3",
+      "CD163+ DC",
+      "CD1c+ CD163+ dendritic cell"
+    ]
+  },
+  {
+    "id": "cell.th1",
+    "label": "Type 1 helper T cell",
+    "type": "cell or cell state",
+    "definition": "A CD4 helper T-cell state associated with interferon gamma production and support for cellular responses.",
+    "apart": "A cell expressing interferon gamma need not belong to this helper population. The study may select cells by secretion, receptors or both.",
+    "aliases": [
+      "Th1",
+      "T helper 1",
+      "T-helper 1",
+      "Type 1 helper",
+      "Th 1"
+    ]
+  },
+  {
+    "id": "cell.th2",
+    "label": "Type 2 helper T cell",
+    "type": "cell or cell state",
+    "definition": "A CD4 helper state associated with type 2 cytokines such as IL-4, IL-5 and IL-13.",
+    "apart": "Individual cells need not produce the entire set. ILC2s and other populations can also release these signals.",
+    "aliases": [
+      "Th2",
+      "T helper 2",
+      "T-helper 2",
+      "Type 2 helper",
+      "Th 2"
+    ]
+  },
+  {
+    "id": "cell.th17",
+    "label": "T helper 17 cell",
+    "type": "cell or cell state",
+    "definition": "A CD4 helper state associated with IL-17 production. Studies often use CCR6 with other receptors to enrich this population.",
+    "apart": "A surface gate need not capture all IL-17-producing cells. Other lymphocyte populations also produce IL-17.",
+    "aliases": [
+      "Th17",
+      "T-helper 17",
+      "Th 17",
+      "IL-17-producing helper T cell"
+    ]
+  },
+  {
+    "id": "cell.th171",
+    "label": "Th17.1 helper T cell",
+    "type": "cell or cell state",
+    "definition": "A helper T-cell population with features of type 17 and type 1 responses, often selected by CCR6 and CXCR3.",
+    "apart": "Only a fraction of the selected cells produce both cytokines at once. The gate does not reveal the direction of earlier differentiation.",
+    "aliases": [
+      "Th17.1",
+      "Th17+1",
+      "Th1/17",
+      "Th17/1",
+      "Th1-like Th17"
+    ]
+  },
+  {
+    "id": "cell.th9",
+    "label": "T helper 9 cell",
+    "type": "cell or cell state",
+    "definition": "A CD4 helper population capable of producing IL-9. A transient response can be enriched in skin-homing memory cells.",
+    "apart": "Neither the homing marker alone nor one sampling time demonstrates a lasting lineage.",
+    "aliases": [
+      "Th9",
+      "T-helper 9",
+      "IL-9-producing helper T cell"
+    ]
+  },
+  {
+    "id": "cell.th22",
+    "label": "T helper 22 cell",
+    "type": "cell or cell state",
+    "definition": "A helper T-cell population associated with IL-22 output and often enriched using skin-homing receptors.",
+    "apart": "Other lymphocytes can release IL-22. A phenotype used to enrich a population is distinct from an individual secretion measurement.",
+    "aliases": [
+      "Th22",
+      "T-helper 22",
+      "IL-22-producing helper T cell"
+    ]
+  },
+  {
+    "id": "cell.tr1",
+    "label": "Type 1 regulatory T cell",
+    "type": "cell or cell state",
+    "definition": "A regulatory CD4 T-cell state associated with substantial IL-10 production and suppression of responding cells.",
+    "apart": "IL-10 production alone is insufficient evidence of suppression. The original allergen study described Tr1-like cells selected by cytokine release.",
+    "aliases": [
+      "Tr1",
+      "T regulatory 1 cell",
+      "Type I regulatory T cell",
+      "Tr1-like"
+    ]
+  },
+  {
+    "id": "cell.breg",
+    "label": "Regulatory B cell",
+    "type": "cell or cell state",
+    "definition": "A B cell that can limit the response of another immune cell under defined conditions. Studies use several enrichment strategies.",
+    "apart": "A transitional phenotype or IL-10 staining alone does not prove regulatory activity. Suppression needs a functional comparison.",
+    "aliases": [
+      "Breg",
+      "Bregs",
+      "Regulatory B cells"
+    ]
+  },
+  {
+    "id": "fn.dampen-proliferation",
+    "label": "Limit proliferation of responding lymphocytes",
+    "type": "function",
+    "definition": "Regulatory populations can reduce the proliferative response of other lymphocytes to a stimulus.",
+    "apart": "Reduced incorporation of a label can also reflect cell loss, altered timing or fewer starting cells. A result with one antigen need not generalize.",
+    "aliases": [
+      "Suppression of T-cell proliferation",
+      "Antigen-specific suppression"
+    ],
+    "parent": "F11"
+  },
+  {
+    "id": "cell.tc1",
+    "label": "Type 1 CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 T-cell state associated with interferon gamma production and often containing cytotoxic proteins.",
+    "apart": "A protein or chemokine receptor profile alone cannot establish whether a particular target will be killed.",
+    "aliases": [
+      "Tc1",
+      "Type 1 cytotoxic T cell"
+    ]
+  },
+  {
+    "id": "cell.tc2",
+    "label": "Type 2 CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 T-cell state associated with type 2 cytokines and, in some studies, helper-like features.",
+    "apart": "The CD8 lineage and a type 2 cytokine pattern describe different aspects of the cell. Cytotoxicity requires its own assay.",
+    "aliases": [
+      "Tc2",
+      "Type 2 cytotoxic T cell"
+    ]
+  },
+  {
+    "id": "cell.tc17",
+    "label": "Type 17 CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 T-cell population associated with IL-17 production. Some studies enrich it by a combination of chemokine receptors.",
+    "apart": "A receptor gate does not mean that every cell in it produces IL-17 or that the same cells are cytotoxic.",
+    "aliases": [
+      "Tc17",
+      "IL-17-producing CD8 T cell"
+    ]
+  },
+  {
+    "id": "cell.tc171",
+    "label": "Tc17+1 memory CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A memory population enriched by a receptor panel for features of type 1 and type 17 CD8 responses.",
+    "apart": "Markers enrich a population. A cytokine program need not be exclusive, stable or shared by all the cells.",
+    "aliases": [
+      "Tc17+1",
+      "Tc17.1",
+      "Tc1/17"
+    ]
+  },
+  {
+    "id": "cell.tc22",
+    "label": "Tc22 memory CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A memory population enriched by a receptor panel for a profile that can include IL-22 production.",
+    "apart": "Markers enrich a population. A cytokine program need not be exclusive, stable or shared by all the cells.",
+    "aliases": [
+      "Tc22",
+      "Type 22 CD8 T cell"
+    ]
+  },
+  {
+    "id": "fn.store-granules",
+    "label": "Maintain cytotoxic granule contents",
+    "type": "function",
+    "definition": "Accumulate proteins such as perforin and granzymes before delivery to a target.",
+    "apart": "Intracellular protein, surface exposure of a granule marker and target death measure different stages.",
+    "aliases": [
+      "Cytotoxic protein storage",
+      "Granule cargo",
+      "Granzyme storage"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "cell.inkt",
+    "label": "Invariant natural killer T cell",
+    "type": "cell or cell state",
+    "definition": "An unconventional T cell using a characteristic receptor alpha chain paired with a restricted set of beta chains. It can recognize lipids displayed by CD1d.",
+    "apart": "The single-cell NKT label in the cytokine study did not establish an invariant receptor. NK cells form a separate lineage.",
+    "aliases": [
+      "iNKT",
+      "Type I NKT",
+      "Invariant NKT",
+      "Invariant natural killer T lymphocyte"
+    ]
+  },
+  {
+    "id": "mol.cd1d",
+    "label": "CD1d antigen-presenting molecule",
+    "type": "molecule or complex",
+    "definition": "A cell-surface protein that binds and displays lipids to responsive T cells.",
+    "apart": "Lipid binding to a purified molecule, recognition by a particular T-cell clone and cytokine secretion are distinct endpoints.",
+    "aliases": [
+      "CD1D",
+      "CD1d antigen"
+    ]
+  },
+  {
+    "id": "mol.mr1",
+    "label": "MHC class I related protein 1",
+    "type": "molecule or complex",
+    "definition": "A protein that can display small metabolites to responsive T cells, including many MAIT cells.",
+    "apart": "The name does not make this a conventional class I peptide presentation assay. A response can also arise through cytokine signals.",
+    "aliases": [
+      "MR1",
+      "MHC class I-related molecule 1"
+    ]
+  },
+  {
+    "id": "fn.lipid-display",
+    "label": "Present a lipid antigen to a T cell",
+    "type": "function",
+    "definition": "Display lipid material in a CD1 molecule so that a T-cell receptor can recognize the complex.",
+    "apart": "Finding lipid bound to CD1 does not establish recognition or specify the responding T-cell population.",
+    "aliases": [
+      "Lipid antigen presentation",
+      "CD1 presentation"
+    ],
+    "parent": "F05"
+  },
+  {
+    "id": "fn.metabolite-display",
+    "label": "Present small metabolites through MR1",
+    "type": "function",
+    "definition": "Use MR1 to display small molecules to a responsive T-cell receptor.",
+    "apart": "A change with MR1 blockade can implicate a presentation route while leaving the precise bound molecule unidentified.",
+    "aliases": [
+      "Metabolite antigen presentation",
+      "MR1 presentation"
+    ],
+    "parent": "F05"
+  },
+  {
+    "id": "read.open-area",
+    "label": "Residual open area in a cell layer",
+    "type": "host measurement",
+    "definition": "Fraction of the starting gap that remains uncovered at a specified time.",
+    "apart": "A smaller area can reflect cell movement or proliferation and need not mean that barrier function has recovered.",
+    "aliases": []
+  },
+  {
+    "id": "cell.vd2",
+    "label": "Vδ2 gamma delta T cell",
+    "type": "cell or cell state",
+    "definition": "A gamma delta T cell whose receptor uses the Vδ2 segment. Many circulating Vδ2 cells also use Vγ9.",
+    "apart": "A delta-chain label alone does not specify the paired gamma chain or capacity to respond to a given target.",
+    "aliases": [
+      "Vdelta2 T cell",
+      "Vδ2+",
+      "TRDV2",
+      "V gamma 9 V delta 2",
+      "Vγ9Vδ2"
+    ]
+  },
+  {
+    "id": "cell.microglia",
+    "label": "Microglial cell",
+    "type": "cell or cell state",
+    "definition": "A resident immune cell of the central nervous system that surveys local tissue and can engulf cellular debris.",
+    "apart": "Brain tissue can also contain macrophages recruited from blood. Uptake of isolated myelin does not establish which cells initiate damage in a person.",
+    "aliases": [
+      "Microglia",
+      "Microglial cells",
+      "Resident brain macrophage"
+    ]
+  },
+  {
+    "id": "fn.granule-secretion",
+    "label": "Release inflammatory granule contents",
+    "type": "function",
+    "definition": "Discharge stored mediators into the surroundings from cells such as mast cells, basophils and neutrophils.",
+    "apart": "A surface marker of granule exposure, an active extracellular enzyme and a soluble mediator can change differently. Cytotoxic granule delivery at a target contact is tracked separately.",
+    "aliases": [
+      "Granulocyte degranulation",
+      "Mast cell degranulation",
+      "Basophil degranulation",
+      "Neutrophil degranulation"
+    ],
+    "parent": "F03"
+  },
+  {
+    "id": "mol.ltf",
+    "label": "Lactoferrin",
+    "type": "molecule or complex",
+    "definition": "An iron-binding protein found in neutrophil granules and secretions at epithelial surfaces.",
+    "apart": "The amount released by cultured neutrophils does not determine how much iron is available in a tissue. Other cells can supply the same protein.",
+    "aliases": [
+      "LTF",
+      "Lactotransferrin"
+    ]
+  },
+  {
+    "id": "cell.megakaryocyte",
+    "label": "Megakaryocyte",
+    "type": "cell or cell state",
+    "definition": "A large blood-forming cell that extends processes from which platelets develop. Most mature megakaryocytes reside in bone marrow.",
+    "apart": "The presence of mature cells does not establish effective platelet production. The distribution of platelet sizes and their survival also matter.",
+    "aliases": [
+      "Megakaryocytes",
+      "MK cell"
+    ]
+  },
+  {
+    "id": "cell.platelet",
+    "label": "Platelet",
+    "type": "cell or cell state",
+    "definition": "An anucleate fragment shed from a megakaryocyte. Platelets help stop bleeding and can interact with leukocytes during inflammation.",
+    "apart": "A count in blood, platelet activation and platelet attachment to a leukocyte are different observations. Platelets appear with cells here because the diagram tracks the interacting populations.",
+    "aliases": [
+      "Thrombocyte",
+      "Platelets"
+    ]
+  },
+  {
+    "id": "fn.proplatelets",
+    "label": "Extend processes that give rise to platelets",
+    "type": "function",
+    "definition": "Form long projections and branches of megakaryocyte cytoplasm that supply precursors of circulating platelets.",
+    "apart": "Counting cells with projections leaves the number of platelets actually shed, their survival and their function unresolved.",
+    "aliases": [
+      "Proplatelet formation",
+      "Platelet biogenesis",
+      "Thrombopoiesis"
+    ],
+    "parent": "F01"
+  },
+  {
+    "id": "read.proplatelet-share",
+    "label": "Megakaryocytes extending proplatelets",
+    "type": "host measurement",
+    "definition": "Percentage of assessed megakaryocytes with visible cytoplasmic extensions meeting the proplatelet criteria.",
+    "apart": "Counts of branches, their shape and the final platelet yield require separate measurements.",
+    "aliases": [
+      "Proplatelet frequency"
+    ]
+  },
+  {
+    "id": "mol.selp",
+    "label": "P-selectin",
+    "type": "molecule or complex",
+    "definition": "An adhesion receptor that can appear on activated platelets and endothelial cells and bind ligands on leukocytes.",
+    "apart": "Blocking platelet–monocyte contacts in whole blood does not establish how many leukocytes enter a tissue. E-selectin is a separate receptor.",
+    "aliases": [
+      "SELP",
+      "CD62P",
+      "GMP-140"
+    ]
+  },
+  {
+    "id": "fn.platelet-contact",
+    "label": "Form platelet–leukocyte aggregates",
+    "type": "function",
+    "definition": "Bring platelets and white blood cells into adhesive contact during a response in blood.",
+    "apart": "Detection of platelet material on a monocyte and imaging an intact attached platelet give different kinds of evidence. Platelets can also bind each other.",
+    "aliases": [
+      "Monocyte–platelet aggregates",
+      "Platelet–monocyte aggregates",
+      "Platelet–leukocyte adhesion",
+      "MPA"
+    ],
+    "parent": "F14"
+  },
+  {
+    "id": "cell.clp",
+    "label": "Common lymphoid progenitor",
+    "type": "cell or cell state",
+    "definition": "An early blood progenitor with the potential to form several lymphoid populations. The precise marker gate and range of fates vary with sample and developmental stage.",
+    "apart": "A flow cytometry gate enriched for progenitors does not show all the descendants of a single cell. A committed B precursor has a narrower set of possibilities.",
+    "aliases": [
+      "CLP",
+      "Common lymphoid progenitors"
+    ]
+  },
+  {
+    "id": "cell.pro-b",
+    "label": "Pro-B cell",
+    "type": "cell or cell state",
+    "definition": "An early B-lineage precursor at a stage associated with assembly of immunoglobulin heavy-chain genes.",
+    "apart": "Marker definitions for the pro-B and first pre-B stages differ between studies. A CD19 signal alone cannot define a developmental sequence.",
+    "aliases": [
+      "Pro B cell",
+      "ProB",
+      "B-cell progenitor"
+    ]
+  },
+  {
+    "id": "cell.pre-b",
+    "label": "Pre-B cell",
+    "type": "cell or cell state",
+    "definition": "A developing B cell in the interval between initial commitment and the appearance of a complete surface IgM receptor. Studies distinguish early, large and small pre-B populations.",
+    "apart": "The time course here uses the investigators’ pre-B I and pre-B II gates. The gates do not directly test receptor quality or self-reactivity.",
+    "aliases": [
+      "Pre B cell",
+      "PreB",
+      "Pre-B I",
+      "Pre-B II"
+    ]
+  },
+  {
+    "id": "cell.immature-b",
+    "label": "Immature B cell",
+    "type": "cell or cell state",
+    "definition": "A developing B cell expressing an assembled surface immunoglobulin receptor, typically IgM, before full peripheral maturation.",
+    "apart": "Mature B cells can also carry IgM. The developmental context and other markers are essential for interpretation.",
+    "aliases": [
+      "Immature B lymphocyte",
+      "IgM-positive immature B cell"
+    ]
+  },
+  {
+    "id": "fn.b-development",
+    "label": "Produce developing B cells",
+    "type": "function",
+    "definition": "Generate progressively committed B-lineage populations from blood-forming precursors before mature antigen responses.",
+    "apart": "Following markers across a culture does not directly track individual cells. Antigen-driven changes in mature B cells belong to a later stage.",
+    "aliases": [
+      "B lymphopoiesis",
+      "Early B-cell maturation"
+    ],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.variable-assembly",
+    "label": "Rearrange antigen receptor gene segments",
+    "type": "function",
+    "definition": "Join gene segments during lymphocyte development to assemble the variable part of an antigen receptor.",
+    "apart": "An early heavy-chain D–J join does not demonstrate a complete antigen-binding site. Somatic hypermutation and antibody class switching are later changes.",
+    "aliases": [
+      "V(D)J recombination",
+      "VDJ recombination",
+      "D–J joining",
+      "Antigen receptor gene rearrangement"
+    ],
+    "parent": "F01"
+  },
+  {
+    "id": "read.precursor-fraction",
+    "label": "Precursor fraction within a developmental gate",
+    "type": "host measurement",
+    "definition": "Proportion of cells with a specified precursor phenotype among the cells in the indicated parent population.",
+    "apart": "The total culture, viable hematopoietic cells and a marker-defined subset give different denominators. A change in share can occur without a change in absolute number.",
+    "aliases": [
+      "Progenitor frequency"
+    ]
+  },
+  {
+    "id": "read.dj-join",
+    "label": "Heavy-chain D–J rearrangement signal",
+    "type": "host measurement",
+    "definition": "Detection of DNA products consistent with joining diversity and joining segments at the immunoglobulin heavy-chain locus.",
+    "apart": "A band in a sorted population cannot give the frequency of productive receptors, identify a ligand or prove antibody secretion.",
+    "aliases": [
+      "IGH rearrangement",
+      "DHJH"
+    ]
+  },
+  {
+    "id": "fn.division",
+    "label": "Divide in response to stimulation",
+    "type": "function",
+    "definition": "A cell completes a division and produces daughter cells. Experiments may count divisions or measure a step toward division.",
+    "apart": "DNA synthesis can precede division. Division need not increase the number of viable cells if others die or leave.",
+    "aliases": [
+      "Cell division",
+      "Mitotic division"
+    ],
+    "parent": "F06"
+  },
+  {
+    "id": "fn.survival",
+    "label": "Keep individual cells alive",
+    "type": "function",
+    "definition": "Preserve viable cells over an interval, maintaining part of a population without requiring new cells.",
+    "apart": "Viability of a sorted population differs from total population size, maintenance of a phenotype through division and continued function.",
+    "aliases": [
+      "Cell viability",
+      "Lymphocyte survival"
+    ],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.hypermutation",
+    "label": "Introduce mutations in antibody variable regions",
+    "type": "function",
+    "definition": "Generate variation in rearranged immunoglobulin genes during a B-cell response. Selection can subsequently favor particular variants.",
+    "apart": "A sequence difference from an inferred germline gene neither times the change nor establishes better binding. Class switching concerns a separate region.",
+    "aliases": [
+      "Antibody diversification",
+      "Immunoglobulin hypermutation",
+      "SHM"
+    ],
+    "parent": "F06"
+  },
+  {
+    "id": "cell.unswitched-b",
+    "label": "IgM and IgD unswitched memory B cell",
+    "type": "cell or cell state",
+    "definition": "A memory B-cell population carrying IgM and IgD, often identified in blood with CD27. Its receptor sequences can carry somatic mutations.",
+    "apart": "Some studies group this population with IgM-only cells. A blood phenotype does not establish origin in the splenic marginal zone or participation in a recall response.",
+    "aliases": [
+      "Unswitched memory B cell",
+      "Non-switched memory B cell",
+      "IgM+ IgD+ CD27+ B cell"
+    ]
+  },
+  {
+    "id": "cell.igm-only",
+    "label": "IgM-only memory B cell",
+    "type": "cell or cell state",
+    "definition": "A memory B cell that carries IgM without detectable surface IgD. Investigators can compare its variable region sequences with those of double-positive memory cells.",
+    "apart": "The broader phrase IgM memory can include IgD-positive cells. An IgM measurement in serum cannot identify the cell that secreted it.",
+    "aliases": [
+      "IgM-only B cell",
+      "IgM memory B cell",
+      "IgM+ IgD− memory B cell"
+    ]
+  },
+  {
+    "id": "fn.anergy",
+    "label": "Remain less responsive to a particular stimulus",
+    "type": "function",
+    "definition": "Following an encounter, a viable lymphocyte can respond weakly to a subsequent signal while retaining the ability to respond in other settings.",
+    "apart": "A single weak readout does not distinguish anergy from loss of viable cells, altered receptor abundance or other states. Responses to a different stimulus help test specificity.",
+    "aliases": [
+      "Anergy",
+      "Clonal anergy",
+      "Alloanergy",
+      "Lymphocyte hyporesponsiveness"
+    ],
+    "parent": "F11"
+  },
+  {
+    "id": "cell.tscm",
+    "label": "Stem cell memory CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A memory T-cell population with a naive-like surface phenotype and capacity to divide while retaining features of the starting population.",
+    "apart": "A short assay for phenotype retention does not show lifelong persistence. Stem-like CD8 cells described within tumors are defined in another setting.",
+    "aliases": [
+      "TSCM",
+      "T memory stem cell",
+      "CD8 TSCM",
+      "Stem-like memory CD8 T cell"
+    ]
+  },
+  {
+    "id": "cell.temra",
+    "label": "CD45RA-positive effector memory CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 population with an effector memory phenotype and detectable CD45RA. Many studies use loss of CCR7 together with CD45RA expression.",
+    "apart": "The term terminally differentiated is common, but capacity for division varies within this gate. CD45RA positivity alone also occurs in naive T cells.",
+    "aliases": [
+      "TEMRA",
+      "T EMRA",
+      "CD8 TEMRA",
+      "Effector memory RA",
+      "Terminally differentiated CD8 T cell"
+    ]
+  },
+  {
+    "id": "fn.retain-state",
+    "label": "Retain a cell phenotype through division",
+    "type": "function",
+    "definition": "Produce daughter cells that retain the measured characteristics of the starting population. This is one experimental definition of self-renewal.",
+    "apart": "Persistence of a marker combination over days does not by itself indicate lifelong self-renewal or the ability to give rise to several lineages.",
+    "aliases": [
+      "Phenotypic self-renewal",
+      "Self-renewal",
+      "Phenotype retention"
+    ],
+    "parent": "F10"
+  },
+  {
+    "id": "read.retained-phenotype",
+    "label": "Phenotype retained among divided cells",
+    "type": "host measurement",
+    "definition": "Share of cells with evidence of division that still meet the marker criteria of the starting population.",
+    "apart": "This fraction excludes undivided cells. It cannot replace a count of cells that entered division or a long-term lineage trace.",
+    "aliases": []
+  },
+  {
+    "id": "cell.memory-nk",
+    "label": "Cytokine-induced memory-like NK cell",
+    "type": "cell or cell state",
+    "definition": "An NK cell with an altered response after earlier cytokine exposure and a period of differentiation. The cited study distinguished an enriched population within the treated cells.",
+    "apart": "This induced state differs from the whole population exposed to cytokines, the CD56-bright and dim gates and populations identified by a history of particular infections.",
+    "aliases": [
+      "CIML NK",
+      "eML NK",
+      "Memory-like natural killer cell",
+      "Cytokine-induced memory-like natural killer cell"
+    ]
+  },
+  {
+    "id": "cell.cd4-ctl",
+    "label": "Cytotoxic CD4 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD4 T cell capable of damaging a recognized target. A cytotoxic program can occur within the CD4 lineage as well as within the CD8 lineage.",
+    "apart": "Loss of CD28 or detection of perforin cannot establish target damage by itself. The assay shown used redirected recognition.",
+    "aliases": [
+      "CD4 CTL",
+      "CD4CTX",
+      "CD4 cytotoxic T lymphocyte"
+    ]
+  },
+  {
+    "id": "cell.exhausted",
+    "label": "Exhausted CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 T-cell state associated with sustained antigen stimulation, altered differentiation and impaired responses. The extent of impairment can differ across functions and cell states.",
+    "apart": "A checkpoint marker alone is insufficient. The liver tumor study combined marker profiles and functional comparisons. Other studies can retain substantial responses within a broader PD-1-positive gate.",
+    "aliases": [
+      "T cell exhaustion",
+      "Exhausted T cell",
+      "CD8 exhaustion",
+      "Tex",
+      "T-cell exhaustion"
+    ]
+  },
+  {
+    "id": "mol.tigit",
+    "label": "T-cell immunoreceptor with Ig and ITIM domains",
+    "type": "molecule or complex",
+    "definition": "An inhibitory receptor on some T and NK cells. Its expression can be compared alongside other checkpoint receptors.",
+    "apart": "Co-expression with PD-1 identifies a gate in some experiments. Marker co-expression alone cannot assign a causal effect to either receptor.",
+    "aliases": [
+      "TIGIT receptor"
+    ]
+  },
+  {
+    "id": "mol.tox",
+    "label": "Thymocyte selection-associated high mobility group box protein",
+    "type": "molecule or complex",
+    "definition": "A nuclear regulator involved in lymphocyte differentiation. Elevated TOX can accompany a persistent change in the state of CD8 T cells.",
+    "apart": "The presence of a transcription factor does not measure cytokine production or establish that it caused a particular cell state.",
+    "aliases": [
+      "TOX protein"
+    ]
+  },
+  {
+    "id": "cell.tumor-cd8",
+    "label": "Tumor-infiltrating CD8 T cell",
+    "type": "cell or cell state",
+    "definition": "A CD8 T cell recovered from tumor tissue. This anatomical group can include cells with different recognition histories and abilities to divide or secrete mediators.",
+    "apart": "Recovery from a tumor does not establish tumor specificity, exhaustion or loss of effector function. The marker gates used in different cancers need not be comparable.",
+    "aliases": [
+      "CD8 TIL",
+      "Tumor infiltrating lymphocyte",
+      "CD8 tumor-infiltrating lymphocyte"
+    ]
+  },
+  {
+    "id": "fn.polyfunction",
+    "label": "Produce several cytokines in the same cell",
+    "type": "function",
+    "definition": "Mount two or more measured cytokine responses in an individual cell within the same assay.",
+    "apart": "The presence of several proteins in bulk culture fluid cannot identify which cells made them. Studies may combine different sets of outputs under the term polyfunctionality.",
+    "aliases": [
+      "Cytokine polyfunctionality",
+      "Polyfunctional response",
+      "Single-cell co-production"
+    ],
+    "parent": "F13"
+  },
+  {
+    "id": "cell.marrow-stroma",
+    "label": "Bone marrow stromal cell",
+    "type": "cell or cell state",
+    "definition": "A non-blood-forming cell of the supporting tissue in marrow. Mesenchymal stromal cell cultures model parts of the local environment for antibody-secreting cells.",
+    "apart": "A cultured stromal layer models only part of a marrow niche. The term does not imply demonstrated stem cell potential.",
+    "aliases": [
+      "Bone marrow mesenchymal stromal cell",
+      "BM-MSC",
+      "Marrow stromal cell"
+    ]
+  },
+  {
+    "id": "fn.support-asc",
+    "label": "Sustain antibody-secreting cells in a tissue niche",
+    "type": "function",
+    "definition": "Provide local signals and conditions that help antibody-secreting cells survive or continue to release antibody.",
+    "apart": "A count of viable cells and a count of cells making detectable antibody can diverge. The need for physical contact can differ by cell source, conditions and time.",
+    "aliases": [
+      "Plasma cell niche",
+      "Plasma cell survival",
+      "Antibody-secreting cell maintenance"
+    ],
+    "parent": "F09"
+  },
+  {
+    "id": "fn.matrix",
+    "label": "Remodel the extracellular matrix",
+    "type": "function",
+    "definition": "Deposit, reorganize or break down material around cells as a tissue repairs or changes its structure.",
+    "apart": "A stain for one component measures its net abundance in the sampled tissue. It cannot by itself distinguish synthesis, deposition and degradation or establish recovery.",
+    "aliases": [
+      "Extracellular matrix remodeling",
+      "ECM remodeling",
+      "Matrix deposition",
+      "Tissue remodeling"
+    ],
+    "parent": "F12"
+  },
+  {
+    "id": "fn.inflammasome-assembly",
+    "label": "Assemble an inflammasome",
+    "type": "function",
+    "definition": "Bring sensor and effector proteins together in a signaling complex, often including clusters of the adaptor protein ASC.",
+    "apart": "An ASC speck can form in more than one type of inflammasome. A speck count is distinct from cleavage, cytokine secretion or death of the cell.",
+    "aliases": [
+      "Inflammasome assembly",
+      "ASC oligomerization",
+      "ASC speck formation"
+    ],
+    "parent": "F03"
+  },
+  {
+    "id": "fn.apoptosis",
+    "label": "Undergo apoptotic cell death",
+    "type": "function",
+    "definition": "Enter a coordinated cell death program that can produce changes in membrane lipids, caspase activity and cell shape.",
+    "apart": "A single early marker may precede irreversible death. Lower numbers of apoptotic cells can also reflect faster clearance.",
+    "aliases": [
+      "Programmed cell death",
+      "Apoptotic process"
+    ],
+    "parent": "F08"
+  },
+  {
+    "id": "cell.reticulocyte",
+    "label": "Reticulocyte",
+    "type": "cell or cell state",
+    "definition": "An immature red blood cell that has lost its nucleus but retains RNA and the ability to make hemoglobin.",
+    "apart": "A change in the reticulocyte count can reflect either demand for replacement or capacity to produce red cells. Iron uptake and incorporation into heme are separate endpoints.",
+    "aliases": [
+      "Immature red blood cell",
+      "Reticulocytes"
+    ]
+  },
+  {
+    "id": "fn.protein-response",
+    "label": "Produce a signaling protein within a cell",
+    "type": "function",
+    "definition": "Build or accumulate signaling proteins inside a cell during a response. Cells can retain a protein before release.",
+    "apart": "Intracellular staining identifies cells with detectable protein. It does not quantify synthesis per hour or establish that a signal reached another cell.",
+    "aliases": [
+      "Cytokine production",
+      "Intracellular cytokine production",
+      "Growth factor production"
+    ],
+    "parent": "F13"
+  },
+  {
+    "id": "fn.b-help",
+    "label": "Help B cells differentiate and produce antibody",
+    "type": "function",
+    "definition": "T cells can provide contact and soluble signals that support B-cell differentiation and antibody responses.",
+    "apart": "A helper phenotype alone does not measure help. Assays can test the appearance of plasmablasts or the amount of antibody, with different interpretations.",
+    "aliases": [
+      "B-cell help",
+      "Follicular help",
+      "T cell help",
+      "B cell costimulation"
+    ],
+    "parent": "F06"
+  },
+  {
+    "id": "read.precursor-count",
+    "label": "Absolute precursor count",
+    "type": "host measurement",
+    "definition": "Number of cells recovered within a defined developmental gate for a culture or sample.",
+    "apart": "The count and the fraction of a parent population address different questions. Production, maturation and survival can all affect a count.",
+    "aliases": [
+      "Progenitor count"
+    ]
+  },
+  {
+    "id": "read.tcr-join",
+    "label": "T-cell receptor beta chain rearrangement signal",
+    "type": "host measurement",
+    "definition": "DNA products that join a variable segment to diversity and joining segments at the T-cell receptor beta locus.",
+    "apart": "A detected rearrangement need not encode a functional receptor. A test for one segment cannot describe the full repertoire.",
+    "aliases": [
+      "TCRB rearrangement",
+      "V–D–J joining",
+      "TCR beta rearrangement"
+    ]
+  },
+  {
+    "id": "cell.salivary",
+    "label": "Salivary gland epithelial cell",
+    "type": "cell or cell state",
+    "definition": "A cell in the glandular lining that contributes to the formation or movement of saliva. Distinct epithelial populations form the secretory units and the ducts.",
+    "apart": "An organoid can contain multiple populations. A change in organoid volume does not identify which cells contributed to that change.",
+    "aliases": [
+      "Salivary epithelial cell",
+      "Salivary gland epithelium"
+    ]
+  },
+  {
+    "id": "read.swelling",
+    "label": "Salivary organoid swelling",
+    "type": "host measurement",
+    "definition": "Visible enlargement of a gland-derived epithelial structure that can accompany fluid movement into its lumen.",
+    "apart": "Swelling depends on the starting geometry and fluid retention. Images alone give neither a flow rate nor the amount of saliva reaching the mouth.",
+    "aliases": []
+  },
+  {
+    "id": "cell.m-cell",
+    "label": "Intestinal microfold cell",
+    "type": "cell or cell state",
+    "definition": "A specialized epithelial cell that samples material from the gut lumen for transport to underlying immune tissue.",
+    "apart": "Uptake of a particle is only the first step. Retention in a cell does not establish delivery across the epithelium or presentation to a lymphocyte.",
+    "aliases": [
+      "M cell",
+      "Microfold cell",
+      "M cell of gut"
+    ]
+  },
+  {
+    "id": "fn.sample-lumen",
+    "label": "Sample material at the intestinal surface",
+    "type": "function",
+    "definition": "Take up material at the lumen-facing side of the intestinal lining, where some epithelial cells can transfer it to the tissue beneath.",
+    "apart": "Detection of particles in an epithelium does not establish which material crosses the barrier, which cells receive it or how they respond.",
+    "aliases": [
+      "Luminal sampling",
+      "Intestinal particle uptake"
+    ],
+    "parent": "F02"
+  },
+  {
+    "id": "cell.tuft",
+    "label": "Intestinal tuft cell",
+    "type": "cell or cell state",
+    "definition": "A specialized sensory epithelial cell in the intestine with a tuft of projections at its surface. Different tuft cells can have different capacities for division.",
+    "apart": "A larger proportion of tuft cells need not reflect production from another precursor. Some pre-existing tuft cells can divide in human epithelial models.",
+    "aliases": [
+      "Gut tuft cell",
+      "Tuft cell"
+    ]
+  },
+  {
+    "id": "read.exported-iron",
+    "label": "Fraction of iron released by macrophages",
+    "type": "host measurement",
+    "definition": "Iron in the culture medium as a percentage of all iron recovered in the cells and medium together.",
+    "apart": "This is a fraction at a specified time. It cannot give a rate of whole-body iron turnover or the concentration in blood.",
+    "aliases": []
   }
 ]

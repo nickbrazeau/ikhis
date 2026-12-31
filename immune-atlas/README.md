@@ -4,14 +4,15 @@
 
 ![Illustrated overview of connections among fourteen families of human immunity.](overview.svg)
 
-Download [index.html](index.html) and open it locally. The map, definitions and human evidence work offline. Only external reading links need a connection. The full diagram contains 323 links between families. The overview highlights 21 of them.
+Download [index.html](index.html) and open it locally. The map, definitions and human evidence work offline. Only external reading links need a connection. The full diagram contains 518 links between families. The overview highlights 21 of them.
 
-The [family review](FAMILIES.md) explains why **cell traffic**, **signal exchange** and **systemic responses** have separate regions. The [function table](COVERAGE.md#functions) lists all 36 branches and 82 functions. In the reader, choose **Evidence → Coverage** to locate functions by the evidence on their links.
+The [family review](FAMILIES.md) explains why **cell traffic**, **signal exchange** and **systemic responses** have separate regions. The [function table](COVERAGE.md#functions) lists all 40 branches and 110 functions. In the reader, choose **Evidence → Coverage** to locate functions by the evidence on their links.
 
 ## Reading the map
 
 - **Overview** shows all fourteen families. Select an illustration to zoom to a region or select a line to see its exact endpoints. A family name above the diagram opens its concepts and comparisons.
 - **Full network** shows every biological concept and labeled link. Drag to move. Scroll, pinch or use the zoom buttons. Hover over a connection or focus it with the keyboard to trace both endpoints. The fit button frames the selection. Select a concept to highlight its neighbors or a connection to read the explanation. Switch between the close-up and **On map** for context.
+- **[Cells](index.html#network/cells)** opens the [cells and functions guide](CELLS.md). Start with a population or a function. Select a name for its human comparison, a linked term to reverse the view or a result for its denominator and study details.
 - **Cytokines** opens the [blood-cell grid](index.html#network/cytokines). Select a dot to trace a result or switch to **Molecule index** to see separate human studies and unresolved names.
 - **Experiments** opens the [comparison index](index.html#network/experiments). Select a family, setting, comparison type or link role. The null and inconclusive filter keeps comparisons with an unclear result and marks only links to those outcomes. Select a comparison for both groups and its full set of outcomes. Choose **On map** to see just the supported links for that comparison.
 - **Experimental review** in [Experiments](index.html#network/experiments?review=arrows) lets you highlight the arrows by what was tested. Follow a link to see the human results and their limits. Choose [Limited source access](index.html#network/experiments?review=limited) to see where only abstracts, excerpts or supporting accounts were available for the measurements.
@@ -19,22 +20,32 @@ The [family review](FAMILIES.md) explains why **cell traffic**, **signal exchang
 - **Search** finds family names, concepts, aliases, relationships, questions, outcomes and publication identifiers. Press `/` to search, the arrow keys to pan, `+` or `−` to zoom, `Home` for the overview and `Escape` to close a selection. The browser’s Back button retraces selected items.
 - **Evidence** opens the study index. Choose **View in the network** on a question, result, source, term or chapter to return to its diagram.
 
+### Cells, functions and their measurements
+
+All **118 cells and states** have at least one measured link to a function. **97 of 110 functions** have such a link to a cell. The [227 links](CELLS.md) include null findings. They show where an input was varied or a response was measured. A cell may supply a signal, receive it, be the target of a measurement or participate in a mixed preparation. The short label on the diagram gives the relationship. The comparison explains how much of that relationship was measured.
+
+- Compare the [microglial uptake measurements](index.html#network/cells?pick=cell.microglia). Signal intensity and the proportion of positive cells answer different questions.
+- Start with [tuft cells](index.html#network/cells?pick=cell.tuft). Use **Other comparisons on this link** to compare the change with two cytokines together and the result with IL-25 alone. They share a reference. Switching direction preserves the selected result.
+- Try [B-cell development](index.html#network/cells?pick=fn.b-development) to see how absolute cell numbers can move in opposite directions at different stages. For [polyfunctionality](index.html#network/cells?pick=fn.polyfunction), compare the placebo-controlled analysis over time with a change from baseline within one trial arm.
+
+The filters apply to the featured examples. The [two RNA-only entries](index.html#network/cells?filter=RNA+screen+only) preserve the blood screen’s labels. Its NKT group does not specify invariant NKT cells. Its CD16 monocytes need not match the populations selected with surface proteins. The [13 functions without a measured cell link](index.html#network/cells?view=functions&filter=No+measured+cell+link) retain the comparisons that inform them, including antibody activity, fever and recovery. The map makes no claim of exhaustive coverage or a one-to-one classification.
+
 ### What the symbols mean
 
-Each concept has one home region for navigation. A color identifies that region. A function can act in several places. Filled labels identify functions. Outlined labels have a cell, molecule or tissue symbol. The main sheet includes all 82 functions, 66 cells or cell states, 294 molecules or complexes and 46 tissues or compartments in the current dictionary.
+Each concept has one home region for navigation. A color identifies that region. A function can act in several places. Filled labels identify functions. Outlined labels have a cell, molecule or tissue symbol. The main sheet includes all 110 functions, 118 cells or cell states, 300 molecules or complexes and 46 tissues or compartments in the current dictionary.
 
 | Mark | Count | How to read it |
 |---|---:|---|
-| Arrow | 242 | Read the verb from the subject to the object. An action can involve intermediate steps. |
-| Bar | 15 | The subject can restrain the activity shown at the bar. |
-| Open circle at the end of a line | 309 | Read the label for a location, a class, a component or another contextual relationship. |
-| Dashed line with a square | 255 | The label describes something measured or compared in a study. |
+| Arrow | 261 | Read the verb from the subject to the object. An action can involve intermediate steps. |
+| Bar | 18 | The subject can restrain the activity shown at the bar. |
+| Open circle at the end of a line | 421 | Read the label for a location, a class, a component or another contextual relationship. |
+| Dashed line with a square | 479 | The label describes something measured or compared in a study. |
 
 A crossing has no meaning unless the two lines end on a labeled concept. The diagram represents selected relationships. It makes no claim about the effect of following an entire path or the absence of an undrawn connection.
 
 ### Experimental evidence beside a link
 
-The [experimental guide](EXPERIMENTS.md) connects **745 HOST results** to **528 comparisons** across all fourteen families. The 327 source records include 323 articles, one preprint, two registry records and a conference abstract. Of the 745 results, 646 stand alone and 99 also appear in existing questions. Each result retains one record even when it helps interpret several links.
+The [experimental guide](EXPERIMENTS.md) connects **871 HOST results** to **606 comparisons** across all fourteen families. The 380 source records include 376 articles, one preprint, two registry records and a conference abstract. Of the 871 results, 761 stand alone and 110 also appear in existing questions. Each result retains one record even when it helps interpret several links.
 
 Edition 0.7.0 added 168 comparisons using 211 new HOST results and nine earlier measurements. The [experimental review](EXPERIMENTAL_REVIEW.md) follows the same arrows as in 0.6.0. It tracks the [67 without a comparison](index.html#network/experiments?review=unmapped) and the [42 with related measurements only](index.html#network/experiments?review=related). All 109 now have at least one comparison that varied the input or measured a response.
 
@@ -42,14 +53,14 @@ The marks beside the **label** tell you what investigators did. The symbol at th
 
 | Beside the label | Links on the full map | Meaning |
 |---|---:|---|
-| Diamond | 342 | **Input varied.** Investigators changed the named input and recorded a relevant response. |
-| Hollow circle | 238 more | **Response measured.** The study assessed the response or feature. It may have changed a different input. |
-| No marker | 27 with related measurements only | **Related readout.** A nearby measurement helps interpretation without testing the stated relationship. |
-| No marker | 214 other links | No comparison has been assigned to this link in the guide. Background reading and study tags can still be available. |
+| Diamond | 378 | **Input varied.** Investigators changed the named input and recorded a relevant response. |
+| Hollow circle | 450 more | **Response measured.** The study assessed the response or feature. It may have changed a different input. |
+| No marker | 32 with related measurements only | **Related readout.** A nearby measurement helps interpretation without testing the stated relationship. |
+| No marker | 319 other links | No comparison has been assigned to this link in the guide. Background reading and study tags can still be available. |
 
 One link may have different roles in different studies. The full sheet gives priority to the diamond. Choosing a comparison shows only its own roles. The [surface and soluble BCMA comparison](EXPERIMENTS.md#bcma-compartments) shows why the measured subset matters. The [shuffled clone labels](EXPERIMENTS.md#clone-fates) supply a model reference and receive no marker.
 
-The guide groups 431 comparisons with controls, 44 with earlier measurements, 52 between groups, sites or cell subsets and one with a model reference. A control can be a parallel cell condition, a paired control or an assigned group. The design label specifies random allocation for 74 comparisons. A trial can supply several comparisons. The **Null or inconclusive** filter includes 99 comparisons. Use the dedicated grid to find profiles below the blood screen’s threshold. An unclear difference or undetected response leaves uncertainty about equivalence. Markers describe what was examined. They convey no effect size, certainty or clinical benefit.
+The guide groups 474 comparisons with controls, 51 with earlier measurements, 80 between groups, sites or cell subsets and one with a model reference. A control can be a parallel cell condition, a paired control or an assigned group. The design label specifies random allocation for 76 comparisons. A trial can supply several comparisons. The **Null or inconclusive** filter includes 119 comparisons. Use the dedicated grid to find profiles below the blood screen’s threshold. An unclear difference or undetected response leaves uncertainty about equivalence. Markers describe what was examined. They convey no effect size, certainty or clinical benefit.
 
 <a id="cytokine-screen"></a>
 
@@ -77,17 +88,17 @@ The added links describe responses in the tested cultures. The study’s communi
 
 ### How much of each arrow was tested?
 
-The [257 action and restraint arrows](index.html#network/experiments?review=arrows) are a subset of the 821 links. The [family breakdown](EXPERIMENTAL_REVIEW.md#families) counts each arrow once, where it starts. [Show the three open questions on the map](index.html#network/experiments?review=other). The control and the relevant measurement must come from the same comparison on that arrow.
+The [279 action and restraint arrows](index.html#network/experiments?review=arrows) are a subset of the 1,179 links. The [family breakdown](EXPERIMENTAL_REVIEW.md#families) counts each arrow once, where it starts. The [22 additions](EXPERIMENTAL_REVIEW.md#added) remain separate from the 257 arrows present in the historical review. [Show the three open questions on the map](index.html#network/experiments?review=other). The control and the relevant measurement must come from the same comparison on that arrow.
 
 | Evidence on the arrow | Arrows | What to check |
 |---|---:|---|
-| [Controlled input](index.html#network/experiments?review=inputs) | 113 | Did varying the named input change the reported outcome under the study conditions? |
-| [Controlled response](index.html#network/experiments?review=responses) | 141 | What changed in the response when the study compared conditions? The named input was not isolated in a controlled comparison here. |
+| [Controlled input](index.html#network/experiments?review=inputs) | 127 | Did varying the named input change the reported outcome under the study conditions? |
+| [Controlled response](index.html#network/experiments?review=responses) | 149 | What changed in the response when the study compared conditions? The named input was not isolated in a controlled comparison here. |
 | [Other design](EXPERIMENTAL_REVIEW.md#other) | 3 | How did a measurement differ over time or between groups, sites or cell subsets? A control for this arrow remains missing. |
 
-All 27 links with related measurements only and the 214 without an assignment are contextual or observational. The [two arrows with limited source access](EXPERIMENTAL_REVIEW.md#limited) overlap the design categories above. The [fever comparison](index.html#network/site.hypothalamus~fn.fever) has a full report for the time course and only a conference abstract for the control group.
+All 32 links with related measurements only and the 319 without an assignment are contextual or observational. The [two arrows with limited source access](EXPERIMENTAL_REVIEW.md#limited) overlap the design categories above. The [fever comparison](index.html#network/site.hypothalamus~fn.fever) has a full report for the time course and only a conference abstract for the control group.
 
-The [six functions that lacked a comparison](EXPERIMENTAL_REVIEW.md#functions) now have one on an adjoining link. Of all 82 functions, 81 touch a link with a controlled input or response. For [disease tolerance](index.html#network/fn.disease-tolerance), the evidence comes from a group comparison. Observing injury and infection burden in different groups leaves open whether health differs at the same burden.
+The [six functions that lacked a comparison](EXPERIMENTAL_REVIEW.md#functions) now have one on an adjoining link. Of all 110 functions, 109 touch a link with a controlled input or response. For [disease tolerance](index.html#network/fn.disease-tolerance), the evidence comes from a group comparison. Observing injury and infection burden in different groups leaves open whether health differs at the same burden.
 
 ### Comparing results on a link
 
@@ -104,7 +115,7 @@ Where available, **Compare results** offers two or more measurements. Choose a r
 - [B-cell selection](index.html#compare/flu-clone-count,flu-largest?link=cell.b~fn.select-clones&step=F06/1) separates size at a visit from growth in relative frequency since baseline. Both provide context for selection.
 - [Immune memory](index.html#compare/menc-crm-tt,menc-tt-control?link=cell.memory-b~fn.recall-b&step=F10/1) shows how the same 34 children can contribute to two comparisons in different roles.
 
-The [fourteen paths](index.html#network/paths) contain 43 steps and share one link. On **all 42 distinct links**, a controlled comparison varied the input (15) or measured the response (27 more). Forty steps also belong to the 257 action and restraint arrows. The other two follow contextual or observational links. **With control** applies to the step, even when the two selected results come from other designs.
+The [fourteen paths](index.html#network/paths) contain 43 steps and share one link. On **all 42 distinct links**, a controlled comparison varied the input (15) or measured the response (27 more). Forty steps also belong to the 279 action and restraint arrows. The other two follow contextual or observational links. **With control** applies to the step, even when the two selected results come from other designs.
 
 The [seven steps that lacked a control or relevant measurement in 0.6.0](index.html#network/experiments?review=steps) gained three controlled inputs and four controlled responses. The [review table](EXPERIMENTAL_REVIEW.md#steps) pairs each with a human comparison and an explanation of its limits. A series of controlled measurements cannot on its own establish the whole chain of events.
 
@@ -116,11 +127,11 @@ The [relationship table](data/network_links.tsv) gives the subject, object, rela
 
 ### Graph data
 
-[GraphML](network.graphml) includes all 1,465 dictionary terms, 14 families, 286 questions, 528 experimental comparisons, 2,625 observations and 1,139 source records. Filter edges by `relation` to select the desired view.
+[GraphML](network.graphml) includes all 1,561 dictionary terms, 14 families, 286 questions, 606 experimental comparisons, 2,740 observations and 1,182 source records. Filter edges by `relation` to select the desired view.
 
 | Relation | Meaning |
 |---|---|
-| `action`, `restraint`, `context`, `observation` | The 821 labeled links on the main sheet. The `paths` field gives family and step where applicable. |
+| `action`, `restraint`, `context`, `observation` | The 1,179 labeled links on the main sheet. The `paths` field gives family and step where applicable. |
 | `index`, `annotation` | A dictionary parent, family membership, a question’s topic or a term tagged on a result. |
 | `measurement` | An `experiment.` vertex points to a `result.` vertex. The caption gives the direction for the condition relative to its reference. |
 | `screen_response` | The 1,080 stimulus–population pairs link a breadth result to each cell population with its Table 3 magnitude and Table 4 classification. |
@@ -131,11 +142,13 @@ The [relationship table](data/network_links.tsv) gives the subject, object, rela
 
 On each biological link, `input_varied`, `response_measured` and `related_readout` list the applicable experiment vertex IDs. Parse `evidence_links` as JSON to recover the result IDs and scope of each match. A single comparison can include several results with different implications for that link. The `controlled_role` field restricts the role to controlled comparisons. The `path_examples` JSON records the paired result IDs and the question for a guided step.
 
-The 259 distinct links in the union of the arrow and path lists have `baseline_edition`, `baseline_evidence`, `current_evidence`, `measured_access`, `current_access` and `example_experiment` in GraphML and the **Relationships** CSV. `measured_access` covers all input and response comparisons. `current_access` describes only those supporting the current category. Neither includes related readings. For the three arrows that still lack a control, `open_question` explains what the comparison leaves unresolved. The example points to a comparison in the current category. Use its vertex ID in GraphML or the comparison ID in CSV.
+Each cell and function vertex in GraphML gives its `guide_group`, `guide_link`, `guide_result` and `guide_experiment`. The result and experiment fields point to their graph vertices. The two endpoints of a guide link retain their original direction.
 
-The combined graph has 6,057 vertices and 28,551 links. The 488 concepts on the main sheet form a single connected group when direction is ignored. The export retains 20 terms with no tagged observation, including 15 with no links.
+The original 259 distinct links in the union of the arrow and path lists have `baseline_edition` and `baseline_evidence`. The 22 later arrows have `introduced_in`. All 281 have `current_evidence`, `measured_access`, `current_access` and `example_experiment` in GraphML and the **Relationships** CSV. `measured_access` covers all input and response comparisons. `current_access` describes only those supporting the current category. Neither includes related readings. For the three arrows that still lack a control, `open_question` explains what the comparison leaves unresolved. The example points to a comparison in the current category. Use its vertex ID in GraphML or the comparison ID in CSV.
 
-In the viewer, **Export** saves the poster as SVG, the full catalog as JSON or the relationship and experiment tables as CSV. **Cytokines** also offers separate CSVs for the cell grid, RNA measurements and molecule index. Each download includes all rows of the selected table. **Relationships** lists the 821 links, comparison IDs by role, `controlled_role` and `path_steps`. **Experiment links** has 1,288 rows, one per comparison, result and link combination. The `path_steps` column names every placement of that link. `path_examples` names paths that feature the specific result on it. Check `result_contrast` for the specific reference used for that measurement and `report_url` for an additional reading link where available. Join `result_id` to `id` in the **Evidence** CSV. Use `experiment_id` to group results and keep the existing `experiment` field for the study type. Count distinct IDs before summarizing observations or publications.
+The combined graph has 6,389 vertices and 29,876 links. The 574 concepts on the main sheet form a single connected group when direction is ignored. The export retains 20 terms with no tagged observation, including 15 with no links.
+
+In the viewer, **Export** saves the poster as SVG, the full catalog as JSON or the relationship and experiment tables as CSV. **Cytokines** also offers separate CSVs for the cell grid, RNA measurements and molecule index. Each download includes all rows of the selected table. **Relationships** lists the 1,179 links, comparison IDs by role, `controlled_role` and `path_steps`. **Experiment links** has 1,641 rows, one per comparison, result and link combination. The `path_steps` column names every placement of that link. `path_examples` names paths that feature the specific result on it. Check `result_contrast` for the specific reference used for that measurement and `report_url` for an additional reading link where available. Join `result_id` to `id` in the **Evidence** CSV. Use `experiment_id` to group results and keep the existing `experiment` field for the study type. Count distinct IDs before summarizing observations or publications.
 
 To open just the diagram in R with igraph, run this from the repository root.
 
@@ -144,10 +157,10 @@ library(igraph)
 atlas <- read_graph("immune-atlas/network.graphml", format = "graphml")
 drawn <- c("action", "restraint", "context", "observation")
 network <- subgraph_from_edges(atlas, E(atlas)[relation %in% drawn], delete.vertices = TRUE)
-stopifnot(vcount(network) == 488, ecount(network) == 821, is_connected(network, mode = "weak"))
+stopifnot(vcount(network) == 574, ecount(network) == 1179, is_connected(network, mode = "weak"))
 ```
 
-## Evidence edition 0.8.0 · 31 December 2026
+## Evidence edition 0.9.0 · 31 December 2026
 
 [Study questions](ATLAS.md) · [Evidence reference PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
@@ -157,7 +170,8 @@ In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured 
 
 | Start with | What to look for |
 |---|---|
-| [528 human comparisons](EXPERIMENTS.md) | Identify the reference, measurement and direction. Use the map to separate a varied input from a measured feature or neighboring result. |
+| [118 cells and 110 functions](CELLS.md) | Follow each example to a measurement and its limits. The same cell can figure in several comparisons. |
+| [606 human comparisons](EXPERIMENTS.md) | Identify the reference, measurement and direction. Use the map to separate a varied input from a measured feature or neighboring result. |
 | [14 function families and 286 questions](ATLAS.md) | Read the family chapter, then the two selected results. Check how the proposed explanation could change. |
 | [14 worked comparisons](SYNTHESIS.md) | Compare study designs, shared sources of error, competing explanations and what remains when one source of evidence is removed. |
 | [Measurements](MEASURES.md) and [tissues](TISSUES.md) | Distinguish a circulating cell count, a response in sampled tissue and a functional test. |
@@ -176,7 +190,7 @@ The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function
 - **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
 - **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-The edition contains **2,625 distinct observations** (1,564 HOST, 933 PATHOGEN, 128 context), **1,139 source records** and **1,465 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 178 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
+The edition contains **2,740 distinct observations** (1,679 HOST, 933 PATHOGEN, 128 context), **1,182 source records** and **1,561 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 178 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
 All 286 questions include both arms. The main connection is a shared trial in 119 questions, a shared cohort in 47, separate studies in 42, related observations in 38, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate.
 
@@ -190,7 +204,7 @@ The [evidence review](VERIFICATION.md) revisits all 245 observations supported o
 
 Open **Coverage** to inspect the results by arm or family. Use **Review of v0.2.0** in the observation filters for the fixed set. The CSV includes the current access label, a `recheck` category for that set and a `corroboration` field where a later check supplements preserved pilot wording. When only some findings in a report have supporting material, the source register names the specific result IDs next to each link. The reader and CSV omit checks that apply only to other results. A link marked **Study context only** cannot verify an outcome. Blank review fields mean that the record falls outside the original check. The [original record list](data/evidence_baseline.json) and [comparison notes](data/evidence_notes.json) feed the reader, Markdown and print editions.
 
-We clarified three of the five original correction warnings. The other two remain unresolved, as does a later warning for [CASCADE](SOURCES.md#34256031). The [source register](SOURCES.md#withheld) also lists two reports withheld pending clarification. Independent human clinical and methods review remains pending. The worked comparisons are retrospective. The edition provides no individual risk predictions or treatment recommendations. See [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the agents it covers.
+We clarified three of the five original correction warnings. The other two and two later warnings remain open. The latter concern [CASCADE](SOURCES.md#34256031) and [a dosage correction](SOURCES.md#18813111) whose exact text was unavailable. The T-cell comparison uses only the reported differences between groups. The [B-cell contact](EVIDENCE.md#contact-mutations) and [macrophage iron export](EVIDENCE.md#iron-in-medium) comparisons rely on article excerpts. The [monocyte ASC speck study](EVIDENCE.md#mono-specks) names different statistical tests in its text and legend. The [source register](SOURCES.md#withheld) also lists two reports withheld pending clarification. Independent human clinical and methods review remains pending. The worked comparisons are retrospective. The edition provides no individual risk predictions or treatment recommendations. See [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the agents it covers.
 
 ## Continuity with the pilots
 
@@ -209,6 +223,8 @@ Edit the inputs and regenerate the diagrams, reader, guides and PDFs together. C
 | [Stimuli](data/cytokine_matrix.tsv), [populations](data/cytokine_cells.tsv), [signals](data/cytokine_terms.tsv), [transcripts](data/cytokine_rna.tsv), [examples](data/cytokine_examples.tsv), [other signals](data/cytokine_other.tsv) | The [screen builder](tools/cytokines.py) creates one breadth result per stimulus, reuses previous IDs and connects selected RNA results to the main map. The complete tables remain available in the reader. |
 | [Experiments](data/experiments.json) | One comparison from one source record with its condition, reference and HOST outcomes. Each link names only the relevant outcomes, their role and a short explanation. Optional `see_also` links do not change the question or its denominator. |
 | [Open questions](data/experimental_questions.json) | One question for each action or restraint arrow without a controlled input or response. The build checks these against the comparisons assigned to each arrow. |
+| [Cell and function examples](data/concept_examples.tsv) | One authored result and partner per cell or function. The [index builder](tools/cells.py) checks for an exact HOST measurement on the named link. Cell groups are navigation labels. |
+| [Additional arrows](data/network_additions.tsv) | First edition of each new action or restraint after the baseline. The original and added sets must be disjoint and together cover every such arrow. |
 | [Experimental baseline](data/experimental_baseline.json) | The 0.6.0 commit, evidence categories for action and restraint arrows and distinct guided steps, and the six functions without a comparison on an adjoining link. The [review](EXPERIMENTAL_REVIEW.md) compares those records with this edition. |
 | [Edition](data/edition.json), [chapters](data/chapters.json), [branches](data/family_branches.json), [questions](data/entries.json), [selected comparisons](data/comparisons.json), [synthesis](data/synthesis.json) | Scope, family chapters, results linked to each question, paired readings and interpretation. |
 | [Observations](data/observations.json), [study details](data/studies.json), [registrations](data/registrations.tsv), [source context](data/source_context.tsv), [held reports](data/review.json) | Study, population, result, provenance and limitations. An observation can override its source’s default reading basis. |
@@ -228,7 +244,7 @@ python3 -I immune-atlas/tools/test_network.py
 python3 -I immune-atlas/tools/lock.py
 ```
 
-The default [build](tools/build.py) compares generated files with the checkout. Use `python3 -I immune-atlas/tools/build.py --write` to regenerate them. Use `--export` followed by a new file path to save the joined catalog as JSON. For browser diagnostics, run `python3 -I immune-atlas/tools/reader_check.py /tmp/ikhis-check.html` with an unused path, then open that file locally. Use `python3 -I immune-atlas/tools/reader_check.py --network /tmp/ikhis-map-check.html` for the diagram checks. The first line of each test file reports the result.
+The default [build](tools/build.py) compares generated files with the checkout. Use `python3 -I immune-atlas/tools/build.py --write` to regenerate them. Use `--export` followed by a new file path to save the joined catalog as JSON. For browser diagnostics, run `python3 -I immune-atlas/tools/reader_check.py /tmp/ikhis-check.html` with an unused path, then open that file locally. Use `python3 -I immune-atlas/tools/reader_check.py --network /tmp/ikhis-map-check.html` for the diagram checks. These visit every cell and function profile and check both directions of each link against the experiment, denominator, timing and source. The first line of each test file reports the result.
 
 The [poster builder](tools/print_network.py) requires `rsvg-convert` from librsvg. Run `python3 -I immune-atlas/tools/print_network.py --write` to build the single sheet or `--check` to reproduce it. Supply `--converter` with the executable path if needed. This rendering used librsvg 2.60.0, Cairo 1.18.4, Arial and Georgia. The SVG is the renderer-independent master.
 

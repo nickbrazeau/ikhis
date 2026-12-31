@@ -3,7 +3,9 @@
 const hostEvidence=(()=>{
   const net=data.network, all=net.experiments, X=byId(all);
   const review=data.experimental_review, prior="v"+review.edition;
-  const arrows=Object.entries(review.links).filter(([,r])=>r.arrow);
+  const added=Object.entries(review.introduced);
+  const tracked={...review.links,...Object.fromEntries(added.map(([key,r])=>[key,{...r,arrow:true}]))};
+  const arrows=Object.entries(tracked).filter(([,r])=>r.arrow);
   const other=arrows.filter(([,r])=>r.now==="other design");
   const limited=arrows.filter(([,r])=>r.limited);
   const openSteps=Object.values(review.links).filter(r=>r.step&&!r.was.startsWith("controlled"));
@@ -105,12 +107,15 @@ const hostEvidence=(()=>{
     const other=rows.slice(1).find(v=>v.o.study===rows[0].o.study)||rows[1];
     const ids=example?[example.first,example.second]:other?[rows[0].o.id,other.o.id]:[];
     const link=linkedPair(pair(e),ids,step);
-    const row=review.links[pair(e)];
+    const row=tracked[pair(e)];
     return `<section class="ex-edge"><h3>HOST comparisons <span>${entries.length}</span></h3>
+      ${row?.edition?`<p class="map-note ex-review">Added in v${esc(row.edition)} ·
+        <a href="#network/experiment/${row.example}">${esc(row.now)}</a> ·
+        <a href="#network/experiments?review=added">See new arrows</a></p>`:""}
       ${row?.open_question?`<p class="map-note ex-review"><strong>Open question</strong> · ${esc(row.open_question)}
         Only time or group comparisons measure this link.
         <a href="#network/experiments?review=other">See all such arrows</a></p>`:
-        row&&row.was!==row.now?`<p class="map-note ex-review">${prior} · ${row.was}. Now ·
+        row?.was&&row.was!==row.now?`<p class="map-note ex-review">${prior} · ${row.was}. Now ·
           <a href="#network/experiment/${row.example}">${row.now}</a>. Check the endpoint and result below.</p>`:""}
       ${row?.limited?`<p class="map-note ex-review">Limited access for ${esc(row.now)} · ${esc(row.current_access.join(" · "))}.
         <a href="#network/experiments?review=limited">See arrows with limited access</a></p>`:""}
@@ -144,6 +149,7 @@ const hostEvidence=(()=>{
     fit:["Link evidence","All roles",roles.map(v=>[v,v])],
     review:["Review on the map","All links",[
       ["arrows","Action and restraint arrows"],
+      ["added","Arrows added after "+prior],
       ["inputs","Arrows with a controlled input"],
       ["responses","Controlled response only"],
       ["other","Arrows without a controlled result"],
@@ -178,8 +184,9 @@ const hostEvidence=(()=>{
   // comparison may concern another outcome or have only a related readout.
   function reviewed(x,b,filter){
     if(!filter)return true;
-    const r=review.links[pair(b)];
+    const r=tracked[pair(b)];
     if(!r||b.fit===related)return false;
+    if(filter==="added")return !!r.edition;
     if(filter==="steps")return r.step&&!r.was.startsWith("controlled")&&x.group==="Controlled";
     if(filter==="inputs"||filter==="responses"){
       const role=filter==="inputs"?"Input varied":"Response measured";
@@ -221,8 +228,8 @@ const hostEvidence=(()=>{
         for the comparisons behind each current label. Other designs may have full reports.</p>`:""}
       ${listArrows?`<div class="ex-review-list"><h3>${state.review==="steps"?"Path steps":"Arrows to review"}</h3>
         ${join(lit.lines,k=>{const e=edges.get(k);return `<a class="map-line" href="#network/${k}"><span>${esc(label(e.source))}
-          <em>${esc(e.verb)}</em> ${esc(label(e.target))}${review.links[k].open_question?
-            `<small>${esc(review.links[k].open_question)}</small>`:""}</span>${icon("right")}</a>`;})}</div>`:""}
+          <em>${esc(e.verb)}</em> ${esc(label(e.target))}${tracked[k].open_question?
+            `<small>${esc(tracked[k].open_question)}</small>`:""}</span>${icon("right")}</a>`;})}</div>`:""}
       <details class="map-more ex-help"><summary>What the markers mean</summary>${note}</details>
       ${rows.length?join([...regions.values()].sort((a,b)=>a.id.localeCompare(b.id)),r=>{
         const matches=counts.get(r.id)||[];
@@ -291,7 +298,8 @@ const hostEvidence=(()=>{
       <a href="#network/experiments?review=inputs">${arrows.filter(([,r])=>r.now==="controlled input").length} have a controlled input</a>,
       <a href="#network/experiments?review=responses">${arrows.filter(([,r])=>r.now==="controlled response").length} more have a controlled response</a>
       and <a href="#network/experiments?review=other">${other.length} rely on other designs</a>.
-      These counts include unclear results. They cannot establish causation.</p>
+      This includes <a href="#network/experiments?review=added">${added.length} arrows added since ${prior}</a>.
+      The counts include unclear results. They cannot establish causation.</p>
       <p><a href="#network/experiments?review=limited">${total(limited.length,"arrow")} with limited source access</a>.
       For each of these arrows, the current label rests on abstracts, excerpts or supporting accounts.
       ${limited.length===1?`<a href="#network/${limited[0][0]}">${esc(label(edges.get(limited[0][0]).source))} →

@@ -1,0 +1,108 @@
+/* A reversible directory. Connecting strokes have no arrowheads because the
+   populations include responders, producers and targets of a measurement. */
+#cells-screen {
+  grid-row:2/4; display:flex; flex-direction:column; min-height:0; min-width:0;
+  padding:19px var(--space) 11px; gap:12px; container-type:inline-size; overflow:auto;
+}
+#cells-screen :is(.cell-heading, nav, form, .cell-status) { display:flex; align-items:center; gap:10px; }
+#cells-screen .cell-heading { justify-content:space-between; flex-wrap:wrap; }
+#cells-screen h2 { font-size:clamp(26px,2.5vw,36px); }
+#cells-screen nav { position:static; background:none; padding:0; border-bottom:1px solid var(--hair); gap:22px; }
+#cells-screen nav a { padding:6px 0; font-weight:600; font-size:14px; color:var(--sub); border:0; }
+#cells-screen nav b { margin-left:4px; font-size:12px; font-variant-numeric:tabular-nums; }
+#cells-screen nav a:is([aria-current],:hover) { color:var(--teal); box-shadow:inset 0 -3px; }
+#cell-filters :is(input,select) {
+  flex:1; height:36px; width:0; min-width:0; border:1px solid #c6d4ce; background:white;
+  color:var(--ink); border-radius:5px; padding:0 10px; font:14px var(--sans);
+  text-overflow:ellipsis;
+}
+#cell-filters input { flex:1.65; }
+#cells-screen .cell-status,.cell-help { color:var(--sub); font:13px/1.4 var(--sans); }
+.cell-status b { color:var(--ink); font-variant-numeric:tabular-nums; }
+.cell-status a { margin-left:auto; color:var(--teal); }
+.cell-scroll {
+  flex:1 0 136px; overflow:auto; min-height:0; border:1px solid #c8d7d0; border-radius:8px;
+  background:white; outline-offset:-3px; overscroll-behavior:contain; scroll-padding-block:40px 8px;
+}
+.cell-columns,.cell-row { display:grid; grid-template-columns:minmax(0,29fr) minmax(0,37fr) minmax(0,34fr); }
+.cell-columns {
+  position:sticky; top:0; background:#eff4f0; z-index:1; font-weight:600; color:#385551;
+  border-bottom:1px solid #cad9d2; font-size:13px;
+}
+.cell-columns span,.cell-row>* { padding:9px 16px; min-width:0; }
+.cell-scroll h3 {
+  margin:0; padding:7px 16px; background:#f6f6f0; color:#395b4f; font:600 13.5px/1.5 var(--sans);
+  letter-spacing:0; text-transform:none; border-block:1px solid var(--hair);
+}
+.cell-scroll section:first-of-type h3 { border-top:none; }
+.cell-scroll h3 span { margin-left:6px; font-weight:400; font-size:12px; }
+.cell-scroll>p { padding:18px; }
+.cell-row { align-items:stretch; line-height:1.35; overflow-wrap:anywhere; }
+.cell-row+.cell-row { border-top:1px solid #edf0ed; }
+.cell-row:hover { background:#f8fbf8; }
+.cell-row[aria-current] { background:#e7f4ee; box-shadow:inset 4px 0 var(--teal); }
+.cell-row > a { display:flex; justify-content:center; flex-direction:column; }
+.cell-name b { font-weight:600; color:#144f4c; }
+.cell-row small { display:block; font-size:12px; margin-top:3px; color:var(--sub); }
+.cell-row .cell-name small,.cell-caution { color:#844c18; }
+.cell-row .cell-links { position:relative; display:flex; flex-wrap:wrap; gap:5px; align-items:center; align-content:center; }
+.cell-links::before { content:""; position:absolute; width:15px; left:-5px; top:50%; border-top:1px solid #81ada2; }
+.cell-links:has(span)::before { display:none; }
+.cell-links a { background:#ecf4f2; border:1px solid #deebe8; padding:3px 9px; border-radius:15px; color:#195b55; font-size:13px; }
+.cell-links a:hover,.cell-links a:focus-visible { color:white; background:#166159; }
+.cell-links span { color:var(--sub); font-size:13px; }
+.cell-row a.cell-example { flex-direction:row; gap:5px; align-items:center; justify-content:space-between; font-size:13px; }
+.cell-example span { min-width:0; }
+.cell-example svg { width:15px; height:15px; flex:none; }
+.cell-name:hover b,.cell-example:hover span,.cell-status a:hover { text-decoration:underline; text-underline-offset:3px; }
+#map-copy .cell-result { background:#f1f5f0; border-left:3px solid var(--region); padding:10px 13px; margin:12px 0; }
+#map-copy .cell-result p { font-size:13px; margin:6px 0; }
+#map-copy .cell-result .map-line small { color:var(--ink); font-size:13px; line-height:1.5; }
+#map-copy .cell-sample { padding:1px 0; border-block:1px solid #d5e1dc; }
+#map-copy .cell-sample p { margin:8px 0; }
+#map-copy .cell-sample b { display:block; color:#355853; font-size:12px; }
+#map-copy .cell-on-map { font-weight:600; }
+#map-copy .cell-paper { color:var(--teal); font-size:13px; text-decoration:underline; }
+#map-copy .cell-caution { font-weight:500; background:#fcf3e4; padding:9px 12px; }
+@container (max-width:850px) {
+  .cell-row>*,.cell-columns span,.cell-scroll h3 { padding:8px 10px; }
+  .cell-links::before { width:10px; }
+  .cell-links a { padding:3px 6px; font-size:12px; }
+  #cells-screen h2 { font-size:25px; }
+  #cell-filters :is(input,select) { font-size:13px; padding-inline:6px; }
+}
+@container (max-width:610px) {
+  #cells-screen h2 { font-size:21px; }
+  #cells-screen :is(.cell-heading,form,nav,.cell-status) { gap:6px; }
+  #cells-screen nav { gap:13px; }
+  #cells-screen nav a { font-size:13px; padding:3px 0; }
+  #cell-filters input { flex:1.35; }
+  #cell-filters :is(input,select) { padding-inline:4px; height:32px; font-size:12px; }
+  .cell-row,.cell-columns { grid-template-columns:minmax(0,47fr) minmax(0,53fr); }
+  .cell-columns { font-size:12px; }
+  .cell-columns :last-child,.cell-row a.cell-example { display:none; }
+  .cell-row { font-size:13px; }
+  .cell-help,#cells-screen .cell-status { font-size:12px; }
+  .cell-status:has(a) span { display:none; }
+  .cell-scroll h3,.cell-row small { font-size:12px; }
+}
+@container (max-width:440px) {
+  #cells-screen form { flex-wrap:wrap; }
+  #cell-filters input { flex-basis:100%; }
+  #cell-filters select { flex:1 1 40%; }
+}
+@media(max-width:760px),(max-height:600px){
+  #cells-screen { padding:9px 12px 6px; gap:7px; }
+  .map-body:has(#map-panel:not([hidden])) #cells-screen :is(.cell-heading,#cell-filters,.cell-help) { display:none; }
+  .map-body:has(#map-panel:not([hidden])) #cells-screen { padding-top:5px; gap:4px; }
+}
+@media(max-width:420px){
+  #map-shell .map-tools .map-modes a { padding-inline:3px; font-size:11.5px; }
+}
+@media(max-width:355px){
+  #map-shell .map-tools .map-modes a { padding-inline:2px; font-size:10.5px; }
+}
+@media(min-width:761px) and (max-width:1170px){
+  #map-shell .map-body:has(#map-panel:not([hidden])) .map-tools { flex-wrap:wrap; gap:5px; }
+  #map-shell .map-body:has(#map-panel:not([hidden])) .map-modes a { font-size:12px; padding-inline:5px; }
+}

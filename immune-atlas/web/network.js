@@ -37,7 +37,7 @@ const immuneMap = (() => {
   const href=k=>"#network"+(k?"/"+k:"");
   function valid(k) {
     k=k.split("?")[0];
-    if(k==="experiments"||k==="cytokines")return true;
+    if(k==="experiments"||k==="cytokines"||k==="cells")return true;
     if(k.startsWith("experiment/"))return evidence.X.has(k.slice(11));
     if(k.startsWith("path/")){
       const parts=k.split("/"), p=walks.get(parts[1]);
@@ -87,7 +87,7 @@ const immuneMap = (() => {
     const f=F.get(id), r=regions.get(id), qs=questions.get(id), ns=byRegion.get(id);
     const across=net.links.filter(e=>(homeOf(e.source)===id)!==(homeOf(e.target)===id));
     return `<p class="map-intro">${esc(f.capability)}.</p>
-      ${cytokineView.entry(id)}
+      ${cellView.entry(id)}${cytokineView.entry(id)}
       ${detailLink("network/experiments?family="+id,"Explore experiments in this family")}
       ${evidence.forFamily(id)}
       ${heading("Follow a path")}${walkLink(walks.get(id))}
@@ -102,7 +102,7 @@ const immuneMap = (() => {
     return `<p class="map-intro">${esc(t.definition)}</p>
       ${!nodes.has(k)?`<p class="map-note">${qs.length?"This term appears in study records. On the full map, the highlights show the functions indexed in those questions.":"This dictionary entry has no study result in this edition."}</p>`:""}
       ${t.apart?`<p class="map-note">${esc(t.apart)}</p>`:""}
-      ${cytokineView.entry(k)}
+      ${cellView.entry(k)}${cytokineView.entry(k)}
       ${retirementNote(t)}${functionSupport(k)}${functionReading(t,true)}
       ${evidence.links(evidence.forTerm(k),"Experiments on these links",2)}
       ${near.length?heading("Connections",near.length)+join(near,edgeLink):""}
@@ -256,6 +256,7 @@ const immuneMap = (() => {
     add(t.id,netName(t.id),t.type,t,[t.id,...aliases,...plurals]);
   }
   const captions=new Map(net.overview.map(e=>[edgeKey(e),e.label]));
+  add("cells","Cells and functions","Measured links",data.cell_index,["cell guide","cell types","immune cells"]);
   add("cytokines","Human Cytokine Dictionary","Study grid",data.cytokines,["cytokines","cytokine screen"]);
   for(const p of net.paths) add("path/"+p.id,p.title,"Path",p);
   for(const e of net.links){
@@ -345,7 +346,7 @@ const immuneMap = (() => {
           <div class="map-tools">
             <div class="map-modes">
               <a href="#network">Overview</a><a href="#network/full">Full <span>network</span></a><a href="#network/paths">Paths</a><a href="#network/experiments">Experiments</a>
-              <a href="#network/cytokines">Cytokines</a>
+              <a href="#network/cells">Cells</a><a href="#network/cytokines">Cytokines</a>
             </div>
             <span id="map-context"></span>
             <span id="map-hover" aria-hidden="true" hidden></span>
@@ -359,6 +360,7 @@ const immuneMap = (() => {
             <svg class="map-drawing" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
               role="group" aria-label="Map of ${regions.size} immune families"></svg>
           </div>
+          <section id="cells-screen" hidden aria-label="Cells and functions"></section>
           <section id="cy-screen" hidden aria-label="Human Cytokine Dictionary"></section>
           <div id="map-pager" hidden></div>
           <div class="map-bottom">
@@ -427,16 +429,16 @@ const immuneMap = (() => {
       body=cytokineView.csv(format); type="text/csv"; name="cytokines-"+format+".csv";
     } else {
       const rows=net.links.map(e=>{
-        const key=edgeKey(e), row=data.experimental_review.links[key];
+        const key=edgeKey(e), review=data.experimental_review, row=review.links[key]||review.introduced[key];
         return [e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
           e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
           e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
           ...evidence.roles.map(role=>(evidence.support.get(key)||[]).filter(({b})=>b.fit===role).map(({x})=>x.id).join(" ")),
-          evidence.controlled(e)||"",evidence.stepNames(e).join(" "),row?data.experimental_review.edition:"",
+          evidence.controlled(e)||"",evidence.stepNames(e).join(" "),row?.was?review.edition:"",
           row?.was||"",row?.now||"",row?.access.join(" | ")||"",row?.example||"",
-          row?.current_access.join(" | ")||"",row?.open_question||""];
+          row?.current_access.join(" | ")||"",row?.open_question||"",row?.edition||""];
       });
-      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question",
+      body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question,introduced_in",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }
@@ -453,6 +455,7 @@ const immuneMap = (() => {
       return {...s,kind:"Network",title:"Record unavailable",body:detailLink("network","Return to the map")};
     }
     if(!k || k==="full") return s;
+    if(k==="cells") return {...s,...cellView.render($("#cells-screen"),params)};
     if(k==="cytokines") return {...s,...cytokineView.render($("#cy-screen"),params)};
     if(k==="experiments") return {...s,...evidence.directory(params)};
     if(k.startsWith("experiment/")) return {...s,...evidence.detail(evidence.X.get(k.slice(11)),params,edges)};
@@ -551,10 +554,12 @@ const immuneMap = (() => {
     const activeFilter=k==="experiments" && document.activeElement?.closest("#experiment-filters")
       ?document.activeElement.name:null;
     current=k;
-    const study=k==="cytokines", view=$("#cy-screen");
-    shell.classList.toggle("map-cytokines",study);
-    view.hidden=!study;
-    if(!study&&view.childElementCount)view.replaceChildren();
+    const directory=k==="cytokines"||k==="cells";
+    shell.classList.toggle("map-directory",directory);
+    for(const [name,view] of [["cytokines",$("#cy-screen")],["cells",$("#cells-screen")]]){
+      view.hidden=k!==name;
+      if(view.hidden&&view.childElementCount)view.replaceChildren();
+    }
     mode="";
     page=0;
     $("#map-pager").hidden=true;
@@ -579,19 +584,19 @@ const immuneMap = (() => {
     $("#map-context").innerHTML=anchor?
       `<a href="${href(k===anchor?"region/"+anchor:anchor)}">${dot(anchor)}${familyTitle(r)} <span>· ${total(questions.get(anchor).length,"question")} ${icon("right")}</span></a>`:
       (title?esc(kind):`<b>${net.nodes.length}</b> concepts <i>·</i> <b>${net.links.length}</b> relationships`);
-    document.title=(title||r?.title||(study?"Cytokine Dictionary":"The human immune network"))+" · IKHIS";
-    if(study){
+    document.title=(title||r?.title||(k==="cells"?"Cells and functions":k==="cytokines"?"Cytokine Dictionary":"The human immune network"))+" · IKHIS";
+    if(directory){
       cancelAnimationFrame(frameId);
       pointers.clear();
       unmark();
       shell.classList.remove("map-focused");
       $("[data-map=alternate]").hidden=true;
       for(const a of all(".map-modes a")){
-        if(a.hash==="#network/cytokines")a.setAttribute("aria-current","true");
+        if(a.hash===href(k))a.setAttribute("aria-current","true");
         else a.removeAttribute("aria-current");
       }
       selection.reveal();
-      if(!selection.cyControl)(title?$("#map-reading"):$(".cy-scroll")).focus({preventScroll:true});
+      if(!selection.field)(title?$("#map-reading"):selection.focus).focus({preventScroll:true});
       window.scrollTo(0,0);
       return;
     }
@@ -613,6 +618,11 @@ const immuneMap = (() => {
     if(!$("#map-files").hidden) return files(false);
     if(!$("#map-options").hidden){ hideSuggestions();stage.focus();return; }
     if(selection.experiment)return $(".ex-back").click();
+    if(current==="cells"){
+      if(!selection.title)return go("");
+      location.hash=cellView.url(selection.cellState);
+      return;
+    }
     if(current==="cytokines"){
       const s=selection.cyState;
       if(!selection.title)return go("");
@@ -854,6 +864,7 @@ const immuneMap = (() => {
   function bind(){
     bindStage();
     const signal=session.signal;
+    cellView.bind($("#cells-screen"),signal);
     cytokineView.bind($("#cy-screen"),signal);
     const input=$("#map-find"), form=$("#map-search"), menu=$("#map-options");
     input.addEventListener("focus",suggestions);
@@ -908,7 +919,7 @@ const immuneMap = (() => {
       if(e.key==="Escape"){e.preventDefault();dismiss();return;}
       if(e.target.matches("input,textarea,select")) return;
       if(e.key==="/"){e.preventDefault();input.focus();input.select();return;}
-      if(current==="cytokines"||e.target.closest("#map-reading, .map-actions, #map-search"))return;
+      if(current==="cytokines"||current==="cells"||e.target.closest("#map-reading, .map-actions, #map-search"))return;
       const target=targetOf(e.target);
       if((e.key==="Enter" || e.key===" ") && target){e.preventDefault(); follow(target);return;}
       const actions={

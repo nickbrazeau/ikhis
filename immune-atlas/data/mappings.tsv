@@ -554,7 +554,7 @@ cell.nkt	Broader category	CL:0000084	T cell	2026-12-22	2026-12-31	This record co
 cell.nk-hi	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
 cell.nk-low	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
 cell.cdc	Concept	CL:0000990	conventional dendritic cell	2026-12-22	2026-12-31	-	-
-cell.mono14	Broader category	CL:0000576	monocyte	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+cell.mono14	Broader category	CL:0000576	monocyte	2026-12-22	2026-12-31	The parent class covers several CD14-bearing populations. Each study defines its own group.	-
 cell.mono16	Broader category	CL:0000576	monocyte	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
 mol.il1a	Encoding gene	HGNC:5991	IL1A	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01583
 mol.il1a	Human protein	UniProtKB:P01583	Interleukin-1 alpha	Reviewed human record	2026-12-31	-	HGNC:5991
@@ -919,3 +919,94 @@ mol.il17af	Subunit gene	HGNC:5981	IL17A	UniProtKB cross-reference	2026-12-31	Thi
 mol.il17af	Protein subunit	UniProtKB:Q16552	Interleukin-17A	Reviewed human record	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	HGNC:5981
 mol.il17af	Subunit gene	HGNC:16404	IL17F	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	UniProtKB:Q96PD4
 mol.il17af	Protein subunit	UniProtKB:Q96PD4	Interleukin-17F	Reviewed human record	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	HGNC:16404
+cell.ciliated	Broader category	CL:0000067	ciliated epithelial cell	2026-12-22	2026-12-31	Ciliated epithelial cells also occur outside the respiratory tract.	-
+cell.switched-b	Concept	CL:0000972	class switched memory B cell	2026-12-22	2026-12-31	-	-
+cell.lec	Concept	CL:0002138	endothelial cell of lymphatic vessel	2026-12-22	2026-12-31	-	-
+cell.modc	Concept	CL:0011031	monocyte-derived dendritic cell	2026-12-22	2026-12-31	-	-
+cell.crypt-stem	Concept	CL:0009017	intestinal crypt stem cell of small intestine	2026-12-22	2026-12-31	-	-
+cell.enteroendocrine	Concept	CL:0000164	enteroendocrine cell	2026-12-22	2026-12-31	-	-
+cell.ab	Concept	CL:0000789	alpha-beta T cell	2026-12-22	2026-12-31	-	-
+cell.vd1	Concept	CL:0020001	V1delta gamma-delta T cell	2026-12-22	2026-12-31	-	-
+cell.ilc1	Concept	CL:0001077	ILC1, human	2026-12-22	2026-12-31	-	-
+cell.ilc2	Concept	CL:0001069	group 2 innate lymphoid cell	2026-12-22	2026-12-31	-	-
+cell.ilc3	Concept	CL:0001071	group 3 innate lymphoid cell	2026-12-22	2026-12-31	-	-
+cell.classical	Concept	CL:0000860	classical monocyte	2026-12-22	2026-12-31	-	-
+cell.intermediate	Concept	CL:0002393	intermediate monocyte	2026-12-22	2026-12-31	-	-
+cell.nonclassical	Concept	CL:0000875	non-classical monocyte	2026-12-22	2026-12-31	-	-
+cell.cdc1	Example	CL:0002394	CD141-positive myeloid dendritic cell	2026-12-22	2026-12-31	The external class follows the CD141 phenotype. Modern cDC1 definitions also use lineage features.	-
+cell.cdc2	Broader category	CL:0002399	CD1c-positive myeloid dendritic cell	2026-12-22	2026-12-31	A CD1c-positive gate can include additional populations beyond cDC2.	-
+cell.dc3	Broader category	CL:0001056	dendritic cell, human	2026-12-22	2026-12-31	The human dendritic cell class encompasses multiple populations.	-
+cell.th1	Concept	CL:0000545	T-helper 1 cell	2026-12-22	2026-12-31	-	-
+cell.th2	Concept	CL:0000546	T-helper 2 cell	2026-12-22	2026-12-31	-	-
+cell.th17	Concept	CL:0000899	T-helper 17 cell	2026-12-22	2026-12-31	-	-
+cell.th171	Broader category	CL:0000492	CD4-positive helper T cell	2026-12-22	2026-12-31	The CD4 helper class contains several overlapping response states.	-
+cell.th9	Concept	CL:0002061	T-helper 9 cell	2026-12-22	2026-12-31	-	-
+cell.th22	Concept	CL:0001042	T-helper 22 cell	2026-12-22	2026-12-31	-	-
+cell.tr1	Concept	CL:0000901	Tr1 cell	2026-12-22	2026-12-31	-	-
+cell.breg	Concept	CL:0000969	regulatory B cell	2026-12-22	2026-12-31	-	-
+cell.tc1	Concept	CL:0000917	Tc1 cell	2026-12-22	2026-12-31	-	-
+cell.tc2	Concept	CL:0000918	Tc2 cell	2026-12-22	2026-12-31	-	-
+cell.tc17	Concept	CL:0002128	Tc17 cell	2026-12-22	2026-12-31	-	-
+cell.tc171	Broader category	CL:0000909	CD8-positive, alpha-beta memory T cell	2026-12-22	2026-12-31	The source distinguishes a particular profile within the human CD8 memory compartment.	-
+cell.tc22	Broader category	CL:0000909	CD8-positive, alpha-beta memory T cell	2026-12-22	2026-12-31	The source distinguishes a particular profile within the human CD8 memory compartment.	-
+cell.inkt	Concept	CL:0000921	type I NK T cell	2026-12-22	2026-12-31	-	-
+mol.cd1d	Encoding gene	HGNC:1637	CD1D	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P15813
+mol.cd1d	Human protein	UniProtKB:P15813	Antigen-presenting glycoprotein CD1d	Reviewed human record	2026-12-31	-	HGNC:1637
+mol.mr1	Encoding gene	HGNC:4975	MR1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q95460
+mol.mr1	Human protein	UniProtKB:Q95460	Major histocompatibility complex class I-related protein 1	Reviewed human record	2026-12-31	-	HGNC:4975
+cell.vd2	Broader category	CL:0000798	gamma-delta T cell	2026-12-22	2026-12-31	The ontology class includes gamma delta T cells bearing other variable segments.	-
+cell.microglia	Concept	CL:0000129	microglial cell	2026-12-22	2026-12-31	-	-
+mol.ltf	Encoding gene	HGNC:6720	LTF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P02788
+mol.ltf	Human protein	UniProtKB:P02788	Lactotransferrin	Reviewed human record	2026-12-31	-	HGNC:6720
+cell.megakaryocyte	Concept	CL:0000556	megakaryocyte	2026-12-22	2026-12-31	-	-
+cell.platelet	Concept	CL:0000233	platelet	2026-12-22	2026-12-31	-	-
+mol.selp	Encoding gene	HGNC:10721	SELP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P16109
+mol.selp	Human protein	UniProtKB:P16109	P-selectin	Reviewed human record	2026-12-31	-	HGNC:10721
+cell.clp	Concept	CL:0000051	common lymphoid progenitor	2026-12-22	2026-12-31	-	-
+cell.pro-b	Concept	CL:0000826	pro-B cell	2026-12-22	2026-12-31	-	-
+cell.pre-b	Broader category	CL:0000817	precursor B cell	2026-12-22	2026-12-31	The concept focuses on pre-B stages within the precursor compartment.	-
+cell.immature-b	Concept	CL:0000816	immature B cell	2026-12-22	2026-12-31	-	-
+cell.unswitched-b	Concept	CL:0000970	unswitched memory B cell	2026-12-22	2026-12-31	-	-
+cell.igm-only	Concept	CL:0000971	IgM memory B cell	2026-12-22	2026-12-31	-	-
+cell.tscm	Concept	CL:0020034	stem cell memory CD8-positive, alpha-beta T cell	2026-12-22	2026-12-31	-	-
+cell.temra	Concept	CL:0001062	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2026-12-22	2026-12-31	-	-
+cell.memory-nk	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-31	The entry describes a treatment-associated NK state within the broader NK lineage.	-
+cell.cd4-ctl	Concept	CL:0000934	CD4-positive, alpha-beta cytotoxic T cell	2026-12-22	2026-12-31	-	-
+cell.exhausted	Concept	CL:0020031	CD8-positive exhausted alpha-beta T cell	2026-12-22	2026-12-31	-	-
+mol.tigit	Encoding gene	HGNC:26838	TIGIT	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q495A1
+mol.tigit	Human protein	UniProtKB:Q495A1	T-cell immunoreceptor with Ig and ITIM domains	Reviewed human record	2026-12-31	-	HGNC:26838
+mol.tox	Encoding gene	HGNC:18988	TOX	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O94900
+mol.tox	Human protein	UniProtKB:O94900	Thymocyte selection-associated high mobility group box protein TOX	Reviewed human record	2026-12-31	-	HGNC:18988
+cell.tumor-cd8	Broader category	CL:0000625	CD8-positive, alpha-beta T cell	2026-12-22	2026-12-31	The atlas focuses on CD8 cells sampled within a tumor.	-
+cell.marrow-stroma	Concept	CL:0010001	stromal cell of bone marrow	2026-12-22	2026-12-31	-	-
+cell.reticulocyte	Concept	CL:0000558	reticulocyte	2026-12-22	2026-12-31	-	-
+cell.salivary	Broader category	CL:0009005	salivary gland cell	2026-12-22	2026-12-31	The reference covers cells of the salivary gland. This entry covers its epithelium.	-
+cell.m-cell	Concept	CL:0000682	M cell of gut	2026-12-22	2026-12-31	-	-
+cell.tuft	Concept	CL:0019046	intestinal tuft cell	2026-12-22	2026-12-31	-	-
+fn.inflammasome-assembly	Example	GO:0140632	canonical inflammasome complex assembly	QuickGO term record	2026-12-31	This is the canonical pathway. The map also allows other routes of assembly.	-
+fn.traps	Related process	GO:0140645	neutrophil extracellular trap formation	QuickGO term record	2026-12-31	The reference covers assembly of a neutrophil trap. Release and detection of extracellular material can be measured separately.	-
+fn.store-granules	Broader category	GO:0033366	protein localization to secretory granule	QuickGO term record	2026-12-31	The atlas focuses on cytotoxic proteins within secretory granules. Whole-cell protein measurements alone cannot establish granule localization.	-
+fn.polyfunction	Broader category	GO:0001816	cytokine production	QuickGO term record	2026-12-31	The map asks whether an individual cell produces multiple cytokines. The reference includes production of a single cytokine.	-
+fn.retain-state	Related process	GO:0019827	stem cell population maintenance	QuickGO term record	2026-12-31	Retention of a phenotype after division can contribute to stem cell maintenance. The atlas includes other populations and shorter observation periods.	-
+fn.survival	Related process	GO:0043066	negative regulation of apoptotic process	QuickGO term record	2026-12-31	Limiting apoptosis can preserve viable cells. A survival measurement alone does not identify this process or exclude other forms of cell death.	-
+fn.ciliary-beat	Broader category	GO:0003341	cilium movement	QuickGO term record	2026-12-31	The atlas focuses on coordinated beating in airway epithelium.	-
+fn.burst	Concept	GO:0045730	respiratory burst	QuickGO term record	2026-12-31	-	-
+fn.epithelial-fates	Broader category	GO:0030855	epithelial cell differentiation	QuickGO term record	2026-12-31	The atlas focuses on specialized cell populations in barrier tissues.	-
+fn.myeloid-fate	Concept	GO:0030099	myeloid cell differentiation	QuickGO term record	2026-12-31	-	-
+fn.dampen-proliferation	Example	GO:0042130	negative regulation of T cell proliferation	QuickGO term record	2026-12-31	T-cell proliferation is one response that regulatory populations can limit.	-
+fn.lipid-display	Broader category	GO:0019882	antigen processing and presentation	QuickGO term record	2026-12-31	This function concerns presentation of lipid material.	-
+fn.metabolite-display	Broader category	GO:0019882	antigen processing and presentation	QuickGO term record	2026-12-31	This route concerns small metabolites recognized in association with MR1.	-
+fn.granule-secretion	Broader category	GO:0043299	leukocyte degranulation	QuickGO term record	2026-12-31	The atlas separates inflammatory release from directed cytotoxic granule delivery.	-
+fn.proplatelets	Broader category	GO:0030220	platelet formation	QuickGO term record	2026-12-31	The atlas isolates proplatelet extension within platelet formation.	-
+fn.platelet-contact	Broader category	GO:0007159	leukocyte cell-cell adhesion	QuickGO term record	2026-12-31	Here a platelet is one partner in a leukocyte contact.	-
+fn.b-development	Broader category	GO:0030183	B cell differentiation	QuickGO term record	2026-12-31	This entry concerns the production of immature B cells.	-
+fn.variable-assembly	Concept	GO:0033151	V(D)J recombination	QuickGO term record	2026-12-31	-	-
+fn.division	Concept	GO:0051301	cell division	QuickGO term record	2026-12-31	-	-
+fn.hypermutation	Concept	GO:0016446	somatic hypermutation of immunoglobulin genes	QuickGO term record	2026-12-31	-	-
+fn.anergy	Concept	GO:0002249	lymphocyte anergy	QuickGO term record	2026-12-31	-	-
+fn.matrix	Concept	GO:0030198	extracellular matrix organization	QuickGO term record	2026-12-31	-	-
+fn.apoptosis	Concept	GO:0006915	apoptotic process	QuickGO term record	2026-12-31	-	-
+fn.cross-lining	Broader category	GO:0050900	leukocyte migration	QuickGO term record	2026-12-31	Passage across a lining is one part of leukocyte migration.	-
+fn.protein-response	Example	GO:0001816	cytokine production	QuickGO term record	2026-12-31	Cytokines are examples of the signaling proteins covered here.	-
+fn.b-help	Related process	GO:0042113	B cell activation	QuickGO term record	2026-12-31	Helper activity can support B-cell activation. Some activation occurs without T-cell help.	-
+fn.sample-lumen	Broader category	GO:0006897	endocytosis	QuickGO term record	2026-12-31	Endocytosis occurs in many settings. This function covers sampling at the intestinal surface.	-
