@@ -2414,3 +2414,85 @@ hcd-il32-cxcl10	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
 hcd-il32-il10	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
 hcd-ifnb-dc	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
 hcd-il4-il13	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il36a-monocyte-il6	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il36b-monocyte-il6	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il36g-monocyte-il6	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il36g-skin-ccl20	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+il36ra-skin-ccl20	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+il37-lupus-il6	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il37-lupus-il10	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il38-skin-cxcl8	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il38-skin-release	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+type-i-stat1	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+ifnl3-stat1	Cell or tissue assay	Cell state or expression	Liver	-	-	-	-	-
+ifnl4-stat1	Cell or tissue assay	Cell state or expression	Liver	-	-	-	-	-
+kappa-mx1	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+kappa-flg	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+platelet-pair-atp	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+cxcl17-direction	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+cxcl14-migration	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccr7-move-low	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccr7-move-high	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccl1-treg-migration	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccl27-treg-migration	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccl25-migration	Cell or tissue assay	Movement or uptake	Intestine	-	-	-	-	-
+ccl14-migration	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccl15-migration	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+ccl23-migration	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+cx3cl1-apoptosis	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cxcl6-migration	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+ccl16-release	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+c4-purified-binding	Functional test on a sample	Functional challenge outcome	Blood or serum	-	-	-	-	-
+c4-serum-binding	Functional test on a sample	Functional challenge outcome	Blood or serum	-	-	-	-	-
+bmp4-lower-yield	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+bmp4-higher-yield	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+bmp7-lower-yield	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+bmp7-higher-yield	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+igf-tgfb2	Cell or tissue assay	Gene expression	Lung	-	-	-	-	-
+igf-tgfb3	Cell or tissue assay	Gene expression	Lung	-	-	-	-	-
+tgfb2-dermal-il11	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+tgfb2-dermal-cxcl8	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+tgfb3-dermal-il11	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+tgfb3-dermal-cxcl8	Cell or tissue assay	Soluble marker	Skin	-	-	-	-	-
+vegfc-movement	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+vegfd-movement	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+gdf15-adhesion	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+fgf1-chamber	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+fgf1-distance	Cell or tissue assay	Movement or uptake	Lung	-	-	-	-	-
+kgf-cd4	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+fgf21-early	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
+fgf21-day	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
+fgf21-late	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
+gdf5-cxcl8	Cell or tissue assay	Soluble marker	Human cells or tissue	-	-	-	-	-
+il39-baff	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+il40-cxcl8	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+il40-tnf	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+meteorin-rna	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+adiponectin-high	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+adiponectin-low	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+il18bp-ifng	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+lta3-il10	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+lta3-il1b	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+mif2-migration	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+mif-arrest	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+ddt-arrest	Cell or tissue assay	Movement or uptake	Human cells or tissue	-	-	-	-	-
+ccl4l-fraction	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+ccl28-b-movement	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+ccl27-b-movement	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+xc-half-max	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+xcl1-cdc-move	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
+il9-airway-stat3	Cell or tissue assay	Cell state or expression	Airway	-	-	-	-	-
+il9-airway-stat6	Cell or tissue assay	Cell state or expression	Airway	-	-	-	-	-
+il17-skin-ksc	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17f-skin-eta	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17af-skin-eta	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17c-skin-ksc	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17b-skin-eta	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17d-skin-ksc	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il17d-skin-eta	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il25-skin-ksc	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il25-skin-eta	Cell or tissue assay	Gene expression	Skin	-	-	-	-	-
+il19-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+il20-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+il22-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-
+il24-skin-thickness	Cell or tissue assay	Tissue structure	Skin	-	-	-	-	-

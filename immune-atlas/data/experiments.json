@@ -8660,6 +8660,15 @@
           "gm-expression"
         ],
         "scope": "The assay concerns one class II protein on monocytes. Peptide loading and T-cell recognition were not measured by this comparison."
+      },
+      {
+        "source": "mol.csf2",
+        "target": "mol.hladr",
+        "observations": [
+          "gm-expression"
+        ],
+        "fit": "Input varied",
+        "scope": "GM-CSF therapy was assigned against placebo. Monocyte HLA-DR expression was measured separately from clinical outcomes."
       }
     ],
     "see_also": [
@@ -13010,6 +13019,15 @@
           "skin-eotaxin"
         ],
         "scope": "The study compared local recruitment after chemokine exposure with control sites. A biopsy shows accumulation. It cannot trace directed movement or distinguish direct from indirect responses."
+      },
+      {
+        "source": "mol.ccl24",
+        "target": "cell.eosinophil",
+        "observations": [
+          "skin-eotaxin"
+        ],
+        "fit": "Input varied",
+        "scope": "The study supplied the two eotaxins at separate skin sites. The abstract reports local accumulation without a ligand-specific effect size."
       }
     ],
     "see_also": []
@@ -14947,6 +14965,24 @@
           "skin-chemokine-neutrophils"
         ],
         "scope": "Biopsies measured tissue accumulation. The number present reflects several processes, including entry and how long the cells remain."
+      },
+      {
+        "source": "mol.ccl5",
+        "target": "cell.eosinophil",
+        "observations": [
+          "skin-chemokine-eosinophils"
+        ],
+        "fit": "Input varied",
+        "scope": "The local stimulus was CCL5. Eosinophil counts in the biopsy reflect accumulation and cannot track individual movements."
+      },
+      {
+        "source": "mol.ccl5",
+        "target": "cell.neutrophil",
+        "observations": [
+          "skin-chemokine-neutrophils"
+        ],
+        "fit": "Input varied",
+        "scope": "The same local CCL5 comparison found no clear overall difference in neutrophil counts."
       }
     ],
     "see_also": [
@@ -15842,6 +15878,1971 @@
           "hcd-il4-il13"
         ],
         "scope": "Investigators varied each input separately and compared the resulting RNA profiles. The correlation is symmetric."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il36a-monocytes",
+    "family": "F02",
+    "title": "Did IL-36 alpha change IL6 RNA in human monocytes?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-36 alpha",
+    "reference": "untreated monocytes",
+    "results": [
+      {
+        "observation": "il36a-monocyte-il6",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il36a",
+        "target": "mol.il6",
+        "fit": "Input varied",
+        "observations": [
+          "il36a-monocyte-il6"
+        ],
+        "scope": "The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il36b-monocytes",
+    "family": "F02",
+    "title": "Did IL-36 beta change IL6 RNA in human monocytes?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-36 beta",
+    "reference": "untreated monocytes",
+    "results": [
+      {
+        "observation": "il36b-monocyte-il6",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il36b",
+        "target": "mol.il6",
+        "fit": "Input varied",
+        "observations": [
+          "il36b-monocyte-il6"
+        ],
+        "scope": "The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il36g-monocytes",
+    "family": "F02",
+    "title": "Did IL-36 gamma change IL6 RNA in human monocytes?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-36 gamma",
+    "reference": "untreated monocytes",
+    "results": [
+      {
+        "observation": "il36g-monocyte-il6",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il36g",
+        "target": "mol.il6",
+        "fit": "Input varied",
+        "observations": [
+          "il36g-monocyte-il6"
+        ],
+        "scope": "The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il36g-skin",
+    "family": "F02",
+    "title": "Did IL-36 gamma alone elicit CCL20 release from human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-36 gamma alone",
+    "reference": "untreated keratinocytes",
+    "results": [
+      {
+        "observation": "il36g-skin-ccl20",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il36g",
+        "target": "mol.ccl20",
+        "fit": "Input varied",
+        "observations": [
+          "il36g-skin-ccl20"
+        ],
+        "scope": "This assay measured protein in culture medium. It did not measure the migration of responding immune cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il36ra-skin",
+    "family": "F02",
+    "title": "Did IL-36 receptor antagonist alone elicit CCL20 release from human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-36 receptor antagonist alone",
+    "reference": "untreated keratinocytes",
+    "results": [
+      {
+        "observation": "il36ra-skin-ccl20",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il36ra",
+        "target": "mol.ccl20",
+        "fit": "Input varied",
+        "observations": [
+          "il36ra-skin-ccl20"
+        ],
+        "scope": "Adding the antagonist alone addresses induction. Its ability to block an agonist requires a different comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il37-blood",
+    "family": "F11",
+    "title": "Did added IL-37 affect IL6 and IL10 RNA equally in blood cells from people with lupus?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Added IL-37",
+    "reference": "no added IL-37 within the lupus group",
+    "results": [
+      {
+        "observation": "il37-lupus-il6",
+        "direction": "Lower"
+      },
+      {
+        "observation": "il37-lupus-il10",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il37",
+        "target": "mol.il6",
+        "fit": "Input varied",
+        "observations": [
+          "il37-lupus-il6"
+        ],
+        "scope": "The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people."
+      },
+      {
+        "source": "mol.il37",
+        "target": "mol.il10",
+        "fit": "Input varied",
+        "observations": [
+          "il37-lupus-il10"
+        ],
+        "scope": "The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il38-skin-rna",
+    "family": "F11",
+    "title": "Did IL-38 change the early CXCL8 RNA response to IL-36 gamma?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-38 with IL-36 gamma",
+    "reference": "IL-36 gamma alone",
+    "results": [
+      {
+        "observation": "il38-skin-cxcl8",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il38",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "il38-skin-cxcl8"
+        ],
+        "scope": "The endpoint was RNA. A different study measured released CXCL8 protein at 24 hours and found no clear reduction. The two comparisons cannot establish a receptor mechanism."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il38-skin-protein",
+    "family": "F11",
+    "title": "Did IL-38 variants reduce CXCL8 release during IL-36 gamma stimulation?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Recombinant IL-38 variants with IL-36 gamma",
+    "reference": "IL-36 gamma alone",
+    "results": [
+      {
+        "observation": "il38-skin-release",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il38",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "il38-skin-release"
+        ],
+        "scope": "This is the primary keratinocyte panel. The earlier six-hour RNA result comes from other cultures and a different preparation."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "type-i-stat",
+    "family": "F13",
+    "title": "Did individual type I interferons change early STAT1 phosphorylation?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Each interferon preparation separately",
+    "reference": "unstimulated cells from the same blood sample",
+    "results": [
+      {
+        "observation": "type-i-stat1",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifna1",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α1 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna2",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α2a and IFN-α2b each gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna4",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α4 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna5",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α5 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna6",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α6 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna7",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α7 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna8",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α8 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna10",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α10 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna14",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α14 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna16",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α16 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna17",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α17 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifna21",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-α21 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifnb",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-β gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      },
+      {
+        "source": "mol.ifnw",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "type-i-stat1"
+        ],
+        "scope": "In one donor’s blood cells, IFN-ω gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lambda-stat",
+    "family": "F13",
+    "title": "How long did phosphorylated STAT1 remain detectable after exposure to two type III interferons?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Conditioned media containing IFN-λ3 or reference IFN-λ4, separately",
+    "reference": "control conditioned medium from cells expressing EGFP",
+    "results": [
+      {
+        "observation": "ifnl3-stat1",
+        "direction": "Response detected"
+      },
+      {
+        "observation": "ifnl4-stat1",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifnl3",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "ifnl3-stat1"
+        ],
+        "scope": "The authors observed a sustained phosphorylated STAT1 signal with IFN-λ3 in a human hepatic cell line. The comparison used control conditioned medium."
+      },
+      {
+        "source": "mol.ifnl4",
+        "target": "mol.stat1",
+        "fit": "Input varied",
+        "observations": [
+          "ifnl4-stat1"
+        ],
+        "scope": "The authors observed a transient phosphorylated STAT1 signal with IFN-λ4 in a human hepatic cell line. The comparison used control conditioned medium."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "kappa-skin",
+    "family": "F02",
+    "title": "Did IFN-κ change both interferon-responsive and skin differentiation transcripts?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Added IFN-κ",
+    "reference": "no added IFN-κ at the same stage of differentiation",
+    "results": [
+      {
+        "observation": "kappa-mx1",
+        "direction": "Higher"
+      },
+      {
+        "observation": "kappa-flg",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifnk",
+        "target": "mol.mx1",
+        "fit": "Input varied",
+        "observations": [
+          "kappa-mx1"
+        ],
+        "scope": "At 24 hours the authors found higher MX1 RNA with IFN-κ in differentiated human keratinocytes."
+      },
+      {
+        "source": "mol.ifnk",
+        "target": "mol.flg",
+        "fit": "Input varied",
+        "observations": [
+          "kappa-flg"
+        ],
+        "scope": "At 24 hours the authors found no clear difference in FLG RNA with IFN-κ in differentiated human keratinocytes."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "platelet-pair",
+    "family": "F04",
+    "title": "Did two related platelet chemokines give the same viability signal in monocyte cultures?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "The CXCL4L1 preparation",
+    "reference": "CXCL4 at the same higher tested concentration",
+    "results": [
+      {
+        "observation": "platelet-pair-atp",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl4v1",
+        "target": "cell.mono14",
+        "fit": "Input varied",
+        "observations": [
+          "platelet-pair-atp"
+        ],
+        "scope": "After six days, matched CXCL4L1 and CXCL4 cultures of CD14 monocytes differed in their ATP signal. CXCL4L1 gave the lower signal in the higher matched pair."
+      },
+      {
+        "source": "mol.cxcl4",
+        "target": "cell.mono14",
+        "fit": "Input varied",
+        "observations": [
+          "platelet-pair-atp"
+        ],
+        "scope": "After six days, matched CXCL4L1 and CXCL4 cultures of CD14 monocytes differed in their ATP signal. CXCL4L1 gave the lower signal in the higher matched pair."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "neutrophil-tracks",
+    "family": "F04",
+    "title": "Did CXCL17 consistently change the directionality of neutrophil movement?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Four CXCL17 conditions",
+    "reference": "no added chemoattractant",
+    "results": [
+      {
+        "observation": "cxcl17-direction",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl17",
+        "target": "cell.neutrophil",
+        "fit": "Input varied",
+        "observations": [
+          "cxcl17-direction"
+        ],
+        "scope": "The strongest of four CXCL17 exposures increased neutrophil track directionality in a pooled analysis. The lower three showed no clear difference from the unstimulated control."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "brak-blood",
+    "family": "F04",
+    "title": "Did freshly isolated monocytes migrate toward CXCL14?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CXCL14, called BRAK in the article",
+    "reference": "no chemokine",
+    "results": [
+      {
+        "observation": "cxcl14-migration",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl14",
+        "target": "cell.monocyte",
+        "fit": "Input varied",
+        "observations": [
+          "cxcl14-migration"
+        ],
+        "scope": "Fresh human monocytes showed modest migration toward CXCL14 above the chamber background. Responses in cultured cells differed."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccr7-traffic",
+    "family": "F05",
+    "title": "Did the difference between CCL21 and CCL19 depend on the comparison level?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL21",
+    "reference": "CCL19 at the same nominal level",
+    "results": [
+      {
+        "observation": "ccr7-move-low",
+        "direction": "Lower"
+      },
+      {
+        "observation": "ccr7-move-high",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl21",
+        "target": "cell.dc",
+        "fit": "Input varied",
+        "observations": [
+          "ccr7-move-low",
+          "ccr7-move-high"
+        ],
+        "scope": "Human monocyte-derived dendritic cells migrated less directionally toward CCL21 than CCL19 in one pair of conditions. A higher matched pair showed no clear difference."
+      },
+      {
+        "source": "mol.ccl19",
+        "target": "cell.dc",
+        "fit": "Input varied",
+        "observations": [
+          "ccr7-move-low",
+          "ccr7-move-high"
+        ],
+        "scope": "Human monocyte-derived dendritic cells migrated less directionally toward CCL21 than CCL19 in one pair of conditions. A higher matched pair showed no clear difference."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "skin-homing",
+    "family": "F04",
+    "title": "Which chemokines attracted the CLA-positive regulatory T-cell fraction in blood?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL1 and CCL27 in separate wells",
+    "reference": "no added chemokine",
+    "results": [
+      {
+        "observation": "ccl1-treg-migration",
+        "direction": "Higher"
+      },
+      {
+        "observation": "ccl27-treg-migration",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl1",
+        "target": "fn.respond-chemokine",
+        "fit": "Input varied",
+        "observations": [
+          "ccl1-treg-migration"
+        ],
+        "scope": "More CLA-positive blood regulatory T cells migrated toward CCL1 than toward the control in the displayed panel. The assay did not measure skin entry."
+      },
+      {
+        "source": "mol.ccl27",
+        "target": "fn.respond-chemokine",
+        "fit": "Input varied",
+        "observations": [
+          "ccl27-treg-migration"
+        ],
+        "scope": "More CLA-positive blood regulatory T cells migrated toward CCL27 than toward the control in the displayed panel. The assay did not measure skin entry."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "gut-homing",
+    "family": "F04",
+    "title": "Did small-intestinal lymphocytes migrate toward CCL25?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL25, also called TECK",
+    "reference": "no added CCL25",
+    "results": [
+      {
+        "observation": "ccl25-migration",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl25",
+        "target": "fn.respond-chemokine",
+        "fit": "Input varied",
+        "observations": [
+          "ccl25-migration"
+        ],
+        "scope": "Human small-intestinal lymphocytes migrated toward CCL25 in a chamber. The fraction varied across exposures."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "hcc-blood",
+    "family": "F04",
+    "title": "Did monocytes migrate toward the CCL14 preparation tested by Tsou and colleagues?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL14, labeled HCC-1",
+    "reference": "MIP-1α in the same migration assay",
+    "results": [
+      {
+        "observation": "ccl14-migration",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl14",
+        "target": "cell.monocyte",
+        "fit": "Input varied",
+        "observations": [
+          "ccl14-migration"
+        ],
+        "scope": "The primary human monocyte panel reports movement toward CCL14, labeled HCC-1. The separate cell line panel has a different denominator."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "processed-cc",
+    "family": "F04",
+    "title": "Did migration in a human monocytic line differ with chemokine processing?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Processed CCL15 and CCL23 tested separately",
+    "reference": "the corresponding intact chemokine",
+    "results": [
+      {
+        "observation": "ccl15-migration",
+        "direction": "Higher"
+      },
+      {
+        "observation": "ccl23-migration",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl15",
+        "target": "fn.respond-chemokine",
+        "fit": "Input varied",
+        "observations": [
+          "ccl15-migration"
+        ],
+        "scope": "In the human THP-1 cell line, processed CCL15 elicited more migration than the intact form. The assay concerns one cell line."
+      },
+      {
+        "source": "mol.ccl23",
+        "target": "fn.respond-chemokine",
+        "fit": "Input varied",
+        "observations": [
+          "ccl23-migration"
+        ],
+        "scope": "In the human THP-1 cell line, processed CCL23 elicited more migration than the intact form. The assay concerns one cell line."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "fractalkine",
+    "family": "F04",
+    "title": "Did CX3CL1 affect the fraction of apoptotic monocytes in culture?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CX3CL1 in serum-free medium",
+    "reference": "serum-free medium alone",
+    "results": [
+      {
+        "observation": "cx3cl1-apoptosis",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cx3cl1",
+        "target": "cell.monocyte",
+        "fit": "Input varied",
+        "observations": [
+          "cx3cl1-apoptosis"
+        ],
+        "scope": "In CD14-selected human monocytes, the measured apoptotic fraction was lower with CX3CL1 than in serum-free medium alone after four hours."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cxcl6-traffic",
+    "family": "F03",
+    "title": "Did blocking CXCL6 affect movement toward human tumor culture medium?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "An antibody to CXCL6 in tumor tissue culture supernatant",
+    "reference": "a matched control antibody in the same type of supernatant",
+    "results": [
+      {
+        "observation": "cxcl6-migration",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.cxcl6",
+        "target": "cell.neutrophil",
+        "fit": "Input varied",
+        "observations": [
+          "cxcl6-migration"
+        ],
+        "scope": "In a human gastric tumor sample assay, fewer neutrophils migrated toward tumor medium with CXCL6 blockade than with a control antibody. The medium contained many signals."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "liver-chemokine",
+    "family": "F04",
+    "title": "Did CCL16 change the amount of CCL2 released by human monocytes?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL16",
+    "reference": "culture medium alone",
+    "results": [
+      {
+        "observation": "ccl16-release",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl16",
+        "target": "mol.ccl2",
+        "fit": "Input varied",
+        "observations": [
+          "ccl16-release"
+        ],
+        "scope": "Human monocytes released more CCL2 with added CCL16 than with medium alone at 24 hours."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "c4-purified",
+    "family": "F07",
+    "title": "Did C4A and C4B differ in binding to model immune complexes as purified proteins?",
+    "system": "Human samples",
+    "design": "Parallel conditions",
+    "change": "Purified human C4A",
+    "reference": "purified human C4B matched for activity",
+    "results": [
+      {
+        "observation": "c4-purified-binding",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c4a-isotype",
+        "target": "mol.c4b-isotype",
+        "fit": "Input varied",
+        "observations": [
+          "c4-purified-binding"
+        ],
+        "scope": "About 20–25% more purified C4A than C4B bound to the model complexes at matched activity."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "c4-serum",
+    "family": "F07",
+    "title": "Did C4A and C4B differ in binding to model immune complexes in human serum?",
+    "system": "Human samples",
+    "design": "Sample groups",
+    "change": "Human serum containing C4A alone as its C4 isotype",
+    "reference": "human serum containing only the C4B isotype",
+    "results": [
+      {
+        "observation": "c4-serum-binding",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.c4a-isotype",
+        "target": "mol.c4b-isotype",
+        "fit": "Response measured",
+        "observations": [
+          "c4-serum-binding"
+        ],
+        "scope": "Binding was similar in sera containing only C4A or only C4B. The authors also observed similar binding after returning purified proteins to depleted human serum."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "blood-precursors",
+    "family": "F01",
+    "title": "Did the yield of cord blood precursor cultures change consistently with BMP exposure?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "BMP-4 or BMP-7 added separately at two levels each",
+    "reference": "the same serum-free culture background without the added BMP",
+    "results": [
+      {
+        "observation": "bmp4-lower-yield",
+        "direction": "Lower"
+      },
+      {
+        "observation": "bmp4-higher-yield",
+        "direction": "Higher"
+      },
+      {
+        "observation": "bmp7-lower-yield",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "bmp7-higher-yield",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.bmp4",
+        "target": "cell.early-blood",
+        "fit": "Input varied",
+        "observations": [
+          "bmp4-lower-yield",
+          "bmp4-higher-yield"
+        ],
+        "scope": "BMP-4 gave lower and higher cell counts at the two levels, respectively. Investigators counted all cells after three days in human cord blood precursor cultures."
+      },
+      {
+        "source": "mol.bmp7",
+        "target": "cell.early-blood",
+        "fit": "Input varied",
+        "observations": [
+          "bmp7-lower-yield",
+          "bmp7-higher-yield"
+        ],
+        "scope": "BMP-7 showed no clear difference at the lower level and a smaller yield at the higher level. Investigators counted all cells after three days in human cord blood precursor cultures."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "igf-fibroblast",
+    "family": "F01",
+    "title": "Did lung fibroblasts change TGF-β2 and TGF-β3 transcripts after exposure to IGF-II?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IGF-II",
+    "reference": "vehicle control",
+    "results": [
+      {
+        "observation": "igf-tgfb2",
+        "direction": "Higher"
+      },
+      {
+        "observation": "igf-tgfb3",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.igf2",
+        "target": "mol.tgfb2",
+        "fit": "Input varied",
+        "observations": [
+          "igf-tgfb2"
+        ],
+        "scope": "IGF-II increased TGFB2 RNA in primary human lung fibroblasts relative to vehicle at 24 hours. The link concerns transcriptional response."
+      },
+      {
+        "source": "mol.igf2",
+        "target": "mol.tgfb3",
+        "fit": "Input varied",
+        "observations": [
+          "igf-tgfb3"
+        ],
+        "scope": "IGF-II increased TGFB3 RNA in primary human lung fibroblasts relative to vehicle at 24 hours. The link concerns transcriptional response."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tgfb2-release",
+    "family": "F11",
+    "title": "Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β2?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "TGF-β2",
+    "reference": "medium control",
+    "results": [
+      {
+        "observation": "tgfb2-dermal-il11",
+        "direction": "Higher"
+      },
+      {
+        "observation": "tgfb2-dermal-cxcl8",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.tgfb2",
+        "target": "mol.il11",
+        "fit": "Input varied",
+        "observations": [
+          "tgfb2-dermal-il11"
+        ],
+        "scope": "Human dermal fibroblasts showed higher IL-11 release with TGF-β2 versus medium alone at 72 hours."
+      },
+      {
+        "source": "mol.tgfb2",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "tgfb2-dermal-cxcl8"
+        ],
+        "scope": "Human dermal fibroblasts showed no clear difference in CXCL8 release with TGF-β2 versus medium alone at 72 hours."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tgfb3-release",
+    "family": "F11",
+    "title": "Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β3?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "TGF-β3",
+    "reference": "medium control",
+    "results": [
+      {
+        "observation": "tgfb3-dermal-il11",
+        "direction": "Higher"
+      },
+      {
+        "observation": "tgfb3-dermal-cxcl8",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.tgfb3",
+        "target": "mol.il11",
+        "fit": "Input varied",
+        "observations": [
+          "tgfb3-dermal-il11"
+        ],
+        "scope": "Human dermal fibroblasts showed higher IL-11 release with TGF-β3 versus medium alone at 72 hours."
+      },
+      {
+        "source": "mol.tgfb3",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "tgfb3-dermal-cxcl8"
+        ],
+        "scope": "Human dermal fibroblasts showed no clear difference in CXCL8 release with TGF-β3 versus medium alone at 72 hours."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lymphatic-traffic",
+    "family": "F04",
+    "title": "Did lymphatic endothelial cells from control lung tissue migrate in response to VEGF-C or VEGF-D?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "VEGF-C and VEGF-D in separate comparisons",
+    "reference": "no added growth factor",
+    "results": [
+      {
+        "observation": "vegfc-movement",
+        "direction": "Higher"
+      },
+      {
+        "observation": "vegfd-movement",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.vegfc",
+        "target": "cell.endothelium",
+        "fit": "Input varied",
+        "observations": [
+          "vegfc-movement"
+        ],
+        "scope": "More lymphatic endothelial cells from control human lung tissue migrated with VEGF-C than without added growth factor. This assay measured endothelial movement."
+      },
+      {
+        "source": "mol.vegfd",
+        "target": "cell.endothelium",
+        "fit": "Input varied",
+        "observations": [
+          "vegfd-movement"
+        ],
+        "scope": "More lymphatic endothelial cells from control human lung tissue migrated with VEGF-D than without added growth factor. This assay measured endothelial movement."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "gdf-adhesion",
+    "family": "F14",
+    "title": "Did added GDF-15 affect attachment of human T cells to activated endothelium under flow?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "GDF-15 exposure",
+    "reference": "no GDF-15 exposure on the same type of activated endothelium",
+    "results": [
+      {
+        "observation": "gdf15-adhesion",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.gdf15",
+        "target": "cell.t",
+        "fit": "Input varied",
+        "observations": [
+          "gdf15-adhesion"
+        ],
+        "scope": "Fewer stimulated T cells adhered to activated lymphatic endothelial cells after GDF-15 exposure in a human flow assay. Attachment and crossing are separate outcomes."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "fgf-lung",
+    "family": "F12",
+    "title": "Did chamber crossing and total distance give the same answer in donor lung fibroblasts?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "FGF1 together with heparin",
+    "reference": "untreated cultures",
+    "results": [
+      {
+        "observation": "fgf1-chamber",
+        "direction": "Higher"
+      },
+      {
+        "observation": "fgf1-distance",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.fgf1",
+        "target": "cell.fibroblast",
+        "fit": "Input varied",
+        "observations": [
+          "fgf1-chamber",
+          "fgf1-distance"
+        ],
+        "scope": "With FGF1 and heparin, more donor lung fibroblasts crossed a membrane. Their total distance in a tracking assay showed no clear difference. The comparison varied both ingredients."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "kgf-trial",
+    "family": "F12",
+    "title": "Did palifermin change blood CD4 counts after 12 weeks?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Three separate groups assigned palifermin, a recombinant form of FGF7",
+    "reference": "placebo alongside ongoing antiretroviral treatment",
+    "results": [
+      {
+        "observation": "kgf-cd4",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.fgf7",
+        "target": "cell.cd4",
+        "fit": "Input varied",
+        "observations": [
+          "kgf-cd4"
+        ],
+        "scope": "In ACTG A5212, a recombinant form of FGF7 called palifermin showed no clear difference from placebo in CD4 count change at 12 weeks. The trial involved 99 people."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "fgf-plasma",
+    "family": "F14",
+    "title": "Did the plasma FGF21 signal differ between the two challenge visits?",
+    "system": "People",
+    "design": "Paired samples",
+    "change": "The endotoxin challenge visit",
+    "reference": "the glucose visit in the same people",
+    "results": [
+      {
+        "observation": "fgf21-early",
+        "direction": "Lower"
+      },
+      {
+        "observation": "fgf21-day",
+        "direction": "Lower"
+      },
+      {
+        "observation": "fgf21-late",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "site.blood",
+        "target": "mol.fgf21",
+        "fit": "Response measured",
+        "observations": [
+          "fgf21-early",
+          "fgf21-day",
+          "fgf21-late"
+        ],
+        "scope": "The plasma FGF21 measurement differed between two challenge visits at three and 24 hours. At 48 hours the difference did not meet the adjusted criterion. The participants received no FGF21."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "gdf-cartilage",
+    "family": "F01",
+    "title": "Did prior GDF-5 exposure change later CXCL8 release from nasal cartilage cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Prior GDF-5 exposure",
+    "reference": "the same culture model without prior GDF-5",
+    "results": [
+      {
+        "observation": "gdf5-cxcl8",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.gdf5",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "gdf5-cxcl8"
+        ],
+        "scope": "Human nasal cartilage cell cultures showed no clear difference in later CXCL8 release after prior GDF-5 exposure in a model of disc degeneration."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "candidate-pair",
+    "family": "F05",
+    "title": "Did a proposed IL-39 preparation change BAFF RNA in human neutrophils?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Recombinant p19–EBI3 fusion labeled IL-39",
+    "reference": "matched IgG1 Fc control",
+    "results": [
+      {
+        "observation": "il39-baff",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il39",
+        "target": "mol.baff",
+        "fit": "Input varied",
+        "observations": [
+          "il39-baff"
+        ],
+        "scope": "Human neutrophils showed no clear induction of BAFF RNA with an IL-39 fusion versus the Fc control. Evidence for a native human ligand remains uncertain."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il40-release",
+    "family": "F06",
+    "title": "Did neutrophils from people with early rheumatoid arthritis release different mediators after IL-40 exposure?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Recombinant IL-40",
+    "reference": "untreated cells",
+    "results": [
+      {
+        "observation": "il40-cxcl8",
+        "direction": "Mixed"
+      },
+      {
+        "observation": "il40-tnf",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il40",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "il40-cxcl8"
+        ],
+        "scope": "Only the highest plotted IL-40 condition showed clearly higher CXCL8 release. The three lower conditions showed no clear difference. The cells came from people with early rheumatoid arthritis. A separate paper raises concerns about measurements of endogenous IL-40."
+      },
+      {
+        "source": "mol.il40",
+        "target": "mol.tnf",
+        "fit": "Input varied",
+        "observations": [
+          "il40-tnf"
+        ],
+        "scope": "The investigators found no clear increase in TNF release at the tested levels. The cells came from people with early rheumatoid arthritis. A separate paper raises concerns about measurements of endogenous IL-40."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "meteorin-skin",
+    "family": "F13",
+    "title": "How did METRNL RNA compare across cytokine exposures in primary skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IFN-γ",
+    "reference": "the other tested conditions, including IL-4 and IL-22 separately",
+    "results": [
+      {
+        "observation": "meteorin-rna",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ifng",
+        "target": "mol.metrnl",
+        "fit": "Input varied",
+        "observations": [
+          "meteorin-rna"
+        ],
+        "scope": "Primary human keratinocytes had the highest METRNL RNA in the IFN-γ group among the tested conditions. The assay measured RNA after 24 hours."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "adiponectin-forms",
+    "family": "F14",
+    "title": "Did two forms of adiponectin give the same pattern of CCL2 release?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "High and low molecular weight adiponectin tested separately",
+    "reference": "untreated cells",
+    "results": [
+      {
+        "observation": "adiponectin-high",
+        "direction": "Higher"
+      },
+      {
+        "observation": "adiponectin-low",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.adipoq",
+        "target": "mol.ccl2",
+        "fit": "Input varied",
+        "observations": [
+          "adiponectin-high",
+          "adiponectin-low"
+        ],
+        "scope": "The high molecular weight form of adiponectin increased CCL2 release from human blood cells. The smaller preparation showed no clear increase against its untreated control."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "binding-protein",
+    "family": "F11",
+    "title": "Did IL-18 binding protein alter IFN-γ output in the presence of two cytokines?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-18 binding protein with IL-12 and IL-18",
+    "reference": "IL-12 and IL-18 without added binding protein",
+    "results": [
+      {
+        "observation": "il18bp-ifng",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il18bp",
+        "target": "mol.ifng",
+        "fit": "Input varied",
+        "observations": [
+          "il18bp-ifng"
+        ],
+        "scope": "Human blood cells exposed to IL-12 and IL-18 produced less IFN-γ with added IL-18 binding protein. This is a combined stimulus comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lymphotoxin-trimer",
+    "family": "F09",
+    "title": "Did soluble lymphotoxin alpha change IL-10 and IL-1β release in human macrophage cultures?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "LTα3 during monocyte differentiation with M-CSF",
+    "reference": "M-CSF alone",
+    "results": [
+      {
+        "observation": "lta3-il10",
+        "direction": "Higher"
+      },
+      {
+        "observation": "lta3-il1b",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.lta3",
+        "target": "mol.il10",
+        "fit": "Input varied",
+        "observations": [
+          "lta3-il10"
+        ],
+        "scope": "With the soluble lymphotoxin alpha homotrimer, cultures of human monocyte-derived macrophages showed higher IL-10 release relative to M-CSF alone."
+      },
+      {
+        "source": "mol.lta3",
+        "target": "mol.il1b",
+        "fit": "Input varied",
+        "observations": [
+          "lta3-il1b"
+        ],
+        "scope": "With the soluble lymphotoxin alpha homotrimer, cultures of human monocyte-derived macrophages showed no clear increase in IL-1β release relative to M-CSF alone."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "mif-movement",
+    "family": "F10",
+    "title": "Did primary human monocytes migrate toward MIF-2?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "MIF-2",
+    "reference": "no added MIF-2",
+    "results": [
+      {
+        "observation": "mif2-migration",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ddt",
+        "target": "cell.monocyte",
+        "fit": "Input varied",
+        "observations": [
+          "mif2-migration"
+        ],
+        "scope": "MIF-2 increased the chemotactic index in primary human blood monocytes at an intermediate exposure. The response varied across the series."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "mif-arrest",
+    "family": "F10",
+    "title": "Did MIF and MIF-2 alter attachment of a monocytic cell line under flow?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "MIF or MIF-2 in separate comparisons",
+    "reference": "the untreated flow condition",
+    "results": [
+      {
+        "observation": "mif-arrest",
+        "direction": "Higher"
+      },
+      {
+        "observation": "ddt-arrest",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.mif",
+        "target": "cell.endothelium",
+        "fit": "Input varied",
+        "observations": [
+          "mif-arrest"
+        ],
+        "scope": "More MonoMac6 cells adhered under flow in the MIF control than without stimulation. Both cell populations were exposed."
+      },
+      {
+        "source": "mol.ddt",
+        "target": "cell.endothelium",
+        "fit": "Input varied",
+        "observations": [
+          "ddt-arrest"
+        ],
+        "scope": "MIF-2 increased adhesion to human endothelium in part of the series. Both the monocytic line and the endothelium were exposed."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccl4l-groups",
+    "family": "F08",
+    "title": "Did the CCL4-like share of RNA differ between CD8 T-cell donor groups?",
+    "system": "Cell assays",
+    "design": "Donor groups",
+    "change": "Activated CD8 T cells from L1/L1 donors",
+    "reference": "Activated CD8 T cells from L2/L2 donors",
+    "results": [
+      {
+        "observation": "ccl4l-fraction",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl4l1",
+        "target": "mol.ccl4l2",
+        "fit": "Response measured",
+        "observations": [
+          "ccl4l-fraction"
+        ],
+        "scope": "The authors compared RNA fractions across genotype groups. Their L1 and L2 labels distinguish splice variants. A group difference cannot establish the effect of an isolated protein or assign individual sequencing reads in the blood screen."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccl28-b-cells",
+    "family": "F02",
+    "title": "Did activated human B cells move toward CCL28?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL28",
+    "reference": "CCL25 as another chemokine in the same assay",
+    "results": [
+      {
+        "observation": "ccl28-b-movement",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl28",
+        "target": "cell.b",
+        "fit": "Input varied",
+        "observations": [
+          "ccl28-b-movement"
+        ],
+        "scope": "Activated blood B cells migrated toward CCL28 in culture. The same study found no response to CCL25 under these conditions. Tissue entry was not measured."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccl27-b-cells",
+    "family": "F02",
+    "title": "Did activated human B cells move toward CCL27?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CCL27",
+    "reference": "CCL25 as another chemokine in the same assay",
+    "results": [
+      {
+        "observation": "ccl27-b-movement",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.ccl27",
+        "target": "cell.b",
+        "fit": "Input varied",
+        "observations": [
+          "ccl27-b-movement"
+        ],
+        "scope": "Activated blood B cells migrated toward CCL27 in culture. The same study found no response to CCL25 under these conditions. Tissue entry was not measured."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "xc-calcium",
+    "family": "F05",
+    "title": "How did XCL2 and XCL1 compare in a human receptor assay?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "XCL2, native sequence",
+    "reference": "XCL1, native sequence",
+    "results": [
+      {
+        "observation": "xc-half-max",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.xcl1",
+        "target": "mol.xcr1",
+        "fit": "Input varied",
+        "observations": [
+          "xc-half-max"
+        ],
+        "scope": "XCL1 elicited a calcium response in a human cell line expressing XCR1. The comparison concerns half-maximal concentrations. It cannot establish migration of primary cells."
+      },
+      {
+        "source": "mol.xcl2",
+        "target": "mol.xcr1",
+        "fit": "Input varied",
+        "observations": [
+          "xc-half-max"
+        ],
+        "scope": "XCL2 elicited a calcium response in a human cell line expressing XCR1. The comparison concerns half-maximal concentrations. It cannot establish migration of primary cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "xcl1-dendritic",
+    "family": "F05",
+    "title": "Which blood dendritic cells moved toward XCL1?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "XCL1",
+    "reference": "Medium alone",
+    "results": [
+      {
+        "observation": "xcl1-cdc-move",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.xcl1",
+        "target": "cell.cdc",
+        "fit": "Input varied",
+        "observations": [
+          "xcl1-cdc-move"
+        ],
+        "scope": "XCL1 increased migration of the CD141-positive subset of human blood dendritic cells compared with medium. Other tested dendritic cell subsets showed background movement."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il9-airway",
+    "family": "F06",
+    "title": "Did IL-9 give the same early signal for STAT3 and STAT6?",
+    "system": "Cell assays",
+    "design": "Before and after",
+    "change": "IL-9 exposure",
+    "reference": "Time zero in the corresponding series",
+    "results": [
+      {
+        "observation": "il9-airway-stat3",
+        "direction": "Higher"
+      },
+      {
+        "observation": "il9-airway-stat6",
+        "direction": "No response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il9",
+        "target": "mol.stat3",
+        "fit": "Input varied",
+        "observations": [
+          "il9-airway-stat3"
+        ],
+        "scope": "After IL-9 exposure, primary human airway smooth muscle cells showed early STAT3 phosphorylation."
+      },
+      {
+        "source": "mol.il9",
+        "target": "mol.stat6",
+        "fit": "Input varied",
+        "observations": [
+          "il9-airway-stat6"
+        ],
+        "scope": "The study detected no clear increase in STAT6 phosphorylation after IL-9 exposure in airway smooth muscle. The comparison covers only the sampled time window."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17-skin-subsets",
+    "family": "F11",
+    "title": "How did IL-17A affect CXCL1 RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17A exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17-skin-ksc",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17",
+        "target": "mol.cxcl1",
+        "fit": "Input varied",
+        "observations": [
+          "il17-skin-ksc"
+        ],
+        "scope": "IL-17A was associated with higher CXCL1 RNA in keratinocyte stem cells than in matched control cultures. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17f-skin-subsets",
+    "family": "F02",
+    "title": "How did IL-17F affect CXCL8 RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17F exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17f-skin-eta",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17f",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "il17f-skin-eta"
+        ],
+        "scope": "IL-17F was associated with higher CXCL8 RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17af-skin-subsets",
+    "family": "F11",
+    "title": "How did IL-17A/F affect CXCL8 RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17A/F exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17af-skin-eta",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17af",
+        "target": "mol.cxcl8",
+        "fit": "Input varied",
+        "observations": [
+          "il17af-skin-eta"
+        ],
+        "scope": "IL-17A/F was associated with higher CXCL8 RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17c-skin-subsets",
+    "family": "F02",
+    "title": "How did IL-17C affect CXCL1 RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17C exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17c-skin-ksc",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17c",
+        "target": "mol.cxcl1",
+        "fit": "Input varied",
+        "observations": [
+          "il17c-skin-ksc"
+        ],
+        "scope": "IL-17C was associated with higher CXCL1 RNA in keratinocyte stem cells than in matched control cultures. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17b-skin-subsets",
+    "family": "F03",
+    "title": "How did IL-17B affect CAMP RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17B exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17b-skin-eta",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17b",
+        "target": "mol.camp",
+        "fit": "Input varied",
+        "observations": [
+          "il17b-skin-eta"
+        ],
+        "scope": "IL-17B was associated with lower CAMP RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il17d-skin-subsets",
+    "family": "F03",
+    "title": "How did IL-17D affect CAMP RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-17D exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il17d-skin-ksc",
+        "direction": "Higher"
+      },
+      {
+        "observation": "il17d-skin-eta",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il17d",
+        "target": "mol.camp",
+        "fit": "Input varied",
+        "observations": [
+          "il17d-skin-ksc",
+          "il17d-skin-eta"
+        ],
+        "scope": "IL-17D increased CAMP RNA in keratinocyte stem cells and decreased it in early transit-amplifying cells. The two subsets came from one study. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il25-skin-subsets",
+    "family": "F03",
+    "title": "How did IL-25 (IL-17E) affect CAMP RNA in human skin cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-25 (IL-17E) exposure",
+    "reference": "Control cells in the same keratinocyte subset",
+    "results": [
+      {
+        "observation": "il25-skin-ksc",
+        "direction": "Higher"
+      },
+      {
+        "observation": "il25-skin-eta",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il25",
+        "target": "mol.camp",
+        "fit": "Input varied",
+        "observations": [
+          "il25-skin-ksc",
+          "il25-skin-eta"
+        ],
+        "scope": "IL-25 (IL-17E) increased CAMP RNA in keratinocyte stem cells and decreased it in early transit-amplifying cells. The two subsets came from one study. The study measured transcripts."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il19-epidermis",
+    "family": "F02",
+    "title": "Did IL-19 change the thickness of reconstructed human epidermis?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "IL-19 exposure",
+    "reference": "Culture medium alone",
+    "results": [
+      {
+        "observation": "il19-skin-thickness",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il19",
+        "target": "site.skin",
+        "fit": "Input varied",
+        "observations": [
+          "il19-skin-thickness"
+        ],
+        "scope": "The viable layers of reconstructed human epidermis thickened after IL-19 exposure relative to medium alone. One intermediate level did not clearly differ from the control. The endpoint was tissue structure."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il20-epidermis",
+    "family": "F02",
+    "title": "Did IL-20 change the thickness of reconstructed human epidermis?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "IL-20 exposure",
+    "reference": "Culture medium alone",
+    "results": [
+      {
+        "observation": "il20-skin-thickness",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il20",
+        "target": "site.skin",
+        "fit": "Input varied",
+        "observations": [
+          "il20-skin-thickness"
+        ],
+        "scope": "The viable layers of reconstructed human epidermis thickened after IL-20 exposure relative to medium alone. The endpoint was tissue structure."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il22-epidermis",
+    "family": "F02",
+    "title": "Did IL-22 change the thickness of reconstructed human epidermis?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "IL-22 exposure",
+    "reference": "Culture medium alone",
+    "results": [
+      {
+        "observation": "il22-skin-thickness",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il22",
+        "target": "site.skin",
+        "fit": "Input varied",
+        "observations": [
+          "il22-skin-thickness"
+        ],
+        "scope": "The viable layers of reconstructed human epidermis thickened after IL-22 exposure relative to medium alone. The endpoint was tissue structure."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "il24-epidermis",
+    "family": "F02",
+    "title": "Did IL-24 change the thickness of reconstructed human epidermis?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "IL-24 exposure",
+    "reference": "Culture medium alone",
+    "results": [
+      {
+        "observation": "il24-skin-thickness",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "mol.il24",
+        "target": "site.skin",
+        "fit": "Input varied",
+        "observations": [
+          "il24-skin-thickness"
+        ],
+        "scope": "The viable layers of reconstructed human epidermis thickened after IL-24 exposure relative to medium alone. The endpoint was tissue structure."
       }
     ],
     "see_also": []

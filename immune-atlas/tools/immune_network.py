@@ -7,6 +7,7 @@ co-occurrence or by using a shared category as a causal intermediate.
 import csv
 
 import experiments
+import cytokines
 from map_layout import COLUMNS, MAX_ROWS, REGION_ROWS
 import re
 from collections import defaultdict
@@ -94,9 +95,16 @@ def validate(data):
                 f"Each function needs one branch in {key}")
     for k, r in reading.items():
         a = r["accession"]
-        url = (f"https://www.ncbi.nlm.nih.gov/books/{a}/" if a.startswith("NBK") else
-               f"https://pmc.ncbi.nlm.nih.gov/articles/{a}/")
-        require(re.fullmatch(r"(?:PMC|NBK)\d+", a) and r["url"] == url,
+        if a.startswith("PMID"):
+            # Some primary papers have a public publisher copy but no PMC record.
+            url = f"https://pubmed.ncbi.nlm.nih.gov/{a[4:]}/"
+            require(any(s["id"] == a[4:] and s["url"] == url for s in data["studies"]),
+                    f"Missing publication for map reference {k}")
+        elif a.startswith("NBK"):
+            url = f"https://www.ncbi.nlm.nih.gov/books/{a}/"
+        else:
+            url = f"https://pmc.ncbi.nlm.nih.gov/articles/{a}/"
+        require(re.fullmatch(r"(?:PMC|NBK|PMID)\d+", a) and r["url"] == url,
                 f"Inconsistent network reference {k}")
     links = unique(net["links"], lambda v: (v["source"], v["target"]))
     graph = defaultdict(set)
@@ -209,6 +217,7 @@ def graph_records(data):
              paths=" ".join(steps[key]), **tracked,
              **experiments.annotations(support[key]), **experiments.example_fields(pairs[key]))
     experiments.add_graph_records(net, vertex, edge)
+    cytokines.graph_records(data["cytokines"], edge)
     for q in data["entries"]:
         key = "question." + q["id"]
         vertex(key, q["name"], "question", detail=q["question"], region=q["family"])
@@ -248,6 +257,8 @@ def graphml(data):
     ET.SubElement(g, "desc").text = (
         "Arrows read subject to object. Only action and restraint describe a biological process. "
         "Other links describe context, measurements, comparisons or catalog membership. "
+        "screen_response and rna_readout refer to one 24-hour mixed blood-cell screen versus PBS. "
+        "Only the first gives the strong-response classification. Neither denotes direct signaling. "
         "The questions field points to examples. The evidence_links field gives the role, limits and exact "
         "results of each HOST comparison for this particular link. A related readout is indirect.")
     for key, attrs in vertices:

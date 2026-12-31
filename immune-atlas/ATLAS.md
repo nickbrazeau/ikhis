@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 14 families · 2415 observations · 1098 source records · 1287 terms
+286 questions across 14 families · 2625 observations · 1139 source records · 1465 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 1098 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 1139 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -3421,7 +3421,7 @@ Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness
 
 **Limits** — The observational models allow for death and discharge but cannot show that changing HLA-DR prevents infection. Differences between the three visits were not tested directly. Clinical definitions and observation times also differ across the trials.
 
-Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [GM-CSF treatment](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Class II function after transplantation](#class-ii-recovery) · [Recovery after illness](#clinical-recovery)
 

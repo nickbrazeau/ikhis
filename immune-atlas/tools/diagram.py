@@ -167,7 +167,7 @@ def badge(marker, x, y, scale=1):
 
 # Keep the vertical lanes outside each heading open for cross-family
 # connections. The full-width heading and its hit area share one inset.
-HEADER_INSET = 116
+HEADER_INSET = 270
 
 
 def geometry(net):
@@ -343,7 +343,32 @@ def poster(data):
         out.append(head(kind, x+83, 124, 0, INK, 2.0))
         out.append(word(x+106, 133, label, 30, INK, True, align="start"))
         x += step
-    out.extend([word(4115, 186, "Read each label separately. A series of arrows does not establish a clinical effect.",
+    # Keep the original screen and the wider atlas visibly distinct on the sheet.
+    sc = data["cytokines"]
+    profiles = {v["stimulus"]: v for v in sc["profiles"]}
+    out.extend([word(6360, 65, "HUMAN CYTOKINE DICTIONARY", 19, SUB, True, align="start", letter_spacing=2),
+                word(6360, 133, "90 stimuli × 12 blood-cell populations", 30, INK, True, align="start"),
+                word(6360, 186, "Filled dots meet the authors’ RNA criterion at 24 h versus PBS. Open dots fall below it.",
+                     23, SUB, align="start")])
+    x = 8120
+    for j, cell in enumerate(sc["cells"]):
+        out.append(word(x+190+105*j, 54, cell["short"], 20, SUB, True))
+    for n, (k, title) in enumerate([("mol.il4", "IL-4"), ("mol.il13", "IL-13"),
+                                     ("mol.il23", "IL-23"), ("mol.il22", "IL-22")]):
+        y = 88 + n*35
+        row = profiles[k]
+        out.append(word(x, y+8, title, 24, INK, True, align="start"))
+        for j, value in enumerate(row["values"]):
+            color = "#076960" if value["strong"] else PAPER
+            out.append(f'<circle cx="{x+190+105*j}" cy="{y}" r="10" fill="{color}" stroke="#076960" stroke-width="2.4"/>')
+        out.append(word(x+1450, y+8, str(row["count"]) + " / 12", 22, INK, True))
+    out.extend([word(10010, 65, "HOW TO READ THE SCREEN", 19, SUB, True, align="start", letter_spacing=2),
+                word(10010, 133, "An open dot can still include changes in individual genes.", 30, INK, True, align="start"),
+                word(10010, 186, "Oesinghaus et al. 2025, bioRxiv v1   ·   Table 4   ·   CC BY-NC 4.0", 23, SUB, align="start"),
+                word(11720, 65, "OTHER HUMAN STUDIES", 19, SUB, True, align="start", letter_spacing=2),
+                word(11720, 133, "Start with the cell, tissue and time point.", 30, INK, True, align="start"),
+                word(11720, 186, "The molecule index separates RNA, protein and cell responses.", 23, SUB, align="start"),
+                word(4115, 186, "Read each label separately. A series of arrows does not establish a clinical effect.",
                      23, SUB, align="start"),
                 box(100, top-1, WIDTH-200, 2, RULE),
                 f'<g transform="translate(0 {top})">', detail(data), '</g>',

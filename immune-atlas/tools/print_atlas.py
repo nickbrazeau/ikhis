@@ -459,6 +459,7 @@ class Book:
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", f"The {len(self.F)} families", "Anatomy, physiology and a worked comparison in each chapter"),
             ("experiments", "Human experiments", f"{len(self.experiments)} HOST comparisons and the map links they inform"),
+            ("cytokines", "Cytokine responses", "A grid of 90 stimuli across twelve human blood-cell populations"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
             ("events", "Infections and outcomes", f"{len(self.topics)} clinical topics and their roles in the studies"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
@@ -473,9 +474,9 @@ class Book:
             ("notes", "Scope and credits", "Evidence review, withheld reports, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
-            page.line(key, title, SERIF, 12.7, after=0.4)
-            page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=.88)
+            page.line(key, title, SERIF, 12.4, after=.2)
+            page.para(detail, SANS, 9.2, SUB)
+            page.rule(pad=.4)
         page.gap(7)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
@@ -569,22 +570,26 @@ class Book:
                    "A second cell population or a shuffled reference answers a different question. "
                    "A difference that is unclear does not establish equivalence.", SANS, 9.8)
         overview.shade(panel)
-        overview.gap(17)
+        overview.gap(10)
         for fid, f in self.F.items():
             xs = [x for x in self.experiments.values() if x["family"] == fid]
             n = sum(len(x["results"]) for x in xs)
             overview.line("experiment-family." + fid,
                           f"{fid}    {f['name']}   ·   {len(xs)} comparisons   /   {n} results",
                           SANS, 10.2, GREEN, after=0)
-            overview.rule(pad=2.3)
+            overview.rule(pad=1.35)
         overview.gap(10)
         reports = {self.O[k]["source"] for k in self.experiment_for}
         overview.para(f"{len(self.experiments)} selected comparisons cover {len(self.experiment_for)} results "
                       f"from {len(reports)} source records. Multiple results can come from the same people. "
                       "A study reference can be reused across related links.", SANS, 9.65, SUB, after=8)
         overview.line("path-examples", "Explore two results on each reading path", BOLD, 9.6, GREEN)
+        overview.line("cytokines", "Compare the 90 blood-cell stimuli by recipient population", BOLD, 9.6, GREEN)
+        overview.line("outside-screen", "Find cytokine comparisons from other human studies", BOLD, 9.6, GREEN)
         overview.line("experimental-review", "Review newly mapped functions and limits on the arrows", BOLD, 9.6, GREEN)
         self.store(overview)
+        self.cytokine_grid(section, names)
+        self.cytokine_index(section, names)
         self.experimental_review(section, names, verbs)
         self.path_examples(section, net, names, verbs)
         for fid, f in self.F.items():
@@ -682,6 +687,123 @@ class Book:
 
             self.pack(section, items, heading, lambda a, b: fid + "   /   " + f["name"],
                       separation=18, max_gap=55)
+
+    def cytokine_grid(self, section, names):
+        """Link each stimulus to its original HOST contrast, including those below the criterion."""
+        screen = self.data["cytokines"]
+        parts = [screen["profiles"][i:i+30] for i in range(0, len(screen["profiles"]), 30)]
+        foot = [
+            ("How wide was the response?",
+             "IL-4 and IL-13 produced similar RNA patterns in CD14 monocytes. Their breadth differed. "
+             "IL-4 met the criterion in twelve populations and IL-13 in four.",
+             "hcd-type2-similarity"),
+            ("Which tissues were outside the assay?",
+             "IL-22 fell below the criterion across the blood populations. A separate human colon model "
+             "measured signaling and barrier permeability. * " + build.cytokines.DISPUTE,
+             "colon-signal-flux"),
+            ("Why keep two levels of measurement?",
+             "A stimulus can change selected transcripts even in a population below the overall criterion. "
+             "The offline reader gives all 3,162 reported RNA rows. Changes in RNA do not establish release.",
+             "hcd-il5")]
+        for part, rows in enumerate(parts):
+            p = Page(section, f"Cytokine responses   /   {part+1} of {len(parts)}")
+            p.mark("cytokines" if not part else f"cytokines-{part+1}",
+                   "Cytokine responses" if not part else None, 1)
+            p.heading("Human Cytokine Dictionary   /   HOST",
+                      "Which blood cells showed a strong RNA response?",
+                      "One screen in mixed blood cells from 12 donors. Filled squares meet the authors’ "
+                      "criterion at 24 hours versus PBS. Open squares fall below it. Totals count populations. "
+                      "Select a stimulus to open its comparison.", size=20)
+            p.gap(3)
+            p.at(4, p.h, "Stimulus", BOLD, 8.4, SUB)
+            for i, c in enumerate(screen["cells"]):
+                p.at(108+i*30-width(c["short"], BOLD, 7.7)/2, p.h, c["short"], BOLD, 7.7, SUB, "t."+c["term"])
+            p.at(456, p.h, "Of 12", BOLD, 7.7, SUB)
+            p.at(WIDTH-25, p.h, "Page", BOLD, 7.7, SUB)
+            p.gap(14)
+            for j, row in enumerate(rows):
+                stim, target = row["stimulus"], "x."+row["experiment"]
+                if j % 2 == 0:
+                    p.rect(0, p.h, WIDTH, 15, "#F1F5F2")
+                p.at(4, p.h+2.7, names[stim]+(" *" if row["note"] else ""), BOLD, 9, GREEN, target)
+                for i, v in enumerate(row["values"]):
+                    pos = 108+i*30
+                    if v["strong"]:
+                        p.rect(pos-4, p.h+3.5, 8, 8, GREEN)
+                    else:
+                        p.rect(pos-3, p.h+4.5, 6, 6, "#91A6A2")
+                        p.rect(pos-2, p.h+5.5, 4, 4, "#FFFFFF")
+                p.at(467-width(str(row["count"]), BOLD, 9)/2, p.h+2.7, str(row["count"]), BOLD, 9)
+                p.ref(WIDTH-3, p.h+3, target, 8.5)
+                p.gap(15)
+            title, note, key = foot[part]
+            p.gap(9)
+            p.line("x."+key, title, BOLD, 10, GREEN, after=3)
+            p.para(note, SANS, 9.3, after=6)
+            p.line("s."+screen["source"], "Oesinghaus et al.   /   bioRxiv v1 (2025)   /   Supplementary Table 4",
+                   SANS, 8.6, GREEN, after=2)
+            p.para("Grid derived from the reported classifications. Dataset terms   ·   CC BY-NC 4.0",
+                   SANS, 8.3, SUB, link=screen["license"])
+            self.store(p)
+
+    def cytokine_index(self, section, names):
+        """Point to individual human experiments, outside the blood screen."""
+        sc = self.data["cytokines"]
+        tested = {v["stimulus"] for v in sc["profiles"]} | {v["target"] for v in sc["rna"]}
+        listed = [v for v in sc["terms"] if v["term"] not in tested]
+        groups = [listed[i:i+25] for i in range(0, len(listed), 25)]
+        for part, batch in enumerate(groups):
+            p = Page(section, "Reference list   /   " + str(part+1))
+            p.mark("outside-screen" if not part else "more-signals",
+                   "Other human cytokine studies" if not part else None, 1)
+            p.heading("Cytokine Dictionary   /   Table 6",
+                      "Which signals were tested elsewhere?",
+                      "These 49 names have no separate input or RNA output in the blood screen. "
+                      "Select a signal for its definition or a study for a human comparison. A shared "
+                      "study or control can appear in several rows. Page numbers point to the first comparison.", size=20)
+            p.gap(4)
+            for x, text in [(4, "Signal"), (107, "Gene"), (196, "Study   /   number of comparisons"), (490, "Page")]:
+                p.at(x, p.h, text, BOLD, 8.4, SUB)
+            p.gap(16)
+            for j, t in enumerate(batch):
+                k = t["term"]
+                xs = sc["comparisons"][k]
+                if j % 2 == 0:
+                    p.rect(0, p.h, WIDTH, 18, "#F1F5F2")
+                p.at(4, p.h+3, names[k], BOLD, 9.3, GREEN, "t."+k)
+                p.at(107, p.h+3, t["genes"], SANS, 9.3)
+                if xs:
+                    sources = [self.S[self.O[self.experiments[x]["results"][0]["observation"]]["source"]]
+                               for x in xs]
+                    labels = list(dict.fromkeys(s["author"]+" "+s["year"] for s in sources))
+                    p.at(196, p.h+3, " and ".join(labels)+"   /   "+str(len(xs)), SANS, 9.3, GREEN, "x."+xs[0])
+                    p.ref(WIDTH-3, p.h+3, "x."+xs[0], 9)
+                else:
+                    p.at(196, p.h+3, "No separate gene-specific comparison", SANS, 9.3, ORANGE, "t."+k)
+                p.gap(18)
+            p.gap(9)
+            p.para("IFNA13 and CCL3L3 share mature protein products with other genes. Their results remain "
+                   "unresolved. The CCL4L1 donor comparison measured RNA fractions by splice group.",
+                   SANS, 9.4, SUB, after=7)
+            p.line("extra-signals", "Signals and historical names outside the study tables", BOLD, 9.5, GREEN)
+            self.store(p)
+        p = Page(section, "Cytokines   /   Other names")
+        p.mark("extra-signals", "Signals outside the study tables", 1)
+        p.heading("Other human literature", "Beyond the reference list",
+                  "These names come from other sources. Follow a name to its definition and a page number "
+                  "to the first human comparison. The historical name leads to the dictionary.", size=20)
+        for t in sc["other"]:
+            k = t["term"]
+            xs = sc["comparisons"][k]
+            target = "x."+xs[0] if xs else "t."+k
+            p.rule(pad=4)
+            p.at(0, p.h, names[k], BOLD, 10, GREEN, "t."+k)
+            p.at(148, p.h, t["genes"].replace(",", ", "), SANS, 9.7)
+            p.at(323, p.h, "Human comparison" if xs else "Historical name", BOLD, 9, GREEN, target)
+            p.ref(WIDTH, p.h, target)
+            p.gap(15)
+            p.para(t["scope"], SANS, 9.7, SUB, after=5)
+        self.store(p)
 
     def experimental_review(self, section, names, verbs):
         review = self.data["experimental_review"]

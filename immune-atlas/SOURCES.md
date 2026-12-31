@@ -1,8 +1,8 @@
 # IKHIS · Sources and shared populations
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -680,6 +680,17 @@ J Clin Invest · [PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/) · [
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child, Preschool · Infant
 
+<a id="20479115"></a>
+### Bachem 2010 · 20479115
+
+**Superior antigen cross-presentation and XCR1 expression define human CD11c+CD141+ cells as homologues of mouse CD8+ dendritic cells.**
+
+J Exp Med · [PMID 20479115](https://pubmed.ncbi.nlm.nih.gov/20479115/) · [DOI](https://doi.org/10.1084/jem.20100348) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2882837/) · Article results and figures
+
+> Catalog note · Figure 4 distinguishes migration of CD141-positive dendritic cells from background migration of other dendritic cell populations. The other cell groups have separate replicate counts.
+
+- Study · PMID-20479115 · [Fraction of input CD141-positive dendritic cells that migrated](EVIDENCE.md#xcl1-cdc-move)
+
 <a id="38643510"></a>
 ### Badolato 2024 · 38643510
 
@@ -692,6 +703,17 @@ Blood · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](htt
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged · Young Adult
 - Registered studies · [NCT03995108](#reg-nct03995108)
+
+<a id="42041539"></a>
+### Badyal 2026 · 42041539
+
+**Systematic Comparison of the TGF-β Isoforms in Normal Dermal and Lung Fibroblasts Identifies TGF-β2 and TGF-β3 as Priority Targets in Tissue Fibrosis**
+
+Cells · [PMID 42041539](https://pubmed.ncbi.nlm.nih.gov/42041539/) · [DOI](https://doi.org/10.3390/cells15080671) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13114339/) · Article results and figures
+
+> Catalog note · Figure 2 separates lung and dermal cultures. The same cultures also yielded other cytokine readouts. The atlas uses the reported biological replicates for each tissue.
+
+- Study · PMID-42041539 · [IL-11 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb2-dermal-il11) · [CXCL8 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb2-dermal-cxcl8) · [IL-11 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb3-dermal-il11) · [CXCL8 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb3-dermal-cxcl8)
 
 <a id="25977264"></a>
 ### Bagga 2015 · 25977264
@@ -1053,6 +1075,17 @@ Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) �
 - Reported setting · Netherlands
 - PubMed age headings · Infant
 
+<a id="40650132"></a>
+### Benezech 2025 · 40650132
+
+**Evidence for Pro-Inflammatory Activity of LTα3 on Macrophages: Significance for Experimental Arthritis and for Therapeutic Switching in Rheumatoid Arthritis Patients**
+
+Int J Mol Sci · [PMID 40650132](https://pubmed.ncbi.nlm.nih.gov/40650132/) · [DOI](https://doi.org/10.3390/ijms26136355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12250361/) · Article results and figures
+
+> Catalog note · Figure 5 reports the human cytokine panel. Mouse results differ. The Results and Discussion differ on TNF induction in human cells, so this comparison retains the IL-10 and IL-1β panels.
+
+- Study · PMID-40650132 · [IL-10 release from human macrophage cultures](EVIDENCE.md#lta3-il10) · [IL-1β release from human macrophage cultures](EVIDENCE.md#lta3-il1b)
+
 <a id="25911685"></a>
 ### Bennett 2015 · 25911685
 
@@ -1114,6 +1147,17 @@ Transplant Direct · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) 
 - Study · PMID-34805494 · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors) · [Blood T-cell response in convalescence on a defined antigen panel](EVIDENCE.md#renal-recall) · [Serum reactivity in the same convalescent sample](EVIDENCE.md#renal-binding)
 - Participant groups · Adults (study description)
 - Reported setting · France
+
+<a id="10190905"></a>
+### Bhatia 1999 · 10190905
+
+**Bone Morphogenetic Proteins Regulate the Developmental Program of Human Hematopoietic Stem Cells**
+
+J Exp Med · [PMID 10190905](https://pubmed.ncbi.nlm.nih.gov/10190905/) · [DOI](https://doi.org/10.1084/jem.189.7.1139) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193014/) · Article results and figures
+
+> Catalog note · The atlas uses total cell counts after three days in cord blood cultures. Colony assays, cell surface phenotypes and animal studies in this publication have different readouts.
+
+- Study · PMID-10190905 · [Lower BMP-4 level · total cell number relative to input](EVIDENCE.md#bmp4-lower-yield) · [Higher BMP-4 level · total cell number relative to input](EVIDENCE.md#bmp4-higher-yield) · [Lower BMP-7 level · total cell number relative to input](EVIDENCE.md#bmp7-lower-yield) · [Higher BMP-7 level · total cell number relative to input](EVIDENCE.md#bmp7-higher-yield)
 
 <a id="39530093"></a>
 ### Bhattacharjee 2024 · 39530093
@@ -2415,6 +2459,17 @@ Immunity · [PMID 12196291](https://pubmed.ncbi.nlm.nih.gov/12196291/) · [DOI](
 
 - Study · PMID-12196291 · [Equilibrium dissociation constant for CD86](EVIDENCE.md#cd86-contacts)
 
+<a id="15843566"></a>
+### Colobran 2005 · 15843566
+
+**Multiple products derived from two CCL4 loci: high incidence of a new polymorphism in HIV+ patients.**
+
+J Immunol · [PMID 15843566](https://pubmed.ncbi.nlm.nih.gov/15843566/) · [DOI](https://doi.org/10.4049/jimmunol.174.9.5655) · [Reviewed copy](https://ddd.uab.cat/pub/tesis/2008/tdx-0523108-145618/rco1de1.pdf#page=56) · Article result excerpt
+
+> Catalog note · The article reproduced in the author’s thesis reports 54% and 12.1% in the Results for Figure 5C1. The abstract gives 52% and 12%. The CD8 T-cell expression comparison used three donors per group. The much larger case series in the same paper concerns another question.
+
+- Study · PMID-15843566 · [Share of total CCL4 transcripts attributed to the CCL4-like locus](EVIDENCE.md#ccl4l-fraction)
+
 <a id="26893500"></a>
 ### Colombel 2017 · 26893500
 
@@ -3282,6 +3337,19 @@ J Exp Med · [PMID 11208863](https://pubmed.ncbi.nlm.nih.gov/11208863/) · [DOI]
 
 - Study · DHODAPKAR-FOUR · [KLH-specific proliferation after immunization](EVIDENCE.md#klh-division) · [KLH-specific interferon gamma spot response](EVIDENCE.md#klh-spots)
 
+<a id="39833821"></a>
+### Diaz-Barreiro 2025 · 39833821
+
+**Full-length and N-terminally truncated recombinant interleukin-38 variants are similarly inefficient in antagonizing interleukin-36 and interleukin-1 receptors**
+
+Cell Commun Signal · [PMID 39833821](https://pubmed.ncbi.nlm.nih.gov/39833821/) · [DOI](https://doi.org/10.1186/s12964-025-02035-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11744908/) · Article results and figures
+
+> Catalog note · Figure 3B uses primary human keratinocytes. Panel A uses a reporter cell line and does not enter this comparison.
+
+- Study · PMID-39833821 · [CXCL8 protein released by keratinocytes](EVIDENCE.md#il38-skin-release)
+- Participant groups · Adults (study description)
+- Reported setting · Switzerland
+
 <a id="25119609"></a>
 ### DiazGranados 2014 · 25119609
 
@@ -3679,9 +3747,9 @@ Transplantation · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) ·
 
 Immunity · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/) · [DOI](https://doi.org/10.1016/j.immuni.2008.11.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2659635/) · Article results and figures
 
-> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators.
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators. Figure 5C reports three migration experiments and does not identify their donor overlap with Figure 4.
 
-- Study · PMID-19144318 · [AICDA RNA relative to ACTB](EVIDENCE.md#switch-rna-aid) · [IgG switch circle transcripts relative to the IgM reference](EVIDENCE.md#switch-rna-igg) · [IgA switch circle transcripts relative to the IgM reference](EVIDENCE.md#switch-rna-iga)
+- Study · PMID-19144318 · [AICDA RNA relative to ACTB](EVIDENCE.md#switch-rna-aid) · [IgG switch circle transcripts relative to the IgM reference](EVIDENCE.md#switch-rna-igg) · [IgA switch circle transcripts relative to the IgM reference](EVIDENCE.md#switch-rna-iga) · [CCL28 · activated B cells reaching the lower chamber](EVIDENCE.md#ccl28-b-movement) · [CCL27 · activated B cells reaching the lower chamber](EVIDENCE.md#ccl27-b-movement)
 - PubMed age headings · Child
 
 <a id="31072818"></a>
@@ -3706,6 +3774,17 @@ J Virol · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](h
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Young Adult
+
+<a id="33259477"></a>
+### Ecoeur 2020 · 33259477
+
+**Lack of evidence for expression and function of IL-39 in human immune cells**
+
+PLoS One · [PMID 33259477](https://pubmed.ncbi.nlm.nih.gov/33259477/) · [DOI](https://doi.org/10.1371/journal.pone.0242329) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707563/) · Article results and figures
+
+> Catalog note · The investigators tested a recombinant fusion and examined human cells for evidence of a naturally occurring complex. A negative result with a test preparation does not establish absence in every context.
+
+- Study · PMID-33259477 · [BAFF RNA in human neutrophils](EVIDENCE.md#il39-baff)
 
 <a id="nct03562377"></a>
 ### ECZTRA 5 · NCT03562377
@@ -3776,6 +3855,17 @@ Ann Intern Med · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · 
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Middle Aged
+
+<a id="40055309"></a>
+### El Bounkari 2025 · 40055309
+
+**An atypical atherogenic chemokine that promotes advanced atherosclerosis and hepatic lipogenesis**
+
+Nat Commun · [PMID 40055309](https://pubmed.ncbi.nlm.nih.gov/40055309/) · [DOI](https://doi.org/10.1038/s41467-025-57540-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11889166/) · Article results and figures
+
+> Catalog note · Figure 2a uses a human monocytic line on human endothelium. Figure 2b uses primary human monocytes. The mouse studies are outside these comparisons.
+
+- Study · PMID-40055309 · [Chemotactic index in primary monocytes](EVIDENCE.md#mif2-migration) · [MIF and attached MonoMac6 cells per field](EVIDENCE.md#mif-arrest) · [MIF-2 and attached MonoMac6 cells per field](EVIDENCE.md#ddt-arrest)
 
 <a id="22461623"></a>
 ### El Fakhry 2012 · 22461623
@@ -4277,6 +4367,29 @@ Open Forum Infect Dis · [PMID 36655191](https://pubmed.ncbi.nlm.nih.gov/3665519
 - Reported setting · South Africa
 - Registered studies · [NCT02624947](#reg-nct02624947)
 
+<a id="24829417"></a>
+### Foster 2014 · 24829417
+
+**IL-36 promotes myeloid cell infiltration, activation and inflammatory activity in skin**
+
+J Immunol · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/) · Article results and figures
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+- Study · PMID-24829417 · [IL6 RNA in monocytes](EVIDENCE.md#il36a-monocyte-il6) · [IL6 RNA in monocytes](EVIDENCE.md#il36b-monocyte-il6) · [IL6 RNA in monocytes](EVIDENCE.md#il36g-monocyte-il6) · [CCL20 protein in keratinocyte medium](EVIDENCE.md#il36g-skin-ccl20) · [CCL20 protein in keratinocyte medium](EVIDENCE.md#il36ra-skin-ccl20)
+- Participant groups · Adults (study description)
+
+<a id="25497737"></a>
+### Fox 2015 · 25497737
+
+**Structural and agonist properties of XCL2, the other member of the C-chemokine subfamily.**
+
+Cytokine · [PMID 25497737](https://pubmed.ncbi.nlm.nih.gov/25497737/) · [DOI](https://doi.org/10.1016/j.cyto.2014.11.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4297508/) · Article results and figures
+
+> Catalog note · The human cell line supplies the calcium comparison in Figure 3B. The migration panels used a mouse cell line and supply no human result here. The journal issue appeared in 2015 after online publication in 2014.
+
+- Study · PMID-25497737 · [Half-maximal concentration for the calcium response](EVIDENCE.md#xc-half-max)
+
 <a id="31511330"></a>
 ### Fox 2019 · 31511330
 
@@ -4713,6 +4826,17 @@ Cell · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](http
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT03296423](#reg-nct03296423)
 
+<a id="37942327"></a>
+### Giblin 2023 · 37942327
+
+**CXCL17 binds efficaciously to glycosaminoglycans with the potential to modulate chemokine signaling**
+
+Front Immunol · [PMID 37942327](https://pubmed.ncbi.nlm.nih.gov/37942327/) · [DOI](https://doi.org/10.3389/fimmu.2023.1254697) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10628517/) · Article results and figures
+
+> Catalog note · The single-cell tracking panel pools data from eight human donors. Earlier mouse results and receptor assays address other questions.
+
+- Study · PMID-37942327 · [Directionality of individual neutrophil tracks](EVIDENCE.md#cxcl17-direction)
+
 <a id="28870461"></a>
 ### Gill 2018 · 28870461
 
@@ -4851,6 +4975,17 @@ Arthritis Rheum · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) ·
 - Reported setting · France
 - PubMed age headings · Middle Aged
 
+<a id="27828999"></a>
+### Gouwy 2016 · 27828999
+
+**CXCL4 and CXCL4L1 Differentially Affect Monocyte Survival and Dendritic Cell Differentiation and Phagocytosis**
+
+PLoS One · [PMID 27828999](https://pubmed.ncbi.nlm.nih.gov/27828999/) · [DOI](https://doi.org/10.1371/journal.pone.0166006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5102431/) · Article results and figures
+
+> Catalog note · The authors call PF4V1 protein CXCL4L1. The six-day assay estimates viable cell mass from ATP. One cannot infer effects on the recruitment of circulating cells.
+
+- Study · PMID-27828999 · [ATP-dependent luminescence relative to an M-CSF culture](EVIDENCE.md#platelet-pair-atp)
+
 <a id="38848342"></a>
 ### Gray 2024 · 38848342
 
@@ -4942,6 +5077,17 @@ J Invest Dermatol · [PMID 19177137](https://pubmed.ncbi.nlm.nih.gov/19177137/) 
 
 - Study · PMID-19177137 · [Recovery of water retention after superficial barrier disruption](EVIDENCE.md#skin-acidity)
 
+<a id="34868037"></a>
+### Guo 2021 · 34868037
+
+**Conserved Induction of Distinct Antiviral Signalling Kinetics by Primate Interferon Lambda 4 Proteins**
+
+Front Immunol · [PMID 34868037](https://pubmed.ncbi.nlm.nih.gov/34868037/) · [DOI](https://doi.org/10.3389/fimmu.2021.772588) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636442/) · Article results and figures
+
+> Catalog note · The HepaRG comparison used conditioned media. It is a human cell line experiment. Protein preparations and repeated blots do not count as independent human donors.
+
+- Study · PMID-34868037 · [STAT1 phosphorylation at tyrosine 701 after IFN-λ3](EVIDENCE.md#ifnl3-stat1) · [STAT1 phosphorylation at tyrosine 701 after IFN-λ4](EVIDENCE.md#ifnl4-stat1)
+
 <a id="30032978"></a>
 ### Gupta-Wright 2018 · 30032978
 
@@ -5019,6 +5165,17 @@ Anesth Analg · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/) · [D
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Finland
 - PubMed age headings · Aged · Middle Aged
+
+<a id="37474523"></a>
+### Haake 2023 · 37474523
+
+**Tumor-derived GDF-15 blocks LFA-1 dependent T cell recruitment and suppresses responses to anti-PD-1 treatment**
+
+Nat Commun · [PMID 37474523](https://pubmed.ncbi.nlm.nih.gov/37474523/) · [DOI](https://doi.org/10.1038/s41467-023-39817-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10359308/) · Article results and figures
+
+> Catalog note · Figure 1c describes six T-cell donors. Fields of view within each sample are repeated measurements. The adhesion and transmigration comparisons use different readouts.
+
+- Study · PMID-37474523 · [Proportion of T cells adhering under flow](EVIDENCE.md#gdf15-adhesion)
 
 <a id="36216410"></a>
 ### Habermann 2022 · 36216410
@@ -5579,6 +5736,19 @@ Arthritis Res Ther · [PMID 32503683](https://pubmed.ncbi.nlm.nih.gov/32503683/)
 
 - Study · PMID-32503683 · [Interferon alpha in the culture fluid](EVIDENCE.md#dendritic-interferon)
 
+<a id="28018341"></a>
+### Hjortø 2016 · 28018341
+
+**Differential CCR7 Targeting in Dendritic Cells by Three Naturally Occurring CC-Chemokines**
+
+Front Immunol · [PMID 28018341](https://pubmed.ncbi.nlm.nih.gov/28018341/) · [DOI](https://doi.org/10.3389/fimmu.2016.00568) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5145889/) · Article results and figures
+
+> [Source notice](https://doi.org/10.3389/fimmu.2017.00089) · The 2017 corrigendum adds a funding acknowledgment. It changes no migration result.
+
+> Catalog note · Figure 1 compares full-length chemokines in human monocyte-derived dendritic cells. Directionality, kinase activity and receptor binding are separate endpoints.
+
+- Study · PMID-28018341 · [Lower matched level · chemotactic index](EVIDENCE.md#ccr7-move-low) · [Higher matched level · chemotactic index](EVIDENCE.md#ccr7-move-high)
+
 <a id="34787567"></a>
 ### Hoehn 2021 · 34787567
 
@@ -5975,6 +6145,20 @@ Int J Surg · [PMID 41718478](https://pubmed.ncbi.nlm.nih.gov/41718478/) · [DOI
 
 - Study · SURGICAL-POOL-JACOBS · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired) · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
 - Participant groups · Adults, Older adults (study description)
+
+<a id="24815851"></a>
+### Jacobson 2014 · 24815851
+
+**A Randomized Controlled Trial of Palifermin (Recombinant Human Keratinocyte Growth Factor) for the Treatment of Inadequate CD4+ T-Lymphocyte Recovery in Patients with HIV-1 Infection on Antiretroviral Therapy**
+
+J Acquir Immune Defic Syndr · [PMID 24815851](https://pubmed.ncbi.nlm.nih.gov/24815851/) · [DOI](https://doi.org/10.1097/QAI.0000000000000195) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4216663/) · Article results and figures
+
+> Catalog note · ACTG A5212 tests palifermin, a recombinant form of keratinocyte growth factor (FGF7). This is a count endpoint in treated adults. The trial registration describes the same participants.
+
+- Study · PMID-24815851 · [Change in CD4 T cells per cubic millimeter of blood](EVIDENCE.md#kgf-cd4)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT00376935](#reg-nct00376935)
 
 <a id="34935183"></a>
 ### Jacqmin 2022 · 34935183
@@ -6442,6 +6626,18 @@ Am J Gastroenterol · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/)
 - Reported setting · Sweden
 - PubMed age headings · Adult · Middle Aged
 
+<a id="36865027"></a>
+### Kasamkattil 2023 · 36865027
+
+**Human 3D nucleus pulposus microtissue model to evaluate the potential of pre-conditioned nasal chondrocytes for the repair of degenerated intervertebral disc**
+
+Front Bioeng Biotechnol · [PMID 36865027](https://pubmed.ncbi.nlm.nih.gov/36865027/) · [DOI](https://doi.org/10.3389/fbioe.2023.1119009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9971624/) · Article results and figures
+
+> Catalog note · The nasal cartilage spheroid assay is distinct from the later combined microtissue experiments. The paper models features of disc degeneration in culture.
+
+- Study · PMID-36865027 · [CXCL8 protein in spheroid culture medium](EVIDENCE.md#gdf5-cxcl8)
+- Reported setting · Switzerland
+
 <a id="26558729"></a>
 ### Kasirye 2016 · 26558729
 
@@ -6505,6 +6701,17 @@ Clin Infect Dis · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) ·
 - Reported setting · Nepal
 - PubMed age headings · Adolescent · Adult · Pregnancy · Young Adult
 - Registered studies · [NCT01034254](#reg-nct01034254)
+
+<a id="14979936"></a>
+### Kawashima 2004 · 14979936
+
+**Decreased response to IL-12 and IL-18 of peripheral blood cells in rheumatoid arthritis**
+
+Arthritis Res Ther · [PMID 14979936](https://pubmed.ncbi.nlm.nih.gov/14979936/) · [DOI](https://doi.org/10.1186/ar1020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC400411/) · Article results and figures
+
+> Catalog note · Figure 1c reports triplicate cultures in an initial comparison. The larger cohorts in Figure 2 answer a different question.
+
+- Study · PMID-14979936 · [IFN-γ production by blood cells](EVIDENCE.md#il18bp-ifng)
 
 <a id="25851383"></a>
 ### Kayambu 2015 · 25851383
@@ -7042,6 +7249,17 @@ Onco Targets Ther · [PMID 28761354](https://pubmed.ncbi.nlm.nih.gov/28761354/) 
 
 - Study · PMID-28761354 · [Apoptosis of colorectal tumor targets](EVIDENCE.md#checkpoint-injury) · [CD107a exposure on CD8 T cells](EVIDENCE.md#checkpoint-granules)
 
+<a id="10974041"></a>
+### Kunkel 2000 · 10974041
+
+**Lymphocyte CC chemokine receptor 9 and epithelial thymus-expressed chemokine (TECK) expression distinguish the small intestinal immune compartment: Epithelial expression of tissue-specific chemokines as an organizing principle in regional immunity.**
+
+J Exp Med · [PMID 10974041](https://pubmed.ncbi.nlm.nih.gov/10974041/) · [DOI](https://doi.org/10.1084/jem.192.5.761) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193265/) · Article results and figures
+
+> Catalog note · The authors call CCL25 TECK. Panel A uses the whole population of lamina propria lymphocytes. Receptor antibody experiments are in other panels.
+
+- Study · PMID-10974041 · [Percentage of input lymphocytes migrating across the membrane](EVIDENCE.md#ccl25-migration)
+
 <a id="17403935"></a>
 ### Kuo 2007 · 17403935
 
@@ -7066,6 +7284,17 @@ J Thorac Cardiovasc Surg · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/2331
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Japan
 - PubMed age headings · Infant · Infant, Newborn
+
+<a id="11561000"></a>
+### Kurth 2001 · 11561000
+
+**Monocyte Selectivity and Tissue Localization Suggests a Role for Breast and Kidney–Expressed Chemokine (Brak) in Macrophage Development**
+
+J Exp Med · [PMID 11561000](https://pubmed.ncbi.nlm.nih.gov/11561000/) · [DOI](https://doi.org/10.1084/jem.194.6.855) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2195966/) · Article results and figures
+
+> Catalog note · The authors refer to CXCL14 as BRAK. The result here is from freshly isolated cells. They report different responses after culture.
+
+- Study · PMID-11561000 · [Migrated monocytes per five high-power fields](EVIDENCE.md#cxcl14-migration)
 
 <a id="14872179"></a>
 ### Kuter 2004 · 14872179
@@ -7512,6 +7741,17 @@ Gastroenterology · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/) �
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01369329](#reg-nct01369329) · [NCT01369342](#reg-nct01369342) · [NCT01369355](#reg-nct01369355)
 
+<a id="31819584"></a>
+### Li 2019 · 31819584
+
+**Interferon Kappa Is Up-Regulated in Psoriasis and It Up-Regulates Psoriasis-Associated Cytokines in vivo**
+
+Clin Cosmet Investig Dermatol · [PMID 31819584](https://pubmed.ncbi.nlm.nih.gov/31819584/) · [DOI](https://doi.org/10.2147/CCID.S218243) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6890215/) · Article results and figures
+
+> Catalog note · Only the human keratinocyte comparison in Figure 3 is included. The authors present one of three experiments and also describe a separate mouse study.
+
+- Study · PMID-31819584 · [MX1 RNA in differentiated keratinocytes](EVIDENCE.md#kappa-mx1) · [FLG RNA in differentiated keratinocytes](EVIDENCE.md#kappa-flg)
+
 <a id="36735513"></a>
 ### Li 2023 · 36735513
 
@@ -7875,6 +8115,17 @@ World Allergy Organ J · [PMID 39944634](https://pubmed.ncbi.nlm.nih.gov/3994463
 - Study · PMID-39944634 · [Change in total IgE and mite-specific IgE and IgG4](EVIDENCE.md#matic-brazil)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Brazil
+
+<a id="26138239"></a>
+### MacKenzie 2015 · 26138239
+
+**Increased FGF1-FGFRc expression in idiopathic pulmonary fibrosis**
+
+Respir Res · [PMID 26138239](https://pubmed.ncbi.nlm.nih.gov/26138239/) · [DOI](https://doi.org/10.1186/s12931-015-0242-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495640/) · Article results and figures
+
+> Catalog note · The comparison varies FGF1 together with heparin. Two distinct migration measures are reported. This record uses donor cells from lungs without idiopathic pulmonary fibrosis.
+
+- Study · PMID-26138239 · [Number of fibroblasts crossing the membrane](EVIDENCE.md#fgf1-chamber) · [Total distance traveled by tracked donor fibroblasts](EVIDENCE.md#fgf1-distance)
 
 <a id="30029846"></a>
 ### Madenci 2019 · 30029846
@@ -8821,6 +9072,17 @@ Cell Mol Biol Lett · [PMID 29270201](https://pubmed.ncbi.nlm.nih.gov/29270201/)
 
 - Study · PMID-29270201 · [Dermal fibroblasts recovered after three days](EVIDENCE.md#fibro-shared) · [Dermal fibroblasts recovered after three days](EVIDENCE.md#fibro-fluid)
 
+<a id="30377293"></a>
+### Mercurio 2018 · 30377293
+
+**IL-38 has an anti-inflammatory action in psoriasis and its expression correlates with disease severity and therapeutic response to anti-IL-17A treatment**
+
+Cell Death Dis · [PMID 30377293](https://pubmed.ncbi.nlm.nih.gov/30377293/) · [DOI](https://doi.org/10.1038/s41419-018-1143-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6207563/) · Article results and figures
+
+> Catalog note · Figure 3 reports three human cell strains. Results from skin biopsies, treated patients and mice elsewhere in the paper have different denominators.
+
+- Study · PMID-30377293 · [CXCL8 RNA in keratinocytes](EVIDENCE.md#il38-skin-cxcl8)
+
 <a id="33744356"></a>
 ### Merola 2021 · 33744356
 
@@ -9250,6 +9512,17 @@ Gastroenterology · [PMID 3308622](https://pubmed.ncbi.nlm.nih.gov/3308622/) · 
 
 - Study · PMID-3308622 · [Localization of IgG complex binding sites](EVIDENCE.md#sinusoidal-sites)
 
+<a id="15888256"></a>
+### Musso 2005 · 15888256
+
+**IL-10 enhances CCL2 release and chemotaxis induced by CCL16 in human monocytes.**
+
+Int J Immunopathol Pharmacol · [PMID 15888256](https://pubmed.ncbi.nlm.nih.gov/15888256/) · [DOI](https://doi.org/10.1177/039463200501800216) · [Reviewed copy](https://journals.sagepub.com/doi/pdf/10.1177/039463200501800216) · Article results and figures
+
+> Catalog note · The 24-hour monocyte panel has a medium control. Later panels include an additional IL-10 comparison. These are different questions.
+
+- Study · PMID-15888256 · [CCL2 protein in culture medium](EVIDENCE.md#ccl16-release)
+
 <a id="30564230"></a>
 ### Mutti 2018 · 30564230
 
@@ -9460,6 +9733,19 @@ ClinicalTrials.gov · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279
 - Reported setting · Multi-country
 - Registered studies · [NCT03347279](#reg-nct03347279)
 
+<a id="37208028"></a>
+### Navrátilová 2023 · 37208028
+
+**New pro-inflammatory cytokine IL-40 is produced by activated neutrophils and plays a role in the early stages of seropositive rheumatoid arthritis**
+
+RMD Open · [PMID 37208028](https://pubmed.ncbi.nlm.nih.gov/37208028/) · [DOI](https://doi.org/10.1136/rmdopen-2022-002894) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10201233/) · Article results and figures
+
+> Catalog note · The release measurements used recombinant IL-40 as an input. A later assay study (PMID 41795587) questions agreement of commercial tests for endogenous IL-40. It did not repeat this exposure.
+
+> Checked against · [Independent IL-40 measurement study · Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12967690/)
+
+- Study · PMID-37208028 · [CXCL8 in neutrophil culture medium](EVIDENCE.md#il40-cxcl8) · [TNF in neutrophil culture medium](EVIDENCE.md#il40-tnf)
+
 <a id="29083500"></a>
 ### Ndosi 2018 · 29083500
 
@@ -9607,6 +9893,18 @@ Thorax · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](ht
 - Reported setting · Malawi
 - PubMed age headings · Adult
 
+<a id="33863980"></a>
+### Nishino 2021 · 33863980
+
+**Isolation and characterisation of lymphatic endothelial cells from lung tissues affected by lymphangioleiomyomatosis**
+
+Sci Rep · [PMID 33863980](https://pubmed.ncbi.nlm.nih.gov/33863980/) · [DOI](https://doi.org/10.1038/s41598-021-88064-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8052438/) · Article results and figures
+
+> Catalog note · Figure 3 distinguishes lymphatic endothelial cells from control lungs from cells isolated in lymphangioleiomyomatosis. The control tissue is surgical tissue.
+
+- Study · PMID-33863980 · [Migration relative to the untreated control, VEGF-C](EVIDENCE.md#vegfc-movement) · [Migration relative to the untreated control, VEGF-D](EVIDENCE.md#vegfd-movement)
+- Reported setting · Japan
+
 <a id="38343112"></a>
 ### Nobile 2024 · 38343112
 
@@ -9700,11 +9998,11 @@ Euro Surveill · [PMID 41788029](https://pubmed.ncbi.nlm.nih.gov/41788029/) · [
 
 bioRxiv preprint · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/) · Article results and figures
 
-> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
 
-> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
 
-- Study · PMID-41446101 · [Higher CXCL8 RNA](EVIDENCE.md#hcd-il32-cxcl8) · [Lower CXCL10 RNA](EVIDENCE.md#hcd-il32-cxcl10) · [Higher IL-10 RNA](EVIDENCE.md#hcd-il32-il10) · [Activity of the ViralResponse transcriptional program](EVIDENCE.md#hcd-ifnb-dc) · [Pearson correlation across log₂ fold changes of robustly expressed genes](EVIDENCE.md#hcd-il4-il13)
+- Study · PMID-41446101 · [Higher CXCL8 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-cxcl8) · [Lower CXCL10 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-cxcl10) · [Higher IL10 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-il10) · [Activity of the ViralResponse transcriptional program](EVIDENCE.md#hcd-ifnb-dc) · [Pearson correlation across log₂ fold changes of robustly expressed genes](EVIDENCE.md#hcd-il4-il13) · [IL-1α · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1a) · [Higher CXCL1 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1790) · [IL-1β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1b) · [Higher CXCL2 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1339) · [Higher CCL19 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1347) · [Lower PDGFC RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1817) · [Higher CXCL3 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1822) · [IL-1Ra · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1ra) · [IL-18 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il18) · [IL-33 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il33) · [IL-36α · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il36a) · [IL-36Ra · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il36ra) · [IL-2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il2) · [Higher IL32 RNA in CD8 T cells](EVIDENCE.md#hcd-rna-373) · [IL-7 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il7) · [Higher CCL4L2 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-2734) · [IL-9 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il9) · [IL-15 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il15) · [Higher MYDGF RNA in CD56-low NK cells](EVIDENCE.md#hcd-rna-1143) · [Higher CCL4 RNA in CD56-low NK cells](EVIDENCE.md#hcd-rna-1146) · [Lower PDGFD RNA in stem and progenitor cells](EVIDENCE.md#hcd-rna-3132) · [IL-21 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il21) · [TSLP · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tslp) · [Higher PDGFA RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1482) · [Higher CCL17 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1488) · [Higher CCL3L1 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1969) · [IL-4 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il4) · [Higher BMP2 RNA in CD56-high NK cells](EVIDENCE.md#hcd-rna-1021) · [Higher CCL13 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2009) · [Higher CCL24 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-2815) · [IL-13 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il13) · [Higher TGFA RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2029) · [Higher CCL18 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2047) · [Higher CCL23 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2048) · [Higher CCL26 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2050) · [IL-3 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il3) · [Lower BMP6 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1531) · [Higher PPBP RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2070) · [IL-5 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il5) · [Lower CCL2 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1543) · [GM-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf2) · [Lower PDGFB RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2100) · [Higher CCL7 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2117) · [IL-6 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il6) · [Higher EDA RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2125) · [IL-11 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il11) · [IL-31 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il31) · [LIF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lif) · [OSM · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-osm) · [CT-1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ctf1) · [IL-12 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il12) · [Higher IL27 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1561) · [IL-23 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il23) · [IL-27 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il27) · [IL-35 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il35) · [IL-10 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il10) · [Higher FGF9 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1579) · [IL-19 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il19) · [IL-20 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il20) · [IL-22 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il22) · [IL-24 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il24) · [IL-26 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il26) · [IL-17A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17) · [IL-17B · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17b) · [IL-17C · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17c) · [IL-17D · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17d) · [IL-25 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il25) · [IL-17F · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17f) · [IFN-α1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifna1) · [Lower CXCL16 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1602) · [Lower CCL22 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1603) · [IFN-β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnb) · [Higher CXCL13 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1634) · [Lower VEGFB RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2294) · [IFN-ε · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifne) · [IFN-ω · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnw) · [Higher CCL3 RNA in CD56-high NK cells](EVIDENCE.md#hcd-rna-1053) · [IFN-γ · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifng) · [Lower CFP RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2376) · [IFN-λ1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl1) · [IFN-λ2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl2) · [IFN-λ3 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl3) · [LTα1β2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lt-a1b2) · [LTα2β1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lt-a2b1) · [TNF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tnf) · [OX40 ligand · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ox40l) · [CD27L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd70) · [FasL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-fasl) · [CD40 ligand · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd40l) · [CD30L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd30l) · [4-1BBL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-4-1bbl) · [TRAIL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-trail) · [RANKL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-rankl) · [TWEAK · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tweak) · [APRIL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-april) · [BAFF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-baff) · [LIGHT · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-light) · [TL1A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tl1a) · [GITRL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-gitrl) · [C3a · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-c3a) · [C5a · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-c5a) · [Higher CXCL5 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1724) · [Higher CCL8 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-3047) · [FLT3L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-flt3lg) · [IL-34 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il34) · [M-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf1) · [G-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf3) · [SCF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-kitlg) · [EGF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-egf) · [VEGF-A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-vegfa) · [FGF2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-fgf2) · [HGF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-hgf) · [IGF-1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-igf1) · [EPO · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-epo) · [Thrombopoietin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-thpo) · [TGF-β1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tgfb1) · [GDNF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-gdnf) · [PSPN · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-pspn) · [PRL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-prl) · [Leptin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lep) · [Resistin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-retn) · [Noggin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-nog) · [Decorin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-dcn) · [CXCL8 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cxcl8) · [IL-16 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il16) · [IL-32β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il32-beta) · [Lower CCL5 RNA in MAIT cells](EVIDENCE.md#hcd-rna-885) · [Lower CXCL11 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2655)
 - Participant groups · Adults (study description)
 
 <a id="23059788"></a>
@@ -9901,6 +10199,17 @@ J Immunol · [PMID 19414749](https://pubmed.ncbi.nlm.nih.gov/19414749/) · [DOI]
 > Catalog note · Figure 7C labels the last population N/T3, combining naive and late transitional cells. Its caption gives 2.5 days while the results say three days. The arms include additional stimulation. Figure 8 follows a different sorted-cell comparison.
 
 - Study · PMID-19414749 · [Acquisition of a mature naive B-cell marker pattern](EVIDENCE.md#transition-to-naive) · [T2 transitional B cells surviving in culture](EVIDENCE.md#baff-survival) · [T1 transitional B cells surviving in culture](EVIDENCE.md#baff-earliest)
+
+<a id="40243580"></a>
+### Palazzo 2025 · 40243580
+
+**IL-17 Ligand and Receptor Family Members Are Differentially Expressed by Keratinocyte Subpopulations and Modulate Their Differentiation and Inflammatory Phenotype.**
+
+Int J Mol Sci · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/) · Article results and figures
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+- Study · PMID-40243580 · [KSC · CXCL1 RNA after IL-17A](EVIDENCE.md#il17-skin-ksc) · [ETA · CXCL8 RNA after IL-17F](EVIDENCE.md#il17f-skin-eta) · [ETA · CXCL8 RNA after IL-17A/F](EVIDENCE.md#il17af-skin-eta) · [KSC · CXCL1 RNA after IL-17C](EVIDENCE.md#il17c-skin-ksc) · [ETA · CAMP RNA after IL-17B](EVIDENCE.md#il17b-skin-eta) · [KSC · CAMP RNA after IL-17D](EVIDENCE.md#il17d-skin-ksc) · [ETA · CAMP RNA after IL-17D](EVIDENCE.md#il17d-skin-eta) · [KSC · CAMP RNA after IL-25 (IL-17E)](EVIDENCE.md#il25-skin-ksc) · [ETA · CAMP RNA after IL-25 (IL-17E)](EVIDENCE.md#il25-skin-eta)
 
 <a id="30449234"></a>
 ### PALISADE 2018 · 30449234
@@ -10432,6 +10741,19 @@ Proc Natl Acad Sci U S A · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/3045
 - Study · PMID-30459272 · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Expanded sequences also supported by a response assay](EVIDENCE.md#tcr-specificity) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction)
 - Participant groups · Adults (study description)
 
+<a id="36415151"></a>
+### Pohlhammer 2022 · 36415151
+
+**Glucose and lipopolysaccharide differentially regulate fibroblast growth factor 21 in healthy male human volunteers – A prospective cross‐over trial**
+
+J Cell Mol Med · [PMID 36415151](https://pubmed.ncbi.nlm.nih.gov/36415151/) · [DOI](https://doi.org/10.1111/jcmm.17614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9753437/) · Article results and figures
+
+> Catalog note · Volunteers underwent both visits in a fixed order. The authors report a normalized assay signal on a logarithmic scale. Ratios of those readings are not fold changes in protein concentration.
+
+- Study · PMID-36415151 · [180 minutes · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-early) · [24 hours · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-day) · [48 hours · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-late)
+- Participant groups · Adults (study description)
+- Reported setting · Austria
+
 <a id="32841749"></a>
 ### Ponsford 2021 · 32841749
 
@@ -10781,6 +11103,17 @@ N Engl J Med · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [D
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT03536884](#reg-nct03536884)
 
+<a id="10403910"></a>
+### Reilly 1999 · 10403910
+
+**Analysis of human C4A and C4B binding to an immune complex in serum.**
+
+Clin Exp Immunol · [PMID 10403910](https://pubmed.ncbi.nlm.nih.gov/10403910/) · [DOI](https://doi.org/10.1046/j.1365-2249.1999.00940.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1905463/) · Article results and figures
+
+> Catalog note · The assay compares human C4A and C4B on model immune complexes. Only the human serum and purified human protein results are included. The Figure 4 comparison also involves a separate nonhuman serum.
+
+- Study · PMID-10403910 · [Purified proteins · C4 binding to immune complexes](EVIDENCE.md#c4-purified-binding) · [Human serum · C4 binding to immune complexes](EVIDENCE.md#c4-serum-binding)
+
 <a id="27628178"></a>
 ### Rek 2016 · 27628178
 
@@ -10918,6 +11251,17 @@ Open Forum Infect Dis · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/3215877
 - Study · FREIBURG-ASPLENIA · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Germany
+
+<a id="41896367"></a>
+### Rigby 2026 · 41896367
+
+**Single-cell analysis of signalling and transcriptional responses to type I interferons**
+
+EMBO Rep · [PMID 41896367](https://pubmed.ncbi.nlm.nih.gov/41896367/) · [DOI](https://doi.org/10.1038/s44319-026-00750-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13172048/) · Article results and figures
+
+> Catalog note · Figure 2 reports the full panel in one donor. IFN-α2a and IFN-α2b are two preparations under one gene label. IFN-α13 has no separate condition here.
+
+- Study · PMID-41896367 · [Median phosphorylated STAT1 signal in blood mononuclear cells](EVIDENCE.md#type-i-stat1)
 
 <a id="19179465"></a>
 ### Risitano 2009 · 19179465
@@ -11381,6 +11725,19 @@ EClinicalMedicine · [PMID 39091672](https://pubmed.ncbi.nlm.nih.gov/39091672/) 
 - Reported setting · Multi-country
 - Registered studies · [NCT03347422](#reg-nct03347422)
 
+<a id="17277128"></a>
+### Sa 2007 · 17277128
+
+**The effects of IL-20 subfamily cytokines on reconstituted human epidermis suggest potential roles in cutaneous innate defense and pathogenic adaptive immunity in psoriasis.**
+
+J Immunol · [PMID 17277128](https://pubmed.ncbi.nlm.nih.gov/17277128/) · [DOI](https://doi.org/10.4049/jimmunol.178.4.2229) · [Reviewed copy](https://www.academia.edu/23699821/The_Effects_of_IL_20_Subfamily_Cytokines_on_Reconstituted_Human_Epidermis_Suggest_Potential_Roles_in_Cutaneous_Innate_Defense_and_Pathogenic_Adaptive_Immunity_in_Psoriasis) · Article result excerpt
+
+> [Source notice](https://doi.org/10.4049/jimmunol.178.11.7487-a) · The journal correction adds the microarray accession GSE7216 to the Methods. It leaves the epidermal thickness comparison unchanged.
+
+> Catalog note · The Figure 2C caption describes two or three tissue replicates per condition. The Results distinguish living epidermal layers from the surface layer. The abstract also names the four exposures in this panel.
+
+- Study · PMID-17277128 · [IL-19 · thickness of viable epidermis](EVIDENCE.md#il19-skin-thickness) · [IL-20 · thickness of viable epidermis](EVIDENCE.md#il20-skin-thickness) · [IL-22 · thickness of viable epidermis](EVIDENCE.md#il22-skin-thickness) · [IL-24 · thickness of viable epidermis](EVIDENCE.md#il24-skin-thickness)
+
 <a id="38578558"></a>
 ### Saad 2024 · 38578558
 
@@ -11549,6 +11906,17 @@ Lancet · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](http
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Switzerland
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
+
+<a id="15123746"></a>
+### Schaerli 2004 · 15123746
+
+**A Skin-selective Homing Mechanism for Human Immune Surveillance T Cells**
+
+J Exp Med · [PMID 15123746](https://pubmed.ncbi.nlm.nih.gov/15123746/) · [DOI](https://doi.org/10.1084/jem.20032177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211907/) · Article results and figures
+
+> Catalog note · Figure 4c compares chemokines in blood cells. The separate skin and clonal experiments have other denominators.
+
+- Study · PMID-15123746 · [Fraction of the CLA-positive input migrating toward CCL1](EVIDENCE.md#ccl1-treg-migration) · [Fraction of the CLA-positive input migrating toward CCL27](EVIDENCE.md#ccl27-treg-migration)
 
 <a id="39164477"></a>
 ### Schattgen 2024 · 39164477
@@ -11885,6 +12253,18 @@ Eur J Clin Invest · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) 
 - Study · PMID-15948899 · [Enlargement of previously involuted thymic tissue](EVIDENCE.md#adult-thymus) · [Circulating CD4 cells expressing CD45RA after chemotherapy](EVIDENCE.md#adult-thymus-cells)
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
+<a id="34185422"></a>
+### Shan 2021 · 34185422
+
+**Activated neutrophils polarize protumorigenic interleukin‐17A‐producing T helper subsets through TNF‐α‐B7‐H2‐dependent pathway in human gastric cancer**
+
+Clin Transl Med · [PMID 34185422](https://pubmed.ncbi.nlm.nih.gov/34185422/) · [DOI](https://doi.org/10.1002/ctm2.484) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236123/) · Article results and figures
+
+> Catalog note · Figure 2G measures ex vivo neutrophil movement. The tissue correlations and the animal experiments elsewhere in the article have separate denominators.
+
+- Study · PMID-34185422 · [Number of tumor-derived neutrophils migrating toward culture medium](EVIDENCE.md#cxcl6-migration)
+- Reported setting · China
 
 <a id="22865266"></a>
 ### Sheikh 2013 · 22865266
@@ -12250,6 +12630,17 @@ Front Immunol · [PMID 30723479](https://pubmed.ncbi.nlm.nih.gov/30723479/) · [
 
 - Study · PMID-30723479 · [IL-6 at the later response](EVIDENCE.md#monocyte-history-il6) · [TNF at the later response](EVIDENCE.md#monocyte-history-tnf)
 
+<a id="19524870"></a>
+### Song 2009 · 19524870
+
+**Induction of Chemokine Expression by Adiponectin In Vitro is Isoform-Dependent**
+
+Transl Res · [PMID 19524870](https://pubmed.ncbi.nlm.nih.gov/19524870/) · [DOI](https://doi.org/10.1016/j.trsl.2009.04.003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2727280/) · Article results and figures
+
+> Catalog note · The comparison uses the PBMC panel. The authors also studied endothelial and mesangial cells and examined urine samples separately.
+
+- Study · PMID-19524870 · [CCL2 protein with high molecular weight adiponectin](EVIDENCE.md#adiponectin-high) · [CCL2 protein with low molecular weight adiponectin](EVIDENCE.md#adiponectin-low)
+
 <a id="24286116"></a>
 ### Song 2013 · 24286116
 
@@ -12431,6 +12822,17 @@ ClinicalTrials.gov · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT03107793](#reg-nct03107793) · [EUDRACT-2016-002918-43](#reg-eudract-2016-002918-43)
+
+<a id="22147696"></a>
+### Starr 2012 · 22147696
+
+**Biochemical Analysis of Matrix Metalloproteinase Activation of Chemokines CCL15 and CCL23 and Increased Glycosaminoglycan Binding of CCL16\***
+
+J Biol Chem · [PMID 22147696](https://pubmed.ncbi.nlm.nih.gov/22147696/) · [DOI](https://doi.org/10.1074/jbc.M111.314609) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3285354/) · Article results and figures
+
+> Catalog note · Only Figure 6E, the human THP-1 cell line panel, contributes here. Panel D uses a different system. THP-1 cells are not freshly isolated monocytes.
+
+- Study · PMID-22147696 · [Chemotactic index relative to buffer for CCL15](EVIDENCE.md#ccl15-migration) · [Chemotactic index relative to buffer for CCL23](EVIDENCE.md#ccl23-migration)
 
 <a id="42319091"></a>
 ### Steinberg 2026 · 42319091
@@ -13017,6 +13419,17 @@ J Clin Immunol · [PMID 37620741](https://pubmed.ncbi.nlm.nih.gov/37620741/) · 
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 
+<a id="9687537"></a>
+### Tsou 1998 · 9687537
+
+**Identification of C-C Chemokine Receptor 1 (CCR1) as the Monocyte Hemofiltrate C-C Chemokine (HCC)-1 Receptor**
+
+J Exp Med · [PMID 9687537](https://pubmed.ncbi.nlm.nih.gov/9687537/) · [DOI](https://doi.org/10.1084/jem.188.3.603) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212473/) · Article results and figures
+
+> Catalog note · Figure 6A uses HCC-1, now called CCL14. The figure identifies fresh monocytes. The methods describe the starting material as blood mononuclear cells. The THP-1 panel is separate.
+
+- Study · PMID-9687537 · [Chemotactic index in the primary cell panel](EVIDENCE.md#ccl14-migration)
+
 <a id="17971220"></a>
 ### Tura 2007 · 17971220
 
@@ -13128,6 +13541,17 @@ Center for Drug Evaluation and Research · [FDA-218276-IntegratedR](https://www.
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT04558918](#reg-nct04558918) · [NCT04820530](#reg-nct04820530)
+
+<a id="25486603"></a>
+### Ushach 2015 · 25486603
+
+**METEORIN-LIKE is a cytokine associated with barrier tissues and alternatively activated macrophages**
+
+Clin Immunol · [PMID 25486603](https://pubmed.ncbi.nlm.nih.gov/25486603/) · [DOI](https://doi.org/10.1016/j.clim.2014.11.006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336607/) · Author manuscript
+
+> Catalog note · Figure 3C compares RNA in human keratinocytes across exposures. Macrophage studies elsewhere in the article used mouse cells.
+
+- Study · PMID-25486603 · [Relative METRNL RNA in human keratinocytes](EVIDENCE.md#meteorin-rna)
 
 <a id="39777683"></a>
 ### Uyar-Aydin 2025 · 39777683
@@ -13632,6 +14056,17 @@ Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](
 - Reported setting · United States
 - PubMed age headings · Child · Child, Preschool · Infant
 
+<a id="37510994"></a>
+### Waldrep 2023 · 37510994
+
+**The Role of SOX9 in IGF-II-Mediated Pulmonary Fibrosis**
+
+Int J Mol Sci · [PMID 37510994](https://pubmed.ncbi.nlm.nih.gov/37510994/) · [DOI](https://doi.org/10.3390/ijms241411234) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10378869/) · Article results and figures
+
+> Catalog note · Figure 1 separates transcript measurements from released protein. The authors describe additional donors in this panel. A result below protein detection cannot establish a lack of release.
+
+- Study · PMID-37510994 · [TGFB2 RNA in normal lung fibroblasts](EVIDENCE.md#igf-tgfb2) · [TGFB3 RNA in normal lung fibroblasts](EVIDENCE.md#igf-tgfb3)
+
 <a id="34001647"></a>
 ### Walker 2021 · 34001647
 
@@ -13926,6 +14361,17 @@ Transplantation · [PMID 30247316](https://pubmed.ncbi.nlm.nih.gov/30247316/) ·
 - Participant groups · Adults (study description)
 - Reported setting · Australia
 - PubMed age headings · Aged · Middle Aged
+
+<a id="25359863"></a>
+### White 2014 · 25359863
+
+**Fractalkine Promotes Human Monocyte Survival via a Reduction in Oxidative Stress**
+
+Arterioscler Thromb Vasc Biol · [PMID 25359863](https://pubmed.ncbi.nlm.nih.gov/25359863/) · [DOI](https://doi.org/10.1161/ATVBAHA.114.304717) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4236230/) · Article results and figures
+
+> Catalog note · The CD14-enriched preparation includes both classical and intermediate monocytes. The result does not isolate either subset.
+
+- Study · PMID-25359863 · [Fraction of cells with apoptotic staining in the CD14-selected group](EVIDENCE.md#cx3cl1-apoptosis)
 
 <a id="34618601"></a>
 ### Wierda 2021 · 34618601
@@ -14266,6 +14712,17 @@ J Acquir Immune Defic Syndr · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/1
 - Reported setting · Japan
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="20169197"></a>
+### Yamasaki 2010 · 20169197
+
+**IL-9 induces CCL11 expression via STAT3 signalling in human airway smooth muscle cells.**
+
+PLoS One · [PMID 20169197](https://pubmed.ncbi.nlm.nih.gov/20169197/) · [DOI](https://doi.org/10.1371/journal.pone.0009178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2820544/) · Article results and figures
+
+> Catalog note · The STAT3 and STAT6 blots have different time windows and experiment counts. The comparison uses untreated starting points within the IL-9 series, separately from the IL-4 control.
+
+- Study · PMID-20169197 · [STAT3 · early phosphorylation](EVIDENCE.md#il9-airway-stat3) · [STAT6 · early phosphorylation](EVIDENCE.md#il9-airway-stat6)
+
 <a id="2982914"></a>
 ### Yancey 1985 · 2982914
 
@@ -14338,6 +14795,18 @@ J Clin Immunol · [PMID 21796505](https://pubmed.ncbi.nlm.nih.gov/21796505/) · 
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Sweden
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child
+
+<a id="24629023"></a>
+### Ye 2014 · 24629023
+
+**IL-37 inhibits the production of inflammatory cytokines in peripheral blood mononuclear cells of patients with systemic lupus erythematosus: its correlation with disease activity**
+
+J Transl Med · [PMID 24629023](https://pubmed.ncbi.nlm.nih.gov/24629023/) · [DOI](https://doi.org/10.1186/1479-5876-12-69) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4003851/) · Article results and figures
+
+> Catalog note · The blood-cell comparison in Figure 5 uses cells from people with lupus. Healthy-control results for added IL-37 are described in the text without displayed data.
+
+- Study · PMID-24629023 · [IL6 RNA in the lupus group](EVIDENCE.md#il37-lupus-il6) · [IL10 RNA in the lupus group](EVIDENCE.md#il37-lupus-il10)
+- Reported setting · China
 
 <a id="26119962"></a>
 ### Ye 2015 · 26119962
@@ -15126,6 +15595,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 4 Months – 10 Months
 - Registry location summary · United Kingdom
 - Linked reports · [25705822](#25705822) · [29097103](#29097103) · [33592205](#33592205) · [NCT00329784](#nct00329784)
+
+<a id="reg-nct00376935"></a>
+### [NCT00376935](https://clinicaltrials.gov/study/NCT00376935) · Effectiveness of Palifermin in Increasing CD4 Counts in Treatment-Experienced HIV Infected Adults
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [24815851](#24815851)
 
 <a id="reg-nct00380393"></a>
 ### [NCT00380393](https://clinicaltrials.gov/study/NCT00380393) · Efficacy of RTS,S/AS01 Vaccine Against Episodes of Malaria Due to P. Falciparum Infection in Children.

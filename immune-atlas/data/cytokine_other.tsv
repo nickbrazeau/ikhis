@@ -1,0 +1,11 @@
+term	genes	group	scope
+mol.txlna	TXLNA	historical name	IL-14 is a historical label. UniProtKB P40222 flags the original interpretation. No cytokine activity is assigned here.
+mol.il39	IL23A,EBI3	proposed complex	Human experiments tested a fusion preparation. No endogenous human signaling route is established here.
+mol.il40	C17orf99	interleukin	The neutrophil study tested a recombinant preparation. A separate assay study found inconsistent endogenous measurements.
+mol.metrnl	METRNL	other signal	IL-41 is a search alias. The linked study measured METRNL RNA in human keratinocytes.
+mol.adipoq	ADIPOQ	other signal	Blood cells were tested separately with high and low molecular weight adiponectin.
+mol.il18bp	IL18BP	signal regulator	A soluble binding protein tested in the presence of IL-12 and IL-18.
+mol.lta3	LTA	TNF family	Soluble alpha homotrimer. The screen used two distinct alpha/beta complexes.
+mol.mif	MIF	other signal	MIF was tested as an adhesion control in a human cell line assay.
+mol.ddt	DDT	other signal	MIF-2 has distinct primary monocyte migration and cell line adhesion comparisons.
+mol.il17af	IL17A,IL17F	interleukin	The skin study tested an IL-17A/F heterodimer separately. The blood screen tested IL-17A and IL-17F individually.

@@ -1,14 +1,16 @@
 # IKHIS · Human experiments on the map
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-**381 comparisons · 535 HOST results · 286 source records**
+**528 comparisons · 745 HOST results · 327 source records**
 
 Each comparison specifies the condition and its reference. A single report can supply several measurements or comparisons. Multiple links to a measurement reuse that result. The counts do not measure independence or certainty.
+
+The [cytokine grid](CYTOKINES.md) shows one study with 90 stimuli compared with PBS. Threshold met means at least one of twelve populations met the authors’ RNA criterion. Below threshold means none did. Both categories describe response breadth. An individual transcript can still change in a population below this criterion.
 
 Read higher and lower relative to the reference. Earlier and faster refer to timing. A mixed result varies by outcome, time or subgroup. A response can be present in both groups. An undetected response or a difference that is unclear does not establish equivalence.
 
@@ -20,24 +22,24 @@ Read higher and lower relative to the reference. Earlier and faster refer to tim
 - **Response measured** · The study measured the indicated response or feature. It may have varied a different input.
 - **Related readout** · A neighboring measurement helps interpret the link. It does not test the stated relationship.
 
-The chart marks 126 links with a varied input and 236 further links with a measured response. Another 27 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [guided paths](#paths) to read two results side by side. [Compare the evidence by arrow with the previous edition](EXPERIMENTAL_REVIEW.md).
+The chart marks 342 links with a varied input and 238 further links with a measured response. Another 27 have related measurements only. A link can have several roles across studies. An unmarked link can have background references or tagged results. See [coverage by family](COVERAGE.md#experiments) for articles, registry results, null results and marked links. Follow the [guided paths](#paths) to read two results side by side. [Compare the evidence by arrow with the previous edition](EXPERIMENTAL_REVIEW.md).
 
 | Family | Comparisons | Controlled | HOST results |
 |---|---:|---:|---:|
-| [Cell renewal](#f01) | 31 | 21 | 40 |
-| [Barriers](#f02) | 23 | 16 | 33 |
-| [Sensing](#f03) | 30 | 25 | 45 |
-| [Cell traffic](#f04) | 33 | 23 | 47 |
-| [Antigen presentation](#f05) | 21 | 18 | 25 |
-| [Clonal selection](#f06) | 41 | 24 | 55 |
-| [Complement and clearance](#f07) | 33 | 26 | 44 |
-| [Cellular control](#f08) | 16 | 13 | 23 |
-| [Antibodies](#f09) | 23 | 18 | 39 |
-| [Immune memory](#f10) | 35 | 23 | 47 |
-| [Regulation and tolerance](#f11) | 26 | 23 | 33 |
-| [Repair and recovery](#f12) | 32 | 27 | 51 |
-| [Signal exchange](#f13) | 17 | 14 | 23 |
-| [Systemic responses](#f14) | 20 | 16 | 30 |
+| [Cell renewal](#f01) | 42 | 32 | 59 |
+| [Barriers](#f02) | 44 | 37 | 55 |
+| [Sensing](#f03) | 43 | 38 | 68 |
+| [Cell traffic](#f04) | 46 | 36 | 63 |
+| [Antigen presentation](#f05) | 29 | 26 | 35 |
+| [Clonal selection](#f06) | 52 | 34 | 71 |
+| [Complement and clearance](#f07) | 39 | 31 | 52 |
+| [Cellular control](#f08) | 20 | 16 | 27 |
+| [Antibodies](#f09) | 27 | 22 | 44 |
+| [Immune memory](#f10) | 41 | 29 | 58 |
+| [Regulation and tolerance](#f11) | 40 | 37 | 52 |
+| [Repair and recovery](#f12) | 42 | 37 | 62 |
+| [Signal exchange](#f13) | 33 | 30 | 56 |
+| [Systemic responses](#f14) | 30 | 26 | 43 |
 
 <a id="paths"></a>
 ## 14 paths through the evidence
@@ -1012,6 +1014,386 @@ Related questions · [Self-tolerance and mucosal disease](ATLAS.md#central-toler
 
 [Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
 
+<a id="blood-precursors"></a>
+### Did the yield of cord blood precursor cultures change consistently with BMP exposure?
+
+[Open on the network](index.html#network/experiment/blood-precursors) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · BMP-4 or BMP-7 added separately at two levels each
+
+**Reference** · the same serum-free culture background without the added BMP
+
+[Bhatia 1999](SOURCES.md#10190905) · [PMID 10190905](https://pubmed.ncbi.nlm.nih.gov/10190905/) · [DOI](https://doi.org/10.1084/jem.189.7.1139) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193014/)
+
+> Catalog note · The atlas uses total cell counts after three days in cord blood cultures. Colony assays, cell surface phenotypes and animal studies in this publication have different readouts.
+
+**Lower** · [Lower BMP-4 level · total cell number relative to input](EVIDENCE.md#bmp4-lower-yield)
+
+The lower BMP-4 comparison showed a smaller yield relative to the control culture. Figure 2A gives means and SEM with significance flags against the culture control. These are separate comparisons at the two levels.
+
+- Human umbilical cord blood cells selected as CD34-positive, CD38-negative and lineage-negative · Total cells recovered from cultures started with the selected precursors
+- Four culture samples in Figure 2A. The three samples in the colony assay are a separate denominator. · Three days
+- The total count includes cells that changed phenotype. It cannot isolate self-renewal or establish a lineage-specific effect.
+- Article results and figures · Figure 2A, total cell number, BMP-4 lower condition and control SF.
+
+**Higher** · [Higher BMP-4 level · total cell number relative to input](EVIDENCE.md#bmp4-higher-yield)
+
+The higher BMP-4 comparison showed a larger yield relative to the control culture. Figure 2A gives means and SEM with significance flags against the culture control. These are separate comparisons at the two levels.
+
+- Human umbilical cord blood cells selected as CD34-positive, CD38-negative and lineage-negative · Total cells recovered from cultures started with the selected precursors
+- Four culture samples in Figure 2A. The three samples in the colony assay are a separate denominator. · Three days
+- The total count includes cells that changed phenotype. It cannot isolate self-renewal or establish a lineage-specific effect.
+- Article results and figures · Figure 2A, total cell number, BMP-4 higher condition and control SF.
+
+**No clear difference** · [Lower BMP-7 level · total cell number relative to input](EVIDENCE.md#bmp7-lower-yield)
+
+The lower BMP-7 comparison showed no clear difference in yield relative to the control culture. Figure 2A gives means and SEM with significance flags against the culture control. These are separate comparisons at the two levels.
+
+- Human umbilical cord blood cells selected as CD34-positive, CD38-negative and lineage-negative · Total cells recovered from cultures started with the selected precursors
+- Four culture samples in Figure 2A. The three samples in the colony assay are a separate denominator. · Three days
+- The total count includes cells that changed phenotype. It cannot isolate self-renewal or establish a lineage-specific effect.
+- Article results and figures · Figure 2A, total cell number, BMP-7 lower condition and control SF.
+
+**Lower** · [Higher BMP-7 level · total cell number relative to input](EVIDENCE.md#bmp7-higher-yield)
+
+The higher BMP-7 comparison showed a smaller yield relative to the control culture. Figure 2A gives means and SEM with significance flags against the culture control. These are separate comparisons at the two levels.
+
+- Human umbilical cord blood cells selected as CD34-positive, CD38-negative and lineage-negative · Total cells recovered from cultures started with the selected precursors
+- Four culture samples in Figure 2A. The three samples in the colony assay are a separate denominator. · Three days
+- The total count includes cells that changed phenotype. It cannot isolate self-renewal or establish a lineage-specific effect.
+- Article results and figures · Figure 2A, total cell number, BMP-7 higher condition and control SF.
+
+- **Input varied** · [BMP4 · cell yield · Early precursors](index.html#network/mol.bmp4~cell.early-blood) · BMP-4 gave lower and higher cell counts at the two levels, respectively. Investigators counted all cells after three days in human cord blood precursor cultures. [bmp4-lower-yield](EVIDENCE.md#bmp4-lower-yield) · [bmp4-higher-yield](EVIDENCE.md#bmp4-higher-yield)
+- **Input varied** · [BMP7 · cell yield · Early precursors](index.html#network/mol.bmp7~cell.early-blood) · BMP-7 showed no clear difference at the lower level and a smaller yield at the higher level. Investigators counted all cells after three days in human cord blood precursor cultures. [bmp7-lower-yield](EVIDENCE.md#bmp7-lower-yield) · [bmp7-higher-yield](EVIDENCE.md#bmp7-higher-yield)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="igf-fibroblast"></a>
+### Did lung fibroblasts change TGF-β2 and TGF-β3 transcripts after exposure to IGF-II?
+
+[Open on the network](index.html#network/experiment/igf-fibroblast) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IGF-II
+
+**Reference** · vehicle control
+
+[Waldrep 2023](SOURCES.md#37510994) · [PMID 37510994](https://pubmed.ncbi.nlm.nih.gov/37510994/) · [DOI](https://doi.org/10.3390/ijms241411234) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10378869/)
+
+> Catalog note · Figure 1 separates transcript measurements from released protein. The authors describe additional donors in this panel. A result below protein detection cannot establish a lack of release.
+
+**Higher** · [TGFB2 RNA in normal lung fibroblasts](EVIDENCE.md#igf-tgfb2)
+
+The authors measured higher TGFB2 RNA after adding IGF-II. The authors report P ≤ 0.01 for this RNA contrast. No confidence interval was extracted.
+
+- Primary human fibroblasts derived from normal lungs · RNA from lung fibroblasts
+- Figure 1A gives n = 4 for RNA. The six samples in Figure 1B are the denominator for TGF-β2 protein. · 24 hours
+- The protein assays have different sensitivity. TGF-β3 protein was below the reported detection limit. Transcript abundance cannot determine protein release.
+- Article results and figures · Figure 1A, TGFB2 and vehicle conditions.
+
+**Higher** · [TGFB3 RNA in normal lung fibroblasts](EVIDENCE.md#igf-tgfb3)
+
+The authors measured higher TGFB3 RNA after adding IGF-II. The authors report P ≤ 0.05 for this RNA contrast. No confidence interval was extracted.
+
+- Primary human fibroblasts derived from normal lungs · RNA from lung fibroblasts
+- Figure 1A gives n = 4 for RNA. The six samples in Figure 1B are the denominator for TGF-β2 protein. · 24 hours
+- The protein assays have different sensitivity. TGF-β3 protein was below the reported detection limit. Transcript abundance cannot determine protein release.
+- Article results and figures · Figure 1A, TGFB3 and vehicle conditions.
+
+- **Input varied** · [IGF-2 · RNA rises · TGF-β2](index.html#network/mol.igf2~mol.tgfb2) · IGF-II increased TGFB2 RNA in primary human lung fibroblasts relative to vehicle at 24 hours. The link concerns transcriptional response. [igf-tgfb2](EVIDENCE.md#igf-tgfb2)
+- **Input varied** · [IGF-2 · RNA rises · TGF-β3](index.html#network/mol.igf2~mol.tgfb3) · IGF-II increased TGFB3 RNA in primary human lung fibroblasts relative to vehicle at 24 hours. The link concerns transcriptional response. [igf-tgfb3](EVIDENCE.md#igf-tgfb3)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="gdf-cartilage"></a>
+### Did prior GDF-5 exposure change later CXCL8 release from nasal cartilage cells?
+
+[Open on the network](index.html#network/experiment/gdf-cartilage) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Prior GDF-5 exposure
+
+**Reference** · the same culture model without prior GDF-5
+
+[Kasamkattil 2023](SOURCES.md#36865027) · [PMID 36865027](https://pubmed.ncbi.nlm.nih.gov/36865027/) · [DOI](https://doi.org/10.3389/fbioe.2023.1119009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9971624/)
+
+> Catalog note · The nasal cartilage spheroid assay is distinct from the later combined microtissue experiments. The paper models features of disc degeneration in culture.
+
+**No clear difference** · [CXCL8 protein in spheroid culture medium](EVIDENCE.md#gdf5-cxcl8)
+
+The authors report no clear effect of GDF-5 alone on subsequent IL-8 release under these conditions. Figure 5B displays means and standard deviations. No confidence interval was extracted.
+
+- Spheroids of human nasal septal chondrocytes obtained from surgical tissue · Medium from chondrocyte spheroids in a model of disc degeneration
+- The Figure 5 caption reports n = 3. Six people donated nasal cartilage for the broader study. · Days 3 and 7 after transfer into the model conditions
+- The comparison concerns pre-exposure of human nasal cartilage cells in culture. It cannot establish a change in a patient’s joint or disc.
+- Article results and figures · Figure 5B, control and GDF-5 alone, and Results on spheroid preconditioning.
+
+- **Input varied** · [GDF5 · protein test · CXCL8](index.html#network/mol.gdf5~mol.cxcl8) · Human nasal cartilage cell cultures showed no clear difference in later CXCL8 release after prior GDF-5 exposure in a model of disc degeneration. [gdf5-cxcl8](EVIDENCE.md#gdf5-cxcl8)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il3"></a>
+### How did blood-cell RNA change after IL-3?
+
+[Open on the network](index.html#network/experiment/hcd-il3) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-3
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-3 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il3)
+
+8 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, regulatory T cells, MAIT cells, conventional dendritic cells, CD14 monocytes, CD16 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 17 (IL-3).
+
+**Lower** · [Lower BMP6 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1531)
+
+BMP6 log₂ fold change -1.228 versus PBS. Adjusted P = 0.0172. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1531.
+
+**Higher** · [Higher PPBP RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2070)
+
+PPBP log₂ fold change +4.616 versus PBS. Adjusted P = 2.4e-06. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2070.
+
+- **Input varied** · [IL-3 · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.il3~cell.hspc) · The RNA response in stem and progenitor cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il3](EVIDENCE.md#hcd-breadth-il3)
+- **Input varied** · [IL-3 · RNA falls · BMP6](index.html#network/mol.il3~mol.bmp6) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1531](EVIDENCE.md#hcd-rna-1531)
+- **Input varied** · [IL-3 · RNA rises · CXCL7](index.html#network/mol.il3~mol.cxcl7) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2070](EVIDENCE.md#hcd-rna-2070)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-csf2"></a>
+### How did blood-cell RNA change after GM-CSF?
+
+[Open on the network](index.html#network/experiment/hcd-csf2) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added GM-CSF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [GM-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf2)
+
+11 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes, CD16 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 19 (GM-CSF).
+
+**Lower** · [Lower PDGFB RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2100)
+
+PDGFB log₂ fold change -1.054 versus PBS. Adjusted P = 0.00077. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2100.
+
+**Higher** · [Higher CCL7 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2117)
+
+CCL7 log₂ fold change +2.926 versus PBS. Adjusted P = 9.67e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2117.
+
+- **Input varied** · [GM-CSF · RNA test · CD16 monocyte](index.html#network/mol.csf2~cell.mono16) · The RNA response in CD16 monocytes met the study criterion. Table 3 magnitude 0.625783. The map shows one population. The grid covers all twelve. [hcd-breadth-csf2](EVIDENCE.md#hcd-breadth-csf2)
+- **Input varied** · [GM-CSF · RNA falls · PDGF-BB](index.html#network/mol.csf2~mol.pdgfb) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2100](EVIDENCE.md#hcd-rna-2100)
+- **Input varied** · [GM-CSF · RNA rises · CCL7](index.html#network/mol.csf2~mol.ccl7) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2117](EVIDENCE.md#hcd-rna-2117)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-flt3lg"></a>
+### Which blood populations met the strong RNA criterion after FLT3L?
+
+[Open on the network](index.html#network/experiment/hcd-flt3lg) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added FLT3L
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [FLT3L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-flt3lg)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 69 (FLT3L).
+
+- **Input varied** · [FLT3L · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.flt3lg~cell.hspc) · The RNA response in stem and progenitor cells fell below the study criterion. Table 3 magnitude 0.0655904. The map shows one population. The grid covers all twelve. [hcd-breadth-flt3lg](EVIDENCE.md#hcd-breadth-flt3lg)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-csf3"></a>
+### Which blood populations met the strong RNA criterion after G-CSF?
+
+[Open on the network](index.html#network/experiment/hcd-csf3) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added G-CSF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [G-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf3)
+
+4 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 72 (G-CSF).
+
+- **Input varied** · [G-CSF · RNA test · CD14 monocyte](index.html#network/mol.csf3~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.118194. The map shows one population. The grid covers all twelve. [hcd-breadth-csf3](EVIDENCE.md#hcd-breadth-csf3)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-kitlg"></a>
+### Which blood populations met the strong RNA criterion after SCF?
+
+[Open on the network](index.html#network/experiment/hcd-kitlg) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added SCF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [SCF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-kitlg)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 73 (SCF).
+
+- **Input varied** · [SCF · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.kitlg~cell.hspc) · The RNA response in stem and progenitor cells fell below the study criterion. Table 3 magnitude 0.174766. The map shows one population. The grid covers all twelve. [hcd-breadth-kitlg](EVIDENCE.md#hcd-breadth-kitlg)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-igf1"></a>
+### Which blood populations met the strong RNA criterion after IGF-1?
+
+[Open on the network](index.html#network/experiment/hcd-igf1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IGF-1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IGF-1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-igf1)
+
+5 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, MAIT cells, NKT cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 78 (IGF-1).
+
+- **Input varied** · [IGF-1 · RNA test · CD14 monocyte](index.html#network/mol.igf1~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.123779. The map shows one population. The grid covers all twelve. [hcd-breadth-igf1](EVIDENCE.md#hcd-breadth-igf1)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-epo"></a>
+### Which blood populations met the strong RNA criterion after EPO?
+
+[Open on the network](index.html#network/experiment/hcd-epo) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added EPO
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [EPO · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-epo)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 79 (EPO).
+
+- **Input varied** · [EPO · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.epo~cell.hspc) · The RNA response in stem and progenitor cells fell below the study criterion. Table 3 magnitude 0.172452. The map shows one population. The grid covers all twelve. [hcd-breadth-epo](EVIDENCE.md#hcd-breadth-epo)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-thpo"></a>
+### Which blood populations met the strong RNA criterion after Thrombopoietin?
+
+[Open on the network](index.html#network/experiment/hcd-thpo) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added Thrombopoietin
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [Thrombopoietin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-thpo)
+
+1 of 12 populations met the strong-response criterion. These were stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 80 (Thrombopoietin).
+
+- **Input varied** · [Thrombopoietin · can affect output · Blood stem cells &amp; progenitors](index.html#network/mol.thpo~cell.hspc) · The RNA response in stem and progenitor cells met the study criterion. Table 3 magnitude 0.6108. The map shows one population. The grid covers all twelve. [hcd-breadth-thpo](EVIDENCE.md#hcd-breadth-thpo)
+
+[Back to Cell renewal](#f01) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f02"></a>
 ## F02 · Barriers
@@ -1742,6 +2124,584 @@ The measured permeability was numerically higher. The data did not clearly separ
 - Article results and figures · Figure 2C, middle panel and accompanying Results on permeability
 
 - **Response measured** · [Absorptive lining · supports · Gut barrier](index.html#network/site.enterocyte~fn.maintain-intestinal-barrier) · The small-intestinal lining was tested with two tracers. The results depend on the measurement and do not identify the route of passage in people. [duodenal-enzyme](EVIDENCE.md#duodenal-enzyme) · [duodenal-dextran](EVIDENCE.md#duodenal-dextran)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il36a-monocytes"></a>
+### Did IL-36 alpha change IL6 RNA in human monocytes?
+
+[Open on the network](index.html#network/experiment/il36a-monocytes) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-36 alpha
+
+**Reference** · untreated monocytes
+
+[Foster 2014](SOURCES.md#24829417) · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/)
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+**Higher** · [IL6 RNA in monocytes](EVIDENCE.md#il36a-monocyte-il6)
+
+Monocytes showed higher IL6 RNA with IL-36 alpha than without the added cytokine. Figure 4 reports means and standard errors with two-sided t tests. No numeric confidence interval was extracted.
+
+- Peripheral blood monocytes from human donors · Blood monocytes assayed separately
+- Nine donors in the transcript panels. The protein panels used six donors. · 12 hours
+- The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells.
+- Article results and figures · Human monocyte Results and Figure 4a–c, IL6 RNA panel.
+
+- **Input varied** · [IL-36α · RNA rises · IL-6](index.html#network/mol.il36a~mol.il6) · The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells. [il36a-monocyte-il6](EVIDENCE.md#il36a-monocyte-il6)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il36b-monocytes"></a>
+### Did IL-36 beta change IL6 RNA in human monocytes?
+
+[Open on the network](index.html#network/experiment/il36b-monocytes) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-36 beta
+
+**Reference** · untreated monocytes
+
+[Foster 2014](SOURCES.md#24829417) · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/)
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+**Higher** · [IL6 RNA in monocytes](EVIDENCE.md#il36b-monocyte-il6)
+
+Monocytes showed higher IL6 RNA with IL-36 beta than without the added cytokine. Figure 4 reports means and standard errors with two-sided t tests. No numeric confidence interval was extracted.
+
+- Peripheral blood monocytes from human donors · Blood monocytes assayed separately
+- Nine donors in the transcript panels. The protein panels used six donors. · 12 hours
+- The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells.
+- Article results and figures · Human monocyte Results and Figure 4a–c, IL6 RNA panel.
+
+- **Input varied** · [IL-36β · RNA rises · IL-6](index.html#network/mol.il36b~mol.il6) · The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells. [il36b-monocyte-il6](EVIDENCE.md#il36b-monocyte-il6)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il36g-monocytes"></a>
+### Did IL-36 gamma change IL6 RNA in human monocytes?
+
+[Open on the network](index.html#network/experiment/il36g-monocytes) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-36 gamma
+
+**Reference** · untreated monocytes
+
+[Foster 2014](SOURCES.md#24829417) · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/)
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+**Higher** · [IL6 RNA in monocytes](EVIDENCE.md#il36g-monocyte-il6)
+
+Monocytes showed higher IL6 RNA with IL-36 gamma than without the added cytokine. Figure 4 reports means and standard errors with two-sided t tests. No numeric confidence interval was extracted.
+
+- Peripheral blood monocytes from human donors · Blood monocytes assayed separately
+- Nine donors in the transcript panels. The protein panels used six donors. · 12 hours
+- The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells.
+- Article results and figures · Human monocyte Results and Figure 4a–c, IL6 RNA panel.
+
+- **Input varied** · [IL-36γ · RNA rises · IL-6](index.html#network/mol.il36g~mol.il6) · The assay used an active, processed form of IL-36. A response in isolated monocytes can differ from a whole-profile criterion in mixed blood cells. [il36g-monocyte-il6](EVIDENCE.md#il36g-monocyte-il6)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il36g-skin"></a>
+### Did IL-36 gamma alone elicit CCL20 release from human skin cells?
+
+[Open on the network](index.html#network/experiment/il36g-skin) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-36 gamma alone
+
+**Reference** · untreated keratinocytes
+
+[Foster 2014](SOURCES.md#24829417) · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/)
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+**Higher** · [CCL20 protein in keratinocyte medium](EVIDENCE.md#il36g-skin-ccl20)
+
+The authors report increased CCL20 release with IL-36 gamma. Figure 1 gives means and standard deviations with t-test markers. No interval for a single pooled contrast was reported.
+
+- Normal human keratinocytes from the skin of three healthy adults · Keratinocyte culture medium
+- Figure 1 reports n = 3. The methods describe three skin donors. Multiple assay concentrations are not additional donors. · 24 hours
+- This assay measured protein in culture medium. It did not measure the migration of responding immune cells.
+- Article results and figures · Figure 1f–g, CCL20 protein panel and human keratinocyte Results.
+
+- **Input varied** · [IL-36γ · release · CCL20](index.html#network/mol.il36g~mol.ccl20) · This assay measured protein in culture medium. It did not measure the migration of responding immune cells. [il36g-skin-ccl20](EVIDENCE.md#il36g-skin-ccl20)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il36ra-skin"></a>
+### Did IL-36 receptor antagonist alone elicit CCL20 release from human skin cells?
+
+[Open on the network](index.html#network/experiment/il36ra-skin) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-36 receptor antagonist alone
+
+**Reference** · untreated keratinocytes
+
+[Foster 2014](SOURCES.md#24829417) · [PMID 24829417](https://pubmed.ncbi.nlm.nih.gov/24829417/) · [DOI](https://doi.org/10.4049/jimmunol.1301481) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/)
+
+> Catalog note · The atlas uses only the human keratinocyte and monocyte comparisons. The source also reports mouse experiments. The two human assays have different denominators.
+
+**No clear difference** · [CCL20 protein in keratinocyte medium](EVIDENCE.md#il36ra-skin-ccl20)
+
+The antagonist alone showed no clear induction of CCL20 release relative to untreated cells. Figure 1 gives means and standard deviations with t-test markers. No interval for a single pooled contrast was reported.
+
+- Normal human keratinocytes from the skin of three healthy adults · Keratinocyte culture medium
+- Figure 1 reports n = 3. The methods describe three skin donors. Multiple assay concentrations are not additional donors. · 24 hours
+- Adding the antagonist alone addresses induction. Its ability to block an agonist requires a different comparison.
+- Article results and figures · Figure 1f–g, CCL20 protein panel and human keratinocyte Results.
+
+- **Input varied** · [IL-36Ra · release test · CCL20](index.html#network/mol.il36ra~mol.ccl20) · Adding the antagonist alone addresses induction. Its ability to block an agonist requires a different comparison. [il36ra-skin-ccl20](EVIDENCE.md#il36ra-skin-ccl20)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="kappa-skin"></a>
+### Did IFN-κ change both interferon-responsive and skin differentiation transcripts?
+
+[Open on the network](index.html#network/experiment/kappa-skin) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-κ
+
+**Reference** · no added IFN-κ at the same stage of differentiation
+
+[Li 2019](SOURCES.md#31819584) · [PMID 31819584](https://pubmed.ncbi.nlm.nih.gov/31819584/) · [DOI](https://doi.org/10.2147/CCID.S218243) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6890215/)
+
+> Catalog note · Only the human keratinocyte comparison in Figure 3 is included. The authors present one of three experiments and also describe a separate mouse study.
+
+**Higher** · [MX1 RNA in differentiated keratinocytes](EVIDENCE.md#kappa-mx1)
+
+The authors report higher MX1 RNA with added IFN-κ. Figure 3 gives means and standard errors with significance labels. No numeric confidence interval was extracted.
+
+- Normal human epidermal keratinocytes · Differentiated primary keratinocytes
+- Figure 3 shows one of three independent experiments. It does not establish a donor count for these panels. · 24 hours
+- The figure measures RNA in cultured human skin cells. Neither the abundance of the encoded protein nor intact skin function was assessed in this comparison.
+- Article results and figures · Figure 3A, differentiated human keratinocytes.
+
+**No clear difference** · [FLG RNA in differentiated keratinocytes](EVIDENCE.md#kappa-flg)
+
+The authors report no clear difference in FLG RNA with added IFN-κ. Figure 3 gives means and standard errors with significance labels. No numeric confidence interval was extracted.
+
+- Normal human epidermal keratinocytes · Differentiated primary keratinocytes
+- Figure 3 shows one of three independent experiments. It does not establish a donor count for these panels. · 24 hours
+- The figure measures RNA in cultured human skin cells. Neither the abundance of the encoded protein nor intact skin function was assessed in this comparison.
+- Article results and figures · Figure 3G, differentiated human keratinocytes.
+
+- **Input varied** · [IFN-κ · RNA test · MX1](index.html#network/mol.ifnk~mol.mx1) · At 24 hours the authors found higher MX1 RNA with IFN-κ in differentiated human keratinocytes. [kappa-mx1](EVIDENCE.md#kappa-mx1)
+- **Input varied** · [IFN-κ · RNA test · Filaggrin](index.html#network/mol.ifnk~mol.flg) · At 24 hours the authors found no clear difference in FLG RNA with IFN-κ in differentiated human keratinocytes. [kappa-flg](EVIDENCE.md#kappa-flg)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="ccl28-b-cells"></a>
+### Did activated human B cells move toward CCL28?
+
+[Open on the network](index.html#network/experiment/ccl28-b-cells) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL28
+
+**Reference** · CCL25 as another chemokine in the same assay
+
+[Dullaers 2009](SOURCES.md#19144318) · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/) · [DOI](https://doi.org/10.1016/j.immuni.2008.11.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2659635/)
+
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators. Figure 5C reports three migration experiments and does not identify their donor overlap with Figure 4.
+
+**Response detected** · [CCL28 · activated B cells reaching the lower chamber](EVIDENCE.md#ccl28-b-movement)
+
+The authors observed migration toward CCL28 and reported no migration response to CCL25 under these conditions. Figure 5C reports a mean. The paper does not give a confidence interval for a difference between ligands.
+
+- B cells from healthy volunteers, initially naive and then activated in culture · Blood B cells cultured with IL-21 and TGF-β1
+- The panel summarizes three experiments. The number of distinct donors for this panel is unclear. Both chemokine comparisons share the reference. · Two hours of migration after six days in culture
+- The phenotype depends on prior activation. Movement in a chamber does not establish tissue entry or antibody production.
+- Article results and figures · Figure 5C and Results on migration toward mucosal chemokines.
+
+- **Input varied** · [CCL28 · migration · B cell](index.html#network/mol.ccl28~cell.b) · Activated blood B cells migrated toward CCL28 in culture. The same study found no response to CCL25 under these conditions. Tissue entry was not measured. [ccl28-b-movement](EVIDENCE.md#ccl28-b-movement)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="ccl27-b-cells"></a>
+### Did activated human B cells move toward CCL27?
+
+[Open on the network](index.html#network/experiment/ccl27-b-cells) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL27
+
+**Reference** · CCL25 as another chemokine in the same assay
+
+[Dullaers 2009](SOURCES.md#19144318) · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/) · [DOI](https://doi.org/10.1016/j.immuni.2008.11.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2659635/)
+
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators. Figure 5C reports three migration experiments and does not identify their donor overlap with Figure 4.
+
+**Response detected** · [CCL27 · activated B cells reaching the lower chamber](EVIDENCE.md#ccl27-b-movement)
+
+The authors observed migration toward CCL27 and reported no migration response to CCL25 under these conditions. Figure 5C reports a mean. The paper does not give a confidence interval for a difference between ligands.
+
+- B cells from healthy volunteers, initially naive and then activated in culture · Blood B cells cultured with IL-21 and TGF-β1
+- The panel summarizes three experiments. The number of distinct donors for this panel is unclear. Both chemokine comparisons share the reference. · Two hours of migration after six days in culture
+- The phenotype depends on prior activation. Movement in a chamber does not establish tissue entry or antibody production.
+- Article results and figures · Figure 5C and Results on migration toward mucosal chemokines.
+
+- **Input varied** · [CCL27 · migration · B cell](index.html#network/mol.ccl27~cell.b) · Activated blood B cells migrated toward CCL27 in culture. The same study found no response to CCL25 under these conditions. Tissue entry was not measured. [ccl27-b-movement](EVIDENCE.md#ccl27-b-movement)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17f-skin-subsets"></a>
+### How did IL-17F affect CXCL8 RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17f-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17F exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [ETA · CXCL8 RNA after IL-17F](EVIDENCE.md#il17f-skin-eta)
+
+CXCL8 RNA was higher with IL-17F than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SEM. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Early transit-amplifying keratinocytes (ETA)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 2a, CXCL8 panel, ETA versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17F · skin RNA · CXCL8](index.html#network/mol.il17f~mol.cxcl8) · IL-17F was associated with higher CXCL8 RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts. [il17f-skin-eta](EVIDENCE.md#il17f-skin-eta)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17c-skin-subsets"></a>
+### How did IL-17C affect CXCL1 RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17c-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17C exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [KSC · CXCL1 RNA after IL-17C](EVIDENCE.md#il17c-skin-ksc)
+
+CXCL1 RNA was higher with IL-17C than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Keratinocyte stem cells (KSC)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6a, CXCL1 panel, KSC versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17C · skin RNA · CXCL1](index.html#network/mol.il17c~mol.cxcl1) · IL-17C was associated with higher CXCL1 RNA in keratinocyte stem cells than in matched control cultures. The study measured transcripts. [il17c-skin-ksc](EVIDENCE.md#il17c-skin-ksc)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il19-epidermis"></a>
+### Did IL-19 change the thickness of reconstructed human epidermis?
+
+[Open on the network](index.html#network/experiment/il19-epidermis) · Human tissue · Controlled · Parallel conditions
+
+**Condition** · IL-19 exposure
+
+**Reference** · Culture medium alone
+
+[Sa 2007](SOURCES.md#17277128) · [PMID 17277128](https://pubmed.ncbi.nlm.nih.gov/17277128/) · [DOI](https://doi.org/10.4049/jimmunol.178.4.2229) · [Reviewed copy](https://www.academia.edu/23699821/The_Effects_of_IL_20_Subfamily_Cytokines_on_Reconstituted_Human_Epidermis_Suggest_Potential_Roles_in_Cutaneous_Innate_Defense_and_Pathogenic_Adaptive_Immunity_in_Psoriasis)
+
+> [Source notice](https://doi.org/10.4049/jimmunol.178.11.7487-a) · The journal correction adds the microarray accession GSE7216 to the Methods. It leaves the epidermal thickness comparison unchanged.
+
+> Catalog note · The Figure 2C caption describes two or three tissue replicates per condition. The Results distinguish living epidermal layers from the surface layer. The abstract also names the four exposures in this panel.
+
+**Higher** · [IL-19 · thickness of viable epidermis](EVIDENCE.md#il19-skin-thickness)
+
+The authors reported thicker viable layers with IL-19 across the exposure series. Figure 2C summarizes means with SD. The caption reports P &lt; 0.05 versus medium for the displayed conditions except the intermediate IL-19 level. No interval for the difference was given.
+
+- Reconstructed epidermis made from human keratinocytes · Viable epidermal layers, excluding the stratum corneum
+- Two or three tissue replicates per exposure level and three for the medium control. The figure does not identify a distinct donor count. · 4 days
+- A change in thickness does not establish improved barrier function, clinical benefit or an effect on infection. These comparisons share a medium control.
+- Article result excerpt · Results on keratinocyte proliferation and differentiation, Figure 2B–C caption and abstract.
+
+- **Input varied** · [IL-19 · thickness · Skin](index.html#network/mol.il19~site.skin) · The viable layers of reconstructed human epidermis thickened after IL-19 exposure relative to medium alone. One intermediate level did not clearly differ from the control. The endpoint was tissue structure. [il19-skin-thickness](EVIDENCE.md#il19-skin-thickness)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il20-epidermis"></a>
+### Did IL-20 change the thickness of reconstructed human epidermis?
+
+[Open on the network](index.html#network/experiment/il20-epidermis) · Human tissue · Controlled · Parallel conditions
+
+**Condition** · IL-20 exposure
+
+**Reference** · Culture medium alone
+
+[Sa 2007](SOURCES.md#17277128) · [PMID 17277128](https://pubmed.ncbi.nlm.nih.gov/17277128/) · [DOI](https://doi.org/10.4049/jimmunol.178.4.2229) · [Reviewed copy](https://www.academia.edu/23699821/The_Effects_of_IL_20_Subfamily_Cytokines_on_Reconstituted_Human_Epidermis_Suggest_Potential_Roles_in_Cutaneous_Innate_Defense_and_Pathogenic_Adaptive_Immunity_in_Psoriasis)
+
+> [Source notice](https://doi.org/10.4049/jimmunol.178.11.7487-a) · The journal correction adds the microarray accession GSE7216 to the Methods. It leaves the epidermal thickness comparison unchanged.
+
+> Catalog note · The Figure 2C caption describes two or three tissue replicates per condition. The Results distinguish living epidermal layers from the surface layer. The abstract also names the four exposures in this panel.
+
+**Higher** · [IL-20 · thickness of viable epidermis](EVIDENCE.md#il20-skin-thickness)
+
+The authors reported thicker viable layers with IL-20 across the exposure series. Figure 2C summarizes means with SD. The caption reports P &lt; 0.05 versus medium for the displayed conditions for this ligand. No interval for the difference was given.
+
+- Reconstructed epidermis made from human keratinocytes · Viable epidermal layers, excluding the stratum corneum
+- Two or three tissue replicates per exposure level and three for the medium control. The figure does not identify a distinct donor count. · 4 days
+- A change in thickness does not establish improved barrier function, clinical benefit or an effect on infection. These comparisons share a medium control.
+- Article result excerpt · Results on keratinocyte proliferation and differentiation, Figure 2B–C caption and abstract.
+
+- **Input varied** · [IL-20 · thickness · Skin](index.html#network/mol.il20~site.skin) · The viable layers of reconstructed human epidermis thickened after IL-20 exposure relative to medium alone. The endpoint was tissue structure. [il20-skin-thickness](EVIDENCE.md#il20-skin-thickness)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il22-epidermis"></a>
+### Did IL-22 change the thickness of reconstructed human epidermis?
+
+[Open on the network](index.html#network/experiment/il22-epidermis) · Human tissue · Controlled · Parallel conditions
+
+**Condition** · IL-22 exposure
+
+**Reference** · Culture medium alone
+
+[Sa 2007](SOURCES.md#17277128) · [PMID 17277128](https://pubmed.ncbi.nlm.nih.gov/17277128/) · [DOI](https://doi.org/10.4049/jimmunol.178.4.2229) · [Reviewed copy](https://www.academia.edu/23699821/The_Effects_of_IL_20_Subfamily_Cytokines_on_Reconstituted_Human_Epidermis_Suggest_Potential_Roles_in_Cutaneous_Innate_Defense_and_Pathogenic_Adaptive_Immunity_in_Psoriasis)
+
+> [Source notice](https://doi.org/10.4049/jimmunol.178.11.7487-a) · The journal correction adds the microarray accession GSE7216 to the Methods. It leaves the epidermal thickness comparison unchanged.
+
+> Catalog note · The Figure 2C caption describes two or three tissue replicates per condition. The Results distinguish living epidermal layers from the surface layer. The abstract also names the four exposures in this panel.
+
+**Higher** · [IL-22 · thickness of viable epidermis](EVIDENCE.md#il22-skin-thickness)
+
+The authors reported thicker viable layers with IL-22 across the exposure series. The Results describe an increase of more than 50% relative to control across studies. Figure 2C summarizes means with SD. The caption reports P &lt; 0.05 versus medium for the displayed conditions for this ligand. No interval for the difference was given.
+
+- Reconstructed epidermis made from human keratinocytes · Viable epidermal layers, excluding the stratum corneum
+- Two or three tissue replicates per exposure level and three for the medium control. The figure does not identify a distinct donor count. · 4 days
+- A change in thickness does not establish improved barrier function, clinical benefit or an effect on infection. These comparisons share a medium control.
+- Article result excerpt · Results on keratinocyte proliferation and differentiation, Figure 2B–C caption and abstract.
+
+- **Input varied** · [IL-22 · thickness · Skin](index.html#network/mol.il22~site.skin) · The viable layers of reconstructed human epidermis thickened after IL-22 exposure relative to medium alone. The endpoint was tissue structure. [il22-skin-thickness](EVIDENCE.md#il22-skin-thickness)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="il24-epidermis"></a>
+### Did IL-24 change the thickness of reconstructed human epidermis?
+
+[Open on the network](index.html#network/experiment/il24-epidermis) · Human tissue · Controlled · Parallel conditions
+
+**Condition** · IL-24 exposure
+
+**Reference** · Culture medium alone
+
+[Sa 2007](SOURCES.md#17277128) · [PMID 17277128](https://pubmed.ncbi.nlm.nih.gov/17277128/) · [DOI](https://doi.org/10.4049/jimmunol.178.4.2229) · [Reviewed copy](https://www.academia.edu/23699821/The_Effects_of_IL_20_Subfamily_Cytokines_on_Reconstituted_Human_Epidermis_Suggest_Potential_Roles_in_Cutaneous_Innate_Defense_and_Pathogenic_Adaptive_Immunity_in_Psoriasis)
+
+> [Source notice](https://doi.org/10.4049/jimmunol.178.11.7487-a) · The journal correction adds the microarray accession GSE7216 to the Methods. It leaves the epidermal thickness comparison unchanged.
+
+> Catalog note · The Figure 2C caption describes two or three tissue replicates per condition. The Results distinguish living epidermal layers from the surface layer. The abstract also names the four exposures in this panel.
+
+**Higher** · [IL-24 · thickness of viable epidermis](EVIDENCE.md#il24-skin-thickness)
+
+The authors reported thicker viable layers with IL-24 across the exposure series. Figure 2C summarizes means with SD. The caption reports P &lt; 0.05 versus medium for the displayed conditions for this ligand. No interval for the difference was given.
+
+- Reconstructed epidermis made from human keratinocytes · Viable epidermal layers, excluding the stratum corneum
+- Two or three tissue replicates per exposure level and three for the medium control. The figure does not identify a distinct donor count. · 4 days
+- A change in thickness does not establish improved barrier function, clinical benefit or an effect on infection. These comparisons share a medium control.
+- Article result excerpt · Results on keratinocyte proliferation and differentiation, Figure 2B–C caption and abstract.
+
+- **Input varied** · [IL-24 · thickness · Skin](index.html#network/mol.il24~site.skin) · The viable layers of reconstructed human epidermis thickened after IL-24 exposure relative to medium alone. The endpoint was tissue structure. [il24-skin-thickness](EVIDENCE.md#il24-skin-thickness)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il36a"></a>
+### Which blood populations met the strong RNA criterion after IL-36α?
+
+[Open on the network](index.html#network/experiment/hcd-il36a) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-36α
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-36α · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il36a)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 7 (IL-36α).
+
+- **Input varied** · [IL-36α · RNA test · CD16 monocyte](index.html#network/mol.il36a~cell.mono16) · The RNA response in CD16 monocytes fell below the study criterion. Table 3 magnitude 0. The map shows one population. The grid covers all twelve. [hcd-breadth-il36a](EVIDENCE.md#hcd-breadth-il36a)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il36ra"></a>
+### Which blood populations met the strong RNA criterion after IL-36Ra?
+
+[Open on the network](index.html#network/experiment/hcd-il36ra) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-36Ra
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-36Ra · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il36ra)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 8 (IL-36Ra).
+
+- **Input varied** · [IL-36Ra · RNA test · MAIT cell](index.html#network/mol.il36ra~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.0537266. The map shows one population. The grid covers all twelve. [hcd-breadth-il36ra](EVIDENCE.md#hcd-breadth-il36ra)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il19"></a>
+### Which blood populations met the strong RNA criterion after IL-19?
+
+[Open on the network](index.html#network/experiment/hcd-il19) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-19
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-19 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il19)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 31 (IL-19).
+
+- **Input varied** · [IL-19 · RNA test · MAIT cell](index.html#network/mol.il19~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.0659668. The map shows one population. The grid covers all twelve. [hcd-breadth-il19](EVIDENCE.md#hcd-breadth-il19)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il20"></a>
+### Which blood populations met the strong RNA criterion after IL-20?
+
+[Open on the network](index.html#network/experiment/hcd-il20) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-20
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-20 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il20)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 32 (IL-20).
+
+- **Input varied** · [IL-20 · RNA test · NK · CD56 high](index.html#network/mol.il20~cell.nk-hi) · The RNA response in CD56-high NK cells fell below the study criterion. Table 3 magnitude 0.0850254. The map shows one population. The grid covers all twelve. [hcd-breadth-il20](EVIDENCE.md#hcd-breadth-il20)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il24"></a>
+### Which blood populations met the strong RNA criterion after IL-24?
+
+[Open on the network](index.html#network/experiment/hcd-il24) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-24
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-24 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il24)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 34 (IL-24).
+
+- **Input varied** · [IL-24 · RNA test · MAIT cell](index.html#network/mol.il24~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.0810013. The map shows one population. The grid covers all twelve. [hcd-breadth-il24](EVIDENCE.md#hcd-breadth-il24)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il17c"></a>
+### Which blood populations met the strong RNA criterion after IL-17C?
+
+[Open on the network](index.html#network/experiment/hcd-il17c) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-17C
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-17C · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17c)
+
+4 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, regulatory T cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 38 (IL-17C).
+
+- **Input varied** · [IL-17C · RNA test · CD8 T cell](index.html#network/mol.il17c~cell.cd8) · The RNA response in CD8 T cells met the study criterion. Table 3 magnitude 0.191599. The map shows one population. The grid covers all twelve. [hcd-breadth-il17c](EVIDENCE.md#hcd-breadth-il17c)
+
+[Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il17f"></a>
+### Which blood populations met the strong RNA criterion after IL-17F?
+
+[Open on the network](index.html#network/experiment/hcd-il17f) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-17F
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-17F · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17f)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 41 (IL-17F).
+
+- **Input varied** · [IL-17F · RNA test · CD4 T cell](index.html#network/mol.il17f~cell.cd4) · The RNA response in CD4 T cells fell below the study criterion. Table 3 magnitude 0.0552556. The map shows one population. The grid covers all twelve. [hcd-breadth-il17f](EVIDENCE.md#hcd-breadth-il17f)
 
 [Back to Barriers](#f02) · [All experiments](EXPERIMENTS.md)
 
@@ -2736,6 +3696,460 @@ The geometric mean sputum measure fell by factors of 7.1 and 1.9, respectively. 
 
 [Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
 
+<a id="cxcl6-traffic"></a>
+### Did blocking CXCL6 affect movement toward human tumor culture medium?
+
+[Open on the network](index.html#network/experiment/cxcl6-traffic) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · An antibody to CXCL6 in tumor tissue culture supernatant
+
+**Reference** · a matched control antibody in the same type of supernatant
+
+[Shan 2021](SOURCES.md#34185422) · [PMID 34185422](https://pubmed.ncbi.nlm.nih.gov/34185422/) · [DOI](https://doi.org/10.1002/ctm2.484) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236123/)
+
+> Catalog note · Figure 2G measures ex vivo neutrophil movement. The tissue correlations and the animal experiments elsewhere in the article have separate denominators.
+
+**Lower** · [Number of tumor-derived neutrophils migrating toward culture medium](EVIDENCE.md#cxcl6-migration)
+
+The CXCL6 antibody condition shows fewer migrating cells than the control antibody condition in the tumor-medium comparison. Figure 2G presents bars and comparison marks. No numerical interval was extracted for this contrast.
+
+- Neutrophils isolated from human gastric tumors · Cells reaching the lower migration chamber
+- The migration panel gives n = 5. The larger tissue and correlation cohorts are separate. · 30 minutes
+- The investigators varied blockade in a complex mixture. The separate recombinant condition combines CXCL6 and CXCL8 and cannot isolate a CXCL6-only effect.
+- Article results and figures · Figure 2G, single anti-CXCL6 and control IgG1 rows in the tumor supernatant series.
+
+- **Input varied** · [CXCL6 · migration · Neutrophil](index.html#network/mol.cxcl6~cell.neutrophil) · In a human gastric tumor sample assay, fewer neutrophils migrated toward tumor medium with CXCL6 blockade than with a control antibody. The medium contained many signals. [cxcl6-migration](EVIDENCE.md#cxcl6-migration)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17b-skin-subsets"></a>
+### How did IL-17B affect CAMP RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17b-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17B exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Lower** · [ETA · CAMP RNA after IL-17B](EVIDENCE.md#il17b-skin-eta)
+
+CAMP RNA was lower with IL-17B than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Early transit-amplifying keratinocytes (ETA)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6d, CAMP panel, ETA versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17B · skin RNA · Cathelicidin](index.html#network/mol.il17b~mol.camp) · IL-17B was associated with lower CAMP RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts. [il17b-skin-eta](EVIDENCE.md#il17b-skin-eta)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17d-skin-subsets"></a>
+### How did IL-17D affect CAMP RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17d-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17D exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [KSC · CAMP RNA after IL-17D](EVIDENCE.md#il17d-skin-ksc)
+
+CAMP RNA was higher with IL-17D than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Keratinocyte stem cells (KSC)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6d, CAMP panel, KSC versus control, and the corresponding Results text.
+
+**Lower** · [ETA · CAMP RNA after IL-17D](EVIDENCE.md#il17d-skin-eta)
+
+CAMP RNA was lower with IL-17D than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Early transit-amplifying keratinocytes (ETA)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6d, CAMP panel, ETA versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17D · skin RNA · Cathelicidin](index.html#network/mol.il17d~mol.camp) · IL-17D increased CAMP RNA in keratinocyte stem cells and decreased it in early transit-amplifying cells. The two subsets came from one study. The study measured transcripts. [il17d-skin-ksc](EVIDENCE.md#il17d-skin-ksc) · [il17d-skin-eta](EVIDENCE.md#il17d-skin-eta)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="il25-skin-subsets"></a>
+### How did IL-25 (IL-17E) affect CAMP RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il25-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-25 (IL-17E) exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [KSC · CAMP RNA after IL-25 (IL-17E)](EVIDENCE.md#il25-skin-ksc)
+
+CAMP RNA was higher with IL-25 (IL-17E) than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Keratinocyte stem cells (KSC)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6d, CAMP panel, KSC versus control, and the corresponding Results text.
+
+**Lower** · [ETA · CAMP RNA after IL-25 (IL-17E)](EVIDENCE.md#il25-skin-eta)
+
+CAMP RNA was lower with IL-25 (IL-17E) than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SD. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Early transit-amplifying keratinocytes (ETA)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 6d, CAMP panel, ETA versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-25 · skin RNA · Cathelicidin](index.html#network/mol.il25~mol.camp) · IL-25 (IL-17E) increased CAMP RNA in keratinocyte stem cells and decreased it in early transit-amplifying cells. The two subsets came from one study. The study measured transcripts. [il25-skin-ksc](EVIDENCE.md#il25-skin-ksc) · [il25-skin-eta](EVIDENCE.md#il25-skin-eta)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il1a"></a>
+### How did blood-cell RNA change after IL-1α?
+
+[Open on the network](index.html#network/experiment/hcd-il1a) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-1α
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-1α · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1a)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 2 (IL-1α).
+
+**Higher** · [Higher CXCL1 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1790)
+
+CXCL1 log₂ fold change +1.729 versus PBS. Adjusted P = 0.00296. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1790.
+
+- **Input varied** · [IL-1α · RNA test · CD16 monocyte](index.html#network/mol.il1a~cell.mono16) · The RNA response in CD16 monocytes met the study criterion. Table 3 magnitude 0.266874. The map shows one population. The grid covers all twelve. [hcd-breadth-il1a](EVIDENCE.md#hcd-breadth-il1a)
+- **Input varied** · [IL-1α · RNA rises · CXCL1](index.html#network/mol.il1a~mol.cxcl1) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1790](EVIDENCE.md#hcd-rna-1790)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il1b"></a>
+### How did blood-cell RNA change after IL-1β?
+
+[Open on the network](index.html#network/experiment/hcd-il1b) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-1β
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-1β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1b)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 3 (IL-1β).
+
+**Higher** · [Higher CXCL2 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1339)
+
+CXCL2 log₂ fold change +1.335 versus PBS. Adjusted P = 0.00938. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1339.
+
+**Higher** · [Higher CCL19 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1347)
+
+CCL19 log₂ fold change +1.939 versus PBS. Adjusted P = 0.000485. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1347.
+
+**Lower** · [Lower PDGFC RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1817)
+
+PDGFC log₂ fold change -1.065 versus PBS. Adjusted P = 0.00158. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1817.
+
+**Higher** · [Higher CXCL3 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1822)
+
+CXCL3 log₂ fold change +1.208 versus PBS. Adjusted P = 0.000757. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1822.
+
+- **Input varied** · [IL-1β · RNA test · CD14 monocyte](index.html#network/mol.il1b~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.736455. The map shows one population. The grid covers all twelve. [hcd-breadth-il1b](EVIDENCE.md#hcd-breadth-il1b)
+- **Input varied** · [IL-1β · RNA rises · CXCL2](index.html#network/mol.il1b~mol.cxcl2) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1339](EVIDENCE.md#hcd-rna-1339)
+- **Input varied** · [IL-1β · RNA rises · CCL19](index.html#network/mol.il1b~mol.ccl19) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1347](EVIDENCE.md#hcd-rna-1347)
+- **Input varied** · [IL-1β · RNA falls · PDGF-CC](index.html#network/mol.il1b~mol.pdgfc) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1817](EVIDENCE.md#hcd-rna-1817)
+- **Input varied** · [IL-1β · RNA rises · CXCL3](index.html#network/mol.il1b~mol.cxcl3) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1822](EVIDENCE.md#hcd-rna-1822)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il1ra"></a>
+### Which blood populations met the strong RNA criterion after IL-1Ra?
+
+[Open on the network](index.html#network/experiment/hcd-il1ra) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-1Ra
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-1Ra · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il1ra)
+
+8 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 4 (IL-1Ra).
+
+- **Input varied** · [IL-1Ra · RNA test · Conventional DC](index.html#network/mol.il1ra~cell.cdc) · The RNA response in conventional dendritic cells met the study criterion. Table 3 magnitude 0.141318. The map shows one population. The grid covers all twelve. [hcd-breadth-il1ra](EVIDENCE.md#hcd-breadth-il1ra)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il18"></a>
+### Which blood populations met the strong RNA criterion after IL-18?
+
+[Open on the network](index.html#network/experiment/hcd-il18) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-18
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-18 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il18)
+
+1 of 12 populations met the strong-response criterion. These were regulatory T cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 5 (IL-18).
+
+- **Input varied** · [IL-18 · RNA test · Regulatory T cell](index.html#network/mol.il18~cell.treg) · The RNA response in regulatory T cells met the study criterion. Table 3 magnitude 0.269098. The map shows one population. The grid covers all twelve. [hcd-breadth-il18](EVIDENCE.md#hcd-breadth-il18)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il33"></a>
+### Which blood populations met the strong RNA criterion after IL-33?
+
+[Open on the network](index.html#network/experiment/hcd-il33) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-33
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-33 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il33)
+
+3 of 12 populations met the strong-response criterion. These were regulatory T cells, NKT cells and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 6 (IL-33).
+
+- **Input varied** · [IL-33 · RNA test · NKT cell](index.html#network/mol.il33~cell.nkt) · The RNA response in NKT cells met the study criterion. Table 3 magnitude 0.390814. The map shows one population. The grid covers all twelve. [hcd-breadth-il33](EVIDENCE.md#hcd-breadth-il33)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-tslp"></a>
+### How did blood-cell RNA change after TSLP?
+
+[Open on the network](index.html#network/experiment/hcd-tslp) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TSLP
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [TSLP · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tslp)
+
+11 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 14 (TSLP).
+
+**Higher** · [Higher PDGFA RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1482)
+
+PDGFA log₂ fold change +1.335 versus PBS. Adjusted P = 1.06e-06. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1482.
+
+**Higher** · [Higher CCL17 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1488)
+
+CCL17 log₂ fold change +3.884 versus PBS. Adjusted P = 8.17e-09. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1488.
+
+**Higher** · [Higher CCL3L1 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-1969)
+
+CCL3L1 log₂ fold change +1.120 versus PBS. Adjusted P = 7.43e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. The gene label does not establish unique read assignment among similar loci.
+- Article results and figures · Supplementary Table 8, row 1969.
+
+- **Input varied** · [TSLP · RNA test · NK · CD56 high](index.html#network/mol.tslp~cell.nk-hi) · The RNA response in CD56-high NK cells met the study criterion. Table 3 magnitude 0.271873. The map shows one population. The grid covers all twelve. [hcd-breadth-tslp](EVIDENCE.md#hcd-breadth-tslp)
+- **Input varied** · [TSLP · RNA rises · PDGF-AA](index.html#network/mol.tslp~mol.pdgfa) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1482](EVIDENCE.md#hcd-rna-1482)
+- **Input varied** · [TSLP · RNA rises · CCL17](index.html#network/mol.tslp~mol.ccl17) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1488](EVIDENCE.md#hcd-rna-1488)
+- **Input varied** · [TSLP · RNA rises · CCL3L1](index.html#network/mol.tslp~mol.ccl3l1) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. The gene label does not establish unique read assignment among similar loci. [hcd-rna-1969](EVIDENCE.md#hcd-rna-1969)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il17b"></a>
+### Which blood populations met the strong RNA criterion after IL-17B?
+
+[Open on the network](index.html#network/experiment/hcd-il17b) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-17B
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-17B · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17b)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 37 (IL-17B).
+
+- **Input varied** · [IL-17B · RNA test · MAIT cell](index.html#network/mol.il17b~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.120991. The map shows one population. The grid covers all twelve. [hcd-breadth-il17b](EVIDENCE.md#hcd-breadth-il17b)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il17d"></a>
+### Which blood populations met the strong RNA criterion after IL-17D?
+
+[Open on the network](index.html#network/experiment/hcd-il17d) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-17D
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-17D · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17d)
+
+6 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 39 (IL-17D).
+
+- **Input varied** · [IL-17D · RNA test · Regulatory T cell](index.html#network/mol.il17d~cell.treg) · The RNA response in regulatory T cells met the study criterion. Table 3 magnitude 0.229734. The map shows one population. The grid covers all twelve. [hcd-breadth-il17d](EVIDENCE.md#hcd-breadth-il17d)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il25"></a>
+### Which blood populations met the strong RNA criterion after IL-25?
+
+[Open on the network](index.html#network/experiment/hcd-il25) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-25
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-25 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il25)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 40 (IL-25).
+
+- **Input varied** · [IL-25 · RNA test · NK · CD56 high](index.html#network/mol.il25~cell.nk-hi) · The RNA response in CD56-high NK cells fell below the study criterion. Table 3 magnitude 0.109787. The map shows one population. The grid covers all twelve. [hcd-breadth-il25](EVIDENCE.md#hcd-breadth-il25)
+
+[Back to Sensing](#f03) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f04"></a>
 ## F04 · Cell traffic
@@ -3495,6 +4909,7 @@ Eosinophils accumulated in both groups. Early neutrophil infiltration was also r
 - Abstract and secondary review · Review of eosinophil recruitment, reference 69, for the mixed skin infiltrate. Sim et al., Introduction, reference 10, for the neutrophil finding. Original abstract for comparison by atopy.
 
 - **Response measured** · [Chemokine response · supports · Recruitment](index.html#network/fn.respond-chemokine~fn.recruit-cells-into-tissue) · The study compared local recruitment after chemokine exposure with control sites. A biopsy shows accumulation. It cannot trace directed movement or distinguish direct from indirect responses. [skin-eotaxin](EVIDENCE.md#skin-eotaxin)
+- **Input varied** · [CCL24 · skin counts · Eosinophil](index.html#network/mol.ccl24~cell.eosinophil) · The study supplied the two eotaxins at separate skin sites. The abstract reports local accumulation without a ligand-specific effect size. [skin-eotaxin](EVIDENCE.md#skin-eotaxin)
 
 [Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
@@ -3644,6 +5059,8 @@ The authors described a slight rise at the highest exposure. The overall compari
 
 - **Response measured** · [Chemokine response · supports · Recruitment](index.html#network/fn.respond-chemokine~fn.recruit-cells-into-tissue) · The study compared densities at exposed and control sites and found different patterns for two cell types. It varied the chemokine, without isolating a cell’s ability to follow it. [skin-chemokine-eosinophils](EVIDENCE.md#skin-chemokine-eosinophils) · [skin-chemokine-neutrophils](EVIDENCE.md#skin-chemokine-neutrophils)
 - **Response measured** · [Skin · counts in skin · Recruitment](index.html#network/site.skin~fn.recruit-cells-into-tissue) · Biopsies measured tissue accumulation. The number present reflects several processes, including entry and how long the cells remain. [skin-chemokine-eosinophils](EVIDENCE.md#skin-chemokine-eosinophils) · [skin-chemokine-neutrophils](EVIDENCE.md#skin-chemokine-neutrophils)
+- **Input varied** · [CCL5 · skin counts · Eosinophil](index.html#network/mol.ccl5~cell.eosinophil) · The local stimulus was CCL5. Eosinophil counts in the biopsy reflect accumulation and cannot track individual movements. [skin-chemokine-eosinophils](EVIDENCE.md#skin-chemokine-eosinophils)
+- **Input varied** · [CCL5 · skin counts · Neutrophil](index.html#network/mol.ccl5~cell.neutrophil) · The same local CCL5 comparison found no clear overall difference in neutrophil counts. [skin-chemokine-neutrophils](EVIDENCE.md#skin-chemokine-neutrophils)
 
 Related questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
@@ -3784,6 +5201,381 @@ Approximately 31% with thymic supporting cells versus 16% without them, estimate
 - **Response measured** · [Endothelial cell · controls passage · Recruitment](index.html#network/cell.endothelium~fn.recruit-cells-into-tissue) · Crossing a vessel lining was measured directly in this human cell model. Entry into an intact organ and later T-cell development were outside this comparison. [stroma-precursor-crossing](EVIDENCE.md#stroma-precursor-crossing)
 
 Related questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="platelet-pair"></a>
+### Did two related platelet chemokines give the same viability signal in monocyte cultures?
+
+[Open on the network](index.html#network/experiment/platelet-pair) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · The CXCL4L1 preparation
+
+**Reference** · CXCL4 at the same higher tested concentration
+
+[Gouwy 2016](SOURCES.md#27828999) · [PMID 27828999](https://pubmed.ncbi.nlm.nih.gov/27828999/) · [DOI](https://doi.org/10.1371/journal.pone.0166006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5102431/)
+
+> Catalog note · The authors call PF4V1 protein CXCL4L1. The six-day assay estimates viable cell mass from ATP. One cannot infer effects on the recruitment of circulating cells.
+
+**Lower** · [ATP-dependent luminescence relative to an M-CSF culture](EVIDENCE.md#platelet-pair-atp)
+
+The ATP signal was lower with CXCL4L1 than with the same concentration of CXCL4 at the higher of two matched levels. Figure 2C shows mean and SEM, with a Mann–Whitney comparison at matched concentrations. It provides no interval for the difference.
+
+- CD14-positive monocytes isolated from human blood · Monocyte-derived macrophage cultures
+- Six to nine independent experiments in the ATP panels. Unique donors per condition are unspecified. · Six days
+- ATP depends on viable cell number and metabolic state. The preparations also differed in origin. This result cannot isolate an effect of protein sequence alone.
+- Article results and figures · Figure 2C and Results on survival of monocyte-derived macrophages.
+
+- **Input varied** · [CXCL4V1 · ATP signal · CD14 monocyte](index.html#network/mol.cxcl4v1~cell.mono14) · After six days, matched CXCL4L1 and CXCL4 cultures of CD14 monocytes differed in their ATP signal. CXCL4L1 gave the lower signal in the higher matched pair. [platelet-pair-atp](EVIDENCE.md#platelet-pair-atp)
+- **Input varied** · [CXCL4 · ATP signal · CD14 monocyte](index.html#network/mol.cxcl4~cell.mono14) · After six days, matched CXCL4L1 and CXCL4 cultures of CD14 monocytes differed in their ATP signal. CXCL4L1 gave the lower signal in the higher matched pair. [platelet-pair-atp](EVIDENCE.md#platelet-pair-atp)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="neutrophil-tracks"></a>
+### Did CXCL17 consistently change the directionality of neutrophil movement?
+
+[Open on the network](index.html#network/experiment/neutrophil-tracks) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Four CXCL17 conditions
+
+**Reference** · no added chemoattractant
+
+[Giblin 2023](SOURCES.md#37942327) · [PMID 37942327](https://pubmed.ncbi.nlm.nih.gov/37942327/) · [DOI](https://doi.org/10.3389/fimmu.2023.1254697) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10628517/)
+
+> Catalog note · The single-cell tracking panel pools data from eight human donors. Earlier mouse results and receptor assays address other questions.
+
+**Mixed** · [Directionality of individual neutrophil tracks](EVIDENCE.md#cxcl17-direction)
+
+Only the highest of four tested levels showed clearly greater directionality than the unstimulated control. The other three did not show clear differences. The authors display pooled means and SEM and use a one-way ANOVA with Dunnett comparisons. No donor-specific interval was reported.
+
+- Human peripheral blood neutrophils · Individual tracks in an ex vivo migration assay
+- Eight donors contributed pooled tracks. Hundreds of cell paths do not represent hundreds of people. · 60 minutes
+- This is a tracking endpoint with one form of CXCL17. It cannot establish recruitment into human tissues or the identity of the responding receptor.
+- Article results and figures · Figure 4H, adjacent tracks in A–F and analysis of human neutrophils.
+
+- **Input varied** · [CXCL17 · directionality · Neutrophil](index.html#network/mol.cxcl17~cell.neutrophil) · The strongest of four CXCL17 exposures increased neutrophil track directionality in a pooled analysis. The lower three showed no clear difference from the unstimulated control. [cxcl17-direction](EVIDENCE.md#cxcl17-direction)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="brak-blood"></a>
+### Did freshly isolated monocytes migrate toward CXCL14?
+
+[Open on the network](index.html#network/experiment/brak-blood) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CXCL14, called BRAK in the article
+
+**Reference** · no chemokine
+
+[Kurth 2001](SOURCES.md#11561000) · [PMID 11561000](https://pubmed.ncbi.nlm.nih.gov/11561000/) · [DOI](https://doi.org/10.1084/jem.194.6.855) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2195966/)
+
+> Catalog note · The authors refer to CXCL14 as BRAK. The result here is from freshly isolated cells. They report different responses after culture.
+
+**Higher** · [Migrated monocytes per five high-power fields](EVIDENCE.md#cxcl14-migration)
+
+The authors describe a modest response, with 37 ± 21 migrated cells per five fields and no more than eight in the background condition. The text gives n = 8 and a spread of 21 without a confidence interval for the difference.
+
+- Freshly isolated human blood monocytes · Monocyte migration chamber
+- The Results give n = 8. The assay counts cells in five high-power fields per measurement. · Fresh-cell assay endpoint. The article refers to an earlier assay description for timing.
+- The article separates freshly isolated cells from cultured monocytes. The count cannot establish movement in intact tissue.
+- Article results and figures · Results on chemotaxis of freshly isolated leukocytes and Figure 1a.
+
+- **Input varied** · [CXCL14 · migration · Monocyte](index.html#network/mol.cxcl14~cell.monocyte) · Fresh human monocytes showed modest migration toward CXCL14 above the chamber background. Responses in cultured cells differed. [cxcl14-migration](EVIDENCE.md#cxcl14-migration)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="skin-homing"></a>
+### Which chemokines attracted the CLA-positive regulatory T-cell fraction in blood?
+
+[Open on the network](index.html#network/experiment/skin-homing) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL1 and CCL27 in separate wells
+
+**Reference** · no added chemokine
+
+[Schaerli 2004](SOURCES.md#15123746) · [PMID 15123746](https://pubmed.ncbi.nlm.nih.gov/15123746/) · [DOI](https://doi.org/10.1084/jem.20032177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2211907/)
+
+> Catalog note · Figure 4c compares chemokines in blood cells. The separate skin and clonal experiments have other denominators.
+
+**Higher** · [Fraction of the CLA-positive input migrating toward CCL1](EVIDENCE.md#ccl1-treg-migration)
+
+The displayed CLA-positive fraction showed more migration toward CCL1 than in the control well. The response was smaller than the response to CCL17. The representative bars have no donor-level confidence intervals. The comparison is descriptive.
+
+- Peripheral blood CD4-positive, CD25-positive T cells identified by the authors as regulatory T cells · CLA-positive fraction of human blood T cells
+- The legend gives three to seven independent experiments for Figure 4. One representative panel shows migration. · Migration endpoint. Figure 4c does not specify the duration for this subset.
+- The subset was defined by surface markers. Chamber migration does not measure entry into skin or regulatory function.
+- Article results and figures · Figure 4c, white bars, and Results on CD4-positive CD25-positive cells.
+
+**Higher** · [Fraction of the CLA-positive input migrating toward CCL27](EVIDENCE.md#ccl27-treg-migration)
+
+The displayed CLA-positive fraction showed more migration toward CCL27 than in the control well. The response was smaller than the response to CCL17. The representative bars have no donor-level confidence intervals. The comparison is descriptive.
+
+- Peripheral blood CD4-positive, CD25-positive T cells identified by the authors as regulatory T cells · CLA-positive fraction of human blood T cells
+- The legend gives three to seven independent experiments for Figure 4. One representative panel shows migration. · Migration endpoint. Figure 4c does not specify the duration for this subset.
+- The subset was defined by surface markers. Chamber migration does not measure entry into skin or regulatory function.
+- Article results and figures · Figure 4c, white bars, and Results on CD4-positive CD25-positive cells.
+
+- **Input varied** · [CCL1 · migration · Chemokine response](index.html#network/mol.ccl1~fn.respond-chemokine) · More CLA-positive blood regulatory T cells migrated toward CCL1 than toward the control in the displayed panel. The assay did not measure skin entry. [ccl1-treg-migration](EVIDENCE.md#ccl1-treg-migration)
+- **Input varied** · [CCL27 · migration · Chemokine response](index.html#network/mol.ccl27~fn.respond-chemokine) · More CLA-positive blood regulatory T cells migrated toward CCL27 than toward the control in the displayed panel. The assay did not measure skin entry. [ccl27-treg-migration](EVIDENCE.md#ccl27-treg-migration)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="gut-homing"></a>
+### Did small-intestinal lymphocytes migrate toward CCL25?
+
+[Open on the network](index.html#network/experiment/gut-homing) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL25, also called TECK
+
+**Reference** · no added CCL25
+
+[Kunkel 2000](SOURCES.md#10974041) · [PMID 10974041](https://pubmed.ncbi.nlm.nih.gov/10974041/) · [DOI](https://doi.org/10.1084/jem.192.5.761) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2193265/)
+
+> Catalog note · The authors call CCL25 TECK. Panel A uses the whole population of lamina propria lymphocytes. Receptor antibody experiments are in other panels.
+
+**Response detected** · [Percentage of input lymphocytes migrating across the membrane](EVIDENCE.md#ccl25-migration)
+
+The migration fraction rose above the control and then fell at the highest plotted exposure. Figure 1A gives means and standard deviations for duplicate wells. An interval across donors was unavailable.
+
+- Lamina propria lymphocytes from human jejunal tissue obtained during gastric bypass surgery · Whole intestinal lymphocyte population in a migration chamber
+- Figure 1A gives n = 3 with duplicate wells. The wells are technical repeats. · Three hours
+- The investigators tested a mixed intestinal population. The result does not establish trafficking from the circulation or the contribution of each lymphocyte subset.
+- Article results and figures · Figure 1A and the section on human intestinal lymphocyte chemotaxis.
+
+- **Input varied** · [CCL25 · migration · Chemokine response](index.html#network/mol.ccl25~fn.respond-chemokine) · Human small-intestinal lymphocytes migrated toward CCL25 in a chamber. The fraction varied across exposures. [ccl25-migration](EVIDENCE.md#ccl25-migration)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcc-blood"></a>
+### Did monocytes migrate toward the CCL14 preparation tested by Tsou and colleagues?
+
+[Open on the network](index.html#network/experiment/hcc-blood) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL14, labeled HCC-1
+
+**Reference** · MIP-1α in the same migration assay
+
+[Tsou 1998](SOURCES.md#9687537) · [PMID 9687537](https://pubmed.ncbi.nlm.nih.gov/9687537/) · [DOI](https://doi.org/10.1084/jem.188.3.603) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212473/)
+
+> Catalog note · Figure 6A uses HCC-1, now called CCL14. The figure identifies fresh monocytes. The methods describe the starting material as blood mononuclear cells. The THP-1 panel is separate.
+
+**Response detected** · [Chemotactic index in the primary cell panel](EVIDENCE.md#ccl14-migration)
+
+Both chemokines elicited migration. The maximum index for HCC-1 occurred at a different point in the series from the comparator. Figure 6A displays standard deviations. There is no interval for a difference between the two curves.
+
+- Human blood cells, identified as freshly isolated monocytes in the figure · Primary monocyte panel
+- One of at least three similar experiments. The assay counted migrating cells in six fields. The number of donors was unspecified. · 90 minutes
+- The result concerns the labeled HCC-1 preparation. The article describes monocytes in the figure and blood mononuclear cells in Methods.
+- Article results and figures · Figure 6A and Results on primary monocytes.
+
+- **Input varied** · [CCL14 · migration · Monocyte](index.html#network/mol.ccl14~cell.monocyte) · The primary human monocyte panel reports movement toward CCL14, labeled HCC-1. The separate cell line panel has a different denominator. [ccl14-migration](EVIDENCE.md#ccl14-migration)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="processed-cc"></a>
+### Did migration in a human monocytic line differ with chemokine processing?
+
+[Open on the network](index.html#network/experiment/processed-cc) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Processed CCL15 and CCL23 tested separately
+
+**Reference** · the corresponding intact chemokine
+
+[Starr 2012](SOURCES.md#22147696) · [PMID 22147696](https://pubmed.ncbi.nlm.nih.gov/22147696/) · [DOI](https://doi.org/10.1074/jbc.M111.314609) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3285354/)
+
+> Catalog note · Only Figure 6E, the human THP-1 cell line panel, contributes here. Panel D uses a different system. THP-1 cells are not freshly isolated monocytes.
+
+**Higher** · [Chemotactic index relative to buffer for CCL15](EVIDENCE.md#ccl15-migration)
+
+The authors report greater migration in response to processed CCL15 than to the intact form, which elicited little migration. Figure 6E gives means and standard errors, with two-way ANOVA and Bonferroni comparisons. No interval was extracted.
+
+- THP-1, a human monocytic cell line · Human cell line in a migration chamber
+- At least three biological replicates with four wells per experiment according to Figure 6. There is no primary donor series. · 90 minutes
+- The test compared forms of a chemokine in one cell line. It does not measure recruitment of primary cells in tissue.
+- Article results and figures · Figure 6E, THP-1 migration panel, and accompanying Results.
+
+**Higher** · [Chemotactic index relative to buffer for CCL23](EVIDENCE.md#ccl23-migration)
+
+The authors report greater migration in response to processed CCL23 than to the intact form, which elicited little migration. Figure 6E gives means and standard errors, with two-way ANOVA and Bonferroni comparisons. No interval was extracted.
+
+- THP-1, a human monocytic cell line · Human cell line in a migration chamber
+- At least three biological replicates with four wells per experiment according to Figure 6. There is no primary donor series. · 90 minutes
+- The test compared forms of a chemokine in one cell line. It does not measure recruitment of primary cells in tissue.
+- Article results and figures · Figure 6E, THP-1 migration panel, and accompanying Results.
+
+- **Input varied** · [CCL15 · migration · Chemokine response](index.html#network/mol.ccl15~fn.respond-chemokine) · In the human THP-1 cell line, processed CCL15 elicited more migration than the intact form. The assay concerns one cell line. [ccl15-migration](EVIDENCE.md#ccl15-migration)
+- **Input varied** · [CCL23 · migration · Chemokine response](index.html#network/mol.ccl23~fn.respond-chemokine) · In the human THP-1 cell line, processed CCL23 elicited more migration than the intact form. The assay concerns one cell line. [ccl23-migration](EVIDENCE.md#ccl23-migration)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="fractalkine"></a>
+### Did CX3CL1 affect the fraction of apoptotic monocytes in culture?
+
+[Open on the network](index.html#network/experiment/fractalkine) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CX3CL1 in serum-free medium
+
+**Reference** · serum-free medium alone
+
+[White 2014](SOURCES.md#25359863) · [PMID 25359863](https://pubmed.ncbi.nlm.nih.gov/25359863/) · [DOI](https://doi.org/10.1161/ATVBAHA.114.304717) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4236230/)
+
+> Catalog note · The CD14-enriched preparation includes both classical and intermediate monocytes. The result does not isolate either subset.
+
+**Lower** · [Fraction of cells with apoptotic staining in the CD14-selected group](EVIDENCE.md#cx3cl1-apoptosis)
+
+The CD14-selected group had less apoptotic staining with CX3CL1 than in serum-free medium alone. The authors report means and SEM, with a Tukey comparison against serum-free medium at P &lt; 0.01.
+
+- CD14-enriched primary human monocytes · CD14-selected monocytes analyzed by flow cytometry
+- Three donors in three experiments for Figure 2. The CD14 and CD16 fractions overlap in their inclusion of intermediate monocytes. · Four hours
+- This short-term cell survival assay does not test adhesion or recruitment. The paper also reports a CD16-enriched fraction.
+- Article results and figures · Figure 2B, CD14-selected population. Figure 1 describes the four-hour readout.
+
+- **Input varied** · [CX3CL1 · apoptosis · Monocyte](index.html#network/mol.cx3cl1~cell.monocyte) · In CD14-selected human monocytes, the measured apoptotic fraction was lower with CX3CL1 than in serum-free medium alone after four hours. [cx3cl1-apoptosis](EVIDENCE.md#cx3cl1-apoptosis)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="liver-chemokine"></a>
+### Did CCL16 change the amount of CCL2 released by human monocytes?
+
+[Open on the network](index.html#network/experiment/liver-chemokine) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL16
+
+**Reference** · culture medium alone
+
+[Musso 2005](SOURCES.md#15888256) · [PMID 15888256](https://pubmed.ncbi.nlm.nih.gov/15888256/) · [DOI](https://doi.org/10.1177/039463200501800216) · [Reviewed copy](https://journals.sagepub.com/doi/pdf/10.1177/039463200501800216)
+
+> Catalog note · The 24-hour monocyte panel has a medium control. Later panels include an additional IL-10 comparison. These are different questions.
+
+**Higher** · [CCL2 protein in culture medium](EVIDENCE.md#ccl16-release)
+
+The authors report more CCL2 in medium after CCL16 exposure. The Results describe a sixteenfold increase for the condition summarized in Table I. Figure 1 displays duplicate means with SEM. No confidence interval for an independent donor series was extracted.
+
+- Primary human blood monocytes · Monocyte culture medium
+- Figure 1 shows one of three experiments. Duplicate wells are technical repeats. · 24 hours
+- The comparison concerns secreted CCL2. It cannot establish how many monocytes would arrive in tissue. No added IL-10 was required for this contrast.
+- Article results and figures · Figure 1A and first Results section describing Table I.
+
+- **Input varied** · [CCL16 · protein release · CCL2](index.html#network/mol.ccl16~mol.ccl2) · Human monocytes released more CCL2 with added CCL16 than with medium alone at 24 hours. [ccl16-release](EVIDENCE.md#ccl16-release)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="lymphatic-traffic"></a>
+### Did lymphatic endothelial cells from control lung tissue migrate in response to VEGF-C or VEGF-D?
+
+[Open on the network](index.html#network/experiment/lymphatic-traffic) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · VEGF-C and VEGF-D in separate comparisons
+
+**Reference** · no added growth factor
+
+[Nishino 2021](SOURCES.md#33863980) · [PMID 33863980](https://pubmed.ncbi.nlm.nih.gov/33863980/) · [DOI](https://doi.org/10.1038/s41598-021-88064-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8052438/)
+
+> Catalog note · Figure 3 distinguishes lymphatic endothelial cells from control lungs from cells isolated in lymphangioleiomyomatosis. The control tissue is surgical tissue.
+
+**Higher** · [Migration relative to the untreated control, VEGF-C](EVIDENCE.md#vegfc-movement)
+
+The control lung preparations showed greater migration with VEGF-C than without added growth factor. Figure 3c shows individual preparations and t-test markers, without a confidence interval extracted for the ratio.
+
+- Human lymphatic endothelial cells isolated from control lung tissue · Lung lymphatic endothelial cells in migration chambers
+- Four control lung preparations. Four preparations from affected lungs are shown separately. · Four hours
+- The cells that moved were endothelial cells. This assay did not measure immune cells crossing a lymphatic vessel. Levels differed between ligands.
+- Article results and figures · Figure 3c, triangles for control lymphatic endothelial cells.
+
+**Higher** · [Migration relative to the untreated control, VEGF-D](EVIDENCE.md#vegfd-movement)
+
+The control lung preparations showed greater migration with VEGF-D than without added growth factor. Figure 3c shows individual preparations and t-test markers, without a confidence interval extracted for the ratio.
+
+- Human lymphatic endothelial cells isolated from control lung tissue · Lung lymphatic endothelial cells in migration chambers
+- Four control lung preparations. Four preparations from affected lungs are shown separately. · Four hours
+- The cells that moved were endothelial cells. This assay did not measure immune cells crossing a lymphatic vessel. Levels differed between ligands.
+- Article results and figures · Figure 3c, triangles for control lymphatic endothelial cells.
+
+- **Input varied** · [VEGF-C · migration · Endothelial cell](index.html#network/mol.vegfc~cell.endothelium) · More lymphatic endothelial cells from control human lung tissue migrated with VEGF-C than without added growth factor. This assay measured endothelial movement. [vegfc-movement](EVIDENCE.md#vegfc-movement)
+- **Input varied** · [VEGF-D · migration · Endothelial cell](index.html#network/mol.vegfd~cell.endothelium) · More lymphatic endothelial cells from control human lung tissue migrated with VEGF-D than without added growth factor. This assay measured endothelial movement. [vegfd-movement](EVIDENCE.md#vegfd-movement)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ox40l"></a>
+### Which blood populations met the strong RNA criterion after OX40 ligand?
+
+[Open on the network](index.html#network/experiment/hcd-ox40l) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added OX40 ligand
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [OX40 ligand · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ox40l)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 53 (OX40 ligand).
+
+- **Input varied** · [OX40 ligand · RNA test · CD4 T cell](index.html#network/mol.ox40l~cell.cd4) · The RNA response in CD4 T cells fell below the study criterion. Table 3 magnitude 0.0631828. The map shows one population. The grid covers all twelve. [hcd-breadth-ox40l](EVIDENCE.md#hcd-breadth-ox40l)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-vegfa"></a>
+### Which blood populations met the strong RNA criterion after VEGF-A?
+
+[Open on the network](index.html#network/experiment/hcd-vegfa) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added VEGF-A
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [VEGF-A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-vegfa)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 75 (VEGF-A).
+
+- **Input varied** · [VEGF-A · RNA test · NKT cell](index.html#network/mol.vegfa~cell.nkt) · The RNA response in NKT cells fell below the study criterion. Table 3 magnitude 0.316451. The map shows one population. The grid covers all twelve. [hcd-breadth-vegfa](EVIDENCE.md#hcd-breadth-vegfa)
+
+[Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il16"></a>
+### Which blood populations met the strong RNA criterion after IL-16?
+
+[Open on the network](index.html#network/experiment/hcd-il16) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-16
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-16 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il16)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 90 (IL-16).
+
+- **Input varied** · [IL-16 · RNA test · Conventional DC](index.html#network/mol.il16~cell.cdc) · The RNA response in conventional dendritic cells fell below the study criterion. Table 3 magnitude 0.0937427. The map shows one population. The grid covers all twelve. [hcd-breadth-il16](EVIDENCE.md#hcd-breadth-il16)
 
 [Back to Cell traffic](#f04) · [All experiments](EXPERIMENTS.md)
 
@@ -4203,6 +5995,7 @@ Normalization was reported for 19/19 versus 3/19 over the treatment interval. P 
 
 - **Response measured** · [Monocyte · can display · HLA-DR](index.html#network/cell.monocyte~mol.hladr) · More participants reached the surface HLA-DR criterion. The report describes cumulative recovery and gives inconsistent visit timing. [gm-expression](EVIDENCE.md#gm-expression)
 - **Related readout** · [MHC class II · includes · HLA-DR](index.html#network/mol.mhcii~mol.hladr) · The assay concerns one class II protein on monocytes. Peptide loading and T-cell recognition were not measured by this comparison. [gm-expression](EVIDENCE.md#gm-expression)
+- **Input varied** · [GM-CSF · marker test · HLA-DR](index.html#network/mol.csf2~mol.hladr) · GM-CSF therapy was assigned against placebo. Monocyte HLA-DR expression was measured separately from clinical outcomes. [gm-expression](EVIDENCE.md#gm-expression)
 
 Related questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -4420,6 +6213,245 @@ In the illustrated experiment 16.2% divided with Langerhans cells versus 0.16% w
 - **Input varied** · [Langerhans cell · can elicit division · T cell](index.html#network/cell.langerhans~cell.t) · Adding the donor’s own Langerhans cells increased the fraction of skin T cells that divided. The response occurred without added antigen and does not identify a particular antigen. [lc-skin-division](EVIDENCE.md#lc-skin-division)
 
 Related questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="ccr7-traffic"></a>
+### Did the difference between CCL21 and CCL19 depend on the comparison level?
+
+[Open on the network](index.html#network/experiment/ccr7-traffic) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · CCL21
+
+**Reference** · CCL19 at the same nominal level
+
+[Hjortø 2016](SOURCES.md#28018341) · [PMID 28018341](https://pubmed.ncbi.nlm.nih.gov/28018341/) · [DOI](https://doi.org/10.3389/fimmu.2016.00568) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5145889/)
+
+> [Source notice](https://doi.org/10.3389/fimmu.2017.00089) · The 2017 corrigendum adds a funding acknowledgment. It changes no migration result.
+
+> Catalog note · Figure 1 compares full-length chemokines in human monocyte-derived dendritic cells. Directionality, kinase activity and receptor binding are separate endpoints.
+
+**Lower** · [Lower matched level · chemotactic index](EVIDENCE.md#ccr7-move-low)
+
+Dendritic cells showed a lower chemotactic index with CCL21 than with CCL19 in the lower pair. Figure 1A uses unpaired t tests and gives n = 3. No confidence interval was extracted.
+
+- Human monocyte-derived dendritic cells · Cells tracked in a three-dimensional migration chamber
+- Figure 1 gives n = 3. The investigators tracked approximately 20 to 40 cells per population estimate. · 12 hours
+- This is a comparison between two active signals. Similar responses cannot be interpreted as absence of migration or as equivalence.
+- Article results and figures · Figure 1A, left pair, and tracks in 1B.
+
+**No clear difference** · [Higher matched level · chemotactic index](EVIDENCE.md#ccr7-move-high)
+
+At the higher level the authors found no clear difference between CCL21 and CCL19 in directional migration. Figure 1A uses unpaired t tests and gives n = 3. No confidence interval was extracted.
+
+- Human monocyte-derived dendritic cells · Cells tracked in a three-dimensional migration chamber
+- Figure 1 gives n = 3. The investigators tracked approximately 20 to 40 cells per population estimate. · 12 hours
+- This is a comparison between two active signals. Similar responses cannot be interpreted as absence of migration or as equivalence.
+- Article results and figures · Figure 1A, right pair, and tracks in 1B.
+
+- **Input varied** · [CCL21 · directionality · Dendritic cell](index.html#network/mol.ccl21~cell.dc) · Human monocyte-derived dendritic cells migrated less directionally toward CCL21 than CCL19 in one pair of conditions. A higher matched pair showed no clear difference. [ccr7-move-low](EVIDENCE.md#ccr7-move-low) · [ccr7-move-high](EVIDENCE.md#ccr7-move-high)
+- **Input varied** · [CCL19 · directionality · Dendritic cell](index.html#network/mol.ccl19~cell.dc) · Human monocyte-derived dendritic cells migrated less directionally toward CCL21 than CCL19 in one pair of conditions. A higher matched pair showed no clear difference. [ccr7-move-low](EVIDENCE.md#ccr7-move-low) · [ccr7-move-high](EVIDENCE.md#ccr7-move-high)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="candidate-pair"></a>
+### Did a proposed IL-39 preparation change BAFF RNA in human neutrophils?
+
+[Open on the network](index.html#network/experiment/candidate-pair) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Recombinant p19–EBI3 fusion labeled IL-39
+
+**Reference** · matched IgG1 Fc control
+
+[Ecoeur 2020](SOURCES.md#33259477) · [PMID 33259477](https://pubmed.ncbi.nlm.nih.gov/33259477/) · [DOI](https://doi.org/10.1371/journal.pone.0242329) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707563/)
+
+> Catalog note · The investigators tested a recombinant fusion and examined human cells for evidence of a naturally occurring complex. A negative result with a test preparation does not establish absence in every context.
+
+**No clear difference** · [BAFF RNA in human neutrophils](EVIDENCE.md#il39-baff)
+
+The authors found no clear induction of BAFF RNA with the IL-39 fusion relative to the Fc control. Bars represent the mean with standard deviations for the displayed experiment. The study does not provide a donor-level equivalence interval.
+
+- Human blood neutrophils · Neutrophils analyzed by quantitative PCR
+- Figure 3A shows a representative panel from two experiments, each with three technical repeats. The technical repeats are not independent donors. · 24 hours
+- The comparison tests a preparation labeled IL-39. It cannot establish secretion, assembly or receptor use by a native human cytokine.
+- Article results and figures · Figure 3A, BAFF, two rightmost conditions, and Results on human neutrophils.
+
+- **Input varied** · [IL-39 · proposed · RNA test · BAFF](index.html#network/mol.il39~mol.baff) · Human neutrophils showed no clear induction of BAFF RNA with an IL-39 fusion versus the Fc control. Evidence for a native human ligand remains uncertain. [il39-baff](EVIDENCE.md#il39-baff)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="xc-calcium"></a>
+### How did XCL2 and XCL1 compare in a human receptor assay?
+
+[Open on the network](index.html#network/experiment/xc-calcium) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · XCL2, native sequence
+
+**Reference** · XCL1, native sequence
+
+[Fox 2015](SOURCES.md#25497737) · [PMID 25497737](https://pubmed.ncbi.nlm.nih.gov/25497737/) · [DOI](https://doi.org/10.1016/j.cyto.2014.11.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4297508/)
+
+> Catalog note · The human cell line supplies the calcium comparison in Figure 3B. The migration panels used a mouse cell line and supply no human result here. The journal issue appeared in 2015 after online publication in 2014.
+
+**Lower** · [Half-maximal concentration for the calcium response](EVIDENCE.md#xc-half-max)
+
+The reported mean was 42.3 nM for XCL2 and 59.2 nM for XCL1. Lower refers to the numerical concentration estimate. Both ligands produced a calcium response. SD 3.3 and 7.4 nM, respectively. No interval for the difference or formal equivalence test was reported.
+
+- Human HEK293 cell line expressing XCR1 · Cell line, calcium response
+- Six assay replicates. These are technical measurements in a cell line. · Acute response during the assay. The panel does not give a fixed elapsed time.
+- This comparison concerns a calcium signal in a human cell line. It cannot rank responses in primary cells or establish cell movement.
+- Article results and figures · Figure 3B and its caption, native proteins only. See the calcium assay description for the replicate count.
+
+- **Input varied** · [XCL1 · calcium · XCR1](index.html#network/mol.xcl1~mol.xcr1) · XCL1 elicited a calcium response in a human cell line expressing XCR1. The comparison concerns half-maximal concentrations. It cannot establish migration of primary cells. [xc-half-max](EVIDENCE.md#xc-half-max)
+- **Input varied** · [XCL2 · calcium · XCR1](index.html#network/mol.xcl2~mol.xcr1) · XCL2 elicited a calcium response in a human cell line expressing XCR1. The comparison concerns half-maximal concentrations. It cannot establish migration of primary cells. [xc-half-max](EVIDENCE.md#xc-half-max)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="xcl1-dendritic"></a>
+### Which blood dendritic cells moved toward XCL1?
+
+[Open on the network](index.html#network/experiment/xcl1-dendritic) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · XCL1
+
+**Reference** · Medium alone
+
+[Bachem 2010](SOURCES.md#20479115) · [PMID 20479115](https://pubmed.ncbi.nlm.nih.gov/20479115/) · [DOI](https://doi.org/10.1084/jem.20100348) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2882837/)
+
+> Catalog note · Figure 4 distinguishes migration of CD141-positive dendritic cells from background migration of other dendritic cell populations. The other cell groups have separate replicate counts.
+
+**Higher** · [Fraction of input CD141-positive dendritic cells that migrated](EVIDENCE.md#xcl1-cdc-move)
+
+More than 40% of input CD141-positive cells migrated in the most responsive range. With medium alone, background movement appeared only in the CD16-positive subset. The figure describes mean and SEM. The reported fraction is a range-specific observation, without a confidence interval for the contrast.
+
+- Dendritic cell subsets isolated from human peripheral blood · CD141-positive dendritic cells within a mixture of sorted blood dendritic cells
+- Three experiments for dendritic cells, with duplicate wells. The paper does not give the number of unique donors for this comparison. · 150 minutes
+- The result concerns a selected subset. It cannot be extended to every conventional dendritic cell or to XCL2.
+- Article results and figures · Figure 4A–B, Results on selective migration and the migration assay description.
+
+- **Input varied** · [XCL1 · migration · Conventional DC](index.html#network/mol.xcl1~cell.cdc) · XCL1 increased migration of the CD141-positive subset of human blood dendritic cells compared with medium. Other tested dendritic cell subsets showed background movement. [xcl1-cdc-move](EVIDENCE.md#xcl1-cdc-move)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il12"></a>
+### How did blood-cell RNA change after IL-12?
+
+[Open on the network](index.html#network/experiment/hcd-il12) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-12
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-12 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il12)
+
+10 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 26 (IL-12).
+
+**Higher** · [Higher IL27 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1561)
+
+IL27 log₂ fold change +1.311 versus PBS. Adjusted P = 0.000396. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1561.
+
+- **Input varied** · [IL-12 · RNA test · NK · CD56 high](index.html#network/mol.il12~cell.nk-hi) · The RNA response in CD56-high NK cells met the study criterion. Table 3 magnitude 0.868588. The map shows one population. The grid covers all twelve. [hcd-breadth-il12](EVIDENCE.md#hcd-breadth-il12)
+- **Input varied** · [IL-12 · RNA rises · IL-30](index.html#network/mol.il12~mol.il30) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1561](EVIDENCE.md#hcd-rna-1561)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il23"></a>
+### Which blood populations met the strong RNA criterion after IL-23?
+
+[Open on the network](index.html#network/experiment/hcd-il23) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-23
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-23 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il23)
+
+1 of 12 populations met the strong-response criterion. These were CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 27 (IL-23).
+
+- **Input varied** · [IL-23 · RNA test · CD14 monocyte](index.html#network/mol.il23~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.0774821. The map shows one population. The grid covers all twelve. [hcd-breadth-il23](EVIDENCE.md#hcd-breadth-il23)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il27"></a>
+### Which blood populations met the strong RNA criterion after IL-27?
+
+[Open on the network](index.html#network/experiment/hcd-il27) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-27
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-27 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il27)
+
+5 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, MAIT cells, NKT cells and CD56-low NK cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 28 (IL-27).
+
+- **Input varied** · [IL-27 · RNA test · NK · CD56 low](index.html#network/mol.il27~cell.nk-low) · The RNA response in CD56-low NK cells met the study criterion. Table 3 magnitude 0.241722. The map shows one population. The grid covers all twelve. [hcd-breadth-il27](EVIDENCE.md#hcd-breadth-il27)
+
+[Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-rankl"></a>
+### Which blood populations met the strong RNA criterion after RANKL?
+
+[Open on the network](index.html#network/experiment/hcd-rankl) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added RANKL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [RANKL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-rankl)
+
+2 of 12 populations met the strong-response criterion. These were CD4 T cells and CD8 T cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 60 (RANKL).
+
+- **Input varied** · [RANKL · RNA test · CD8 T cell](index.html#network/mol.rankl~cell.cd8) · The RNA response in CD8 T cells met the study criterion. Table 3 magnitude 0.180578. The map shows one population. The grid covers all twelve. [hcd-breadth-rankl](EVIDENCE.md#hcd-breadth-rankl)
 
 [Back to Antigen presentation](#f05) · [All experiments](EXPERIMENTS.md)
 
@@ -5685,6 +7717,362 @@ Related questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baf
 
 [Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
 
+<a id="il40-release"></a>
+### Did neutrophils from people with early rheumatoid arthritis release different mediators after IL-40 exposure?
+
+[Open on the network](index.html#network/experiment/il40-release) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Recombinant IL-40
+
+**Reference** · untreated cells
+
+[Navrátilová 2023](SOURCES.md#37208028) · [PMID 37208028](https://pubmed.ncbi.nlm.nih.gov/37208028/) · [DOI](https://doi.org/10.1136/rmdopen-2022-002894) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10201233/)
+
+> Catalog note · The release measurements used recombinant IL-40 as an input. A later assay study (PMID 41795587) questions agreement of commercial tests for endogenous IL-40. It did not repeat this exposure.
+
+> Checked against · [Independent IL-40 measurement study · Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12967690/)
+
+**Mixed** · [CXCL8 in neutrophil culture medium](EVIDENCE.md#il40-cxcl8)
+
+Only the highest plotted IL-40 condition showed clearly higher CXCL8 release. The three lower conditions showed no clear difference. Figure 3 shows individual samples and mean with SEM. The highest CXCL8 contrast is reported at P &lt; 0.05. No donor-level interval was extracted.
+
+- Blood neutrophils from people with early rheumatoid arthritis · Neutrophil culture medium
+- Figure 3 reports n = 4–11 across panels C to F. The exact number varies with the comparison. · The methods specify four or 24 hours of exposure without a unique duration in the legend for these panels.
+- The study tested recombinant IL-40 in a defined disease group. A separate comparison found that commercial IL-40 measurements can disagree. These results do not determine endogenous concentrations.
+- Article results and figures · Figure 3E, untreated and recombinant IL-40 conditions.
+
+**No clear difference** · [TNF in neutrophil culture medium](EVIDENCE.md#il40-tnf)
+
+The investigators found no clear increase in TNF release at the tested levels. Figure 3F shows individual samples and mean with SEM. Nonsignificant comparisons do not establish equivalence.
+
+- Blood neutrophils from people with early rheumatoid arthritis · Neutrophil culture medium
+- Figure 3 reports n = 4–11 across panels C to F. The exact number varies with the comparison. · The methods specify four or 24 hours of exposure without a unique duration in the legend for these panels.
+- The study tested recombinant IL-40 in a defined disease group. A separate comparison found that commercial IL-40 measurements can disagree. These results do not determine endogenous concentrations.
+- Article results and figures · Figure 3F, untreated and recombinant IL-40 conditions.
+
+- **Input varied** · [IL-40 · protein test · CXCL8](index.html#network/mol.il40~mol.cxcl8) · Only the highest plotted IL-40 condition showed clearly higher CXCL8 release. The three lower conditions showed no clear difference. The cells came from people with early rheumatoid arthritis. A separate paper raises concerns about measurements of endogenous IL-40. [il40-cxcl8](EVIDENCE.md#il40-cxcl8)
+- **Input varied** · [IL-40 · protein test · TNF](index.html#network/mol.il40~mol.tnf) · The investigators found no clear increase in TNF release at the tested levels. The cells came from people with early rheumatoid arthritis. A separate paper raises concerns about measurements of endogenous IL-40. [il40-tnf](EVIDENCE.md#il40-tnf)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="il9-airway"></a>
+### Did IL-9 give the same early signal for STAT3 and STAT6?
+
+[Open on the network](index.html#network/experiment/il9-airway) · Cell assays · Over time · Before and after
+
+**Condition** · IL-9 exposure
+
+**Reference** · Time zero in the corresponding series
+
+[Yamasaki 2010](SOURCES.md#20169197) · [PMID 20169197](https://pubmed.ncbi.nlm.nih.gov/20169197/) · [DOI](https://doi.org/10.1371/journal.pone.0009178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2820544/)
+
+> Catalog note · The STAT3 and STAT6 blots have different time windows and experiment counts. The comparison uses untreated starting points within the IL-9 series, separately from the IL-4 control.
+
+**Higher** · [STAT3 · early phosphorylation](EVIDENCE.md#il9-airway-stat3)
+
+The authors observed increased phosphorylation within five minutes, followed by a decline. Qualitative blot. No interval for the change from time zero was reported.
+
+- Human airway smooth muscle from macroscopically healthy bronchial segments removed during lung cancer surgery · Primary bronchial smooth muscle cells in culture
+- Five independent experiments. Figure 4A shows one representative blot. The number of distinct donors is unclear. · 5 minutes within the first hour
+- The assay measured an early intracellular signal in primary cells. A negative blot does not exclude a smaller change.
+- Article results and figures · Figure 4A and Results on STAT3 phosphorylation.
+
+**No response detected** · [STAT6 · early phosphorylation](EVIDENCE.md#il9-airway-stat6)
+
+The study detected no clear phosphorylation response to IL-9. The separate IL-4 comparison gave a signal. Qualitative blot. No interval for the change from time zero was reported.
+
+- Human airway smooth muscle from macroscopically healthy bronchial segments removed during lung cancer surgery · Primary bronchial smooth muscle cells in culture
+- Four independent experiments. Figure 1A shows one representative blot. The number of distinct donors is unclear. · 5 to 120 minutes
+- The assay measured an early intracellular signal in primary cells. A negative blot does not exclude a smaller change.
+- Article results and figures · Figure 1A–B and Results on STAT6 phosphorylation.
+
+- **Input varied** · [IL-9 · phosphate · STAT3](index.html#network/mol.il9~mol.stat3) · After IL-9 exposure, primary human airway smooth muscle cells showed early STAT3 phosphorylation. [il9-airway-stat3](EVIDENCE.md#il9-airway-stat3)
+- **Input varied** · [IL-9 · phosphate · STAT6](index.html#network/mol.il9~mol.stat6) · The study detected no clear increase in STAT6 phosphorylation after IL-9 exposure in airway smooth muscle. The comparison covers only the sampled time window. [il9-airway-stat6](EVIDENCE.md#il9-airway-stat6)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il9"></a>
+### Which blood populations met the strong RNA criterion after IL-9?
+
+[Open on the network](index.html#network/experiment/hcd-il9) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-9
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-9 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il9)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 11 (IL-9).
+
+- **Input varied** · [IL-9 · RNA test · NKT cell](index.html#network/mol.il9~cell.nkt) · The RNA response in NKT cells fell below the study criterion. Table 3 magnitude 0.125807. The map shows one population. The grid covers all twelve. [hcd-breadth-il9](EVIDENCE.md#hcd-breadth-il9)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il21"></a>
+### Which blood populations met the strong RNA criterion after IL-21?
+
+[Open on the network](index.html#network/experiment/hcd-il21) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-21
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-21 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il21)
+
+10 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, NKT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 13 (IL-21).
+
+- **Input varied** · [IL-21 · RNA test · B cell](index.html#network/mol.il21~cell.b) · The RNA response in B cells met the study criterion. Table 3 magnitude 0.872745. The map shows one population. The grid covers all twelve. [hcd-breadth-il21](EVIDENCE.md#hcd-breadth-il21)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il4"></a>
+### How did blood-cell RNA change after IL-4?
+
+[Open on the network](index.html#network/experiment/hcd-il4) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-4
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-4 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il4)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 15 (IL-4).
+
+**Higher** · [Higher BMP2 RNA in CD56-high NK cells](EVIDENCE.md#hcd-rna-1021)
+
+BMP2 log₂ fold change +1.659 versus PBS. Adjusted P = 5.56e-06. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD56-high NK cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD56-high NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1021.
+
+**Higher** · [Higher CCL13 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2009)
+
+CCL13 log₂ fold change +2.324 versus PBS. Adjusted P = 0.00115. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2009.
+
+**Higher** · [Higher CCL24 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-2815)
+
+CCL24 log₂ fold change +1.417 versus PBS. Adjusted P = 0.000779. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD16 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2815.
+
+- **Input varied** · [IL-4 · RNA test · B cell](index.html#network/mol.il4~cell.b) · The RNA response in B cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il4](EVIDENCE.md#hcd-breadth-il4)
+- **Input varied** · [IL-4 · RNA rises · BMP2](index.html#network/mol.il4~mol.bmp2) · RNA in CD56-high NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1021](EVIDENCE.md#hcd-rna-1021)
+- **Input varied** · [IL-4 · RNA rises · CCL13](index.html#network/mol.il4~mol.ccl13) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2009](EVIDENCE.md#hcd-rna-2009)
+- **Input varied** · [IL-4 · RNA rises · CCL24](index.html#network/mol.il4~mol.ccl24) · RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2815](EVIDENCE.md#hcd-rna-2815)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-cd40l"></a>
+### Which blood populations met the strong RNA criterion after CD40 ligand?
+
+[Open on the network](index.html#network/experiment/hcd-cd40l) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added CD40 ligand
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [CD40 ligand · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd40l)
+
+3 of 12 populations met the strong-response criterion. These were B cells, NKT cells and conventional dendritic cells. Table 4 marks NKT cells, B cells and conventional dendritic cells for CD40L. The Results text names only B cells and conventional dendritic cells. IKHIS retains the table value and flags the disagreement. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 56 (CD40 ligand).
+
+- **Input varied** · [CD40 ligand · RNA test · B cell](index.html#network/mol.cd40l~cell.b) · The RNA response in B cells met the study criterion. Table 3 magnitude 0.711385. The map shows one population. The grid covers all twelve. [hcd-breadth-cd40l](EVIDENCE.md#hcd-breadth-cd40l)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-cd30l"></a>
+### Which blood populations met the strong RNA criterion after CD30L?
+
+[Open on the network](index.html#network/experiment/hcd-cd30l) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added CD30L
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [CD30L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd30l)
+
+2 of 12 populations met the strong-response criterion. These were NKT cells and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 57 (CD30L).
+
+- **Input varied** · [CD30L · RNA test · NKT cell](index.html#network/mol.cd30l~cell.nkt) · The RNA response in NKT cells met the study criterion. Table 3 magnitude 0.396969. The map shows one population. The grid covers all twelve. [hcd-breadth-cd30l](EVIDENCE.md#hcd-breadth-cd30l)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-4-1bbl"></a>
+### Which blood populations met the strong RNA criterion after 4-1BBL?
+
+[Open on the network](index.html#network/experiment/hcd-4-1bbl) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added 4-1BBL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [4-1BBL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-4-1bbl)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 58 (4-1BBL).
+
+- **Input varied** · [4-1BBL · RNA test · CD8 T cell](index.html#network/mol.4-1bbl~cell.cd8) · The RNA response in CD8 T cells fell below the study criterion. Table 3 magnitude 0.0090228. The map shows one population. The grid covers all twelve. [hcd-breadth-4-1bbl](EVIDENCE.md#hcd-breadth-4-1bbl)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-baff"></a>
+### Which blood populations met the strong RNA criterion after BAFF?
+
+[Open on the network](index.html#network/experiment/hcd-baff) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added BAFF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [BAFF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-baff)
+
+6 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, MAIT cells, CD14 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 63 (BAFF).
+
+- **Input varied** · [BAFF · RNA test · B cell](index.html#network/mol.baff~cell.b) · The RNA response in B cells met the study criterion. Table 3 magnitude 0.392432. The map shows one population. The grid covers all twelve. [hcd-breadth-baff](EVIDENCE.md#hcd-breadth-baff)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-light"></a>
+### Which blood populations met the strong RNA criterion after LIGHT?
+
+[Open on the network](index.html#network/experiment/hcd-light) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added LIGHT
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [LIGHT · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-light)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 64 (LIGHT).
+
+- **Input varied** · [LIGHT · RNA test · CD4 T cell](index.html#network/mol.light~cell.cd4) · The RNA response in CD4 T cells fell below the study criterion. Table 3 magnitude 0.0635453. The map shows one population. The grid covers all twelve. [hcd-breadth-light](EVIDENCE.md#hcd-breadth-light)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-tl1a"></a>
+### Which blood populations met the strong RNA criterion after TL1A?
+
+[Open on the network](index.html#network/experiment/hcd-tl1a) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TL1A
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [TL1A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tl1a)
+
+10 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 65 (TL1A).
+
+- **Input varied** · [TL1A · RNA test · NKT cell](index.html#network/mol.tl1a~cell.nkt) · The RNA response in NKT cells met the study criterion. Table 3 magnitude 0.335918. The map shows one population. The grid covers all twelve. [hcd-breadth-tl1a](EVIDENCE.md#hcd-breadth-tl1a)
+
+[Back to Clonal selection](#f06) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f07"></a>
 ## F07 · Complement and clearance
@@ -6687,6 +9075,190 @@ The mean rate of bovine serum albumin cleavage was lower with TGF-β. The rate i
 
 [Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
 
+<a id="c4-purified"></a>
+### Did C4A and C4B differ in binding to model immune complexes as purified proteins?
+
+[Open on the network](index.html#network/experiment/c4-purified) · Human samples · Controlled · Parallel conditions
+
+**Condition** · Purified human C4A
+
+**Reference** · purified human C4B matched for activity
+
+[Reilly 1999](SOURCES.md#10403910) · [PMID 10403910](https://pubmed.ncbi.nlm.nih.gov/10403910/) · [DOI](https://doi.org/10.1046/j.1365-2249.1999.00940.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1905463/)
+
+> Catalog note · The assay compares human C4A and C4B on model immune complexes. Only the human serum and purified human protein results are included. The Figure 4 comparison also involves a separate nonhuman serum.
+
+**Higher** · [Purified proteins · C4 binding to immune complexes](EVIDENCE.md#c4-purified-binding)
+
+About 20–25% more purified C4A than C4B bound to the model complexes at matched activity. The authors show means and SEM for three experiments. Similar binding does not establish equivalence.
+
+- Human complement proteins purified from serum · C4 binding to immune complex-coated beads
+- Three experiments in each figure. The number of distinct donors per condition was not established here. · Binding assay endpoint. The time course of clearance was not measured.
+- The comparison concerns C4A and C4B isotypes. It cannot identify the concentrations of cleavage fragments or the rate of complex removal in a person.
+- Article results and figures · Figure 3 and Results on immunopurified C4.
+
+- **Input varied** · [C4A isotype · compare binding · C4B isotype](index.html#network/mol.c4a-isotype~mol.c4b-isotype) · About 20–25% more purified C4A than C4B bound to the model complexes at matched activity. [c4-purified-binding](EVIDENCE.md#c4-purified-binding)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="c4-serum"></a>
+### Did C4A and C4B differ in binding to model immune complexes in human serum?
+
+[Open on the network](index.html#network/experiment/c4-serum) · Human samples · Group comparison · Sample groups
+
+**Condition** · Human serum containing C4A alone as its C4 isotype
+
+**Reference** · human serum containing only the C4B isotype
+
+[Reilly 1999](SOURCES.md#10403910) · [PMID 10403910](https://pubmed.ncbi.nlm.nih.gov/10403910/) · [DOI](https://doi.org/10.1046/j.1365-2249.1999.00940.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1905463/)
+
+> Catalog note · The assay compares human C4A and C4B on model immune complexes. Only the human serum and purified human protein results are included. The Figure 4 comparison also involves a separate nonhuman serum.
+
+**No clear difference** · [Human serum · C4 binding to immune complexes](EVIDENCE.md#c4-serum-binding)
+
+Binding was similar in sera containing only C4A or only C4B. The authors also observed similar binding after returning purified proteins to depleted human serum. The authors show means and SEM for three experiments. Similar binding does not establish equivalence.
+
+- Serum samples from people with one C4 isotype · C4 binding to immune complex-coated beads
+- Three experiments in each figure. The number of distinct donors per condition was not established here. · Binding assay endpoint. The time course of clearance was not measured.
+- The comparison concerns C4A and C4B isotypes. It cannot identify the concentrations of cleavage fragments or the rate of complex removal in a person.
+- Article results and figures · Figure 1 and Results on whole serum. Figure 4 shows the separate reconstitution experiment.
+
+- **Response measured** · [C4A isotype · compare binding · C4B isotype](index.html#network/mol.c4a-isotype~mol.c4b-isotype) · Binding was similar in sera containing only C4A or only C4B. The authors also observed similar binding after returning purified proteins to depleted human serum. [c4-serum-binding](EVIDENCE.md#c4-serum-binding)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-c3a"></a>
+### Which blood populations met the strong RNA criterion after C3a?
+
+[Open on the network](index.html#network/experiment/hcd-c3a) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added C3a
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [C3a · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-c3a)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 67 (C3a).
+
+- **Input varied** · [C3a · RNA test · Conventional DC](index.html#network/mol.c3a~cell.cdc) · The RNA response in conventional dendritic cells fell below the study criterion. Table 3 magnitude 0.0322602. The map shows one population. The grid covers all twelve. [hcd-breadth-c3a](EVIDENCE.md#hcd-breadth-c3a)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-c5a"></a>
+### How did blood-cell RNA change after C5a?
+
+[Open on the network](index.html#network/experiment/hcd-c5a) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added C5a
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [C5a · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-c5a)
+
+6 of 12 populations met the strong-response criterion. These were CD4 T cells, regulatory T cells, NKT cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 68 (C5a).
+
+**Higher** · [Higher CXCL5 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1724)
+
+CXCL5 log₂ fold change +4.200 versus PBS. Adjusted P = 7.11e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1724.
+
+**Higher** · [Higher CCL8 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-3047)
+
+CCL8 log₂ fold change +1.040 versus PBS. Adjusted P = 0.00797. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD16 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 3047.
+
+- **Input varied** · [C5a · RNA test · CD16 monocyte](index.html#network/mol.c5a~cell.mono16) · The RNA response in CD16 monocytes met the study criterion. Table 3 magnitude 0.234216. The map shows one population. The grid covers all twelve. [hcd-breadth-c5a](EVIDENCE.md#hcd-breadth-c5a)
+- **Input varied** · [C5a · RNA rises · CXCL5](index.html#network/mol.c5a~mol.cxcl5) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1724](EVIDENCE.md#hcd-rna-1724)
+- **Input varied** · [C5a · RNA rises · CCL8](index.html#network/mol.c5a~mol.ccl8) · RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-3047](EVIDENCE.md#hcd-rna-3047)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il34"></a>
+### Which blood populations met the strong RNA criterion after IL-34?
+
+[Open on the network](index.html#network/experiment/hcd-il34) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-34
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-34 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il34)
+
+11 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 70 (IL-34).
+
+- **Input varied** · [IL-34 · RNA test · CD16 monocyte](index.html#network/mol.il34~cell.mono16) · The RNA response in CD16 monocytes met the study criterion. Table 3 magnitude 0.21207. The map shows one population. The grid covers all twelve. [hcd-breadth-il34](EVIDENCE.md#hcd-breadth-il34)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-csf1"></a>
+### Which blood populations met the strong RNA criterion after M-CSF?
+
+[Open on the network](index.html#network/experiment/hcd-csf1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added M-CSF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [M-CSF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-csf1)
+
+9 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, conventional dendritic cells, CD14 monocytes, CD16 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 71 (M-CSF).
+
+- **Input varied** · [M-CSF · RNA test · Conventional DC](index.html#network/mol.csf1~cell.cdc) · The RNA response in conventional dendritic cells met the study criterion. Table 3 magnitude 0.131087. The map shows one population. The grid covers all twelve. [hcd-breadth-csf1](EVIDENCE.md#hcd-breadth-csf1)
+
+[Back to Complement and clearance](#f07) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f08"></a>
 ## F08 · Cellular control
@@ -7214,6 +9786,116 @@ Approximately 13% of targets were classified as necrotic with the inhibitor vers
 - Article results and figures · Figure 5B, final versus control group, black bars, and the associated Results
 
 - **Input varied** · [Granzyme B · can contribute · Target cell killing](index.html#network/mol.gzmb~fn.kill-cell) · Granzyme B activity was perturbed and target death was imaged. The reported contrast is specific to the necrotic category, separate from apoptotic death. [granzyme-target-death](EVIDENCE.md#granzyme-target-death)
+
+[Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
+
+<a id="ccl4l-groups"></a>
+### Did the CCL4-like share of RNA differ between CD8 T-cell donor groups?
+
+[Open on the network](index.html#network/experiment/ccl4l-groups) · Cell assays · Group comparison · Donor groups
+
+**Condition** · Activated CD8 T cells from L1/L1 donors
+
+**Reference** · Activated CD8 T cells from L2/L2 donors
+
+[Colobran 2005](SOURCES.md#15843566) · [PMID 15843566](https://pubmed.ncbi.nlm.nih.gov/15843566/) · [DOI](https://doi.org/10.4049/jimmunol.174.9.5655) · [Reviewed copy](https://ddd.uab.cat/pub/tesis/2008/tdx-0523108-145618/rco1de1.pdf#page=56)
+
+> Catalog note · The article reproduced in the author’s thesis reports 54% and 12.1% in the Results for Figure 5C1. The abstract gives 52% and 12%. The CD8 T-cell expression comparison used three donors per group. The much larger case series in the same paper concerns another question.
+
+**Higher** · [Share of total CCL4 transcripts attributed to the CCL4-like locus](EVIDENCE.md#ccl4l-fraction)
+
+The Results report 54% in L1/L1 and 12.1% in L2/L2 after activation. The corresponding unstimulated values were 29.9% and 4.6%. The abstract gives 52% and 12% for the activated cells. Figure 5 reports means and standard deviations. No interval for the difference in fractions was reported. Technical duplicates do not increase the donor count.
+
+- Healthy donors grouped by the CCL4L splice-site variant · Peripheral blood CD8 T cells
+- Three donors per group. The contrast uses the two homozygous groups, six donors in total. The three heterozygous donors are outside this estimate. · 6 hours after activation, with unstimulated samples for context
+- The study distinguishes groups by a splice-site variant. Each percentage pools transcripts from the CCL4-like locus within a group. It cannot resolve every gene copy or identify secreted protein.
+- Article result excerpt · Results on relative contributions to total CCL4 expression and Figure 5C1 caption, article reproduced in the author’s thesis. Compare the abstract.
+
+- **Response measured** · [CCL4L1 · RNA share · CCL4L2](index.html#network/mol.ccl4l1~mol.ccl4l2) · The authors compared RNA fractions across genotype groups. Their L1 and L2 labels distinguish splice variants. A group difference cannot establish the effect of an isolated protein or assign individual sequencing reads in the blood screen. [ccl4l-fraction](EVIDENCE.md#ccl4l-fraction)
+
+[Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il26"></a>
+### Which blood populations met the strong RNA criterion after IL-26?
+
+[Open on the network](index.html#network/experiment/hcd-il26) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-26
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-26 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il26)
+
+2 of 12 populations met the strong-response criterion. These were NKT cells and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 35 (IL-26).
+
+- **Input varied** · [IL-26 · RNA test · NKT cell](index.html#network/mol.il26~cell.nkt) · The RNA response in NKT cells met the study criterion. Table 3 magnitude 0.454349. The map shows one population. The grid covers all twelve. [hcd-breadth-il26](EVIDENCE.md#hcd-breadth-il26)
+
+[Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-fasl"></a>
+### Which blood populations met the strong RNA criterion after FasL?
+
+[Open on the network](index.html#network/experiment/hcd-fasl) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added FasL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [FasL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-fasl)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 55 (FasL).
+
+- **Input varied** · [FasL · RNA test · CD8 T cell](index.html#network/mol.fasl~cell.cd8) · The RNA response in CD8 T cells fell below the study criterion. Table 3 magnitude 0.0532542. The map shows one population. The grid covers all twelve. [hcd-breadth-fasl](EVIDENCE.md#hcd-breadth-fasl)
+
+[Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-trail"></a>
+### Which blood populations met the strong RNA criterion after TRAIL?
+
+[Open on the network](index.html#network/experiment/hcd-trail) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TRAIL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [TRAIL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-trail)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 59 (TRAIL).
+
+- **Input varied** · [TRAIL · RNA test · NK · CD56 low](index.html#network/mol.trail~cell.nk-low) · The RNA response in CD56-low NK cells fell below the study criterion. Table 3 magnitude 0.0522985. The map shows one population. The grid covers all twelve. [hcd-breadth-trail](EVIDENCE.md#hcd-breadth-trail)
 
 [Back to Cellular control](#f08) · [All experiments](EXPERIMENTS.md)
 
@@ -7950,7 +10632,7 @@ Related questions · [Sustaining antibody production](ATLAS.md#secretion-persist
 
 [Dullaers 2009](SOURCES.md#19144318) · [PMID 19144318](https://pubmed.ncbi.nlm.nih.gov/19144318/) · [DOI](https://doi.org/10.1016/j.immuni.2008.11.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2659635/)
 
-> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators.
+> Catalog note · Three human donors contributed the day 4 RNA comparisons in Figure 4. The measures of AICDA and switch circle transcripts have different normalization references. Tissue images and later secreted antibody results have separate denominators. Figure 5C reports three migration experiments and does not identify their donor overlap with Figure 4.
 
 **Higher** · [AICDA RNA relative to ACTB](EVIDENCE.md#switch-rna-aid)
 
@@ -8023,6 +10705,126 @@ The mean IgA switch circle signal relative to GAPDH was higher when IL-21 was al
 - **Input varied** · [IL-21 · can bias class · Class switching](index.html#network/mol.il21~fn.switch-class) · The two groups differed in IL-21 with APRIL present in both. The direction is from plotted means in a small series. [switch-with-april-iga](EVIDENCE.md#switch-with-april-iga)
 
 Related questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="lymphotoxin-trimer"></a>
+### Did soluble lymphotoxin alpha change IL-10 and IL-1β release in human macrophage cultures?
+
+[Open on the network](index.html#network/experiment/lymphotoxin-trimer) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · LTα3 during monocyte differentiation with M-CSF
+
+**Reference** · M-CSF alone
+
+[Benezech 2025](SOURCES.md#40650132) · [PMID 40650132](https://pubmed.ncbi.nlm.nih.gov/40650132/) · [DOI](https://doi.org/10.3390/ijms26136355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12250361/)
+
+> Catalog note · Figure 5 reports the human cytokine panel. Mouse results differ. The Results and Discussion differ on TNF induction in human cells, so this comparison retains the IL-10 and IL-1β panels.
+
+**Higher** · [IL-10 release from human macrophage cultures](EVIDENCE.md#lta3-il10)
+
+The authors report higher IL-10 release in the presence of LTα3. The plot presents donor points with significance markers. The IL-10 comparison is marked P &lt; 0.05. No numeric interval was extracted.
+
+- Primary monocytes from healthy human blood donors differentiated into macrophages · Macrophage culture medium without the additional late inflammatory stimulus
+- Each point represents a distinct donor in Figure 5. The legend gives no common donor count for all conditions. · Six days
+- These are the human macrophage conditions without additional late stimulation. The homotrimer is distinct from the mixed lymphotoxins tested in the blood-cell screen.
+- Article results and figures · Figure 5, first IL-10 panel and Results on human macrophages.
+
+**No clear difference** · [IL-1β release from human macrophage cultures](EVIDENCE.md#lta3-il1b)
+
+The authors report no clear increase in IL-1β release in the presence of LTα3. The panel supplies donor points without an interval for this contrast. A null result does not establish equivalence.
+
+- Primary monocytes from healthy human blood donors differentiated into macrophages · Macrophage culture medium without the additional late inflammatory stimulus
+- Each point represents a distinct donor in Figure 5. The legend gives no common donor count for all conditions. · Six days
+- These are the human macrophage conditions without additional late stimulation. The homotrimer is distinct from the mixed lymphotoxins tested in the blood-cell screen.
+- Article results and figures · Figure 5, first IL-1β panel and Results on human macrophages.
+
+- **Input varied** · [LTα3 · protein test · IL-10](index.html#network/mol.lta3~mol.il10) · With the soluble lymphotoxin alpha homotrimer, cultures of human monocyte-derived macrophages showed higher IL-10 release relative to M-CSF alone. [lta3-il10](EVIDENCE.md#lta3-il10)
+- **Input varied** · [LTα3 · protein test · IL-1β](index.html#network/mol.lta3~mol.il1b) · With the soluble lymphotoxin alpha homotrimer, cultures of human monocyte-derived macrophages showed no clear increase in IL-1β release relative to M-CSF alone. [lta3-il1b](EVIDENCE.md#lta3-il1b)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-lt-a1b2"></a>
+### Which blood populations met the strong RNA criterion after LTα1β2?
+
+[Open on the network](index.html#network/experiment/hcd-lt-a1b2) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added LTα1β2
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [LTα1β2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lt-a1b2)
+
+1 of 12 populations met the strong-response criterion. These were regulatory T cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 50 (LTα1β2).
+
+- **Input varied** · [LTα1β2 · RNA test · Regulatory T cell](index.html#network/mol.lt-a1b2~cell.treg) · The RNA response in regulatory T cells met the study criterion. Table 3 magnitude 0.199301. The map shows one population. The grid covers all twelve. [hcd-breadth-lt-a1b2](EVIDENCE.md#hcd-breadth-lt-a1b2)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-lt-a2b1"></a>
+### Which blood populations met the strong RNA criterion after LTα2β1?
+
+[Open on the network](index.html#network/experiment/hcd-lt-a2b1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added LTα2β1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [LTα2β1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lt-a2b1)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 51 (LTα2β1).
+
+- **Input varied** · [LTα2β1 · RNA test · B cell](index.html#network/mol.lt-a2b1~cell.b) · The RNA response in B cells fell below the study criterion. Table 3 magnitude 0.11027. The map shows one population. The grid covers all twelve. [hcd-breadth-lt-a2b1](EVIDENCE.md#hcd-breadth-lt-a2b1)
+
+[Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-prl"></a>
+### Which blood populations met the strong RNA criterion after PRL?
+
+[Open on the network](index.html#network/experiment/hcd-prl) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added PRL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [PRL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-prl)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 84 (PRL).
+
+- **Input varied** · [PRL · RNA test · B cell](index.html#network/mol.prl~cell.b) · The RNA response in B cells fell below the study criterion. Table 3 magnitude 0.211926. The map shows one population. The grid covers all twelve. [hcd-breadth-prl](EVIDENCE.md#hcd-breadth-prl)
 
 [Back to Antibodies](#f09) · [All experiments](EXPERIMENTS.md)
 
@@ -9126,6 +11928,220 @@ Related questions · [Sustaining antibody production](ATLAS.md#secretion-persist
 
 [Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
 
+<a id="mif-movement"></a>
+### Did primary human monocytes migrate toward MIF-2?
+
+[Open on the network](index.html#network/experiment/mif-movement) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · MIF-2
+
+**Reference** · no added MIF-2
+
+[El Bounkari 2025](SOURCES.md#40055309) · [PMID 40055309](https://pubmed.ncbi.nlm.nih.gov/40055309/) · [DOI](https://doi.org/10.1038/s41467-025-57540-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11889166/)
+
+> Catalog note · Figure 2a uses a human monocytic line on human endothelium. Figure 2b uses primary human monocytes. The mouse studies are outside these comparisons.
+
+**Response detected** · [Chemotactic index in primary monocytes](EVIDENCE.md#mif2-migration)
+
+The chemotactic index rose above control at an intermediate exposure and then declined at higher levels. The comparison with the peak in Figure 2b is labeled P = 0.0008. No interval was extracted.
+
+- Monocytes isolated from human peripheral blood · Primary monocytes in a migration chamber
+- Three biological replicates in Figure 2b. The paper shows the individual values. · Four hours
+- The authors measured migration of primary cells in a chamber. A different panel looks at adhesion of a cell line.
+- Article results and figures · Figure 2b, primary human peripheral blood monocytes.
+
+- **Input varied** · [MIF-2 · migration · Monocyte](index.html#network/mol.ddt~cell.monocyte) · MIF-2 increased the chemotactic index in primary human blood monocytes at an intermediate exposure. The response varied across the series. [mif2-migration](EVIDENCE.md#mif2-migration)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="mif-arrest"></a>
+### Did MIF and MIF-2 alter attachment of a monocytic cell line under flow?
+
+[Open on the network](index.html#network/experiment/mif-arrest) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · MIF or MIF-2 in separate comparisons
+
+**Reference** · the untreated flow condition
+
+[El Bounkari 2025](SOURCES.md#40055309) · [PMID 40055309](https://pubmed.ncbi.nlm.nih.gov/40055309/) · [DOI](https://doi.org/10.1038/s41467-025-57540-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11889166/)
+
+> Catalog note · Figure 2a uses a human monocytic line on human endothelium. Figure 2b uses primary human monocytes. The mouse studies are outside these comparisons.
+
+**Higher** · [MIF and attached MonoMac6 cells per field](EVIDENCE.md#mif-arrest)
+
+More cells adhered in the MIF positive control than in the untreated condition. Figure 2a displays biological replicates and pairwise tests. It does not supply a donor-level interval.
+
+- Human MonoMac6 cells and human aortic endothelial cells · Cells retained on an endothelial layer after flow
+- Figure 2a gives three or four biological replicates across the MIF-2 series. Four fields per chamber are subsamples. · After two hours of endothelial exposure and ten minutes of flow
+- Both the monocyte-like cell line and the endothelium were exposed. The comparison cannot localize which cell population mediated adhesion.
+- Article results and figures · Figure 2a and Methods on human endothelial flow assays.
+
+**Higher** · [MIF-2 and attached MonoMac6 cells per field](EVIDENCE.md#ddt-arrest)
+
+The lower part of the MIF-2 series showed increased adhesion. Several higher conditions showed no clear increase. Figure 2a displays biological replicates and pairwise tests. It does not supply a donor-level interval.
+
+- Human MonoMac6 cells and human aortic endothelial cells · Cells retained on an endothelial layer after flow
+- Figure 2a gives three or four biological replicates across the MIF-2 series. Four fields per chamber are subsamples. · After two hours of endothelial exposure and ten minutes of flow
+- Both the monocyte-like cell line and the endothelium were exposed. The comparison cannot localize which cell population mediated adhesion.
+- Article results and figures · Figure 2a and Methods on human endothelial flow assays.
+
+- **Input varied** · [MIF · adhesion · Endothelial cell](index.html#network/mol.mif~cell.endothelium) · More MonoMac6 cells adhered under flow in the MIF control than without stimulation. Both cell populations were exposed. [mif-arrest](EVIDENCE.md#mif-arrest)
+- **Input varied** · [MIF-2 · adhesion · Endothelial cell](index.html#network/mol.ddt~cell.endothelium) · MIF-2 increased adhesion to human endothelium in part of the series. Both the monocytic line and the endothelium were exposed. [ddt-arrest](EVIDENCE.md#ddt-arrest)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il7"></a>
+### How did blood-cell RNA change after IL-7?
+
+[Open on the network](index.html#network/experiment/hcd-il7) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-7
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-7 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il7)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 10 (IL-7).
+
+**Higher** · [Higher CCL4L2 RNA in CD16 monocytes](EVIDENCE.md#hcd-rna-2734)
+
+CCL4L2 log₂ fold change +1.221 versus PBS. Adjusted P = 9.36e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD16 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. The gene label does not establish unique read assignment among similar loci.
+- Article results and figures · Supplementary Table 8, row 2734.
+
+- **Input varied** · [IL-7 · RNA test · MAIT cell](index.html#network/mol.il7~cell.mait) · The RNA response in MAIT cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il7](EVIDENCE.md#hcd-breadth-il7)
+- **Input varied** · [IL-7 · RNA rises · CCL4L2](index.html#network/mol.il7~mol.ccl4l2) · RNA in CD16 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. The gene label does not establish unique read assignment among similar loci. [hcd-rna-2734](EVIDENCE.md#hcd-rna-2734)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il15"></a>
+### How did blood-cell RNA change after IL-15?
+
+[Open on the network](index.html#network/experiment/hcd-il15) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-15
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-15 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il15)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 12 (IL-15).
+
+**Higher** · [Higher MYDGF RNA in CD56-low NK cells](EVIDENCE.md#hcd-rna-1143)
+
+MYDGF log₂ fold change +1.161 versus PBS. Adjusted P = 1.9e-06. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD56-low NK cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD56-low NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1143.
+
+**Higher** · [Higher CCL4 RNA in CD56-low NK cells](EVIDENCE.md#hcd-rna-1146)
+
+CCL4 log₂ fold change +2.557 versus PBS. Adjusted P = 7.55e-09. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD56-low NK cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD56-low NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1146.
+
+**Lower** · [Lower PDGFD RNA in stem and progenitor cells](EVIDENCE.md#hcd-rna-3132)
+
+PDGFD log₂ fold change -2.394 versus PBS. Adjusted P = 0.00044. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · stem and progenitor cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in stem and progenitor cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 3132.
+
+- **Input varied** · [IL-15 · RNA test · NK · CD56 low](index.html#network/mol.il15~cell.nk-low) · The RNA response in CD56-low NK cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il15](EVIDENCE.md#hcd-breadth-il15)
+- **Input varied** · [IL-15 · RNA rises · MYDGF](index.html#network/mol.il15~mol.mydgf) · RNA in CD56-low NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1143](EVIDENCE.md#hcd-rna-1143)
+- **Input varied** · [IL-15 · RNA rises · CCL4](index.html#network/mol.il15~mol.ccl4) · RNA in CD56-low NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1146](EVIDENCE.md#hcd-rna-1146)
+- **Input varied** · [IL-15 · RNA falls · PDGF-DD](index.html#network/mol.il15~mol.pdgfd) · RNA in stem and progenitor cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-3132](EVIDENCE.md#hcd-rna-3132)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-cd70"></a>
+### Which blood populations met the strong RNA criterion after CD27L?
+
+[Open on the network](index.html#network/experiment/hcd-cd70) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added CD27L
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [CD27L · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cd70)
+
+1 of 12 populations met the strong-response criterion. These were CD4 T cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 54 (CD27L).
+
+- **Input varied** · [CD27L · RNA test · CD4 T cell](index.html#network/mol.cd70~cell.cd4) · The RNA response in CD4 T cells met the study criterion. Table 3 magnitude 0.149872. The map shows one population. The grid covers all twelve. [hcd-breadth-cd70](EVIDENCE.md#hcd-breadth-cd70)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-april"></a>
+### Which blood populations met the strong RNA criterion after APRIL?
+
+[Open on the network](index.html#network/experiment/hcd-april) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added APRIL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [APRIL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-april)
+
+1 of 12 populations met the strong-response criterion. These were MAIT cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 62 (APRIL).
+
+- **Input varied** · [APRIL · RNA test · MAIT cell](index.html#network/mol.april~cell.mait) · The RNA response in MAIT cells met the study criterion. Table 3 magnitude 0.147769. The map shows one population. The grid covers all twelve. [hcd-breadth-april](EVIDENCE.md#hcd-breadth-april)
+
+[Back to Immune memory](#f10) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f11"></a>
 ## F11 · Regulation and tolerance
@@ -9914,6 +12930,432 @@ The adult mean fluorescence was about 5,500 after stimulation and 2,300 without 
 - **Input varied** · [IL-2 · can shift frequency · NK cell](index.html#network/mol.il2~cell.nk) · The authors varied IL-2 and read STAT5 phosphorylation in a defined NK subset. The cell fraction during treatment is a separate observation. [nk-stat](EVIDENCE.md#nk-stat)
 
 Related questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="il37-blood"></a>
+### Did added IL-37 affect IL6 and IL10 RNA equally in blood cells from people with lupus?
+
+[Open on the network](index.html#network/experiment/il37-blood) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-37
+
+**Reference** · no added IL-37 within the lupus group
+
+[Ye 2014](SOURCES.md#24629023) · [PMID 24629023](https://pubmed.ncbi.nlm.nih.gov/24629023/) · [DOI](https://doi.org/10.1186/1479-5876-12-69) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4003851/)
+
+> Catalog note · The blood-cell comparison in Figure 5 uses cells from people with lupus. Healthy-control results for added IL-37 are described in the text without displayed data.
+
+**Lower** · [IL6 RNA in the lupus group](EVIDENCE.md#il37-lupus-il6)
+
+The authors report lower IL6 RNA with added IL-37. The figure uses medians, quartiles and ranges. No confidence interval for the contrast was extracted.
+
+- Peripheral blood mononuclear cells from people with systemic lupus erythematosus · Mixed blood mononuclear cells
+- Figure 5 identifies 66 participants with lupus and 41 healthy controls. The estimate here compares conditions within the lupus samples. · 6 hours for the RNA measurement
+- The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people.
+- Article results and figures · Figure 5E and Results on cytokine expression after IL-37 exposure.
+
+**No clear difference** · [IL10 RNA in the lupus group](EVIDENCE.md#il37-lupus-il10)
+
+The authors report no clear difference in IL10 RNA after adding IL-37. The figure uses medians, quartiles and ranges. No confidence interval for the contrast was extracted.
+
+- Peripheral blood mononuclear cells from people with systemic lupus erythematosus · Mixed blood mononuclear cells
+- Figure 5 identifies 66 participants with lupus and 41 healthy controls. The estimate here compares conditions within the lupus samples. · 6 hours for the RNA measurement
+- The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people.
+- Article results and figures · Figure 5G and Results on cytokine expression after IL-37 exposure.
+
+- **Input varied** · [IL-37 · RNA falls · IL-6](index.html#network/mol.il37~mol.il6) · The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people. [il37-lupus-il6](EVIDENCE.md#il37-lupus-il6)
+- **Input varied** · [IL-37 · RNA test · IL-10](index.html#network/mol.il37~mol.il10) · The authors describe no change in healthy-control samples without displaying those data. The protein panels used a separate later stimulation. This comparison cannot establish a treatment effect in people. [il37-lupus-il10](EVIDENCE.md#il37-lupus-il10)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="il38-skin-rna"></a>
+### Did IL-38 change the early CXCL8 RNA response to IL-36 gamma?
+
+[Open on the network](index.html#network/experiment/il38-skin-rna) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-38 with IL-36 gamma
+
+**Reference** · IL-36 gamma alone
+
+[Mercurio 2018](SOURCES.md#30377293) · [PMID 30377293](https://pubmed.ncbi.nlm.nih.gov/30377293/) · [DOI](https://doi.org/10.1038/s41419-018-1143-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6207563/)
+
+> Catalog note · Figure 3 reports three human cell strains. Results from skin biopsies, treated patients and mice elsewhere in the paper have different denominators.
+
+**Lower** · [CXCL8 RNA in keratinocytes](EVIDENCE.md#il38-skin-cxcl8)
+
+The investigators report lower CXCL8 RNA with IL-38. They did not observe a consistent gradient across exposures. Figure 3c shows normalized RNA and Mann–Whitney test markers. No confidence interval was extracted.
+
+- Primary keratinocytes from healthy human skin · Differentiating keratinocytes
+- Figure 3 reports three cell strains and three experiments. The methods mention four donors for the broader culture collection. · 6 hours
+- The endpoint was RNA. A different study measured released CXCL8 protein at 24 hours and found no clear reduction. The two comparisons cannot establish a receptor mechanism.
+- Article results and figures · Figure 3c, CXCL8 panel and accompanying Results.
+
+- **Input varied** · [IL-38 · two readouts · CXCL8](index.html#network/mol.il38~mol.cxcl8) · The endpoint was RNA. A different study measured released CXCL8 protein at 24 hours and found no clear reduction. The two comparisons cannot establish a receptor mechanism. [il38-skin-cxcl8](EVIDENCE.md#il38-skin-cxcl8)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="il38-skin-protein"></a>
+### Did IL-38 variants reduce CXCL8 release during IL-36 gamma stimulation?
+
+[Open on the network](index.html#network/experiment/il38-skin-protein) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Recombinant IL-38 variants with IL-36 gamma
+
+**Reference** · IL-36 gamma alone
+
+[Diaz-Barreiro 2025](SOURCES.md#39833821) · [PMID 39833821](https://pubmed.ncbi.nlm.nih.gov/39833821/) · [DOI](https://doi.org/10.1186/s12964-025-02035-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11744908/)
+
+> Catalog note · Figure 3B uses primary human keratinocytes. Panel A uses a reporter cell line and does not enter this comparison.
+
+**No clear difference** · [CXCL8 protein released by keratinocytes](EVIDENCE.md#il38-skin-release)
+
+None of the IL-38 variants showed clear inhibition of released IL-8 (CXCL8) relative to IL-36 gamma alone. The IL-36 receptor antagonist positive control reduced release. Release was expressed as a percentage of the IL-36 gamma control. Figure 3B gives individual means and SEM with Dunnett comparisons. Absence of a clear difference does not establish equivalence.
+
+- Primary keratinocytes from skin of healthy adults undergoing surgery · Primary keratinocyte culture medium
+- Four independent experiments. Each point averages three technical repeats. These counts do not establish the number of unique donors. · 24 hours after IL-36 gamma exposure
+- This is the primary keratinocyte panel. The earlier six-hour RNA result comes from other cultures and a different preparation.
+- Article results and figures · Figure 3B and Results for normal human keratinocytes.
+
+- **Input varied** · [IL-38 · two readouts · CXCL8](index.html#network/mol.il38~mol.cxcl8) · This is the primary keratinocyte panel. The earlier six-hour RNA result comes from other cultures and a different preparation. [il38-skin-release](EVIDENCE.md#il38-skin-release)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="tgfb2-release"></a>
+### Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β2?
+
+[Open on the network](index.html#network/experiment/tgfb2-release) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · TGF-β2
+
+**Reference** · medium control
+
+[Badyal 2026](SOURCES.md#42041539) · [PMID 42041539](https://pubmed.ncbi.nlm.nih.gov/42041539/) · [DOI](https://doi.org/10.3390/cells15080671) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13114339/)
+
+> Catalog note · Figure 2 separates lung and dermal cultures. The same cultures also yielded other cytokine readouts. The atlas uses the reported biological replicates for each tissue.
+
+**Higher** · [IL-11 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb2-dermal-il11)
+
+The authors show higher IL-11 release with TGF-β2 compared with medium alone. Figure 2 shows individual values, means and SEM. The article reports group tests including Tukey comparisons. No confidence interval was extracted for this pair.
+
+- Primary normal human dermal fibroblasts · Cell-free culture supernatant
+- Eleven biological replicates for the dermal cultures. The ten lung replicates are a separate group. · 72 hours
+- The assays quantify released protein from dermal fibroblasts. Findings in the lung cultures are separate and the two tissues differ at baseline.
+- Article results and figures · Figure 2B, dermal fibroblasts, control and TGF-β2.
+
+**No clear difference** · [CXCL8 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb2-dermal-cxcl8)
+
+The authors show no clear difference in CXCL8 release with TGF-β2 compared with medium alone. Figure 2 shows individual values, means and SEM. The article reports group tests including Tukey comparisons. No confidence interval was extracted for this pair.
+
+- Primary normal human dermal fibroblasts · Cell-free culture supernatant
+- Eleven biological replicates for the dermal cultures. The ten lung replicates are a separate group. · 72 hours
+- The assays quantify released protein from dermal fibroblasts. Findings in the lung cultures are separate and the two tissues differ at baseline.
+- Article results and figures · Figure 2H, dermal fibroblasts, control and TGF-β2.
+
+- **Input varied** · [TGF-β2 · protein test · IL-11](index.html#network/mol.tgfb2~mol.il11) · Human dermal fibroblasts showed higher IL-11 release with TGF-β2 versus medium alone at 72 hours. [tgfb2-dermal-il11](EVIDENCE.md#tgfb2-dermal-il11)
+- **Input varied** · [TGF-β2 · protein test · CXCL8](index.html#network/mol.tgfb2~mol.cxcl8) · Human dermal fibroblasts showed no clear difference in CXCL8 release with TGF-β2 versus medium alone at 72 hours. [tgfb2-dermal-cxcl8](EVIDENCE.md#tgfb2-dermal-cxcl8)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="tgfb3-release"></a>
+### Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β3?
+
+[Open on the network](index.html#network/experiment/tgfb3-release) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · TGF-β3
+
+**Reference** · medium control
+
+[Badyal 2026](SOURCES.md#42041539) · [PMID 42041539](https://pubmed.ncbi.nlm.nih.gov/42041539/) · [DOI](https://doi.org/10.3390/cells15080671) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13114339/)
+
+> Catalog note · Figure 2 separates lung and dermal cultures. The same cultures also yielded other cytokine readouts. The atlas uses the reported biological replicates for each tissue.
+
+**Higher** · [IL-11 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb3-dermal-il11)
+
+The authors show higher IL-11 release with TGF-β3 compared with medium alone. Figure 2 shows individual values, means and SEM. The article reports group tests including Tukey comparisons. No confidence interval was extracted for this pair.
+
+- Primary normal human dermal fibroblasts · Cell-free culture supernatant
+- Eleven biological replicates for the dermal cultures. The ten lung replicates are a separate group. · 72 hours
+- The assays quantify released protein from dermal fibroblasts. Findings in the lung cultures are separate and the two tissues differ at baseline.
+- Article results and figures · Figure 2B, dermal fibroblasts, control and TGF-β3.
+
+**No clear difference** · [CXCL8 protein measured in dermal fibroblast medium](EVIDENCE.md#tgfb3-dermal-cxcl8)
+
+The authors show no clear difference in CXCL8 release with TGF-β3 compared with medium alone. Figure 2 shows individual values, means and SEM. The article reports group tests including Tukey comparisons. No confidence interval was extracted for this pair.
+
+- Primary normal human dermal fibroblasts · Cell-free culture supernatant
+- Eleven biological replicates for the dermal cultures. The ten lung replicates are a separate group. · 72 hours
+- The assays quantify released protein from dermal fibroblasts. Findings in the lung cultures are separate and the two tissues differ at baseline.
+- Article results and figures · Figure 2H, dermal fibroblasts, control and TGF-β3.
+
+- **Input varied** · [TGF-β3 · protein test · IL-11](index.html#network/mol.tgfb3~mol.il11) · Human dermal fibroblasts showed higher IL-11 release with TGF-β3 versus medium alone at 72 hours. [tgfb3-dermal-il11](EVIDENCE.md#tgfb3-dermal-il11)
+- **Input varied** · [TGF-β3 · protein test · CXCL8](index.html#network/mol.tgfb3~mol.cxcl8) · Human dermal fibroblasts showed no clear difference in CXCL8 release with TGF-β3 versus medium alone at 72 hours. [tgfb3-dermal-cxcl8](EVIDENCE.md#tgfb3-dermal-cxcl8)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="binding-protein"></a>
+### Did IL-18 binding protein alter IFN-γ output in the presence of two cytokines?
+
+[Open on the network](index.html#network/experiment/binding-protein) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-18 binding protein with IL-12 and IL-18
+
+**Reference** · IL-12 and IL-18 without added binding protein
+
+[Kawashima 2004](SOURCES.md#14979936) · [PMID 14979936](https://pubmed.ncbi.nlm.nih.gov/14979936/) · [DOI](https://doi.org/10.1186/ar1020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC400411/)
+
+> Catalog note · Figure 1c reports triplicate cultures in an initial comparison. The larger cohorts in Figure 2 answer a different question.
+
+**Lower** · [IFN-γ production by blood cells](EVIDENCE.md#il18bp-ifng)
+
+The authors report lower IFN-γ output with the binding protein, with the size of the decrease varying across levels. The figure shows means and SEM for triplicate cultures. These cannot establish the variation across donors.
+
+- Peripheral blood mononuclear cells from healthy donors · Mixed blood mononuclear cell cultures
+- Figure 1c reports triplicate cultures. No separate donor count is given for this panel. · Seven days
+- The cells received IL-12 and IL-18 together. The experiment does not measure the effect of the binding protein alone.
+- Article results and figures · Figure 1c in healthy donor cells and associated Results.
+
+- **Input varied** · [IL-18BP · protein test · IFN-γ](index.html#network/mol.il18bp~mol.ifng) · Human blood cells exposed to IL-12 and IL-18 produced less IFN-γ with added IL-18 binding protein. This is a combined stimulus comparison. [il18bp-ifng](EVIDENCE.md#il18bp-ifng)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17-skin-subsets"></a>
+### How did IL-17A affect CXCL1 RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17A exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [KSC · CXCL1 RNA after IL-17A](EVIDENCE.md#il17-skin-ksc)
+
+CXCL1 RNA was higher with IL-17A than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SEM. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Keratinocyte stem cells (KSC)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 2a, CXCL1 panel, KSC versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17A · skin RNA · CXCL1](index.html#network/mol.il17~mol.cxcl1) · IL-17A was associated with higher CXCL1 RNA in keratinocyte stem cells than in matched control cultures. The study measured transcripts. [il17-skin-ksc](EVIDENCE.md#il17-skin-ksc)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="il17af-skin-subsets"></a>
+### How did IL-17A/F affect CXCL8 RNA in human skin cells?
+
+[Open on the network](index.html#network/experiment/il17af-skin-subsets) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IL-17A/F exposure
+
+**Reference** · Control cells in the same keratinocyte subset
+
+[Palazzo 2025](SOURCES.md#40243580) · [PMID 40243580](https://pubmed.ncbi.nlm.nih.gov/40243580/) · [DOI](https://doi.org/10.3390/ijms26072989) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/)
+
+> Catalog note · Figures 2a and 6 compare IL-17 preparations with their respective controls. The study used healthy surgical skin samples. Triplicate assays do not identify a donor count. Figure 6b labels the gene CXCL8, also called IL-8, despite a spelling error in its caption.
+
+**Higher** · [ETA · CXCL8 RNA after IL-17A/F](EVIDENCE.md#il17af-skin-eta)
+
+CXCL8 RNA was higher with IL-17A/F than in the corresponding control. The authors normalized RNA to ACTB. The bars show means with SEM. The paper gives no interval for this contrast. Direction follows the figure and text.
+
+- Normal human epidermal keratinocytes isolated from healthy surgical skin samples · Early transit-amplifying keratinocytes (ETA)
+- The authors report triplicate experiments and repeated RNA measurements per sample. A donor count for this panel is unclear. · Post-exposure RNA assessment. The panel does not specify a single sampling time.
+- This measurement concerns RNA within one skin-cell subset. It cannot establish protein release or identify a response in mixed blood.
+- Article results and figures · Figure 2a, CXCL8 panel, ETA versus control, and the corresponding Results text.
+
+- **Input varied** · [IL-17A/F · skin RNA · CXCL8](index.html#network/mol.il17af~mol.cxcl8) · IL-17A/F was associated with higher CXCL8 RNA in early transit-amplifying keratinocytes than in matched control cultures. The study measured transcripts. [il17af-skin-eta](EVIDENCE.md#il17af-skin-eta)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il2"></a>
+### How did blood-cell RNA change after IL-2?
+
+[Open on the network](index.html#network/experiment/hcd-il2) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-2
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il2)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 9 (IL-2).
+
+**Higher** · [Higher IL32 RNA in CD8 T cells](EVIDENCE.md#hcd-rna-373)
+
+IL32 log₂ fold change +1.041 versus PBS. Adjusted P = 2.79e-07. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD8 T cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD8 T cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 373.
+
+- **Input varied** · [IL-2 · RNA test · NK · CD56 high](index.html#network/mol.il2~cell.nk-hi) · The RNA response in CD56-high NK cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il2](EVIDENCE.md#hcd-breadth-il2)
+- **Input varied** · [IL-2 · RNA rises · IL-32](index.html#network/mol.il2~mol.il32) · RNA in CD8 T cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-373](EVIDENCE.md#hcd-rna-373)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il35"></a>
+### Which blood populations met the strong RNA criterion after IL-35?
+
+[Open on the network](index.html#network/experiment/hcd-il35) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-35
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-35 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il35)
+
+1 of 12 populations met the strong-response criterion. These were CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 29 (IL-35).
+
+- **Input varied** · [IL-35 · RNA test · CD16 monocyte](index.html#network/mol.il35~cell.mono16) · The RNA response in CD16 monocytes met the study criterion. Table 3 magnitude 0.221297. The map shows one population. The grid covers all twelve. [hcd-breadth-il35](EVIDENCE.md#hcd-breadth-il35)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il10"></a>
+### How did blood-cell RNA change after IL-10?
+
+[Open on the network](index.html#network/experiment/hcd-il10) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-10
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-10 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il10)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 30 (IL-10).
+
+**Higher** · [Higher FGF9 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1579)
+
+FGF9 log₂ fold change +2.008 versus PBS. Adjusted P = 0.00093. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1579.
+
+- **Input varied** · [IL-10 · RNA test · Regulatory T cell](index.html#network/mol.il10~cell.treg) · The RNA response in regulatory T cells met the study criterion. Table 3 magnitude 0.685657. The map shows one population. The grid covers all twelve. [hcd-breadth-il10](EVIDENCE.md#hcd-breadth-il10)
+- **Input varied** · [IL-10 · RNA rises · FGF9](index.html#network/mol.il10~mol.fgf9) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1579](EVIDENCE.md#hcd-rna-1579)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il22"></a>
+### Which blood populations met the strong RNA criterion after IL-22?
+
+[Open on the network](index.html#network/experiment/hcd-il22) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-22
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-22 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il22)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 33 (IL-22).
+
+- **Input varied** · [IL-22 · RNA test · Regulatory T cell](index.html#network/mol.il22~cell.treg) · The RNA response in regulatory T cells fell below the study criterion. Table 3 magnitude 0.0717124. The map shows one population. The grid covers all twelve. [hcd-breadth-il22](EVIDENCE.md#hcd-breadth-il22)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il17"></a>
+### Which blood populations met the strong RNA criterion after IL-17A?
+
+[Open on the network](index.html#network/experiment/hcd-il17) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-17A
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-17A · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il17)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 36 (IL-17A).
+
+- **Input varied** · [IL-17A · RNA test · Regulatory T cell](index.html#network/mol.il17~cell.treg) · The RNA response in regulatory T cells fell below the study criterion. Table 3 magnitude 0.144742. The map shows one population. The grid covers all twelve. [hcd-breadth-il17](EVIDENCE.md#hcd-breadth-il17)
+
+[Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-gitrl"></a>
+### Which blood populations met the strong RNA criterion after GITRL?
+
+[Open on the network](index.html#network/experiment/hcd-gitrl) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added GITRL
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [GITRL · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-gitrl)
+
+2 of 12 populations met the strong-response criterion. These were CD16 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 66 (GITRL).
+
+- **Input varied** · [GITRL · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.gitrl~cell.hspc) · The RNA response in stem and progenitor cells met the study criterion. Table 3 magnitude 0.28502. The map shows one population. The grid covers all twelve. [hcd-breadth-gitrl](EVIDENCE.md#hcd-breadth-gitrl)
 
 [Back to Regulation and tolerance](#f11) · [All experiments](EXPERIMENTS.md)
 
@@ -10988,6 +14430,291 @@ Related questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution) 
 
 [Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
 
+<a id="fgf-lung"></a>
+### Did chamber crossing and total distance give the same answer in donor lung fibroblasts?
+
+[Open on the network](index.html#network/experiment/fgf-lung) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · FGF1 together with heparin
+
+**Reference** · untreated cultures
+
+[MacKenzie 2015](SOURCES.md#26138239) · [PMID 26138239](https://pubmed.ncbi.nlm.nih.gov/26138239/) · [DOI](https://doi.org/10.1186/s12931-015-0242-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495640/)
+
+> Catalog note · The comparison varies FGF1 together with heparin. Two distinct migration measures are reported. This record uses donor cells from lungs without idiopathic pulmonary fibrosis.
+
+**Higher** · [Number of fibroblasts crossing the membrane](EVIDENCE.md#fgf1-chamber)
+
+More donor fibroblasts crossed the membrane with FGF1 and heparin. Figure 7 describes triplicates. An interval over independent donors was unavailable.
+
+- Human primary lung fibroblasts from nonfibrotic donor lung tissue · Fibroblast cultures without idiopathic pulmonary fibrosis
+- Figure 7 describes triplicate experiments. The legend does not specify the number of distinct donors for these comparisons. · 16 hours
+- The two measures concern different features of cell movement. The combination cannot quantify the contribution of FGF1 in isolation.
+- Article results and figures · Figure 7b, nonfibrotic donor cultures.
+
+**No clear difference** · [Total distance traveled by tracked donor fibroblasts](EVIDENCE.md#fgf1-distance)
+
+The authors found no clear difference in total distance traveled in the donor cultures. Figure 7 describes triplicates. An interval over independent donors was unavailable.
+
+- Human primary lung fibroblasts from nonfibrotic donor lung tissue · Fibroblast cultures without idiopathic pulmonary fibrosis
+- Figure 7 describes triplicate experiments. The legend does not specify the number of distinct donors for these comparisons. · 18 hours
+- The two measures concern different features of cell movement. The combination cannot quantify the contribution of FGF1 in isolation.
+- Article results and figures · Figure 7d, nonfibrotic donor cultures.
+
+- **Input varied** · [FGF1 · movement · Fibroblast](index.html#network/mol.fgf1~cell.fibroblast) · With FGF1 and heparin, more donor lung fibroblasts crossed a membrane. Their total distance in a tracking assay showed no clear difference. The comparison varied both ingredients. [fgf1-chamber](EVIDENCE.md#fgf1-chamber) · [fgf1-distance](EVIDENCE.md#fgf1-distance)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="kgf-trial"></a>
+### Did palifermin change blood CD4 counts after 12 weeks?
+
+[Open on the network](index.html#network/experiment/kgf-trial) · People · Controlled · Randomized groups
+
+**Condition** · Three separate groups assigned palifermin, a recombinant form of FGF7
+
+**Reference** · placebo alongside ongoing antiretroviral treatment
+
+[Jacobson 2014](SOURCES.md#24815851) · [PMID 24815851](https://pubmed.ncbi.nlm.nih.gov/24815851/) · [DOI](https://doi.org/10.1097/QAI.0000000000000195) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4216663/)
+
+> Catalog note · ACTG A5212 tests palifermin, a recombinant form of keratinocyte growth factor (FGF7). This is a count endpoint in treated adults. The trial registration describes the same participants.
+
+**No clear difference** · [Change in CD4 T cells per cubic millimeter of blood](EVIDENCE.md#kgf-cd4)
+
+Median change was +15 with placebo and +11, +12 and +8 across the three palifermin groups in ascending order. No comparison showed a clear difference. Interquartile ranges were −16 to 23 for placebo and 2 to 32, −2 to 25 and −13 to 35 for palifermin. The reported P values were 0.20, 0.31 and 0.37.
+
+- Adults with suppressed HIV on treatment and persistent CD4 counts below 200 cells per cubic millimeter · Peripheral blood CD4 T cells
+- 99 randomized at 22 sites. The placebo group had 25 participants and the three palifermin groups had 25, 25 and 24. The report says no participants were excluded from analysis. · Change from baseline to week 12
+- The trial tested a particular drug and population. Counts cannot by themselves establish thymic output, immune function or infection outcomes.
+- Article results and figures · Results, week 12 absolute CD4 count change, and Figure 1.
+
+- **Input varied** · [FGF7 · CD4 count · CD4 T cell](index.html#network/mol.fgf7~cell.cd4) · In ACTG A5212, a recombinant form of FGF7 called palifermin showed no clear difference from placebo in CD4 count change at 12 weeks. The trial involved 99 people. [kgf-cd4](EVIDENCE.md#kgf-cd4)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il11"></a>
+### Which blood populations met the strong RNA criterion after IL-11?
+
+[Open on the network](index.html#network/experiment/hcd-il11) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-11
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-11 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il11)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 21 (IL-11).
+
+- **Input varied** · [IL-11 · RNA test · MAIT cell](index.html#network/mol.il11~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.0844551. The map shows one population. The grid covers all twelve. [hcd-breadth-il11](EVIDENCE.md#hcd-breadth-il11)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-tweak"></a>
+### Which blood populations met the strong RNA criterion after TWEAK?
+
+[Open on the network](index.html#network/experiment/hcd-tweak) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TWEAK
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [TWEAK · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tweak)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 61 (TWEAK).
+
+- **Input varied** · [TWEAK · RNA test · Conventional DC](index.html#network/mol.tweak~cell.cdc) · The RNA response in conventional dendritic cells fell below the study criterion. Table 3 magnitude 0.0548736. The map shows one population. The grid covers all twelve. [hcd-breadth-tweak](EVIDENCE.md#hcd-breadth-tweak)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-egf"></a>
+### Which blood populations met the strong RNA criterion after EGF?
+
+[Open on the network](index.html#network/experiment/hcd-egf) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added EGF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [EGF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-egf)
+
+3 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 74 (EGF).
+
+- **Input varied** · [EGF · RNA test · CD8 T cell](index.html#network/mol.egf~cell.cd8) · The RNA response in CD8 T cells met the study criterion. Table 3 magnitude 0.18936. The map shows one population. The grid covers all twelve. [hcd-breadth-egf](EVIDENCE.md#hcd-breadth-egf)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-fgf2"></a>
+### Which blood populations met the strong RNA criterion after FGF2?
+
+[Open on the network](index.html#network/experiment/hcd-fgf2) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added FGF2
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [FGF2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-fgf2)
+
+7 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, MAIT cells, CD56-low NK cells, CD14 monocytes and stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 76 (FGF2).
+
+- **Input varied** · [FGF2 · RNA test · MAIT cell](index.html#network/mol.fgf2~cell.mait) · The RNA response in MAIT cells met the study criterion. Table 3 magnitude 0.163142. The map shows one population. The grid covers all twelve. [hcd-breadth-fgf2](EVIDENCE.md#hcd-breadth-fgf2)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-hgf"></a>
+### Which blood populations met the strong RNA criterion after HGF?
+
+[Open on the network](index.html#network/experiment/hcd-hgf) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added HGF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [HGF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-hgf)
+
+1 of 12 populations met the strong-response criterion. These were stem and progenitor cells. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 77 (HGF).
+
+- **Input varied** · [HGF · RNA test · Blood stem cells &amp; progenitors](index.html#network/mol.hgf~cell.hspc) · The RNA response in stem and progenitor cells met the study criterion. Table 3 magnitude 0.268998. The map shows one population. The grid covers all twelve. [hcd-breadth-hgf](EVIDENCE.md#hcd-breadth-hgf)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-tgfb1"></a>
+### Which blood populations met the strong RNA criterion after TGF-β1?
+
+[Open on the network](index.html#network/experiment/hcd-tgfb1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TGF-β1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [TGF-β1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tgfb1)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 81 (TGF-β1).
+
+- **Input varied** · [TGF-β1 · RNA test · Regulatory T cell](index.html#network/mol.tgfb1~cell.treg) · The RNA response in regulatory T cells fell below the study criterion. Table 3 magnitude 0.0928263. The map shows one population. The grid covers all twelve. [hcd-breadth-tgfb1](EVIDENCE.md#hcd-breadth-tgfb1)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-nog"></a>
+### Which blood populations met the strong RNA criterion after Noggin?
+
+[Open on the network](index.html#network/experiment/hcd-nog) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added Noggin
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [Noggin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-nog)
+
+8 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, CD56-low NK cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 87 (Noggin).
+
+- **Input varied** · [Noggin · RNA test · CD8 T cell](index.html#network/mol.nog~cell.cd8) · The RNA response in CD8 T cells met the study criterion. Table 3 magnitude 0.259008. The map shows one population. The grid covers all twelve. [hcd-breadth-nog](EVIDENCE.md#hcd-breadth-nog)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-dcn"></a>
+### Which blood populations met the strong RNA criterion after Decorin?
+
+[Open on the network](index.html#network/experiment/hcd-dcn) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added Decorin
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [Decorin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-dcn)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 88 (Decorin).
+
+- **Input varied** · [Decorin · RNA test · Conventional DC](index.html#network/mol.dcn~cell.cdc) · The RNA response in conventional dendritic cells fell below the study criterion. Table 3 magnitude 0.0396076. The map shows one population. The grid covers all twelve. [hcd-breadth-dcn](EVIDENCE.md#hcd-breadth-dcn)
+
+[Back to Repair and recovery](#f12) · [All experiments](EXPERIMENTS.md)
+
 
 <a id="f13"></a>
 ## F13 · Signal exchange
@@ -11409,7 +15136,7 @@ The authors found no induction of CCL11, although eotaxin-3 increased under the 
 [Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
 
 <a id="hcd-il32-myeloid"></a>
-### How did IL-32 beta change myeloid cytokine and chemokine transcripts?
+### How did blood-cell RNA change after IL-32β?
 
 [Open on the network](index.html#network/experiment/hcd-il32-myeloid) · Cell assays · Controlled · Parallel conditions
 
@@ -11419,45 +15146,75 @@ The authors found no induction of CCL11, although eotaxin-3 increased under the 
 
 [Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
 
-> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
 
-> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
 
-**Higher** · [Higher CXCL8 RNA](EVIDENCE.md#hcd-il32-cxcl8)
+**Higher** · [Higher CXCL8 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-cxcl8)
 
-CXCL8 was among the transcripts increased in the myeloid comparison. The authors report a median log₂ fold change of about +5 across the upregulated genes they discuss. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+CXCL8 log₂ fold change +5.133 versus PBS. Adjusted P = 7.6e-07. Table 8 reports no confidence interval.
 
-- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
-- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
-- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
-- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2652.
 
-**Lower** · [Lower CXCL10 RNA](EVIDENCE.md#hcd-il32-cxcl10)
+**Lower** · [Lower CXCL10 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-cxcl10)
 
-CXCL10 was among the transcripts decreased in the myeloid comparison. The authors report a median log₂ fold change of about −3.8 across the downregulated genes they discuss. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+CXCL10 log₂ fold change -4.317 versus PBS. Adjusted P = 2.83e-05. Table 8 reports no confidence interval.
 
-- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
-- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
-- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
-- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2654.
 
-**Higher** · [Higher IL-10 RNA](EVIDENCE.md#hcd-il32-il10)
+**Higher** · [Higher IL10 RNA in CD14 monocytes](EVIDENCE.md#hcd-il32-il10)
 
-IL10 was among the IL-10-family transcripts upregulated in myeloid cells. The response in CD14 monocytes was weaker in donors with the baseline interferon signature. Figure 4g displays contrasts meeting adjusted P &lt; 0.05 and absolute log₂ fold change > 2. This panel gives no confidence interval.
+IL10 log₂ fold change +2.294 versus PBS. Adjusted P = 7.9e-05. Table 8 reports no confidence interval.
 
-- Peripheral blood mononuclear cells from 12 healthy human donors aged 34 to 75 in the screen · Monocytes and conventional dendritic cells in mixed blood-cell culture
-- The screen included 12 donors. Differential expression was evaluated on donor-level aggregates by cell type. Sequenced cells are not independent donor replicates. · 24 hours after cytokine or PBS exposure
-- These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. The text summaries across genes are separate from any individual gene estimate.
-- Article results and figures · Results on cytokine-to-cytokine responses and Figure 4g. Supplementary Figure S22 compares donor groups.
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2626.
+
+**Threshold met** · [IL-32β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il32-beta)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 91 (IL-32β).
+
+**Lower** · [Lower CCL5 RNA in MAIT cells](EVIDENCE.md#hcd-rna-885)
+
+CCL5 log₂ fold change -1.215 versus PBS. Adjusted P = 2.17e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · MAIT cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in MAIT cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 885.
+
+**Lower** · [Lower CXCL11 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2655)
+
+CXCL11 log₂ fold change -4.667 versus PBS. Adjusted P = 7.92e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2655.
 
 - **Input varied** · [IL-32β · RNA rises · CXCL8](index.html#network/mol.il32-beta~mol.cxcl8) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-cxcl8](EVIDENCE.md#hcd-il32-cxcl8)
 - **Input varied** · [IL-32β · RNA falls · CXCL10](index.html#network/mol.il32-beta~mol.cxcl10) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-cxcl10](EVIDENCE.md#hcd-il32-cxcl10)
 - **Input varied** · [IL-32β · RNA rises · IL-10](index.html#network/mol.il32-beta~mol.il10) · These are transcript responses in mixed blood cells. The experiment does not establish direct signaling, secretion or recruitment. [hcd-il32-il10](EVIDENCE.md#hcd-il32-il10)
+- **Input varied** · [IL-32β · RNA test · CD14 monocyte](index.html#network/mol.il32-beta~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-il32-beta](EVIDENCE.md#hcd-breadth-il32-beta)
+- **Input varied** · [IL-32β · RNA falls · CCL5](index.html#network/mol.il32-beta~mol.ccl5) · RNA in MAIT cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-885](EVIDENCE.md#hcd-rna-885)
+- **Input varied** · [IL-32β · RNA falls · CXCL11](index.html#network/mol.il32-beta~mol.cxcl11) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2655](EVIDENCE.md#hcd-rna-2655)
 
 [Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
 
 <a id="hcd-ifnb-program"></a>
-### Which antiviral RNA program responded to IFN beta in dendritic cells?
+### How did blood-cell RNA change after IFN-β?
 
 [Open on the network](index.html#network/experiment/hcd-ifnb-program) · Cell assays · Controlled · Parallel conditions
 
@@ -11467,9 +15224,9 @@ IL10 was among the IL-10-family transcripts upregulated in myeloid cells. The re
 
 [Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
 
-> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
 
-> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
 
 **Higher** · [Activity of the ViralResponse transcriptional program](EVIDENCE.md#hcd-ifnb-dc)
 
@@ -11480,7 +15237,37 @@ IFN beta and IFN omega were the main positive perturbations for the program in c
 - The program summarizes RNA expression. Virus restriction and the contribution of direct receptor signaling were not measured by this comparison.
 - Article results and figures · Figure 5f, Results on cytokine-induced programs and Methods, Inferring cytokine-induced immune programs.
 
+**Threshold met** · [IFN-β · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnb)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 43 (IFN-β).
+
+**Higher** · [Higher CXCL13 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1634)
+
+CXCL13 log₂ fold change +1.793 versus PBS. Adjusted P = 0.00273. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1634.
+
+**Lower** · [Lower VEGFB RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2294)
+
+VEGFB log₂ fold change -1.120 versus PBS. Adjusted P = 1e-06. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2294.
+
 - **Input varied** · [IFN-β · triggers · Type I IFN response](index.html#network/mol.ifnb~fn.respond-to-type-i-interferon) · The measured feature is an RNA-derived program in dendritic cells within mixed cultures. [hcd-ifnb-dc](EVIDENCE.md#hcd-ifnb-dc)
+- **Input varied** · [IFN-β · RNA test · Conventional DC](index.html#network/mol.ifnb~cell.cdc) · The RNA response in conventional dendritic cells met the study criterion. Table 3 magnitude 1. The map shows one population. The grid covers all twelve. [hcd-breadth-ifnb](EVIDENCE.md#hcd-breadth-ifnb)
+- **Input varied** · [IFN-β · RNA rises · CXCL13](index.html#network/mol.ifnb~mol.cxcl13) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1634](EVIDENCE.md#hcd-rna-1634)
+- **Input varied** · [IFN-β · RNA falls · VEGF-B](index.html#network/mol.ifnb~mol.vegfb) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2294](EVIDENCE.md#hcd-rna-2294)
 
 [Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
 
@@ -11495,9 +15282,9 @@ IFN beta and IFN omega were the main positive perturbations for the program in c
 
 [Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
 
-> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study.
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
 
-> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full)
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
 
 **Response detected** · [Pearson correlation across log₂ fold changes of robustly expressed genes](EVIDENCE.md#hcd-il4-il13)
 
@@ -11509,6 +15296,571 @@ r = 0.94. This correlation across genes summarizes similarity. Figure 5a supplie
 - Article results and figures · Figure 5a, Results on cytokine similarity and Supplementary Table 9.
 
 - **Response measured** · [IL-4 · similar RNA · IL-13](index.html#network/mol.il4~mol.il13) · Investigators varied each input separately and compared the resulting RNA profiles. The correlation is symmetric. [hcd-il4-il13](EVIDENCE.md#hcd-il4-il13)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="type-i-stat"></a>
+### Did individual type I interferons change early STAT1 phosphorylation?
+
+[Open on the network](index.html#network/experiment/type-i-stat) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Each interferon preparation separately
+
+**Reference** · unstimulated cells from the same blood sample
+
+[Rigby 2026](SOURCES.md#41896367) · [PMID 41896367](https://pubmed.ncbi.nlm.nih.gov/41896367/) · [DOI](https://doi.org/10.1038/s44319-026-00750-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13172048/)
+
+> Catalog note · Figure 2 reports the full panel in one donor. IFN-α2a and IFN-α2b are two preparations under one gene label. IFN-α13 has no separate condition here.
+
+**Higher** · [Median phosphorylated STAT1 signal in blood mononuclear cells](EVIDENCE.md#type-i-stat1)
+
+All 15 stimulated groups show a higher median signal than the unstimulated group in Figure 2A–B. The cell subsets in panel D differ in intensity. The figure shows one donor. No between-donor interval can be calculated for this panel.
+
+- Human peripheral blood mononuclear cells · Mixed blood cells measured by mass cytometry
+- One donor in one experiment for Figure 2. The 15 stimulated conditions share an unstimulated control. · 15 minutes
+- This is a shared control comparison. The α2a and α2b preparations both map to IFNA2. There is no separate α13 exposure. No relative ranking or equivalence of subtypes follows from the plot.
+- Article results and figures · Figure 2A–B, pSTAT1 row and red points. Figure 2D separates cell types.
+
+- **Input varied** · [IFN-α1 · pSTAT1 · STAT1](index.html#network/mol.ifna1~mol.stat1) · In one donor’s blood cells, IFN-α1 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α2 · pSTAT1 · STAT1](index.html#network/mol.ifna2~mol.stat1) · In one donor’s blood cells, IFN-α2a and IFN-α2b each gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α4 · pSTAT1 · STAT1](index.html#network/mol.ifna4~mol.stat1) · In one donor’s blood cells, IFN-α4 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α5 · pSTAT1 · STAT1](index.html#network/mol.ifna5~mol.stat1) · In one donor’s blood cells, IFN-α5 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α6 · pSTAT1 · STAT1](index.html#network/mol.ifna6~mol.stat1) · In one donor’s blood cells, IFN-α6 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α7 · pSTAT1 · STAT1](index.html#network/mol.ifna7~mol.stat1) · In one donor’s blood cells, IFN-α7 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α8 · pSTAT1 · STAT1](index.html#network/mol.ifna8~mol.stat1) · In one donor’s blood cells, IFN-α8 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α10 · pSTAT1 · STAT1](index.html#network/mol.ifna10~mol.stat1) · In one donor’s blood cells, IFN-α10 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α14 · pSTAT1 · STAT1](index.html#network/mol.ifna14~mol.stat1) · In one donor’s blood cells, IFN-α14 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α16 · pSTAT1 · STAT1](index.html#network/mol.ifna16~mol.stat1) · In one donor’s blood cells, IFN-α16 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α17 · pSTAT1 · STAT1](index.html#network/mol.ifna17~mol.stat1) · In one donor’s blood cells, IFN-α17 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-α21 · pSTAT1 · STAT1](index.html#network/mol.ifna21~mol.stat1) · In one donor’s blood cells, IFN-α21 gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-β · pSTAT1 · STAT1](index.html#network/mol.ifnb~mol.stat1) · In one donor’s blood cells, IFN-β gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+- **Input varied** · [IFN-ω · pSTAT1 · STAT1](index.html#network/mol.ifnw~mol.stat1) · In one donor’s blood cells, IFN-ω gave a higher median phosphorylated STAT1 signal at 15 minutes than the unstimulated control. The panel shares one control across preparations. [type-i-stat1](EVIDENCE.md#type-i-stat1)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="lambda-stat"></a>
+### How long did phosphorylated STAT1 remain detectable after exposure to two type III interferons?
+
+[Open on the network](index.html#network/experiment/lambda-stat) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Conditioned media containing IFN-λ3 or reference IFN-λ4, separately
+
+**Reference** · control conditioned medium from cells expressing EGFP
+
+[Guo 2021](SOURCES.md#34868037) · [PMID 34868037](https://pubmed.ncbi.nlm.nih.gov/34868037/) · [DOI](https://doi.org/10.3389/fimmu.2021.772588) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636442/)
+
+> Catalog note · The HepaRG comparison used conditioned media. It is a human cell line experiment. Protein preparations and repeated blots do not count as independent human donors.
+
+**Response detected** · [STAT1 phosphorylation at tyrosine 701 after IFN-λ3](EVIDENCE.md#ifnl3-stat1)
+
+The authors describe a sustained signal for IFN-λ3 with a peak around 30 to 60 minutes. The paper shows representative blots and supplementary densitometry. No interval for time to peak was reported.
+
+- Human HepaRG hepatic cell line · Whole-cell lysates from a human liver-derived line
+- Two or three replicates from at least two protein batches according to Figure 1. The panel shows representative blots. · Serial measurements from 15 minutes through 24 hours
+- This comparison uses the reference form of IFN-λ4 and IFN-λ3. It concerns signal duration in a cell line. Direct numerical comparison with a blood cytometry assay is inappropriate.
+- Article results and figures · Figure 1A, HepaRG, and first Results section on phosphorylation kinetics.
+
+**Response detected** · [STAT1 phosphorylation at tyrosine 701 after IFN-λ4](EVIDENCE.md#ifnl4-stat1)
+
+The authors describe a transient signal for IFN-λ4 with a peak around 30 to 60 minutes. The paper shows representative blots and supplementary densitometry. No interval for time to peak was reported.
+
+- Human HepaRG hepatic cell line · Whole-cell lysates from a human liver-derived line
+- Two or three replicates from at least two protein batches according to Figure 1. The panel shows representative blots. · Serial measurements from 15 minutes through 24 hours
+- This comparison uses the reference form of IFN-λ4 and IFN-λ3. It concerns signal duration in a cell line. Direct numerical comparison with a blood cytometry assay is inappropriate.
+- Article results and figures · Figure 1A, HepaRG, and first Results section on phosphorylation kinetics.
+
+- **Input varied** · [IFN-λ3 · pSTAT1 · STAT1](index.html#network/mol.ifnl3~mol.stat1) · The authors observed a sustained phosphorylated STAT1 signal with IFN-λ3 in a human hepatic cell line. The comparison used control conditioned medium. [ifnl3-stat1](EVIDENCE.md#ifnl3-stat1)
+- **Input varied** · [IFN-λ4 · pSTAT1 · STAT1](index.html#network/mol.ifnl4~mol.stat1) · The authors observed a transient phosphorylated STAT1 signal with IFN-λ4 in a human hepatic cell line. The comparison used control conditioned medium. [ifnl4-stat1](EVIDENCE.md#ifnl4-stat1)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="meteorin-skin"></a>
+### How did METRNL RNA compare across cytokine exposures in primary skin cells?
+
+[Open on the network](index.html#network/experiment/meteorin-skin) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · IFN-γ
+
+**Reference** · the other tested conditions, including IL-4 and IL-22 separately
+
+[Ushach 2015](SOURCES.md#25486603) · [PMID 25486603](https://pubmed.ncbi.nlm.nih.gov/25486603/) · [DOI](https://doi.org/10.1016/j.clim.2014.11.006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336607/)
+
+> Catalog note · Figure 3C compares RNA in human keratinocytes across exposures. Macrophage studies elsewhere in the article used mouse cells.
+
+**Higher** · [Relative METRNL RNA in human keratinocytes](EVIDENCE.md#meteorin-rna)
+
+The authors describe the highest METRNL expression in the IFN-γ condition. No between-donor estimate or interval was available for this contrast. The direction is descriptive.
+
+- Primary human keratinocytes · Keratinocytes assayed by quantitative PCR
+- The text and Figure 3 legend do not specify the number of independent donors for the comparison. · 24 hours
+- This panel tests expression of METRNL as an output. It does not establish a response to added meteorin-like protein.
+- Author manuscript · Figure 3C, human keratinocytes, and Methods for quantitative PCR.
+
+- **Input varied** · [IFN-γ · RNA test · Meteorin-like](index.html#network/mol.ifng~mol.metrnl) · Primary human keratinocytes had the highest METRNL RNA in the IFN-γ group among the tested conditions. The assay measured RNA after 24 hours. [meteorin-rna](EVIDENCE.md#meteorin-rna)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il13"></a>
+### How did blood-cell RNA change after IL-13?
+
+[Open on the network](index.html#network/experiment/hcd-il13) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-13
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-13 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il13)
+
+4 of 12 populations met the strong-response criterion. These were B cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 16 (IL-13).
+
+**Higher** · [Higher TGFA RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2029)
+
+TGFA log₂ fold change +1.531 versus PBS. Adjusted P = 2.44e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2029.
+
+**Higher** · [Higher CCL18 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2047)
+
+CCL18 log₂ fold change +2.693 versus PBS. Adjusted P = 0.000109. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2047.
+
+**Higher** · [Higher CCL23 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2048)
+
+CCL23 log₂ fold change +4.083 versus PBS. Adjusted P = 3.82e-07. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2048.
+
+**Higher** · [Higher CCL26 RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2050)
+
+CCL26 log₂ fold change +6.247 versus PBS. Adjusted P = 6.32e-09. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2050.
+
+- **Input varied** · [IL-13 · RNA test · Conventional DC](index.html#network/mol.il13~cell.cdc) · The RNA response in conventional dendritic cells met the study criterion. Table 3 magnitude 0.487417. The map shows one population. The grid covers all twelve. [hcd-breadth-il13](EVIDENCE.md#hcd-breadth-il13)
+- **Input varied** · [IL-13 · RNA rises · TGF-α](index.html#network/mol.il13~mol.tgfa) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2029](EVIDENCE.md#hcd-rna-2029)
+- **Input varied** · [IL-13 · RNA rises · CCL18](index.html#network/mol.il13~mol.ccl18) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2047](EVIDENCE.md#hcd-rna-2047)
+- **Input varied** · [IL-13 · RNA rises · CCL23](index.html#network/mol.il13~mol.ccl23) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2048](EVIDENCE.md#hcd-rna-2048)
+- **Input varied** · [IL-13 · RNA rises · CCL26](index.html#network/mol.il13~mol.ccl26) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2050](EVIDENCE.md#hcd-rna-2050)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il5"></a>
+### How did blood-cell RNA change after IL-5?
+
+[Open on the network](index.html#network/experiment/hcd-il5) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-5
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-5 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il5)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 18 (IL-5).
+
+**Lower** · [Lower CCL2 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1543)
+
+CCL2 log₂ fold change -1.242 versus PBS. Adjusted P = 0.000395. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. This single-gene change coexists with a below-threshold overall response.
+- Article results and figures · Supplementary Table 8, row 1543.
+
+- **Input varied** · [IL-5 · RNA test · NK · CD56 high](index.html#network/mol.il5~cell.nk-hi) · The RNA response in CD56-high NK cells fell below the study criterion. Table 3 magnitude 0.0636946. The map shows one population. The grid covers all twelve. [hcd-breadth-il5](EVIDENCE.md#hcd-breadth-il5)
+- **Input varied** · [IL-5 · RNA falls · CCL2](index.html#network/mol.il5~mol.ccl2) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. This single-gene change coexists with a below-threshold overall response. [hcd-rna-1543](EVIDENCE.md#hcd-rna-1543)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il6"></a>
+### How did blood-cell RNA change after IL-6?
+
+[Open on the network](index.html#network/experiment/hcd-il6) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-6
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IL-6 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il6)
+
+1 of 12 populations met the strong-response criterion. These were CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 20 (IL-6).
+
+**Higher** · [Higher EDA RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2125)
+
+EDA log₂ fold change +1.004 versus PBS. Adjusted P = 4.55e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2125.
+
+- **Input varied** · [IL-6 · RNA test · CD14 monocyte](index.html#network/mol.il6~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.25638. The map shows one population. The grid covers all twelve. [hcd-breadth-il6](EVIDENCE.md#hcd-breadth-il6)
+- **Input varied** · [IL-6 · RNA rises · EDA](index.html#network/mol.il6~mol.eda) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2125](EVIDENCE.md#hcd-rna-2125)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-il31"></a>
+### Which blood populations met the strong RNA criterion after IL-31?
+
+[Open on the network](index.html#network/experiment/hcd-il31) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IL-31
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IL-31 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-il31)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 22 (IL-31).
+
+- **Input varied** · [IL-31 · RNA test · NK · CD56 high](index.html#network/mol.il31~cell.nk-hi) · The RNA response in CD56-high NK cells fell below the study criterion. Table 3 magnitude 0.116651. The map shows one population. The grid covers all twelve. [hcd-breadth-il31](EVIDENCE.md#hcd-breadth-il31)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifna1"></a>
+### How did blood-cell RNA change after IFN-α1?
+
+[Open on the network](index.html#network/experiment/hcd-ifna1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-α1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-α1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifna1)
+
+10 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 42 (IFN-α1).
+
+**Lower** · [Lower CXCL16 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1602)
+
+CXCL16 log₂ fold change -1.156 versus PBS. Adjusted P = 4.6e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1602.
+
+**Lower** · [Lower CCL22 RNA in conventional dendritic cells](EVIDENCE.md#hcd-rna-1603)
+
+CCL22 log₂ fold change -1.152 versus PBS. Adjusted P = 0.000261. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · conventional dendritic cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1603.
+
+- **Input varied** · [IFN-α1 · RNA test · NK · CD56 low](index.html#network/mol.ifna1~cell.nk-low) · The RNA response in CD56-low NK cells met the study criterion. Table 3 magnitude 0.314509. The map shows one population. The grid covers all twelve. [hcd-breadth-ifna1](EVIDENCE.md#hcd-breadth-ifna1)
+- **Input varied** · [IFN-α1 · RNA falls · CXCL16](index.html#network/mol.ifna1~mol.cxcl16) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1602](EVIDENCE.md#hcd-rna-1602)
+- **Input varied** · [IFN-α1 · RNA falls · CCL22](index.html#network/mol.ifna1~mol.ccl22) · RNA in conventional dendritic cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1603](EVIDENCE.md#hcd-rna-1603)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifne"></a>
+### Which blood populations met the strong RNA criterion after IFN-ε?
+
+[Open on the network](index.html#network/experiment/hcd-ifne) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-ε
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-ε · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifne)
+
+6 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells, MAIT cells, NKT cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 44 (IFN-ε).
+
+- **Input varied** · [IFN-ε · RNA test · MAIT cell](index.html#network/mol.ifne~cell.mait) · The RNA response in MAIT cells met the study criterion. Table 3 magnitude 0.171391. The map shows one population. The grid covers all twelve. [hcd-breadth-ifne](EVIDENCE.md#hcd-breadth-ifne)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifnw"></a>
+### How did blood-cell RNA change after IFN-ω?
+
+[Open on the network](index.html#network/experiment/hcd-ifnw) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-ω
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-ω · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnw)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 45 (IFN-ω).
+
+**Higher** · [Higher CCL3 RNA in CD56-high NK cells](EVIDENCE.md#hcd-rna-1053)
+
+CCL3 log₂ fold change +1.165 versus PBS. Adjusted P = 0.00357. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD56-high NK cells in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD56-high NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 1053.
+
+- **Input varied** · [IFN-ω · RNA test · NK · CD56 high](index.html#network/mol.ifnw~cell.nk-hi) · The RNA response in CD56-high NK cells met the study criterion. Table 3 magnitude 0.721473. The map shows one population. The grid covers all twelve. [hcd-breadth-ifnw](EVIDENCE.md#hcd-breadth-ifnw)
+- **Input varied** · [IFN-ω · RNA rises · CCL3](index.html#network/mol.ifnw~mol.ccl3) · RNA in CD56-high NK cells within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-1053](EVIDENCE.md#hcd-rna-1053)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifng"></a>
+### How did blood-cell RNA change after IFN-γ?
+
+[Open on the network](index.html#network/experiment/hcd-ifng) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-γ
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-γ · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifng)
+
+12 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 46 (IFN-γ).
+
+**Lower** · [Lower CFP RNA in CD14 monocytes](EVIDENCE.md#hcd-rna-2376)
+
+CFP log₂ fold change -1.121 versus PBS. Adjusted P = 2.68e-05. Table 8 reports no confidence interval.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · CD14 monocytes in mixed culture
+- The screen included 12 donors. Counts were aggregated by donor, cell type and condition. The table does not give a donor count for this row. · 24 hours
+- RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity.
+- Article results and figures · Supplementary Table 8, row 2376.
+
+- **Input varied** · [IFN-γ · RNA test · NK · CD56 low](index.html#network/mol.ifng~cell.nk-low) · The RNA response in CD56-low NK cells met the study criterion. Table 3 magnitude 0.698792. The map shows one population. The grid covers all twelve. [hcd-breadth-ifng](EVIDENCE.md#hcd-breadth-ifng)
+- **Input varied** · [IFN-γ · RNA falls · Properdin](index.html#network/mol.ifng~mol.cfp) · RNA in CD14 monocytes within mixed blood cultures. An indirect response is possible. This comparison does not measure protein release or activity. [hcd-rna-2376](EVIDENCE.md#hcd-rna-2376)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifnl1"></a>
+### Which blood populations met the strong RNA criterion after IFN-λ1?
+
+[Open on the network](index.html#network/experiment/hcd-ifnl1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-λ1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-λ1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl1)
+
+4 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 47 (IFN-λ1).
+
+- **Input varied** · [IFN-λ1 · RNA test · CD8 T cell](index.html#network/mol.ifnl1~cell.cd8) · The RNA response in CD8 T cells met the study criterion. Table 3 magnitude 0.154699. The map shows one population. The grid covers all twelve. [hcd-breadth-ifnl1](EVIDENCE.md#hcd-breadth-ifnl1)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifnl2"></a>
+### Which blood populations met the strong RNA criterion after IFN-λ2?
+
+[Open on the network](index.html#network/experiment/hcd-ifnl2) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-λ2
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [IFN-λ2 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl2)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 48 (IFN-λ2).
+
+- **Input varied** · [IFN-λ2 · RNA test · Conventional DC](index.html#network/mol.ifnl2~cell.cdc) · The RNA response in conventional dendritic cells fell below the study criterion. Table 3 magnitude 0.0106501. The map shows one population. The grid covers all twelve. [hcd-breadth-ifnl2](EVIDENCE.md#hcd-breadth-ifnl2)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ifnl3"></a>
+### Which blood populations met the strong RNA criterion after IFN-λ3?
+
+[Open on the network](index.html#network/experiment/hcd-ifnl3) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added IFN-λ3
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [IFN-λ3 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ifnl3)
+
+11 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 49 (IFN-λ3).
+
+- **Input varied** · [IFN-λ3 · RNA test · MAIT cell](index.html#network/mol.ifnl3~cell.mait) · The RNA response in MAIT cells met the study criterion. Table 3 magnitude 0.341838. The map shows one population. The grid covers all twelve. [hcd-breadth-ifnl3](EVIDENCE.md#hcd-breadth-ifnl3)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-tnf"></a>
+### Which blood populations met the strong RNA criterion after TNF?
+
+[Open on the network](index.html#network/experiment/hcd-tnf) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added TNF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [TNF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-tnf)
+
+3 of 12 populations met the strong-response criterion. These were CD4 T cells, NKT cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 52 (TNF).
+
+- **Input varied** · [TNF · RNA test · NKT cell](index.html#network/mol.tnf~cell.nkt) · The RNA response in NKT cells met the study criterion. Table 3 magnitude 0.38683. The map shows one population. The grid covers all twelve. [hcd-breadth-tnf](EVIDENCE.md#hcd-breadth-tnf)
+
+[Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-cxcl8"></a>
+### Which blood populations met the strong RNA criterion after CXCL8?
+
+[Open on the network](index.html#network/experiment/hcd-cxcl8) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added CXCL8
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [CXCL8 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-cxcl8)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 89 (CXCL8).
+
+- **Input varied** · [CXCL8 · RNA test · NKT cell](index.html#network/mol.cxcl8~cell.nkt) · The RNA response in NKT cells fell below the study criterion. Table 3 magnitude 0.295263. The map shows one population. The grid covers all twelve. [hcd-breadth-cxcl8](EVIDENCE.md#hcd-breadth-cxcl8)
 
 [Back to Signal exchange](#f13) · [All experiments](EXPERIMENTS.md)
 
@@ -12158,5 +16510,306 @@ The authors reported fever after the inflammatory stimulus and no fever with sal
 - Abstract · Pelton et al., abstract P4-223, continuation at the top left of p. S539. Human experiment 2 and the fever comparison in Results.
 
 - **Response measured** · [Hypothalamus · coordinates · Fever generation](index.html#network/site.hypothalamus~fn.fever) · A conference abstract reports fever versus saline and describes hypothalamic blood flow in the same human study. It gives no separate placebo contrast for that region, person-level association or evidence that the hypothalamus caused the fever. [pet-fever](EVIDENCE.md#pet-fever)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="gdf-adhesion"></a>
+### Did added GDF-15 affect attachment of human T cells to activated endothelium under flow?
+
+[Open on the network](index.html#network/experiment/gdf-adhesion) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · GDF-15 exposure
+
+**Reference** · no GDF-15 exposure on the same type of activated endothelium
+
+[Haake 2023](SOURCES.md#37474523) · [PMID 37474523](https://pubmed.ncbi.nlm.nih.gov/37474523/) · [DOI](https://doi.org/10.1038/s41467-023-39817-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10359308/)
+
+> Catalog note · Figure 1c describes six T-cell donors. Fields of view within each sample are repeated measurements. The adhesion and transmigration comparisons use different readouts.
+
+**Lower** · [Proportion of T cells adhering under flow](EVIDENCE.md#gdf15-adhesion)
+
+Fewer T cells adhered after GDF-15 exposure than in the comparison with activated endothelium alone. The plot gives field measurements with donor shading. Fields within a donor share the same preparation. No donor-level interval was extracted.
+
+- Stimulated human T cells from blood donors · T cells adhering to human lymphatic endothelial cells under flow
+- Six T-cell donors contributed to the activated-endothelium comparison. Each sample was imaged in ten fields. · After 20 minutes of exposure, recording adhesion under flow
+- The observation concerns attachment under flow. It cannot quantify movement through the endothelial layer or establish an effect on clinical outcomes.
+- Article results and figures · Figure 1c, two groups on stimulated lymphatic endothelial cells.
+
+- **Input varied** · [GDF15 · adhesion · T cell](index.html#network/mol.gdf15~cell.t) · Fewer stimulated T cells adhered to activated lymphatic endothelial cells after GDF-15 exposure in a human flow assay. Attachment and crossing are separate outcomes. [gdf15-adhesion](EVIDENCE.md#gdf15-adhesion)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="fgf-plasma"></a>
+### Did the plasma FGF21 signal differ between the two challenge visits?
+
+[Open on the network](index.html#network/experiment/fgf-plasma) · People · Controlled · Paired samples
+
+**Condition** · The endotoxin challenge visit
+
+**Reference** · the glucose visit in the same people
+
+[Pohlhammer 2022](SOURCES.md#36415151) · [PMID 36415151](https://pubmed.ncbi.nlm.nih.gov/36415151/) · [DOI](https://doi.org/10.1111/jcmm.17614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9753437/)
+
+> Catalog note · Volunteers underwent both visits in a fixed order. The authors report a normalized assay signal on a logarithmic scale. Ratios of those readings are not fold changes in protein concentration.
+
+**Lower** · [180 minutes · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-early)
+
+The mean paired difference, endotoxin visit minus glucose visit, was −0.266. Table 4 gives a pointwise 95% interval of −0.340 to −0.191 and Holm-adjusted P &lt; 0.001. The interval does not adjust for the multiple visits and time points.
+
+- Ten healthy men aged 18 to 40 enrolled in a fixed-order crossover study · Plasma protein assay
+- Ten participants each attended two visits. The repeated time points are not independent groups. · 180 minutes after the start of each visit
+- The investigators measured FGF21 as a response. The study always scheduled the endotoxin visit first. Ratios of normalized log-scale measurements are not ratios of plasma concentrations.
+- Article results and figures · Figure 2 and Table 4, 180 minutes row.
+
+**Lower** · [24 hours · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-day)
+
+The mean paired difference, endotoxin visit minus glucose visit, was −0.249. Table 4 gives a pointwise 95% interval of −0.354 to −0.144 and Holm-adjusted P &lt; 0.001. The interval does not adjust for the multiple visits and time points.
+
+- Ten healthy men aged 18 to 40 enrolled in a fixed-order crossover study · Plasma protein assay
+- Ten participants each attended two visits. The repeated time points are not independent groups. · 24 hours after the start of each visit
+- The investigators measured FGF21 as a response. The study always scheduled the endotoxin visit first. Ratios of normalized log-scale measurements are not ratios of plasma concentrations.
+- Article results and figures · Figure 2 and Table 4, 24 hours row.
+
+**No clear difference** · [48 hours · difference in normalized FGF21 ratios to baseline](EVIDENCE.md#fgf21-late)
+
+The mean paired difference, endotoxin visit minus glucose visit, was −0.203 and did not meet the adjusted criterion. Table 4 gives a pointwise 95% interval of −0.372 to −0.034 and Holm-adjusted P = 0.120. The interval does not adjust for the multiple visits and time points.
+
+- Ten healthy men aged 18 to 40 enrolled in a fixed-order crossover study · Plasma protein assay
+- Ten participants each attended two visits. The repeated time points are not independent groups. · 48 hours after the start of each visit
+- The investigators measured FGF21 as a response. The study always scheduled the endotoxin visit first. Ratios of normalized log-scale measurements are not ratios of plasma concentrations.
+- Article results and figures · Figure 2 and Table 4, 48 hours row.
+
+- **Response measured** · [Blood · plasma signal · FGF21](index.html#network/site.blood~mol.fgf21) · The plasma FGF21 measurement differed between two challenge visits at three and 24 hours. At 48 hours the difference did not meet the adjusted criterion. The participants received no FGF21. [fgf21-early](EVIDENCE.md#fgf21-early) · [fgf21-day](EVIDENCE.md#fgf21-day) · [fgf21-late](EVIDENCE.md#fgf21-late)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="adiponectin-forms"></a>
+### Did two forms of adiponectin give the same pattern of CCL2 release?
+
+[Open on the network](index.html#network/experiment/adiponectin-forms) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · High and low molecular weight adiponectin tested separately
+
+**Reference** · untreated cells
+
+[Song 2009](SOURCES.md#19524870) · [PMID 19524870](https://pubmed.ncbi.nlm.nih.gov/19524870/) · [DOI](https://doi.org/10.1016/j.trsl.2009.04.003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2727280/)
+
+> Catalog note · The comparison uses the PBMC panel. The authors also studied endothelial and mesangial cells and examined urine samples separately.
+
+**Higher** · [CCL2 protein with high molecular weight adiponectin](EVIDENCE.md#adiponectin-high)
+
+The authors report more CCL2 release with high molecular weight adiponectin than with untreated cells. Figure 1 reports P &lt; 0.001 for the increases with the high molecular weight preparation. No interval across donors was extracted.
+
+- Human peripheral blood mononuclear cells · Medium from mixed blood mononuclear cells
+- Representative data from three to five independent experiments performed in triplicate. The triplicates are not additional people. · 16 hours
+- The reference for each preparation was untreated blood cells. The measurements do not directly test a difference between the two preparations.
+- Article results and figures · Figure 1a–b, PBMC panels, CCL2 labeled MCP-1.
+
+**No clear difference** · [CCL2 protein with low molecular weight adiponectin](EVIDENCE.md#adiponectin-low)
+
+The low molecular weight preparation showed no clear increase over untreated cells. Figure 1 describes triplicate measurements. Lack of an increase does not establish equivalence.
+
+- Human peripheral blood mononuclear cells · Medium from mixed blood mononuclear cells
+- Representative data from three to five independent experiments performed in triplicate. The triplicates are not additional people. · 16 hours
+- The reference for each preparation was untreated blood cells. The measurements do not directly test a difference between the two preparations.
+- Article results and figures · Figure 1a–b, PBMC panels, CCL2 labeled MCP-1.
+
+- **Input varied** · [Adiponectin · protein release · CCL2](index.html#network/mol.adipoq~mol.ccl2) · The high molecular weight form of adiponectin increased CCL2 release from human blood cells. The smaller preparation showed no clear increase against its untreated control. [adiponectin-high](EVIDENCE.md#adiponectin-high) · [adiponectin-low](EVIDENCE.md#adiponectin-low)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-lif"></a>
+### Which blood populations met the strong RNA criterion after LIF?
+
+[Open on the network](index.html#network/experiment/hcd-lif) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added LIF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [LIF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lif)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 23 (LIF).
+
+- **Input varied** · [LIF · RNA test · CD8 T cell](index.html#network/mol.lif~cell.cd8) · The RNA response in CD8 T cells fell below the study criterion. Table 3 magnitude 0.072128. The map shows one population. The grid covers all twelve. [hcd-breadth-lif](EVIDENCE.md#hcd-breadth-lif)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-osm"></a>
+### Which blood populations met the strong RNA criterion after OSM?
+
+[Open on the network](index.html#network/experiment/hcd-osm) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added OSM
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [OSM · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-osm)
+
+3 of 12 populations met the strong-response criterion. These were CD4 T cells, CD8 T cells and CD14 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 24 (OSM).
+
+- **Input varied** · [OSM · RNA test · CD14 monocyte](index.html#network/mol.osm~cell.mono14) · The RNA response in CD14 monocytes met the study criterion. Table 3 magnitude 0.130186. The map shows one population. The grid covers all twelve. [hcd-breadth-osm](EVIDENCE.md#hcd-breadth-osm)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-ctf1"></a>
+### Which blood populations met the strong RNA criterion after CT-1?
+
+[Open on the network](index.html#network/experiment/hcd-ctf1) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added CT-1
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [CT-1 · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-ctf1)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 25 (CT-1).
+
+- **Input varied** · [CT-1 · RNA test · CD16 monocyte](index.html#network/mol.ctf1~cell.mono16) · The RNA response in CD16 monocytes fell below the study criterion. Table 3 magnitude 0.0623047. The map shows one population. The grid covers all twelve. [hcd-breadth-ctf1](EVIDENCE.md#hcd-breadth-ctf1)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-gdnf"></a>
+### Which blood populations met the strong RNA criterion after GDNF?
+
+[Open on the network](index.html#network/experiment/hcd-gdnf) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added GDNF
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [GDNF · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-gdnf)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 82 (GDNF).
+
+- **Input varied** · [GDNF · RNA test · NK · CD56 high](index.html#network/mol.gdnf~cell.nk-hi) · The RNA response in CD56-high NK cells fell below the study criterion. Table 3 magnitude 0.0710047. The map shows one population. The grid covers all twelve. [hcd-breadth-gdnf](EVIDENCE.md#hcd-breadth-gdnf)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-pspn"></a>
+### Which blood populations met the strong RNA criterion after PSPN?
+
+[Open on the network](index.html#network/experiment/hcd-pspn) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added PSPN
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [PSPN · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-pspn)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 83 (PSPN).
+
+- **Input varied** · [PSPN · RNA test · NKT cell](index.html#network/mol.pspn~cell.nkt) · The RNA response in NKT cells fell below the study criterion. Table 3 magnitude 0.179008. The map shows one population. The grid covers all twelve. [hcd-breadth-pspn](EVIDENCE.md#hcd-breadth-pspn)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-lep"></a>
+### Which blood populations met the strong RNA criterion after Leptin?
+
+[Open on the network](index.html#network/experiment/hcd-lep) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added Leptin
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Threshold met** · [Leptin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-lep)
+
+11 of 12 populations met the strong-response criterion. These were B cells, CD4 T cells, CD8 T cells, regulatory T cells, MAIT cells, NKT cells, CD56-high NK cells, CD56-low NK cells, conventional dendritic cells, CD14 monocytes and CD16 monocytes. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 85 (Leptin).
+
+- **Input varied** · [Leptin · RNA test · NK · CD56 low](index.html#network/mol.lep~cell.nk-low) · The RNA response in CD56-low NK cells met the study criterion. Table 3 magnitude 0.331254. The map shows one population. The grid covers all twelve. [hcd-breadth-lep](EVIDENCE.md#hcd-breadth-lep)
+
+[Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)
+
+<a id="hcd-retn"></a>
+### Which blood populations met the strong RNA criterion after Resistin?
+
+[Open on the network](index.html#network/experiment/hcd-retn) · Cell assays · Controlled · Parallel conditions
+
+**Condition** · Added Resistin
+
+**Reference** · PBS vehicle
+
+[Oesinghaus 2025](SOURCES.md#41446101) · [PMID 41446101](https://pubmed.ncbi.nlm.nih.gov/41446101/) · [DOI](https://doi.org/10.64898/2025.12.12.693897) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/)
+
+> Catalog note · bioRxiv version 1. The screen profiled 9,697,974 cells across 90 cytokine conditions and controls from 12 donors. Contrasts aggregate RNA counts at the donor and cell type level. Research Square version 1 is another report of the same study. Of 16 annotated populations, twelve have Table 4 calls. Table 3 also lists plasmacytoid dendritic cells. Table 4 marks an NKT response for CD40L that the narrative omits. The study reports a CC BY-NC 4.0 dataset.
+
+> Checked against · [bioRxiv version 1](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1.full) · [Supplementary workbook · Tables 2–4, 6 and 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC12724453.1/media-2.xlsx)
+
+**Below threshold** · [Resistin · breadth of strong RNA responses](EVIDENCE.md#hcd-breadth-retn)
+
+0 of 12 populations met the strong-response criterion. Table 4 gives an empirical classification, without a confidence interval for breadth. The composite magnitude is a separate, unsigned measure.
+
+- Mixed peripheral blood mononuclear cells from 12 healthy donors aged 34–75 · Twelve blood-cell populations in mixed culture
+- 12 populations, each counted once. The same 12-donor screen contributes all profiles. Donor counts for individual comparisons may vary. · 24 hours
+- One 24-hour screen in mixed blood cells. Strong refers to the authors’ RNA criterion. A result below it can include gene changes. Neither category identifies direct signaling, protein release or a clinical effect.
+- Article results and figures · Supplementary Tables 2, 3 and 4, row 86 (Resistin).
+
+- **Input varied** · [Resistin · RNA test · MAIT cell](index.html#network/mol.retn~cell.mait) · The RNA response in MAIT cells fell below the study criterion. Table 3 magnitude 0.0391659. The map shows one population. The grid covers all twelve. [hcd-breadth-retn](EVIDENCE.md#hcd-breadth-retn)
 
 [Back to Systemic responses](#f14) · [All experiments](EXPERIMENTS.md)

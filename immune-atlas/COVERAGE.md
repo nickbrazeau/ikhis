@@ -1,8 +1,8 @@
 # IKHIS · Coverage and open questions
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -14,45 +14,45 @@ The last column counts individual results supported only by an abstract. See the
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract-only observations |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 26 | 26 | 107 | 101 | 12 | 102 | 7 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 79 | 60 | 12 | 74 | 4 |
-| [Sensing and inflammation](ATLAS.md#f03) | 14 | 14 | 98 | 38 | 6 | 66 | 0 |
-| [Cell traffic](ATLAS.md#f04) | 11 | 11 | 85 | 30 | 11 | 66 | 2 |
-| [Presentation](ATLAS.md#f05) | 14 | 14 | 64 | 32 | 10 | 58 | 1 |
-| [Selection](ATLAS.md#f06) | 16 | 16 | 107 | 37 | 21 | 85 | 1 |
-| [Complement and clearance](ATLAS.md#f07) | 22 | 22 | 113 | 74 | 9 | 93 | 7 |
-| [Cellular control](ATLAS.md#f08) | 20 | 20 | 76 | 65 | 5 | 70 | 0 |
-| [Antibody function](ATLAS.md#f09) | 40 | 40 | 150 | 155 | 9 | 142 | 1 |
-| [Memory](ATLAS.md#f10) | 42 | 42 | 183 | 156 | 18 | 147 | 2 |
-| [Regulation and tolerance](ATLAS.md#f11) | 32 | 32 | 141 | 121 | 14 | 133 | 1 |
-| [Repair and recovery](ATLAS.md#f12) | 22 | 22 | 110 | 94 | 13 | 100 | 4 |
-| [Signal exchange](ATLAS.md#f13) | 6 | 6 | 43 | 12 | 5 | 29 | 1 |
-| [Systemic responses](ATLAS.md#f14) | 3 | 3 | 43 | 12 | 0 | 25 | 3 |
+| [Renewal](ATLAS.md#f01) | 26 | 26 | 126 | 101 | 12 | 106 | 7 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 101 | 60 | 12 | 80 | 4 |
+| [Sensing and inflammation](ATLAS.md#f03) | 14 | 14 | 121 | 38 | 6 | 69 | 0 |
+| [Cell traffic](ATLAS.md#f04) | 11 | 11 | 101 | 30 | 11 | 77 | 2 |
+| [Presentation](ATLAS.md#f05) | 14 | 14 | 74 | 32 | 10 | 63 | 1 |
+| [Selection](ATLAS.md#f06) | 16 | 16 | 123 | 37 | 21 | 88 | 1 |
+| [Complement and clearance](ATLAS.md#f07) | 22 | 22 | 121 | 74 | 9 | 95 | 7 |
+| [Cellular control](ATLAS.md#f08) | 20 | 20 | 80 | 65 | 5 | 72 | 0 |
+| [Antibody function](ATLAS.md#f09) | 40 | 40 | 155 | 155 | 9 | 144 | 1 |
+| [Memory](ATLAS.md#f10) | 42 | 42 | 194 | 156 | 18 | 149 | 2 |
+| [Regulation and tolerance](ATLAS.md#f11) | 32 | 32 | 160 | 121 | 14 | 140 | 1 |
+| [Repair and recovery](ATLAS.md#f12) | 22 | 22 | 121 | 94 | 13 | 103 | 4 |
+| [Signal exchange](ATLAS.md#f13) | 6 | 6 | 76 | 12 | 5 | 32 | 1 |
+| [Systemic responses](ATLAS.md#f14) | 3 | 3 | 56 | 12 | 0 | 29 | 3 |
 
 <a id="experiments"></a>
 ## What the experimental comparisons cover
 
-The [guide](EXPERIMENTS.md) follows 535 HOST results. 436 appear only in experiments and 99 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
+The [guide](EXPERIMENTS.md) follows 745 HOST results. 646 appear only in experiments and 99 also appear in questions. Each comparison has one family. An article, registry result or marked link can appear in several families.
 
 Controlled includes paired and parallel controls as well as assigned groups. Unclear counts comparisons with at least one null or inconclusive result. These columns can overlap. Marked links have a varied input or measured response in that selection. A related measurement alone earns no marker.
 
 | Family | Comparisons | Controlled | Unclear | HOST results | Source records | Marked links |
 |---|---:|---:|---:|---:|---:|---:|
-| [Renewal](EXPERIMENTS.md#f01) | 31 | 21 | 9 | 40 | 25 | 28 |
-| [Interfaces](EXPERIMENTS.md#f02) | 23 | 16 | 10 | 33 | 19 | 19 |
-| [Sensing and inflammation](EXPERIMENTS.md#f03) | 30 | 25 | 9 | 45 | 22 | 36 |
-| [Cell traffic](EXPERIMENTS.md#f04) | 33 | 23 | 9 | 47 | 25 | 24 |
-| [Presentation](EXPERIMENTS.md#f05) | 21 | 18 | 1 | 25 | 18 | 27 |
-| [Selection](EXPERIMENTS.md#f06) | 41 | 24 | 6 | 55 | 24 | 41 |
-| [Complement and clearance](EXPERIMENTS.md#f07) | 33 | 26 | 3 | 44 | 28 | 38 |
-| [Cellular control](EXPERIMENTS.md#f08) | 16 | 13 | 4 | 23 | 12 | 20 |
-| [Antibody function](EXPERIMENTS.md#f09) | 23 | 18 | 3 | 39 | 21 | 27 |
-| [Memory](EXPERIMENTS.md#f10) | 35 | 23 | 8 | 47 | 25 | 27 |
-| [Regulation and tolerance](EXPERIMENTS.md#f11) | 26 | 23 | 5 | 33 | 23 | 30 |
-| [Repair and recovery](EXPERIMENTS.md#f12) | 32 | 27 | 8 | 51 | 25 | 30 |
-| [Signal exchange](EXPERIMENTS.md#f13) | 17 | 14 | 1 | 23 | 13 | 20 |
-| [Systemic responses](EXPERIMENTS.md#f14) | 20 | 16 | 5 | 30 | 19 | 20 |
-| All distinct | 381 | 287 | 81 | 535 | 286 | 362 |
+| [Renewal](EXPERIMENTS.md#f01) | 42 | 32 | 11 | 59 | 29 | 44 |
+| [Interfaces](EXPERIMENTS.md#f02) | 44 | 37 | 12 | 55 | 25 | 41 |
+| [Sensing and inflammation](EXPERIMENTS.md#f03) | 43 | 38 | 9 | 68 | 25 | 57 |
+| [Cell traffic](EXPERIMENTS.md#f04) | 46 | 36 | 9 | 63 | 36 | 44 |
+| [Presentation](EXPERIMENTS.md#f05) | 29 | 26 | 3 | 35 | 23 | 39 |
+| [Selection](EXPERIMENTS.md#f06) | 52 | 34 | 8 | 71 | 27 | 57 |
+| [Complement and clearance](EXPERIMENTS.md#f07) | 39 | 31 | 4 | 52 | 30 | 45 |
+| [Cellular control](EXPERIMENTS.md#f08) | 20 | 16 | 4 | 27 | 14 | 24 |
+| [Antibody function](EXPERIMENTS.md#f09) | 27 | 22 | 4 | 44 | 23 | 32 |
+| [Memory](EXPERIMENTS.md#f10) | 41 | 29 | 8 | 58 | 27 | 38 |
+| [Regulation and tolerance](EXPERIMENTS.md#f11) | 40 | 37 | 9 | 52 | 30 | 48 |
+| [Repair and recovery](EXPERIMENTS.md#f12) | 42 | 37 | 10 | 62 | 28 | 40 |
+| [Signal exchange](EXPERIMENTS.md#f13) | 33 | 30 | 1 | 56 | 16 | 66 |
+| [Systemic responses](EXPERIMENTS.md#f14) | 30 | 26 | 7 | 43 | 23 | 30 |
+| All distinct | 528 | 431 | 99 | 745 | 327 | 580 |
 
 The [experimental review](EXPERIMENTAL_REVIEW.md) follows the action and restraint arrows from the earlier edition and [lists those lacking a controlled input or response](EXPERIMENTAL_REVIEW.md#other).
 
@@ -86,7 +86,7 @@ Each row counts incoming and outgoing links once, in column order. **Varied** an
 | [F03](index.html#network/region/F03) | First and later responses | [Inflammation](index.html#network/fn.trigger-inflammation) | 2 | 8 | 0 | 1 | 0 |
 | [F03](index.html#network/region/F03) | First and later responses | [Repeat response](index.html#network/fn.distinguish-repeated) | 0 | 1 | 0 | 1 | 1 |
 | [F04](index.html#network/region/F04) | Circulation and entry | [Circulation](index.html#network/fn.circulate) | 0 | 3 | 0 | 0 | 1 |
-| [F04](index.html#network/region/F04) | Circulation and entry | [Chemokine response](index.html#network/fn.respond-chemokine) | 1 | 1 | 0 | 0 | 1 |
+| [F04](index.html#network/region/F04) | Circulation and entry | [Chemokine response](index.html#network/fn.respond-chemokine) | 6 | 1 | 0 | 0 | 1 |
 | [F04](index.html#network/region/F04) | Circulation and entry | [Recruitment](index.html#network/fn.recruit-cells-into-tissue) | 4 | 5 | 0 | 1 | 0 |
 | [F04](index.html#network/region/F04) | Residence and contact | [Local retention](index.html#network/fn.retain-and-organize-cells-at-a-site) | 0 | 1 | 0 | 1 | 1 |
 | [F04](index.html#network/region/F04) | Residence and contact | [Cell contact](index.html#network/fn.organize-contact) | 1 | 1 | 0 | 0 | 4 |
@@ -283,21 +283,21 @@ Count each source once per family. A report can describe several participant gro
 
 | Family | Reports | Prenatal tissue | Pregnancy or postpartum | Infants and toddlers | Children and adolescents | Adults | Older adults | Group missing | Location missing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](TISSUES.md#f01) | 102 | 2 | 0 | 22 | 35 | 59 | 17 | 27 | 42 |
-| [Interfaces](TISSUES.md#f02) | 74 | 0 | 0 | 5 | 24 | 45 | 10 | 16 | 23 |
-| [Sensing and inflammation](TISSUES.md#f03) | 66 | 0 | 0 | 6 | 13 | 43 | 16 | 16 | 23 |
-| [Cell traffic](TISSUES.md#f04) | 66 | 0 | 0 | 5 | 11 | 27 | 9 | 30 | 42 |
-| [Presentation](TISSUES.md#f05) | 58 | 0 | 0 | 6 | 4 | 30 | 13 | 23 | 30 |
-| [Selection](TISSUES.md#f06) | 85 | 0 | 0 | 13 | 20 | 54 | 17 | 17 | 35 |
-| [Complement and clearance](TISSUES.md#f07) | 93 | 0 | 4 | 21 | 25 | 46 | 26 | 28 | 39 |
-| [Cellular control](TISSUES.md#f08) | 70 | 0 | 2 | 3 | 18 | 42 | 26 | 18 | 21 |
-| [Antibody function](TISSUES.md#f09) | 142 | 0 | 11 | 27 | 26 | 91 | 27 | 23 | 30 |
-| [Memory](TISSUES.md#f10) | 147 | 0 | 5 | 26 | 31 | 83 | 37 | 27 | 35 |
-| [Regulation and tolerance](TISSUES.md#f11) | 133 | 1 | 0 | 13 | 44 | 86 | 28 | 28 | 37 |
-| [Repair and recovery](TISSUES.md#f12) | 100 | 0 | 2 | 20 | 27 | 64 | 17 | 15 | 25 |
-| [Signal exchange](TISSUES.md#f13) | 29 | 0 | 0 | 2 | 3 | 19 | 6 | 8 | 16 |
-| [Systemic responses](TISSUES.md#f14) | 25 | 0 | 0 | 4 | 6 | 10 | 2 | 9 | 12 |
-| All distinct reports | 1098 | 2 | 23 | 161 | 270 | 639 | 227 | 267 | 374 |
+| [Renewal](TISSUES.md#f01) | 106 | 2 | 0 | 22 | 35 | 60 | 17 | 30 | 45 |
+| [Interfaces](TISSUES.md#f02) | 80 | 0 | 0 | 5 | 24 | 47 | 10 | 20 | 29 |
+| [Sensing and inflammation](TISSUES.md#f03) | 69 | 0 | 0 | 6 | 13 | 44 | 16 | 18 | 25 |
+| [Cell traffic](TISSUES.md#f04) | 77 | 0 | 0 | 5 | 11 | 28 | 9 | 40 | 52 |
+| [Presentation](TISSUES.md#f05) | 63 | 0 | 0 | 6 | 4 | 31 | 13 | 27 | 35 |
+| [Selection](TISSUES.md#f06) | 88 | 0 | 0 | 13 | 20 | 55 | 17 | 19 | 38 |
+| [Complement and clearance](TISSUES.md#f07) | 95 | 0 | 4 | 21 | 25 | 47 | 26 | 29 | 41 |
+| [Cellular control](TISSUES.md#f08) | 72 | 0 | 2 | 3 | 18 | 43 | 26 | 19 | 23 |
+| [Antibody function](TISSUES.md#f09) | 144 | 0 | 11 | 27 | 26 | 92 | 27 | 24 | 32 |
+| [Memory](TISSUES.md#f10) | 149 | 0 | 5 | 26 | 31 | 84 | 37 | 28 | 37 |
+| [Regulation and tolerance](TISSUES.md#f11) | 140 | 1 | 0 | 13 | 44 | 88 | 28 | 33 | 42 |
+| [Repair and recovery](TISSUES.md#f12) | 103 | 0 | 2 | 20 | 27 | 66 | 17 | 16 | 27 |
+| [Signal exchange](TISSUES.md#f13) | 32 | 0 | 0 | 2 | 3 | 19 | 6 | 11 | 19 |
+| [Systemic responses](TISSUES.md#f14) | 29 | 0 | 0 | 4 | 6 | 12 | 2 | 11 | 15 |
+| All distinct reports | 1139 | 2 | 23 | 161 | 270 | 643 | 227 | 304 | 408 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -407,26 +407,55 @@ The main clinical or experimental setting.
 | Cytotoxic T-cell function in familial hemophagocytic lymphohistiocytosis (FHL) | 2 | 0 | 0 |
 | Did B-cell cultures produce IgE with each helper population? | 1 | 0 | 0 |
 | Did BAFF alone improve short-term survival of early transitional B cells? | 1 | 0 | 0 |
+| Did C4A and C4B differ in binding to model immune complexes as purified proteins? | 1 | 0 | 0 |
+| Did C4A and C4B differ in binding to model immune complexes in human serum? | 1 | 0 | 0 |
 | Did C5 blockade reduce terminal complement deposits on kidney endothelial cells? | 1 | 0 | 0 |
+| Did CCL16 change the amount of CCL2 released by human monocytes? | 1 | 0 | 0 |
 | Did CTLA-4 blockade increase division with a defined second signal? | 1 | 0 | 0 |
+| Did CX3CL1 affect the fraction of apoptotic monocytes in culture? | 1 | 0 | 0 |
+| Did CXCL17 consistently change the directionality of neutrophil movement? | 1 | 0 | 0 |
 | Did E-selectin blockade always limit passage across endothelium? | 1 | 0 | 0 |
+| Did IFN-κ change both interferon-responsive and skin differentiation transcripts? | 2 | 0 | 0 |
+| Did IL-18 binding protein alter IFN-γ output in the presence of two cytokines? | 1 | 0 | 0 |
+| Did IL-19 change the thickness of reconstructed human epidermis? | 1 | 0 | 0 |
 | Did IL-2 change a signal inside human natural killer cells? | 1 | 0 | 0 |
+| Did IL-20 change the thickness of reconstructed human epidermis? | 1 | 0 | 0 |
+| Did IL-22 change the thickness of reconstructed human epidermis? | 1 | 0 | 0 |
+| Did IL-24 change the thickness of reconstructed human epidermis? | 1 | 0 | 0 |
+| Did IL-36 alpha change IL6 RNA in human monocytes? | 1 | 0 | 0 |
+| Did IL-36 beta change IL6 RNA in human monocytes? | 1 | 0 | 0 |
+| Did IL-36 gamma alone elicit CCL20 release from human skin cells? | 1 | 0 | 0 |
+| Did IL-36 gamma change IL6 RNA in human monocytes? | 1 | 0 | 0 |
+| Did IL-36 receptor antagonist alone elicit CCL20 release from human skin cells? | 1 | 0 | 0 |
+| Did IL-38 change the early CXCL8 RNA response to IL-36 gamma? | 1 | 0 | 0 |
+| Did IL-38 variants reduce CXCL8 release during IL-36 gamma stimulation? | 1 | 0 | 0 |
 | Did IL-6 inhibition change blood ferritin or hepcidin more than placebo? | 2 | 0 | 0 |
 | Did IL-6 receptor blockade change hepcidin RNA in human liver cells? | 1 | 0 | 0 |
+| Did IL-9 give the same early signal for STAT3 and STAT6? | 2 | 0 | 0 |
+| Did MIF and MIF-2 alter attachment of a monocytic cell line under flow? | 2 | 0 | 0 |
 | Did a local inflammatory signal increase prostaglandin release? | 1 | 0 | 0 |
+| Did a proposed IL-39 preparation change BAFF RNA in human neutrophils? | 1 | 0 | 0 |
 | Did a vaccine change circulating IL-6 compared with placebo? | 1 | 0 | 0 |
+| Did activated human B cells move toward CCL27? | 1 | 0 | 0 |
+| Did activated human B cells move toward CCL28? | 1 | 0 | 0 |
+| Did added GDF-15 affect attachment of human T cells to activated endothelium under flow? | 1 | 0 | 0 |
+| Did added IL-37 affect IL6 and IL10 RNA equally in blood cells from people with lupus? | 2 | 0 | 0 |
 | Did adding Langerhans cells change how many skin T cells divided? | 1 | 0 | 0 |
 | Did adding regulatory T cells restrain self-reactive cells? | 1 | 0 | 0 |
 | Did all eotaxins rise together in airway cells? | 1 | 0 | 0 |
 | Did alpha-1 antitrypsin change uptake of dying cells by human lung macrophages? | 2 | 0 | 0 |
 | Did binding of antibody mark red cells for uptake? | 1 | 0 | 0 |
+| Did blocking CXCL6 affect movement toward human tumor culture medium? | 1 | 0 | 0 |
 | Did blood T-cell recovery track the thymic measurements? | 3 | 0 | 0 |
 | Did blood counts and T-cell percentages give the same answer? | 4 | 0 | 0 |
 | Did blood plasmablasts still secrete IgG during MCL-1 inhibition? | 1 | 0 | 0 |
 | Did both tracers cross the intestinal lining more readily? | 2 | 0 | 0 |
 | Did cells take up more material from dying neutrophils? | 1 | 0 | 0 |
 | Did central memory CD4 cell counts stay higher after the early response? | 1 | 0 | 0 |
+| Did chamber crossing and total distance give the same answer in donor lung fibroblasts? | 2 | 0 | 0 |
 | Did circulating plasmablasts acquire plasma cell markers? | 2 | 0 | 0 |
+| Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β2? | 2 | 0 | 0 |
+| Did dermal fibroblasts release IL-11 and CXCL8 in response to TGF-β3? | 2 | 0 | 0 |
 | Did eosinophils and neutrophils accumulate together in skin? | 2 | 0 | 0 |
 | Did eosinophils rise in sputum when airway ILC2 also increased? | 1 | 0 | 0 |
 | Did epithelial signaling coincide with a tighter barrier? | 2 | 0 | 0 |
@@ -436,20 +465,30 @@ The main clinical or experimental setting.
 | Did fewer neutrophils attach, or did fewer cross after attaching? | 2 | 0 | 0 |
 | Did fewer neutrophils remain after local inflammation peaked? | 3 | 0 | 0 |
 | Did fibroblasts deposit collagen outside the cells? | 1 | 0 | 0 |
+| Did freshly isolated monocytes migrate toward CXCL14? | 1 | 0 | 0 |
 | Did human B cells acquire a plasma cell phenotype after PRDM1 disruption? | 1 | 0 | 0 |
 | Did human T cells remain attached to an ICAM-1 surface? | 1 | 0 | 0 |
 | Did human plasmacytoid dendritic cells release interferon alpha? | 1 | 0 | 0 |
+| Did individual type I interferons change early STAT1 phosphorylation? | 1 | 0 | 0 |
 | Did less inflammation coincide with better tissue measurements? | 2 | 0 | 0 |
+| Did lung fibroblasts change TGF-β2 and TGF-β3 transcripts after exposure to IGF-II? | 2 | 0 | 0 |
+| Did lymphatic endothelial cells from control lung tissue migrate in response to VEGF-C or VEGF-D? | 2 | 0 | 0 |
 | Did memory B cells become plasmablasts under the added signal? | 1 | 0 | 0 |
+| Did migration in a human monocytic line differ with chemokine processing? | 2 | 0 | 0 |
+| Did monocytes migrate toward the CCL14 preparation tested by Tsou and colleagues? | 1 | 0 | 0 |
 | Did more B cells acquire a mature phenotype, or did the marker become brighter? | 2 | 0 | 0 |
 | Did more central memory CD4 cells show a marker of cell cycling? | 1 | 0 | 0 |
 | Did more iron associated with red cells mean more iron in heme? | 2 | 0 | 0 |
 | Did naive cells acquire a response specific to displayed peptides? | 1 | 0 | 0 |
 | Did native C1 inhibitor change C1s activity? | 1 | 0 | 0 |
+| Did neutrophils from people with early rheumatoid arthritis release different mediators after IL-40 exposure? | 2 | 0 | 0 |
 | Did one B-cell clone account for the response? | 1 | 0 | 0 |
 | Did one neutrophil subset predominate after tissue entry? | 1 | 0 | 0 |
+| Did palifermin change blood CD4 counts after 12 weeks? | 1 | 0 | 0 |
 | Did previous local exposure matter for the next skin reaction? | 1 | 0 | 0 |
+| Did primary human monocytes migrate toward MIF-2? | 1 | 0 | 0 |
 | Did primed cells respond equally to different target cells? | 1 | 0 | 0 |
+| Did prior GDF-5 exposure change later CXCL8 release from nasal cartilage cells? | 1 | 0 | 0 |
 | Did production of a specific antibody persist when plasma cell numbers fell? | 2 | 0 | 0 |
 | Did receptor blockade alter the intracellular response? | 1 | 0 | 0 |
 | Did recovery of perforin coincide with a functional change? | 1 | 0 | 0 |
@@ -457,20 +496,28 @@ The main clinical or experimental setting.
 | Did release of the checkpoint change both granules and target injury? | 2 | 0 | 0 |
 | Did resident T cells show early changes after nickel re-exposure? | 2 | 0 | 0 |
 | Did reticulocytes take up iron from both transferrin sites? | 1 | 0 | 0 |
+| Did small-intestinal lymphocytes migrate toward CCL25? | 1 | 0 | 0 |
+| Did soluble lymphotoxin alpha change IL-10 and IL-1β release in human macrophage cultures? | 2 | 0 | 0 |
 | Did supporting cells from the thymus change precursor movement? | 1 | 0 | 0 |
+| Did the CCL4-like share of RNA differ between CD8 T-cell donor groups? | 1 | 0 | 0 |
 | Did the DNA show class switching after CD40 ligand exposure? | 1 | 0 | 0 |
 | Did the IgA switch signal change with IL-21 when both groups received APRIL? | 2 | 0 | 0 |
 | Did the antibody result depend on which treatment was compared? | 2 | 0 | 0 |
 | Did the circulating progenitor peak change with CXCR4 antagonism? | 1 | 0 | 0 |
+| Did the difference between CCL21 and CCL19 depend on the comparison level? | 2 | 0 | 0 |
 | Did the ferritin protein and RNA responses agree in human liver cells? | 2 | 0 | 0 |
+| Did the plasma FGF21 signal differ between the two challenge visits? | 3 | 0 | 0 |
 | Did the precursor pool expand with selective receptor blockade? | 1 | 0 | 0 |
 | Did the same comparison change receptor levels on primary B cells? | 1 | 0 | 0 |
 | Did the surface grow back at the same rate over different wound beds? | 1 | 0 | 0 |
 | Did the target cells themselves die? | 1 | 0 | 0 |
 | Did the two CXCL12 isoforms differ in receptor binding? | 1 | 0 | 0 |
 | Did the two cell counts rise together within the allergic group? | 1 | 0 | 0 |
+| Did the yield of cord blood precursor cultures change consistently with BMP exposure? | 4 | 0 | 0 |
 | Did thymic markers and naive T-cell recovery move together? | 3 | 0 | 0 |
 | Did two antibody classes show the same sign of recent switching? | 3 | 0 | 0 |
+| Did two forms of adiponectin give the same pattern of CCL2 release? | 2 | 0 | 0 |
+| Did two related platelet chemokines give the same viability signal in monocyte cultures? | 1 | 0 | 0 |
 | Disease cohort | 90 | 81 | 12 |
 | Do all liver proteins move together in an inflammatory response? | 2 | 0 | 0 |
 | Do antibodies against IL-2 differ in permitting contact with CD25? | 1 | 0 | 0 |
@@ -503,12 +550,62 @@ The main clinical or experimental setting.
 | Healthy volunteers | 94 | 17 | 4 |
 | Household exposure | 0 | 4 | 0 |
 | How did APRIL bind two human receptors? | 1 | 0 | 0 |
+| How did C5a affect CCL8 RNA in CD16 monocytes? | 1 | 0 | 0 |
+| How did C5a affect CXCL5 RNA in conventional dendritic cells? | 1 | 0 | 0 |
 | How did CD86 binding differ between the two receptors? | 1 | 0 | 0 |
-| How did IL-32 beta change myeloid cytokine and chemokine transcripts? | 3 | 0 | 0 |
+| How did GM-CSF affect CCL7 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did GM-CSF affect PDGFB RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IFN-α1 affect CCL22 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IFN-α1 affect CXCL16 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IFN-β affect CXCL13 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IFN-β affect VEGFB RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IFN-γ affect CFP RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IFN-ω affect CCL3 RNA in CD56-high NK cells? | 1 | 0 | 0 |
+| How did IL-10 affect FGF9 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-12 affect IL27 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-13 affect CCL18 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-13 affect CCL23 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-13 affect CCL26 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-13 affect TGFA RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-15 affect CCL4 RNA in CD56-low NK cells? | 1 | 0 | 0 |
+| How did IL-15 affect MYDGF RNA in CD56-low NK cells? | 1 | 0 | 0 |
+| How did IL-15 affect PDGFD RNA in stem and progenitor cells? | 1 | 0 | 0 |
+| How did IL-17A affect CXCL1 RNA in human skin cells? | 1 | 0 | 0 |
+| How did IL-17A/F affect CXCL8 RNA in human skin cells? | 1 | 0 | 0 |
+| How did IL-17B affect CAMP RNA in human skin cells? | 1 | 0 | 0 |
+| How did IL-17C affect CXCL1 RNA in human skin cells? | 1 | 0 | 0 |
+| How did IL-17D affect CAMP RNA in human skin cells? | 2 | 0 | 0 |
+| How did IL-17F affect CXCL8 RNA in human skin cells? | 1 | 0 | 0 |
+| How did IL-1α affect CXCL1 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-1β affect CCL19 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-1β affect CXCL2 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-1β affect CXCL3 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-1β affect PDGFC RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-2 affect IL32 RNA in CD8 T cells? | 1 | 0 | 0 |
+| How did IL-25 (IL-17E) affect CAMP RNA in human skin cells? | 2 | 0 | 0 |
+| How did IL-3 affect BMP6 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-3 affect PPBP RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-32β affect CCL5 RNA in MAIT cells? | 1 | 0 | 0 |
+| How did IL-32β affect CXCL10 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-32β affect CXCL11 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-32β affect CXCL8 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-32β affect IL10 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-4 affect BMP2 RNA in CD56-high NK cells? | 1 | 0 | 0 |
+| How did IL-4 affect CCL13 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-4 affect CCL24 RNA in CD16 monocytes? | 1 | 0 | 0 |
+| How did IL-5 affect CCL2 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did IL-6 affect EDA RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did IL-7 affect CCL4L2 RNA in CD16 monocytes? | 1 | 0 | 0 |
+| How did METRNL RNA compare across cytokine exposures in primary skin cells? | 1 | 0 | 0 |
+| How did TSLP affect CCL17 RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did TSLP affect CCL3L1 RNA in CD14 monocytes? | 1 | 0 | 0 |
+| How did TSLP affect PDGFA RNA in conventional dendritic cells? | 1 | 0 | 0 |
+| How did XCL2 and XCL1 compare in a human receptor assay? | 1 | 0 | 0 |
 | How did binding compare with the inferred precursor form? | 1 | 0 | 0 |
 | How did eosinophils change in blood and sputum in refractory asthma? | 2 | 0 | 0 |
 | How did macrophage markers vary with culture conditions? | 1 | 0 | 0 |
 | How did skin respond to two forms of a complement fragment? | 1 | 0 | 0 |
+| How long did phosphorylated STAT1 remain detectable after exposure to two type III interferons? | 2 | 0 | 0 |
 | How many antigen-binding cells emerged from naive T-cell cultures? | 1 | 0 | 0 |
 | How many crystal-exposed cells had a visible speck? | 1 | 0 | 0 |
 | How many dendritic cells crossed the lymphatic endothelium? | 1 | 0 | 0 |
@@ -599,9 +696,101 @@ The main clinical or experimental setting.
 | Which B-cell populations were enriched after immunization? | 2 | 0 | 0 |
 | Which antibody classes appeared in clones that began with surface IgM? | 1 | 0 | 0 |
 | Which antiviral RNA program responded to IFN beta in dendritic cells? | 1 | 0 | 0 |
+| Which blood dendritic cells moved toward XCL1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after 4-1BBL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after APRIL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after BAFF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after C3a? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after C5a? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after CD27L? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after CD30L? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after CD40 ligand? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after CT-1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after CXCL8? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after Decorin? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after EGF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after EPO? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after FGF2? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after FLT3L? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after FasL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after G-CSF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after GDNF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after GITRL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after GM-CSF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after HGF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-α1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-β? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-γ? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-ε? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-λ1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-λ2? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-λ3? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IFN-ω? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IGF-1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-10? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-11? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-12? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-13? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-15? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-16? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-17A? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-17B? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-17C? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-17D? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-17F? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-18? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-19? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-1Ra? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-1α? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-1β? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-20? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-21? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-22? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-23? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-24? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-25? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-26? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-27? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-2? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-31? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-32β? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-33? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-34? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-35? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-36Ra? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-36α? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-3? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-4? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-5? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-6? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-7? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after IL-9? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after LIF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after LIGHT? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after LTα1β2? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after LTα2β1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after Leptin? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after M-CSF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after Noggin? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after OSM? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after OX40 ligand? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after PRL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after PSPN? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after RANKL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after Resistin? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after SCF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TGF-β1? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TL1A? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TNF? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TRAIL? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TSLP? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after TWEAK? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after Thrombopoietin? | 1 | 0 | 0 |
+| Which blood populations met the strong RNA criterion after VEGF-A? | 1 | 0 | 0 |
 | Which cells accumulated around skin vessels after C5a? | 1 | 0 | 0 |
 | Which cells from tonsils contained IL-21? | 1 | 0 | 0 |
 | Which cells remained attached in the tonsil assay? | 1 | 0 | 0 |
+| Which chemokines attracted the CLA-positive regulatory T-cell fraction in blood? | 2 | 0 | 0 |
 | Which complement receptors were visible on liver macrophages? | 1 | 0 | 0 |
 | Which cytokine induced both CRP transcript and protein? | 1 | 0 | 0 |
 | Which early helper phenotype emerged from naive CD4 cells? | 1 | 0 | 0 |
@@ -616,11 +805,11 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned treatment or comparison | 311 | 0 | 0 |
-| Cell or tissue assay | 351 | 0 | 0 |
+| Assigned treatment or comparison | 312 | 0 | 0 |
+| Cell or tissue assay | 555 | 0 | 0 |
 | Controlled human infection | 15 | 0 | 0 |
-| Functional test on a sample | 96 | 0 | 0 |
-| Noninfectious challenge | 86 | 0 | 0 |
+| Functional test on a sample | 98 | 0 | 0 |
+| Noninfectious challenge | 89 | 0 | 0 |
 | Passive antibody | 3 | 0 | 0 |
 | Physiology or tracer study | 42 | 0 | 0 |
 | Reconstitution or replacement | 44 | 0 | 0 |
@@ -639,27 +828,27 @@ The level of the result, from a count to a functional response or a model estima
 | Antibody amount or binding | 128 | 0 | 9 |
 | Blood count or hemoglobin index | 21 | 0 | 0 |
 | Blood sedimentation | 1 | 0 | 0 |
-| Cell abundance | 159 | 0 | 27 |
-| Cell state or expression | 100 | 0 | 24 |
-| Cellular activity | 191 | 0 | 0 |
+| Cell abundance | 164 | 0 | 27 |
+| Cell state or expression | 107 | 0 | 24 |
+| Cellular activity | 192 | 0 | 0 |
 | Clinical association | 15 | 0 | 12 |
 | Clinical course | 14 | 0 | 7 |
 | Clinical decision or exposure | 3 | 0 | 6 |
 | Clonal composition | 35 | 0 | 4 |
 | Daily function or performance | 13 | 0 | 1 |
-| Functional challenge outcome | 15 | 0 | 0 |
-| Gene expression | 38 | 0 | 1 |
+| Functional challenge outcome | 17 | 0 | 0 |
+| Gene expression | 188 | 0 | 1 |
 | Model or inferred quantity | 22 | 0 | 3 |
-| Movement or uptake | 73 | 0 | 0 |
+| Movement or uptake | 95 | 0 | 0 |
 | Multiple readouts | 57 | 0 | 1 |
 | Organ function | 49 | 0 | 1 |
 | Organism or burden | 4 | 0 | 1 |
 | Receptor binding | 13 | 0 | 0 |
 | Red cell biochemistry | 5 | 0 | 0 |
 | Response classification | 153 | 0 | 2 |
-| Soluble marker | 95 | 0 | 10 |
+| Soluble marker | 114 | 0 | 10 |
 | Symptoms or reactivity | 39 | 0 | 4 |
-| Tissue structure | 49 | 0 | 10 |
+| Tissue structure | 53 | 0 | 10 |
 
 ### Compartment
 
@@ -667,26 +856,26 @@ Where the measurement or clinical observation took place. The original compartme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Airway | 55 | 62 | 8 |
-| Blood or serum | 655 | 37 | 49 |
+| Airway | 57 | 62 | 8 |
+| Blood or serum | 822 | 37 | 49 |
 | Blood with paired assessment | 73 | 25 | 10 |
 | Bone marrow | 17 | 0 | 1 |
 | Cerebrospinal fluid | 4 | 0 | 0 |
 | Clinical follow-up | 1 | 715 | 8 |
 | Decidua | 1 | 0 | 2 |
 | Fecal sample | 2 | 3 | 0 |
-| Human cells or tissue | 184 | 0 | 0 |
+| Human cells or tissue | 192 | 0 | 0 |
 | Human milk | 2 | 0 | 0 |
-| Intestine | 34 | 6 | 9 |
+| Intestine | 35 | 6 | 9 |
 | Joint | 22 | 0 | 0 |
 | Kidney | 1 | 4 | 0 |
-| Liver | 11 | 0 | 1 |
-| Lung | 23 | 26 | 1 |
+| Liver | 13 | 0 | 1 |
+| Lung | 29 | 26 | 1 |
 | Lymph node | 21 | 1 | 4 |
 | Maternal and infant blood | 8 | 6 | 1 |
 | Multiple sites | 17 | 7 | 9 |
 | Oral or salivary | 16 | 10 | 0 |
-| Skin | 100 | 22 | 10 |
+| Skin | 124 | 22 | 10 |
 | Spleen | 8 | 0 | 2 |
 | Thymus | 11 | 0 | 2 |
 | Tonsil | 16 | 2 | 7 |
@@ -805,13 +994,13 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 639 |
+| Adults | 643 |
 | Children and adolescents | 270 |
 | Infants and toddlers | 161 |
 | Older adults | 227 |
 | Pregnancy or postpartum | 23 |
 | Prenatal tissue | 2 |
-| Unspecified in this extraction | 267 |
+| Unspecified in this extraction | 304 |
 
 ### Study locations
 
@@ -823,7 +1012,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Americas | 1 |
 | Angola | 2 |
 | Australia | 10 |
-| Austria | 3 |
+| Austria | 4 |
 | Bangladesh | 8 |
 | Belgium | 3 |
 | Belgium (assay subset of a Belgian and Canadian trial) | 1 |
@@ -832,7 +1021,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Canada | 11 |
 | Canada and the United States | 8 |
 | Chile | 2 |
-| China | 15 |
+| China | 17 |
 | Croatia | 1 |
 | Czechia, Germany and Spain | 1 |
 | Denmark | 10 |
@@ -854,7 +1043,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Israel | 1 |
 | Italy | 12 |
 | Jamaica | 1 |
-| Japan | 8 |
+| Japan | 9 |
 | Kenya | 7 |
 | Kenya and Uganda | 1 |
 | Malawi | 5 |
@@ -882,7 +1071,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | South Korea | 8 |
 | Spain | 12 |
 | Sweden | 16 |
-| Switzerland | 10 |
+| Switzerland | 12 |
 | Ten European countries | 2 |
 | The Gambia | 1 |
 | Turkey | 1 |
@@ -890,9 +1079,9 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Uganda | 18 |
 | United Kingdom | 66 |
 | United Kingdom and the Netherlands | 2 |
-| United States | 146 |
+| United States | 147 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 374 |
+| Unspecified in this extraction | 408 |
 
 ## Reading depth
 
@@ -922,14 +1111,14 @@ A report can contain results read at different levels. The observation record sp
 | Article and tables | 540 | 1288 |
 | Article excerpt and conference table | 1 | 3 |
 | Article excerpts and secondary report | 2 | 2 |
-| Article result excerpt | 27 | 45 |
+| Article result excerpt | 29 | 50 |
 | Article results | 10 | 21 |
 | Article results and abstract | 4 | 5 |
 | Article results and figure legend | 5 | 6 |
-| Article results and figures | 291 | 596 |
+| Article results and figures | 329 | 800 |
 | Article supplement | 0 | 2 |
 | Article table and abstract | 0 | 1 |
-| Author manuscript | 14 | 28 |
+| Author manuscript | 15 | 29 |
 | Clinical study report | 1 | 4 |
 | Conference figure | 0 | 1 |
 | Conference table | 0 | 4 |
@@ -948,13 +1137,13 @@ A definition may serve as a reference without a corresponding record. Counts of 
 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
-| Cell or cell state | 58 | 58 |
+| Cell or cell state | 66 | 66 |
 | Clinical event | 165 | 162 |
 | Design or analysis term | 121 | 111 |
 | Function | 82 | 82 |
-| Host measurement | 363 | 363 |
+| Host measurement | 364 | 364 |
 | Immune state | 109 | 107 |
-| Molecule or complex | 125 | 125 |
+| Molecule or complex | 294 | 291 |
 | Organism or syndrome | 50 | 48 |
 | Perturbation | 157 | 157 |
 | Study distinction | 11 | 11 |

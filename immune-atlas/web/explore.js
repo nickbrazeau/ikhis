@@ -1,13 +1,14 @@
 // Plain, local search. Include both the author's wording and the dictionary labels.
 const fold = value => String(value).normalize("NFKD").toLowerCase()
   .replace(/\p{M}/gu,"").replace(/β/g," beta ").replace(/α/g," alpha ").replace(/γ/g," gamma ")
+  .replace(/λ/g," lambda ").replace(/ε/g," epsilon ").replace(/ω/g," omega ").replace(/κ/g," kappa ")
   .replace(/[^\p{Letter}\p{Number}]+/gu," ").trim()
   .replace(/\b(il|cd|tnf|ifn|igg|hiv|cov|hla|pd|ctla|brca)\s+([0-9]+|alpha|gamma|beta)\b/g,"$1$2")
   .replace(/\b(il\d+)\s+(alpha|beta|gamma)\b/g,"$1$2");
 const address = r => [r.url,r.id,r.author,r.journal,r.year,r.doi,r.pmc,r.title,
   ...r.registrations,r.study_setting,...r.population_groups].join(" ");
 const termWords = t => [t.label,...t.aliases,...(t.id==="fn.limit-damage"?["fn.limit-injury"]:[]),
-  ...t.mappings.filter(m=>["Concept","Encoding gene","Human protein","Ingredient"].includes(m.relation))
+  ...t.mappings.filter(m=>["Concept","Encoding gene","Human protein","Ingredient","Subunit gene","Protein subunit"].includes(m.relation))
   .flatMap(m=>[m.label,m.identifier])];
 const termIndex = keys => keys.flatMap(k=>termWords(T.get(k))).join(" ");
 const includesWord = (text,word) => (word.length<4 || /^(il|cd|igg)\d/.test(word)) && /^[a-z0-9]+$/.test(word)

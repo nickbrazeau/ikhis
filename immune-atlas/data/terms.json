@@ -900,10 +900,12 @@
   {
     "id": "drug.palifermin",
     "label": "Palifermin",
-    "definition": "A form of keratinocyte growth factor studied for protection of oral epithelium during intensive cancer treatment.",
-    "apart": "Oral injury, symptom burden and infection are separate endpoints.",
+    "definition": "A recombinant form of keratinocyte growth factor (FGF7) studied for oral epithelial protection during intensive cancer treatment and for CD4 count recovery.",
+    "apart": "Oral injury, circulating CD4 counts and infection outcomes require separate measurements.",
     "type": "perturbation",
-    "aliases": []
+    "aliases": [
+      "Recombinant human keratinocyte growth factor"
+    ]
   },
   {
     "id": "fn.sense-injury",
@@ -1141,10 +1143,7 @@
     "apart": "Finding the receptor on a cell does not establish that the cell moved in response.",
     "type": "molecule or complex",
     "aliases": [
-      "CCL5",
-      "RANTES",
-      "CCL24",
-      "eotaxin-2"
+      "Chemotactic cytokine"
     ]
   },
   {
@@ -1327,13 +1326,13 @@
   },
   {
     "id": "drug.gmcsf",
-    "label": "Granulocyte-macrophage colony-stimulating factor",
+    "label": "GM-CSF treatment",
     "definition": "A signaling protein used as a treatment in trials of immune dysfunction. Some studies assessed changes in monocyte markers.",
     "apart": "Granulocyte colony-stimulating factor is a different protein. A change in a marker does not establish an effect on illness.",
     "type": "perturbation",
     "aliases": [
-      "GM-CSF",
-      "CSF2"
+      "GM-CSF treatment",
+      "Therapeutic GM-CSF"
     ]
   },
   {
@@ -5500,7 +5499,7 @@
   {
     "id": "read.epidermal-thickness",
     "label": "Epidermal thickness",
-    "definition": "An optical or histologic estimate of the distance across the epidermis, reported here in micrometers.",
+    "definition": "An optical or histologic estimate of the distance across the epidermis. The boundaries measured depend on which layers the study includes.",
     "apart": "Thickness and water permeability can be measured at the same skin site. They describe structure and function, respectively.",
     "type": "host measurement",
     "aliases": [
@@ -9159,8 +9158,8 @@
   {
     "id": "read.migration",
     "label": "Cell migration in culture",
-    "definition": "Movement of a cell population away from a defined starting area during observation.",
-    "apart": "A migration count can inform one step of repair. It does not establish closure or water retention by a living surface.",
+    "definition": "Movement of cells in culture, measured by their tracks, direction of travel or number crossing a defined boundary.",
+    "apart": "A count alone cannot distinguish directed movement from a change in speed. Migration in culture cannot establish tissue recruitment or repair in a person.",
     "type": "host measurement",
     "aliases": []
   },
@@ -9197,7 +9196,8 @@
     "apart": "An IL-4 concentration does not identify which cells responded or establish that an antibody class changed.",
     "type": "molecule or complex",
     "aliases": [
-      "IL-4"
+      "IL-4",
+      "IL4"
     ]
   },
   {
@@ -9223,7 +9223,8 @@
     "apart": "Changes in the yield or appearance of cultured cells are distinct from platelet recovery in a person.",
     "type": "molecule or complex",
     "aliases": [
-      "TPO"
+      "TPO",
+      "THPO"
     ]
   },
   {
@@ -9233,7 +9234,8 @@
     "apart": "The concentration of IL-5, the number of eosinophils in a tissue and allergic symptoms can change differently.",
     "type": "molecule or complex",
     "aliases": [
-      "IL-5"
+      "IL-5",
+      "IL5"
     ]
   },
   {
@@ -9468,7 +9470,8 @@
     "apart": "Detection in a nasal sample cannot locate the cells that produced it or establish the cause of itching.",
     "type": "molecule or complex",
     "aliases": [
-      "IL-31"
+      "IL-31",
+      "IL31"
     ]
   },
   {
@@ -10047,6 +10050,2130 @@
       "IL-32β",
       "IL32 beta",
       "IL-32 beta"
+    ]
+  },
+  {
+    "id": "read.cytokine-breadth",
+    "label": "Breadth of a blood-cell RNA response",
+    "type": "host measurement",
+    "definition": "Number of the twelve analyzed cell populations that met the authors’ strong-response criterion for one stimulus in the Human Cytokine Dictionary. The paired magnitude summarizes RNA changes within a population.",
+    "apart": "The denominator counts cell populations. It cannot estimate the fraction of people or cells responding. Below the criterion, some individual genes can still change.",
+    "aliases": [
+      "Strong impact",
+      "Strong RNA response",
+      "Cytokine response magnitude"
+    ]
+  },
+  {
+    "id": "cell.mait",
+    "label": "Mucosal-associated invariant T cell",
+    "type": "cell or cell state",
+    "definition": "A T-cell population often identified by a characteristic T-cell receptor and recognition of small molecules presented by MR1. MAIT cells also circulate in blood.",
+    "apart": "A blood-cell label does not identify a mucosal sampling site or establish a response to an antigen.",
+    "aliases": [
+      "MAIT",
+      "MAIT cell"
+    ]
+  },
+  {
+    "id": "cell.nkt",
+    "label": "Natural killer T cell",
+    "type": "cell or cell state",
+    "definition": "A T-cell population annotated NKT in this blood-cell atlas. Cells in this group can share features with natural killer cells.",
+    "apart": "The RNA label alone cannot establish an invariant receptor, lipid specificity or membership in the separate NK-cell populations.",
+    "aliases": [
+      "NKT",
+      "NKT cell",
+      "NK T cell"
+    ]
+  },
+  {
+    "id": "cell.nk-hi",
+    "label": "CD56-high natural killer cell",
+    "type": "cell or cell state",
+    "definition": "A blood natural killer cell assigned to the higher CD56 group in the study. The authors kept these cells separate from the CD56-low group.",
+    "apart": "The expression label does not give a protein threshold for another study or a measurement of cytotoxic activity.",
+    "aliases": [
+      "NK CD56hi",
+      "CD56hi NK",
+      "CD56-high NK cell",
+      "CD56bright NK"
+    ]
+  },
+  {
+    "id": "cell.nk-low",
+    "label": "CD56-low natural killer cell",
+    "type": "cell or cell state",
+    "definition": "A blood natural killer cell assigned to the lower CD56 group in this screen.",
+    "apart": "The study label does not identify an NKT cell or establish killing activity. Definitions based on other markers can differ.",
+    "aliases": [
+      "NK CD56low",
+      "CD56low NK",
+      "CD56-low NK cell",
+      "CD56dim NK"
+    ]
+  },
+  {
+    "id": "cell.cdc",
+    "label": "Conventional dendritic cell",
+    "type": "cell or cell state",
+    "definition": "An antigen-presenting cell in the conventional dendritic cell lineage. The blood screen groups conventional dendritic cells in one column.",
+    "apart": "Plasmacytoid dendritic cells have a separate label. The pooled conventional group does not resolve cDC1 and cDC2.",
+    "aliases": [
+      "cDC",
+      "Conventional DC"
+    ]
+  },
+  {
+    "id": "cell.mono14",
+    "label": "CD14 monocyte",
+    "type": "cell or cell state",
+    "definition": "A blood monocyte in the study’s CD14 group. This label distinguishes a population in the single-cell analysis.",
+    "apart": "An RNA cluster and a protein gate need not include the same cells. Some monocytes express both CD14 and CD16.",
+    "aliases": [
+      "CD14 Mono",
+      "CD14+ monocyte",
+      "CD14-positive monocyte"
+    ]
+  },
+  {
+    "id": "cell.mono16",
+    "label": "CD16 monocyte",
+    "type": "cell or cell state",
+    "definition": "A blood monocyte in the study’s CD16 group. The annotation separates this population from the CD14 group.",
+    "apart": "The label alone does not partition intermediate and nonclassical monocytes or describe other cells that express CD16.",
+    "aliases": [
+      "CD16 Mono",
+      "CD16+ monocyte",
+      "CD16-positive monocyte"
+    ]
+  },
+  {
+    "id": "mol.il1a",
+    "label": "Interleukin-1 alpha",
+    "type": "molecule or complex",
+    "definition": "An IL-1 family signal encoded by IL1A. It can remain associated with a cell or become available when a cell is injured.",
+    "apart": "IL-1 alpha and IL-1 beta are separate gene products. A report that only names IL-1 leaves this distinction open.",
+    "aliases": [
+      "IL-1α",
+      "IL-1-α",
+      "IL-1 alpha",
+      "IL1 alpha",
+      "IL1A"
+    ]
+  },
+  {
+    "id": "mol.il18",
+    "label": "Interleukin-18",
+    "type": "molecule or complex",
+    "definition": "An IL-1 family cytokine made as a precursor. Its activity depends in part on processing and binding proteins.",
+    "apart": "A measurement of total IL-18 can include protein already bound to an inhibitor.",
+    "aliases": [
+      "IL-18",
+      "IL18"
+    ]
+  },
+  {
+    "id": "mol.il33",
+    "label": "Interleukin-33",
+    "type": "molecule or complex",
+    "definition": "An IL-1 family signal found in the nuclei of several tissue cell types. Extracellular IL-33 can signal through ST2.",
+    "apart": "Nuclear staining does not quantify the signal reaching another cell.",
+    "aliases": [
+      "IL-33",
+      "IL33"
+    ]
+  },
+  {
+    "id": "mol.il36a",
+    "label": "Interleukin-36 alpha",
+    "type": "molecule or complex",
+    "definition": "One of three IL-36 agonists. IL-36 alpha is a distinct gene product studied in human skin cells and blood monocytes.",
+    "apart": "The activity of an IL-36 preparation depends on protein processing. A mixed blood-cell screen and an isolated skin culture can give different answers.",
+    "aliases": [
+      "IL-36α",
+      "IL-36-α",
+      "IL-36 alpha",
+      "IL36 alpha",
+      "IL36A"
+    ]
+  },
+  {
+    "id": "mol.il36b",
+    "label": "Interleukin-36 beta",
+    "type": "molecule or complex",
+    "definition": "One of three IL-36 agonists. IL-36 beta is a distinct gene product studied in human skin cells and blood monocytes.",
+    "apart": "The activity of an IL-36 preparation depends on protein processing. A mixed blood-cell screen and an isolated skin culture can give different answers.",
+    "aliases": [
+      "IL-36β",
+      "IL-36-β",
+      "IL-36 beta",
+      "IL36 beta",
+      "IL36B"
+    ]
+  },
+  {
+    "id": "mol.il36g",
+    "label": "Interleukin-36 gamma",
+    "type": "molecule or complex",
+    "definition": "One of three IL-36 agonists. IL-36 gamma is a distinct gene product studied in human skin cells and blood monocytes.",
+    "apart": "The activity of an IL-36 preparation depends on protein processing. A mixed blood-cell screen and an isolated skin culture can give different answers.",
+    "aliases": [
+      "IL-36γ",
+      "IL-36-γ",
+      "IL-36 gamma",
+      "IL36 gamma",
+      "IL36G"
+    ]
+  },
+  {
+    "id": "mol.il36ra",
+    "label": "Interleukin-36 receptor antagonist",
+    "type": "molecule or complex",
+    "definition": "A protein encoded by IL36RN that opposes signaling by agonists at the IL-36 receptor.",
+    "apart": "Testing an antagonist alone does not establish its effect in the presence of an agonist.",
+    "aliases": [
+      "IL-36Ra",
+      "IL-36 receptor antagonist",
+      "IL-1F5",
+      "IL36RN"
+    ]
+  },
+  {
+    "id": "mol.il37",
+    "label": "Interleukin-37",
+    "type": "molecule or complex",
+    "definition": "An IL-1 family cytokine studied for its ability to limit inflammatory responses. Human studies have measured both endogenous IL-37 and the effects of adding it to cells.",
+    "apart": "An elevated circulating level during illness cannot establish what adding a defined protein does in culture.",
+    "aliases": [
+      "IL-37",
+      "IL-1F7",
+      "IL37"
+    ]
+  },
+  {
+    "id": "mol.il38",
+    "label": "Interleukin-38",
+    "type": "molecule or complex",
+    "definition": "An IL-1 family protein encoded by IL1F10. Human keratinocyte studies have tested whether it modifies the response to IL-36 gamma.",
+    "apart": "An early RNA change and later protein release can differ. The available comparisons leave its receptor mechanism open.",
+    "aliases": [
+      "IL-38",
+      "IL-1F10",
+      "IL1F10"
+    ]
+  },
+  {
+    "id": "mol.il7",
+    "label": "Interleukin-7",
+    "type": "molecule or complex",
+    "definition": "A signal involved in the development and persistence of lymphocytes, including T cells.",
+    "apart": "A short RNA response differs from long-term cell survival or replenishment.",
+    "aliases": [
+      "IL-7",
+      "IL7"
+    ]
+  },
+  {
+    "id": "mol.il9",
+    "label": "Interleukin-9",
+    "type": "molecule or complex",
+    "definition": "A cytokine in the family that uses the common gamma receptor chain. Mast cells are among its recipients.",
+    "apart": "The twelve blood populations do not include a dedicated mast-cell measurement.",
+    "aliases": [
+      "IL-9",
+      "IL9"
+    ]
+  },
+  {
+    "id": "mol.il15",
+    "label": "Interleukin-15",
+    "type": "molecule or complex",
+    "definition": "A cytokine important to NK cells and memory CD8 T cells. IL-15 bound to a receptor on one cell can reach another cell.",
+    "apart": "A soluble exposure in a mixed culture cannot isolate the contribution of cell-to-cell presentation.",
+    "aliases": [
+      "IL-15",
+      "IL15"
+    ]
+  },
+  {
+    "id": "mol.il3",
+    "label": "Interleukin-3",
+    "type": "molecule or complex",
+    "definition": "A hematopoietic cytokine that can support several myeloid lineages. Its receptor shares a signaling chain with those for GM-CSF and IL-5.",
+    "apart": "An acute RNA change in progenitors cannot establish later lineage output.",
+    "aliases": [
+      "IL-3",
+      "Multi-CSF",
+      "IL3"
+    ]
+  },
+  {
+    "id": "mol.csf2",
+    "label": "Granulocyte-macrophage colony-stimulating factor",
+    "type": "molecule or complex",
+    "definition": "A myeloid growth and differentiation signal encoded by CSF2. It can influence both progenitors and mature myeloid cells.",
+    "apart": "G-CSF and M-CSF are distinct proteins. A therapeutic GM-CSF preparation has a separate treatment entry.",
+    "aliases": [
+      "GM-CSF",
+      "GMCSF",
+      "CSF-2",
+      "CSF2"
+    ]
+  },
+  {
+    "id": "mol.il11",
+    "label": "Interleukin-11",
+    "type": "molecule or complex",
+    "definition": "A member of the IL-6 family that signals through an IL-11 receptor chain and gp130. Its actions include effects on stromal cells.",
+    "apart": "A blood-cell assay leaves tissue fibroblast responses unresolved.",
+    "aliases": [
+      "IL-11",
+      "IL11"
+    ]
+  },
+  {
+    "id": "mol.lif",
+    "label": "Leukemia inhibitory factor",
+    "type": "molecule or complex",
+    "definition": "An IL-6 family cytokine acting through LIFR and gp130. It can influence cell differentiation.",
+    "apart": "Sharing a signaling chain with another cytokine does not imply the same response.",
+    "aliases": [
+      "LIF"
+    ]
+  },
+  {
+    "id": "mol.osm",
+    "label": "Oncostatin M",
+    "type": "molecule or complex",
+    "definition": "An IL-6 family cytokine that can act through more than one human receptor complex containing gp130.",
+    "apart": "The observed RNA response cannot distinguish the receptor complexes.",
+    "aliases": [
+      "OSM"
+    ]
+  },
+  {
+    "id": "mol.ctf1",
+    "label": "Cardiotrophin-1",
+    "type": "molecule or complex",
+    "definition": "An IL-6 family signal encoded by CTF1. It can act through LIFR and gp130.",
+    "apart": "A blood-cell measurement gives no direct test of cardiac function.",
+    "aliases": [
+      "CT-1",
+      "Cardiotrophin 1",
+      "CTF1"
+    ]
+  },
+  {
+    "id": "mol.il12",
+    "label": "Interleukin-12",
+    "type": "molecule or complex",
+    "definition": "A two-chain cytokine made from p35 and p40. IL-12 can coordinate responses of NK and T cells.",
+    "apart": "IL-23 also uses p40 and IL-35 uses p35. A single chain cannot identify the assembled cytokine.",
+    "aliases": [
+      "IL-12",
+      "IL-12p70",
+      "IL12"
+    ]
+  },
+  {
+    "id": "mol.il23",
+    "label": "Interleukin-23",
+    "type": "molecule or complex",
+    "definition": "A cytokine composed of p19 and p40. It can support lymphocyte responses associated with IL-17 production.",
+    "apart": "A measurement of p40 alone cannot distinguish IL-23 from IL-12.",
+    "aliases": [
+      "IL-23",
+      "IL23"
+    ]
+  },
+  {
+    "id": "mol.il27",
+    "label": "Interleukin-27",
+    "type": "molecule or complex",
+    "definition": "A cytokine composed of p28 and EBI3. It can modify lymphocyte differentiation and inflammatory responses.",
+    "apart": "A transcript for p28 alone does not identify the two-chain protein.",
+    "aliases": [
+      "IL-27",
+      "IL27 heterodimer"
+    ]
+  },
+  {
+    "id": "mol.il30",
+    "label": "Interleukin-30",
+    "type": "molecule or complex",
+    "definition": "A name used for the p28 chain encoded by IL27 when considered separately from the complete IL-27 complex.",
+    "apart": "The study uses this name for a transcript readout. The data do not establish secretion of a free p28 protein.",
+    "aliases": [
+      "IL-30",
+      "IL-27p28",
+      "p28",
+      "IL27"
+    ]
+  },
+  {
+    "id": "mol.il35",
+    "label": "Interleukin-35",
+    "type": "molecule or complex",
+    "definition": "A cytokine composed of EBI3 and p35. Both chains occur in other cytokines.",
+    "apart": "Expression of the two genes cannot establish production or release of an assembled complex.",
+    "aliases": [
+      "IL-35",
+      "IL35"
+    ]
+  },
+  {
+    "id": "mol.il19",
+    "label": "Interleukin-19",
+    "type": "molecule or complex",
+    "definition": "An IL-10 family cytokine that acts through the IL-20 receptor chains. Epithelial tissues can respond to this signal.",
+    "apart": "The blood screen did not include a separate epithelial population.",
+    "aliases": [
+      "IL-19",
+      "IL19"
+    ]
+  },
+  {
+    "id": "mol.il20",
+    "label": "Interleukin-20",
+    "type": "molecule or complex",
+    "definition": "An IL-10 family signal with more than one receptor pairing. It has been studied in communication with barrier cells.",
+    "apart": "A result in blood cells cannot determine how a skin barrier responds.",
+    "aliases": [
+      "IL-20",
+      "IL20"
+    ]
+  },
+  {
+    "id": "mol.il24",
+    "label": "Interleukin-24",
+    "type": "molecule or complex",
+    "definition": "An IL-10 family cytokine also called MDA-7. The receptor combinations it can use overlap with those of IL-20.",
+    "apart": "Shared receptors do not guarantee matching tissue responses.",
+    "aliases": [
+      "IL-24",
+      "MDA-7",
+      "IL24"
+    ]
+  },
+  {
+    "id": "mol.il26",
+    "label": "Interleukin-26",
+    "type": "molecule or complex",
+    "definition": "An IL-10 family protein that can signal through a complex containing IL20RA and IL10RB.",
+    "apart": "The study’s RNA measurement leaves the receptor and the direct recipient unresolved.",
+    "aliases": [
+      "IL-26",
+      "IL26"
+    ]
+  },
+  {
+    "id": "mol.il17b",
+    "label": "Interleukin-17B",
+    "type": "molecule or complex",
+    "definition": "An IL-17 family cytokine encoded by IL17B. It is one of several ligands studied in connection with IL-17RB.",
+    "apart": "IL-17B, the receptor chain IL-17RB and IL-17A are separate entities.",
+    "aliases": [
+      "IL-17B",
+      "IL17B"
+    ]
+  },
+  {
+    "id": "mol.il17c",
+    "label": "Interleukin-17C",
+    "type": "molecule or complex",
+    "definition": "An IL-17 family cytokine that can participate in local communication between epithelial cells.",
+    "apart": "Responses in mixed blood cells do not measure epithelial feedback.",
+    "aliases": [
+      "IL-17C",
+      "IL17C"
+    ]
+  },
+  {
+    "id": "mol.il17d",
+    "label": "Interleukin-17D",
+    "type": "molecule or complex",
+    "definition": "A distinct member of the IL-17 family encoded by IL17D. Its activity has been studied in communication between tissues and immune cells.",
+    "apart": "An RNA measurement cannot resolve which surface molecules mediate the response.",
+    "aliases": [
+      "IL-17D",
+      "IL17D"
+    ]
+  },
+  {
+    "id": "mol.il25",
+    "label": "Interleukin-25",
+    "type": "molecule or complex",
+    "definition": "A member of the IL-17 family involved in type 2 immune responses. The screen calls it IL-17E.",
+    "apart": "IL-25 and IL-17E name the same ligand. Counting both names separately would duplicate a stimulus.",
+    "aliases": [
+      "IL-25",
+      "IL-17E",
+      "IL17E",
+      "Interleukin-17E",
+      "IL25"
+    ]
+  },
+  {
+    "id": "mol.il17f",
+    "label": "Interleukin-17F",
+    "type": "molecule or complex",
+    "definition": "An IL-17 family protein that can form F/F and A/F dimers.",
+    "apart": "An IL17F transcript cannot distinguish a homodimer from a complex with IL-17A.",
+    "aliases": [
+      "IL-17F",
+      "IL17F"
+    ]
+  },
+  {
+    "id": "mol.il16",
+    "label": "Interleukin-16",
+    "type": "molecule or complex",
+    "definition": "A cytokine produced from a precursor that can influence migration of CD4-bearing cells.",
+    "apart": "Identifying CD4 on cells and demonstrating directed movement are separate measurements.",
+    "aliases": [
+      "IL-16",
+      "IL16"
+    ]
+  },
+  {
+    "id": "mol.il32",
+    "label": "Interleukin-32",
+    "type": "molecule or complex",
+    "definition": "A protein with several forms encoded by IL32. The RNA results in the cytokine screen refer to the gene as a whole.",
+    "apart": "The stimulus used in the screen was IL-32 beta. A change in IL32 RNA does not resolve that particular form.",
+    "aliases": [
+      "IL-32",
+      "IL32"
+    ]
+  },
+  {
+    "id": "mol.ifna1",
+    "label": "Interferon alpha-1",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA1. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The blood screen names IFN-α1 as its input. The reagent label cannot identify which endogenous gene supplied a signal.",
+    "aliases": [
+      "IFN-α1",
+      "IFN alpha 1",
+      "IFN-alpha1",
+      "IFNα1",
+      "IFNA1"
+    ]
+  },
+  {
+    "id": "mol.ifna2",
+    "label": "Interferon alpha-2",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA2. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α2",
+      "IFN alpha 2",
+      "IFN-alpha2",
+      "IFNα2",
+      "IFNA2"
+    ]
+  },
+  {
+    "id": "mol.ifna4",
+    "label": "Interferon alpha-4",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA4. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α4",
+      "IFN alpha 4",
+      "IFN-alpha4",
+      "IFNα4",
+      "IFNA4"
+    ]
+  },
+  {
+    "id": "mol.ifna5",
+    "label": "Interferon alpha-5",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA5. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α5",
+      "IFN alpha 5",
+      "IFN-alpha5",
+      "IFNα5",
+      "IFNA5"
+    ]
+  },
+  {
+    "id": "mol.ifna6",
+    "label": "Interferon alpha-6",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA6. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α6",
+      "IFN alpha 6",
+      "IFN-alpha6",
+      "IFNα6",
+      "IFNA6"
+    ]
+  },
+  {
+    "id": "mol.ifna7",
+    "label": "Interferon alpha-7",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA7. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α7",
+      "IFN alpha 7",
+      "IFN-alpha7",
+      "IFNα7",
+      "IFNA7"
+    ]
+  },
+  {
+    "id": "mol.ifna8",
+    "label": "Interferon alpha-8",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA8. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α8",
+      "IFN alpha 8",
+      "IFN-alpha8",
+      "IFNα8",
+      "IFNA8"
+    ]
+  },
+  {
+    "id": "mol.ifna10",
+    "label": "Interferon alpha-10",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA10. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α10",
+      "IFN alpha 10",
+      "IFN-alpha10",
+      "IFNα10",
+      "IFNA10"
+    ]
+  },
+  {
+    "id": "mol.ifna13",
+    "label": "Interferon alpha-13",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA13. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "IFNA1 and IFNA13 encode identical mature proteins. An IFN-α1 protein exposure cannot establish a separate IFNA13 transcript response.",
+    "aliases": [
+      "IFN-α13",
+      "IFN alpha 13",
+      "IFN-alpha13",
+      "IFNα13",
+      "IFNA13"
+    ]
+  },
+  {
+    "id": "mol.ifna14",
+    "label": "Interferon alpha-14",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA14. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α14",
+      "IFN alpha 14",
+      "IFN-alpha14",
+      "IFNα14",
+      "IFNA14"
+    ]
+  },
+  {
+    "id": "mol.ifna16",
+    "label": "Interferon alpha-16",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA16. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α16",
+      "IFN alpha 16",
+      "IFN-alpha16",
+      "IFNα16",
+      "IFNA16"
+    ]
+  },
+  {
+    "id": "mol.ifna17",
+    "label": "Interferon alpha-17",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA17. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α17",
+      "IFN alpha 17",
+      "IFN-alpha17",
+      "IFNα17",
+      "IFNA17"
+    ]
+  },
+  {
+    "id": "mol.ifna21",
+    "label": "Interferon alpha-21",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNA21. The numbered name distinguishes the gene entry within the interferon alpha family.",
+    "apart": "The study lists this subtype for reference. Its IFN-α1 condition cannot stand in for a separate test of this entry.",
+    "aliases": [
+      "IFN-α21",
+      "IFN alpha 21",
+      "IFN-alpha21",
+      "IFNα21",
+      "IFNA21"
+    ]
+  },
+  {
+    "id": "mol.ifne",
+    "label": "Interferon epsilon",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNE. It belongs to the group of interferons that can use the IFNAR receptor complex.",
+    "apart": "A blood-cell assay leaves the response of reproductive tissues unresolved.",
+    "aliases": [
+      "IFN-ε",
+      "IFN epsilon",
+      "IFN-epsilon",
+      "IFNE"
+    ]
+  },
+  {
+    "id": "mol.ifnw",
+    "label": "Interferon omega",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNW1. It belongs to the group of interferons that can use the IFNAR receptor complex.",
+    "apart": "The response to this input does not identify the source of endogenous interferon.",
+    "aliases": [
+      "IFN-ω",
+      "IFN omega",
+      "IFN-omega",
+      "IFNW1"
+    ]
+  },
+  {
+    "id": "mol.ifnk",
+    "label": "Interferon kappa",
+    "type": "molecule or complex",
+    "definition": "A type I interferon encoded by IFNK. It belongs to the group of interferons that can use the IFNAR receptor complex.",
+    "apart": "A signal in skin and a measurement in peripheral blood can reflect different cell populations.",
+    "aliases": [
+      "IFN-κ",
+      "IFN kappa",
+      "IFN-kappa",
+      "IFNK"
+    ]
+  },
+  {
+    "id": "mol.ifnl1",
+    "label": "Interferon lambda-1",
+    "type": "molecule or complex",
+    "definition": "A type III interferon encoded by IFNL1. Receptor distribution can restrict which cells respond, particularly at epithelial surfaces.",
+    "apart": "Mixed blood cells and epithelial tissues represent different recipient populations.",
+    "aliases": [
+      "IFN-λ1",
+      "IFN lambda 1",
+      "IFN-lambda1",
+      "IFNλ1",
+      "IL-29",
+      "IL29",
+      "IFNL1"
+    ]
+  },
+  {
+    "id": "mol.ifnl2",
+    "label": "Interferon lambda-2",
+    "type": "molecule or complex",
+    "definition": "A type III interferon encoded by IFNL2. Receptor distribution can restrict which cells respond, particularly at epithelial surfaces.",
+    "apart": "Mixed blood cells and epithelial tissues represent different recipient populations.",
+    "aliases": [
+      "IFN-λ2",
+      "IFN lambda 2",
+      "IFN-lambda2",
+      "IFNλ2",
+      "IL-28A",
+      "IL28A",
+      "IFNL2"
+    ]
+  },
+  {
+    "id": "mol.ifnl3",
+    "label": "Interferon lambda-3",
+    "type": "molecule or complex",
+    "definition": "A type III interferon encoded by IFNL3. Receptor distribution can restrict which cells respond, particularly at epithelial surfaces.",
+    "apart": "Mixed blood cells and epithelial tissues represent different recipient populations.",
+    "aliases": [
+      "IFN-λ3",
+      "IFN lambda 3",
+      "IFN-lambda3",
+      "IFNλ3",
+      "IL-28B",
+      "IL28B",
+      "IFNL3"
+    ]
+  },
+  {
+    "id": "mol.ifnl4",
+    "label": "Interferon lambda-4",
+    "type": "molecule or complex",
+    "definition": "A type III interferon encoded by IFNL4. Receptor distribution can restrict which cells respond, particularly at epithelial surfaces.",
+    "apart": "The reference list includes IFN-λ4. The screen supplied only lambda-1, lambda-2 and lambda-3.",
+    "aliases": [
+      "IFN-λ4",
+      "IFN lambda 4",
+      "IFN-lambda4",
+      "IFNλ4",
+      "IFNL4"
+    ]
+  },
+  {
+    "id": "mol.lt-a1b2",
+    "label": "Lymphotoxin alpha-1 beta-2",
+    "type": "molecule or complex",
+    "definition": "A lymphotoxin complex containing one alpha and two beta chains. The blood study treats the two arrangements as separate inputs.",
+    "apart": "The same two genes contribute to both arrangements. RNA abundance cannot establish their ratio in an assembled complex.",
+    "aliases": [
+      "LTα1β2",
+      "LT-α1-β2",
+      "LT alpha-1 beta-2"
+    ]
+  },
+  {
+    "id": "mol.lt-a2b1",
+    "label": "Lymphotoxin alpha-2 beta-1",
+    "type": "molecule or complex",
+    "definition": "A lymphotoxin complex containing two alpha chains and one beta chain. The blood study treats the two arrangements as separate inputs.",
+    "apart": "The same two genes contribute to both arrangements. RNA abundance cannot establish their ratio in an assembled complex.",
+    "aliases": [
+      "LTα2β1",
+      "LT-α2-β1",
+      "LT alpha-2 beta-1"
+    ]
+  },
+  {
+    "id": "mol.cd70",
+    "label": "CD70",
+    "type": "molecule or complex",
+    "definition": "The ligand for CD27, also called CD27 ligand. In human immune cells it can participate in costimulation.",
+    "apart": "CD27 is the receptor. CD40 ligand is a separate protein encoded by CD40LG.",
+    "aliases": [
+      "CD27L",
+      "CD27 ligand",
+      "TNFSF7"
+    ]
+  },
+  {
+    "id": "mol.fasl",
+    "label": "Fas ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family ligand that can signal through Fas, a cell-surface death receptor.",
+    "apart": "RNA response and death of a target cell require different measurements.",
+    "aliases": [
+      "FasL",
+      "CD95L",
+      "TNFSF6",
+      "FASLG"
+    ]
+  },
+  {
+    "id": "mol.cd30l",
+    "label": "CD30 ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family signal encoded by TNFSF8. Its binding partner CD30 occurs on some activated lymphocytes.",
+    "apart": "The ligand and CD30 itself have distinct gene records.",
+    "aliases": [
+      "CD30L",
+      "CD153",
+      "TNFSF8"
+    ]
+  },
+  {
+    "id": "mol.4-1bbl",
+    "label": "4-1BB ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family protein that can provide a costimulatory signal through 4-1BB on activated cells.",
+    "apart": "The ligand CD137L differs from the receptor CD137. Soluble and contact-dependent assays can differ.",
+    "aliases": [
+      "4-1BBL",
+      "CD137L",
+      "CD137 ligand",
+      "TNFSF9"
+    ]
+  },
+  {
+    "id": "mol.trail",
+    "label": "TNF-related apoptosis-inducing ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family ligand with several binding partners, including receptors capable of transmitting a death signal.",
+    "apart": "A change in RNA does not demonstrate apoptosis or identify a particular receptor.",
+    "aliases": [
+      "TRAIL",
+      "Apo2L",
+      "CD253",
+      "TNFSF10"
+    ]
+  },
+  {
+    "id": "mol.rankl",
+    "label": "Receptor activator of NF-κB ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family signal involved in communication with RANK-bearing cells, including osteoclast precursors.",
+    "apart": "The blood screen does not measure bone turnover.",
+    "aliases": [
+      "RANKL",
+      "TRANCE",
+      "CD254",
+      "TNFSF11"
+    ]
+  },
+  {
+    "id": "mol.tweak",
+    "label": "TNF-like weak inducer of apoptosis",
+    "type": "molecule or complex",
+    "definition": "A TNF family ligand encoded by TNFSF12 that can signal through Fn14 during tissue responses.",
+    "apart": "Its historical name does not imply that every responding cell undergoes apoptosis.",
+    "aliases": [
+      "TWEAK",
+      "CD255",
+      "TNFSF12"
+    ]
+  },
+  {
+    "id": "mol.light",
+    "label": "LIGHT ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family signal encoded by TNFSF14. It can interact with HVEM and the lymphotoxin beta receptor.",
+    "apart": "A response to LIGHT cannot resolve a particular receptor pathway.",
+    "aliases": [
+      "LIGHT",
+      "CD258",
+      "TNFSF14"
+    ]
+  },
+  {
+    "id": "mol.tl1a",
+    "label": "TNF-like ligand 1A",
+    "type": "molecule or complex",
+    "definition": "A TNF family protein that can engage death receptor 3 on lymphocytes.",
+    "apart": "The indicator of an RNA response cannot distinguish survival, activation and death.",
+    "aliases": [
+      "TL1A",
+      "VEGI",
+      "TNFSF15"
+    ]
+  },
+  {
+    "id": "mol.gitrl",
+    "label": "GITR ligand",
+    "type": "molecule or complex",
+    "definition": "A TNF family ligand encoded by TNFSF18. It participates in signaling between cells bearing the ligand and cells bearing GITR.",
+    "apart": "The study’s ligand condition does not measure receptor abundance or regulatory function.",
+    "aliases": [
+      "GITRL",
+      "AITRL",
+      "TNFSF18"
+    ]
+  },
+  {
+    "id": "mol.eda",
+    "label": "Ectodysplasin A",
+    "type": "molecule or complex",
+    "definition": "A TNF family protein involved in the development of structures such as hair follicles and sweat glands.",
+    "apart": "The EDA RNA label leaves the protein form and its developmental activity unresolved.",
+    "aliases": [
+      "EDA",
+      "Ectodysplasin"
+    ]
+  },
+  {
+    "id": "mol.c3a",
+    "label": "Complement fragment C3a",
+    "type": "molecule or complex",
+    "definition": "A small inflammatory peptide released by cleavage of complement component C3.",
+    "apart": "C3 RNA, the parent protein, the C3a fragment and the opsonin C3b describe different levels.",
+    "aliases": [
+      "C3a",
+      "C3 anaphylatoxin"
+    ]
+  },
+  {
+    "id": "mol.c5a",
+    "label": "Complement fragment C5a",
+    "type": "molecule or complex",
+    "definition": "A soluble signal released by cleavage of complement component C5. It can affect myeloid cells.",
+    "apart": "The C5 transcript and the terminal complement pathway cannot quantify C5a activity.",
+    "aliases": [
+      "C5a",
+      "C5 anaphylatoxin"
+    ]
+  },
+  {
+    "id": "mol.c4a-isotype",
+    "label": "Complement C4A isotype",
+    "type": "molecule or complex",
+    "definition": "The product of the human C4A gene. The reference sheet uses the label C4a alongside this gene symbol.",
+    "apart": "Here the uppercase A identifies a gene product. It does not identify the small cleavage fragment C4a.",
+    "aliases": [
+      "C4A isotype",
+      "C4A"
+    ]
+  },
+  {
+    "id": "mol.c4b-isotype",
+    "label": "Complement C4B isotype",
+    "type": "molecule or complex",
+    "definition": "The product of the human C4B gene. The reference sheet uses the label C4b alongside this gene symbol.",
+    "apart": "Here the uppercase B identifies a gene product. It does not identify the complement cleavage product C4b.",
+    "aliases": [
+      "C4B isotype",
+      "C4B"
+    ]
+  },
+  {
+    "id": "mol.cfp",
+    "label": "Properdin",
+    "type": "molecule or complex",
+    "definition": "A complement protein that stabilizes the alternative pathway C3 convertase.",
+    "apart": "A change in CFP RNA cannot establish convertase stability or complement activity.",
+    "aliases": [
+      "Factor P",
+      "CFP"
+    ]
+  },
+  {
+    "id": "mol.csf1",
+    "label": "Macrophage colony-stimulating factor",
+    "type": "molecule or complex",
+    "definition": "A growth factor encoded by CSF1 that supports cells of the monocyte and macrophage lineages.",
+    "apart": "IL-34 can also use CSF1R. GM-CSF and G-CSF are distinct signals.",
+    "aliases": [
+      "M-CSF",
+      "CSF-1",
+      "MCSF",
+      "CSF1"
+    ]
+  },
+  {
+    "id": "mol.tgfb2",
+    "label": "Transforming growth factor beta-2",
+    "type": "molecule or complex",
+    "definition": "One of three transforming growth factor beta isoforms, encoded by TGFB2.",
+    "apart": "The screen tested TGF-β1 separately. An unspecified TGF-beta result does not resolve the isoform.",
+    "aliases": [
+      "TGF-β2",
+      "TGF beta 2",
+      "TGFB2"
+    ]
+  },
+  {
+    "id": "mol.tgfb3",
+    "label": "Transforming growth factor beta-3",
+    "type": "molecule or complex",
+    "definition": "An isoform of transforming growth factor beta encoded by TGFB3. It participates in tissue development.",
+    "apart": "The results for TGF-β1 cannot be attributed to this isoform.",
+    "aliases": [
+      "TGF-β3",
+      "TGF beta 3",
+      "TGFB3"
+    ]
+  },
+  {
+    "id": "mol.gdf5",
+    "label": "Growth differentiation factor 5",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily signal associated with skeletal and joint development.",
+    "apart": "Belonging to the same superfamily as TGF-β1 does not assign the same recipient response.",
+    "aliases": [
+      "GDF5",
+      "BMP14"
+    ]
+  },
+  {
+    "id": "mol.gdf15",
+    "label": "Growth differentiation factor 15",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily protein that can act as a circulating signal during tissue stress.",
+    "apart": "A circulating level does not identify which cells released the protein or its effect on an individual.",
+    "aliases": [
+      "GDF15",
+      "MIC-1"
+    ]
+  },
+  {
+    "id": "mol.egf",
+    "label": "Epidermal growth factor",
+    "type": "molecule or complex",
+    "definition": "A growth factor that can bind EGFR and influence epithelial cell growth and repair.",
+    "apart": "The screen tests a soluble input in blood cells. It does not assess restoration of an epithelium.",
+    "aliases": [
+      "EGF"
+    ]
+  },
+  {
+    "id": "mol.tgfa",
+    "label": "Transforming growth factor alpha",
+    "type": "molecule or complex",
+    "definition": "A growth factor that can bind EGFR. Its precursor can be processed to release a soluble signal.",
+    "apart": "The name resembles TGF-beta, which belongs to a different signaling family.",
+    "aliases": [
+      "TGF-α",
+      "TGF alpha",
+      "TGFA"
+    ]
+  },
+  {
+    "id": "mol.vegfa",
+    "label": "Vascular endothelial growth factor A",
+    "type": "molecule or complex",
+    "definition": "A signal encoded by VEGFA that can influence blood vessel growth and permeability. The screen labels this input VEGF.",
+    "apart": "Endothelial cells were outside the twelve analyzed blood populations. The gene specifies the A member of the family.",
+    "aliases": [
+      "VEGF-A",
+      "VEGF",
+      "VEGFA"
+    ]
+  },
+  {
+    "id": "mol.igf1",
+    "label": "Insulin-like growth factor 1",
+    "type": "molecule or complex",
+    "definition": "A growth signal that can circulate bound to carrier proteins and can also act locally in tissues.",
+    "apart": "Adding a ligand to blood cells does not measure the amount available to tissues in a person.",
+    "aliases": [
+      "IGF-1",
+      "IGF-I",
+      "IGF1"
+    ]
+  },
+  {
+    "id": "mol.igf2",
+    "label": "Insulin-like growth factor 2",
+    "type": "molecule or complex",
+    "definition": "A growth factor encoded by IGF2 with roles in development.",
+    "apart": "The study lists IGF-2 separately from its IGF-1 stimulation.",
+    "aliases": [
+      "IGF-2",
+      "IGF-II",
+      "IGF2"
+    ]
+  },
+  {
+    "id": "mol.gdnf",
+    "label": "Glial cell line-derived neurotrophic factor",
+    "type": "molecule or complex",
+    "definition": "A growth factor that can support neuronal populations through a coreceptor and the RET signaling protein.",
+    "apart": "No neuronal population was part of the blood screen.",
+    "aliases": [
+      "GDNF"
+    ]
+  },
+  {
+    "id": "mol.pspn",
+    "label": "Persephin",
+    "type": "molecule or complex",
+    "definition": "A member of the GDNF family of neurotrophic factors. The screen includes it among signals tested in blood cells.",
+    "apart": "A blood-cell RNA result gives no direct measurement of neuronal support.",
+    "aliases": [
+      "PSPN"
+    ]
+  },
+  {
+    "id": "mol.hgf",
+    "label": "Hepatocyte growth factor",
+    "type": "molecule or complex",
+    "definition": "A ligand for MET that can influence cell growth, migration and tissue repair.",
+    "apart": "The blood screen does not measure liver regeneration or hepatocyte function.",
+    "aliases": [
+      "HGF",
+      "Scatter factor"
+    ]
+  },
+  {
+    "id": "mol.kitlg",
+    "label": "Stem cell factor",
+    "type": "molecule or complex",
+    "definition": "A ligand for KIT that supports hematopoietic progenitors and certain mature cells, including mast cells.",
+    "apart": "A short RNA assay cannot determine long-term renewal of a stem-cell population.",
+    "aliases": [
+      "SCF",
+      "KIT ligand",
+      "Steel factor",
+      "KITLG"
+    ]
+  },
+  {
+    "id": "mol.flt3lg",
+    "label": "Fms-like tyrosine kinase 3 ligand",
+    "type": "molecule or complex",
+    "definition": "A growth factor that can support hematopoietic progenitors and dendritic cell development.",
+    "apart": "A short-term expression response and a change in cell production have different denominators.",
+    "aliases": [
+      "FLT3L",
+      "FLT3 ligand",
+      "FLT3LG"
+    ]
+  },
+  {
+    "id": "mol.il34",
+    "label": "Interleukin-34",
+    "type": "molecule or complex",
+    "definition": "A cytokine that can signal through CSF1R on monocytes and macrophages.",
+    "apart": "M-CSF can use the same receptor. Responses may depend on the tissue and recipient population.",
+    "aliases": [
+      "IL-34",
+      "IL34"
+    ]
+  },
+  {
+    "id": "mol.epo",
+    "label": "Erythropoietin",
+    "type": "molecule or complex",
+    "definition": "A hormone that supports red-cell production by acting on erythroid precursors.",
+    "apart": "An aggregate of blood stem and progenitor cells cannot identify a later erythroid response.",
+    "aliases": [
+      "EPO"
+    ]
+  },
+  {
+    "id": "mol.mydgf",
+    "label": "Myeloid-derived growth factor",
+    "type": "molecule or complex",
+    "definition": "A growth factor first associated with myeloid cells and tissue repair.",
+    "apart": "A change in MYDGF RNA does not identify the amount released or demonstrate repair.",
+    "aliases": [
+      "MYDGF",
+      "C19orf10"
+    ]
+  },
+  {
+    "id": "mol.prl",
+    "label": "Prolactin",
+    "type": "molecule or complex",
+    "definition": "A peptide hormone with effects on mammary tissues and other cells bearing its receptor.",
+    "apart": "A response in mixed blood cells cannot establish an endocrine or lactation outcome.",
+    "aliases": [
+      "PRL"
+    ]
+  },
+  {
+    "id": "mol.lep",
+    "label": "Leptin",
+    "type": "molecule or complex",
+    "definition": "A hormone encoded by LEP that conveys information about energy stores and can influence immune cells.",
+    "apart": "A blood-cell expression pattern cannot establish nutritional status or energy balance.",
+    "aliases": [
+      "Ob protein",
+      "LEP"
+    ]
+  },
+  {
+    "id": "mol.retn",
+    "label": "Resistin",
+    "type": "molecule or complex",
+    "definition": "A signal encoded by RETN. Human myeloid cells can produce this protein. The screen uses the older name ADSF.",
+    "apart": "The historical name does not identify the cellular source in a person.",
+    "aliases": [
+      "ADSF",
+      "Adipose tissue-specific secretory factor",
+      "RETN"
+    ]
+  },
+  {
+    "id": "mol.nog",
+    "label": "Noggin",
+    "type": "molecule or complex",
+    "definition": "A secreted protein that binds certain bone morphogenetic proteins and can limit their access to receptors.",
+    "apart": "A receptor annotation for the BMP pathway does not establish that noggin itself activates those receptors.",
+    "aliases": [
+      "NOG"
+    ]
+  },
+  {
+    "id": "mol.dcn",
+    "label": "Decorin",
+    "type": "molecule or complex",
+    "definition": "A small extracellular matrix proteoglycan that can interact with matrix proteins and growth factors.",
+    "apart": "An isolated soluble exposure cannot reproduce the architecture of a tissue matrix.",
+    "aliases": [
+      "DCN"
+    ]
+  },
+  {
+    "id": "mol.bmp2",
+    "label": "Bone morphogenetic protein 2",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily member associated with bone formation.",
+    "apart": "The abundance of a transcript cannot establish the concentration of a processed dimer or its tissue effect.",
+    "aliases": [
+      "BMP2",
+      "BMP-2"
+    ]
+  },
+  {
+    "id": "mol.bmp4",
+    "label": "Bone morphogenetic protein 4",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily member associated with cell differentiation during development.",
+    "apart": "The abundance of a transcript cannot establish the concentration of a processed dimer or its tissue effect.",
+    "aliases": [
+      "BMP4",
+      "BMP-4"
+    ]
+  },
+  {
+    "id": "mol.bmp6",
+    "label": "Bone morphogenetic protein 6",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily member associated with the regulation of hepcidin and iron balance.",
+    "apart": "The abundance of a transcript cannot establish the concentration of a processed dimer or its tissue effect.",
+    "aliases": [
+      "BMP6",
+      "BMP-6"
+    ]
+  },
+  {
+    "id": "mol.bmp7",
+    "label": "Bone morphogenetic protein 7",
+    "type": "molecule or complex",
+    "definition": "A TGF-beta superfamily member associated with tissue development and repair.",
+    "apart": "The abundance of a transcript cannot establish the concentration of a processed dimer or its tissue effect.",
+    "aliases": [
+      "BMP7",
+      "BMP-7"
+    ]
+  },
+  {
+    "id": "mol.fgf1",
+    "label": "Fibroblast growth factor 1",
+    "type": "molecule or complex",
+    "definition": "A member of the fibroblast growth factor family also known as acidic FGF.",
+    "apart": "Family membership does not imply the same receptor use or an effect on fibroblasts in this study.",
+    "aliases": [
+      "FGF1",
+      "FGF-α",
+      "aFGF",
+      "Acidic FGF",
+      "FGF-1"
+    ]
+  },
+  {
+    "id": "mol.fgf2",
+    "label": "Fibroblast growth factor 2",
+    "type": "molecule or complex",
+    "definition": "A member of the fibroblast growth factor family also known as basic FGF.",
+    "apart": "Family membership does not imply the same receptor use or an effect on fibroblasts in this study.",
+    "aliases": [
+      "FGF2",
+      "FGF-β",
+      "bFGF",
+      "Basic FGF",
+      "FGF-2"
+    ]
+  },
+  {
+    "id": "mol.fgf7",
+    "label": "Fibroblast growth factor 7",
+    "type": "molecule or complex",
+    "definition": "A member of the fibroblast growth factor family associated with responses of epithelial cells to stromal signals.",
+    "apart": "Palifermin is a recombinant form of keratinocyte growth factor. A trial of the drug cannot establish effects of naturally occurring FGF7 in every tissue.",
+    "aliases": [
+      "FGF7",
+      "KGF",
+      "Keratinocyte growth factor",
+      "FGF-7"
+    ]
+  },
+  {
+    "id": "mol.fgf9",
+    "label": "Fibroblast growth factor 9",
+    "type": "molecule or complex",
+    "definition": "A member of the fibroblast growth factor family involved in tissue development.",
+    "apart": "Family membership does not imply the same receptor use or an effect on fibroblasts in this study.",
+    "aliases": [
+      "FGF9",
+      "Glia-activating factor",
+      "FGF-9"
+    ]
+  },
+  {
+    "id": "mol.fgf21",
+    "label": "Fibroblast growth factor 21",
+    "type": "molecule or complex",
+    "definition": "A member of the fibroblast growth factor family involved in metabolic communication across organs.",
+    "apart": "Family membership does not imply the same receptor use or an effect on fibroblasts in this study.",
+    "aliases": [
+      "FGF21",
+      "FGF-21"
+    ]
+  },
+  {
+    "id": "mol.pdgfa",
+    "label": "Platelet-derived growth factor AA",
+    "type": "molecule or complex",
+    "definition": "A growth factor composed of two A chains. The reference list uses the dimer name for the PDGFA gene.",
+    "apart": "Transcript abundance cannot establish processing, dimer formation, release or a platelet source.",
+    "aliases": [
+      "PDGF-AA",
+      "PDGFA"
+    ]
+  },
+  {
+    "id": "mol.pdgfb",
+    "label": "Platelet-derived growth factor BB",
+    "type": "molecule or complex",
+    "definition": "A growth factor composed of two B chains. The reference list uses the dimer name for the PDGFB gene.",
+    "apart": "Transcript abundance cannot establish processing, dimer formation, release or a platelet source.",
+    "aliases": [
+      "PDGF-BB",
+      "PDGFB"
+    ]
+  },
+  {
+    "id": "mol.pdgfc",
+    "label": "Platelet-derived growth factor CC",
+    "type": "molecule or complex",
+    "definition": "A growth factor composed of two C chains. The reference list uses the dimer name for the PDGFC gene.",
+    "apart": "Transcript abundance cannot establish processing, dimer formation, release or a platelet source.",
+    "aliases": [
+      "PDGF-CC",
+      "PDGFC"
+    ]
+  },
+  {
+    "id": "mol.pdgfd",
+    "label": "Platelet-derived growth factor DD",
+    "type": "molecule or complex",
+    "definition": "A growth factor composed of two D chains. The reference list uses the dimer name for the PDGFD gene.",
+    "apart": "Transcript abundance cannot establish processing, dimer formation, release or a platelet source.",
+    "aliases": [
+      "PDGF-DD",
+      "PDGFD"
+    ]
+  },
+  {
+    "id": "mol.vegfb",
+    "label": "Vascular endothelial growth factor B",
+    "type": "molecule or complex",
+    "definition": "A VEGF family signal involved in blood vessel biology.",
+    "apart": "The VEGF stimulus in this screen maps to VEGFA. Family membership does not make these inputs interchangeable.",
+    "aliases": [
+      "VEGF-B",
+      "VEGFB"
+    ]
+  },
+  {
+    "id": "mol.vegfc",
+    "label": "Vascular endothelial growth factor C",
+    "type": "molecule or complex",
+    "definition": "A VEGF family signal involved in lymphatic vessel development.",
+    "apart": "The VEGF stimulus in this screen maps to VEGFA. Family membership does not make these inputs interchangeable.",
+    "aliases": [
+      "VEGF-C",
+      "VEGFC"
+    ]
+  },
+  {
+    "id": "mol.vegfd",
+    "label": "Vascular endothelial growth factor D",
+    "type": "molecule or complex",
+    "definition": "A VEGF family signal involved in lymphatic vessel development.",
+    "apart": "The VEGF stimulus in this screen maps to VEGFA. Family membership does not make these inputs interchangeable.",
+    "aliases": [
+      "VEGF-D",
+      "VEGFD"
+    ]
+  },
+  {
+    "id": "mol.cxcl1",
+    "label": "CXCL1",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine associated with recruitment of neutrophils.",
+    "apart": "A change in CXCL1 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "GRO alpha",
+      "GRO-α",
+      "Growth-regulated alpha protein"
+    ]
+  },
+  {
+    "id": "mol.cxcl2",
+    "label": "CXCL2",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine produced in inflammatory responses and studied as a neutrophil attractant.",
+    "apart": "A change in CXCL2 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "GRO beta",
+      "GRO-β",
+      "C-X-C motif chemokine 2"
+    ]
+  },
+  {
+    "id": "mol.cxcl3",
+    "label": "CXCL3",
+    "type": "molecule or complex",
+    "definition": "A member of the growth-regulated CXC chemokine group alongside CXCL1 and CXCL2.",
+    "apart": "A change in CXCL3 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "GRO gamma",
+      "GRO-γ",
+      "C-X-C motif chemokine 3"
+    ]
+  },
+  {
+    "id": "mol.cxcl5",
+    "label": "CXCL5",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine that can attract neutrophils and can be released by epithelial cells.",
+    "apart": "A change in CXCL5 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "ENA-78",
+      "C-X-C motif chemokine 5"
+    ]
+  },
+  {
+    "id": "mol.cxcl6",
+    "label": "CXCL6",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine associated with movement of granulocytes.",
+    "apart": "The reference list includes CXCL6. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "GCP-2",
+      "C-X-C motif chemokine 6"
+    ]
+  },
+  {
+    "id": "mol.cxcl7",
+    "label": "CXCL7",
+    "type": "molecule or complex",
+    "definition": "A name for platelet-associated chemokine products of the PPBP precursor.",
+    "apart": "PPBP RNA does not identify the processed chemokine form or its release from platelets.",
+    "aliases": [
+      "Platelet basic protein",
+      "PPBP"
+    ]
+  },
+  {
+    "id": "mol.cxcl14",
+    "label": "CXCL14",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine found at epithelial surfaces and in stromal cells.",
+    "apart": "The reference list includes CXCL14. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "BRAK",
+      "C-X-C motif chemokine 14"
+    ]
+  },
+  {
+    "id": "mol.cxcl4",
+    "label": "CXCL4",
+    "type": "molecule or complex",
+    "definition": "A platelet granule protein with a strong affinity for heparin and related molecules.",
+    "apart": "The related protein PF4V1 has its own gene and dictionary entry.",
+    "aliases": [
+      "Platelet factor 4",
+      "PF4"
+    ]
+  },
+  {
+    "id": "mol.cxcl4v1",
+    "label": "CXCL4V1",
+    "type": "molecule or complex",
+    "definition": "A CXC chemokine related to platelet factor 4 and encoded by a separate gene.",
+    "apart": "The PF4 gene encodes a closely related protein.",
+    "aliases": [
+      "Platelet factor 4 variant",
+      "PF4V1",
+      "CXCL4L1",
+      "PF-4var",
+      "PF4var"
+    ]
+  },
+  {
+    "id": "mol.cxcl11",
+    "label": "CXCL11",
+    "type": "molecule or complex",
+    "definition": "An interferon-inducible chemokine that can guide cells bearing CXCR3.",
+    "apart": "A change in CXCL11 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "I-TAC",
+      "IP-9",
+      "C-X-C motif chemokine 11"
+    ]
+  },
+  {
+    "id": "mol.cxcl13",
+    "label": "CXCL13",
+    "type": "molecule or complex",
+    "definition": "A chemokine that can attract CXCR5-bearing cells and help organize B-cell follicles.",
+    "apart": "A change in CXCL13 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "BCA-1",
+      "BLC",
+      "C-X-C motif chemokine 13"
+    ]
+  },
+  {
+    "id": "mol.cxcl16",
+    "label": "CXCL16",
+    "type": "molecule or complex",
+    "definition": "A chemokine found in membrane-associated and released forms. The surface form can also act as a scavenger receptor.",
+    "apart": "The RNA signal cannot distinguish surface retention from release.",
+    "aliases": [
+      "SR-PSOX",
+      "C-X-C motif chemokine 16"
+    ]
+  },
+  {
+    "id": "mol.cxcl17",
+    "label": "CXCL17",
+    "type": "molecule or complex",
+    "definition": "A chemokine associated with epithelial tissues at mucosal surfaces.",
+    "apart": "The reference list includes CXCL17. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "VCC-1",
+      "C-X-C motif chemokine 17"
+    ]
+  },
+  {
+    "id": "mol.ccl1",
+    "label": "CCL1",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine that can signal to cells bearing CCR8.",
+    "apart": "The reference list includes CCL1. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "I-309",
+      "C-C motif chemokine 1"
+    ]
+  },
+  {
+    "id": "mol.ccl2",
+    "label": "CCL2",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine that can guide monocytes and other cells bearing CCR2.",
+    "apart": "A change in CCL2 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MCP-1",
+      "Monocyte chemoattractant protein 1",
+      "C-C motif chemokine 2"
+    ]
+  },
+  {
+    "id": "mol.ccl3",
+    "label": "CCL3",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine made by several leukocyte populations during inflammation.",
+    "apart": "A change in CCL3 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MIP-1α",
+      "MIP-1 alpha",
+      "C-C motif chemokine 3"
+    ]
+  },
+  {
+    "id": "mol.ccl3l1",
+    "label": "CCL3L1",
+    "type": "molecule or complex",
+    "definition": "A CCL3-like chemokine indexed here by the CCL3L1 gene label.",
+    "apart": "Closely related genes share a protein record. A gene label alone cannot establish that sequencing reads uniquely distinguish these loci.",
+    "aliases": [
+      "LD78 beta"
+    ]
+  },
+  {
+    "id": "mol.ccl3l3",
+    "label": "CCL3L3",
+    "type": "molecule or complex",
+    "definition": "A gene-specific entry for a CCL3-like chemokine. The reviewed protein record is shared with CCL3L1.",
+    "apart": "CCL3L1 and CCL3L3 encode the same protein. Table 8 reports CCL3L1. It does not resolve a distinct CCL3L3 signal.",
+    "aliases": []
+  },
+  {
+    "id": "mol.ccl4",
+    "label": "CCL4",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine that can guide cells bearing CCR5.",
+    "apart": "A change in CCL4 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MIP-1β",
+      "MIP-1 beta",
+      "C-C motif chemokine 4"
+    ]
+  },
+  {
+    "id": "mol.ccl4l1",
+    "label": "CCL4L1",
+    "type": "molecule or complex",
+    "definition": "A gene-specific entry for a CCL4-like chemokine. The reviewed protein record is shared with CCL4L2.",
+    "apart": "CCL4L1 and CCL4L2 share exon sequences and can differ in splicing. The blood screen reports CCL4L2 alone. A separate CD8 T-cell study compared donor groups by splice variant.",
+    "aliases": [
+      "SCYA4L1"
+    ]
+  },
+  {
+    "id": "mol.ccl4l2",
+    "label": "CCL4L2",
+    "type": "molecule or complex",
+    "definition": "A CCL4-like chemokine indexed here by the CCL4L2 gene label.",
+    "apart": "A gene label alone cannot establish that sequencing reads distinguish these loci. The separate CD8 T-cell study compared the share of CCL4-like RNA across donor groups.",
+    "aliases": [
+      "SCYA4L2"
+    ]
+  },
+  {
+    "id": "mol.ccl5",
+    "label": "CCL5",
+    "type": "molecule or complex",
+    "definition": "A chemokine that can attract several leukocyte populations, including T cells and eosinophils.",
+    "apart": "A local skin exposure, a tissue cell count and a change in CCL5 RNA address separate questions.",
+    "aliases": [
+      "RANTES",
+      "C-C motif chemokine 5"
+    ]
+  },
+  {
+    "id": "mol.ccl7",
+    "label": "CCL7",
+    "type": "molecule or complex",
+    "definition": "A member of the monocyte chemoattractant protein group. Its recipients can include other leukocytes.",
+    "apart": "A change in CCL7 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MCP-3",
+      "C-C motif chemokine 7"
+    ]
+  },
+  {
+    "id": "mol.ccl8",
+    "label": "CCL8",
+    "type": "molecule or complex",
+    "definition": "A human CC chemokine that can attract monocytes and several other cell types.",
+    "apart": "A change in CCL8 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MCP-2",
+      "C-C motif chemokine 8"
+    ]
+  },
+  {
+    "id": "mol.ccl13",
+    "label": "CCL13",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine studied in movement of monocytes and eosinophils.",
+    "apart": "A change in CCL13 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MCP-4",
+      "C-C motif chemokine 13"
+    ]
+  },
+  {
+    "id": "mol.ccl14",
+    "label": "CCL14",
+    "type": "molecule or complex",
+    "definition": "A circulating CC chemokine whose activity can change with protein processing.",
+    "apart": "The reference list includes CCL14. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "CCL14a",
+      "HCC-1",
+      "C-C motif chemokine 14"
+    ]
+  },
+  {
+    "id": "mol.ccl15",
+    "label": "CCL15",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine that can act on myeloid cells. Cleavage can change its activity.",
+    "apart": "The reference list includes CCL15. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "MIP-1δ",
+      "HCC-2",
+      "C-C motif chemokine 15"
+    ]
+  },
+  {
+    "id": "mol.ccl16",
+    "label": "CCL16",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine associated with the liver and studied in leukocyte movement.",
+    "apart": "The reference list includes CCL16. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "HCC-4",
+      "LEC",
+      "C-C motif chemokine 16"
+    ]
+  },
+  {
+    "id": "mol.ccl17",
+    "label": "CCL17",
+    "type": "molecule or complex",
+    "definition": "A ligand for CCR4 that can influence the positioning of T cells.",
+    "apart": "A change in CCL17 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "TARC",
+      "C-C motif chemokine 17"
+    ]
+  },
+  {
+    "id": "mol.ccl18",
+    "label": "CCL18",
+    "type": "molecule or complex",
+    "definition": "A CC chemokine produced by some macrophage and dendritic cell populations.",
+    "apart": "A change in CCL18 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "PARC",
+      "C-C motif chemokine 18"
+    ]
+  },
+  {
+    "id": "mol.ccl19",
+    "label": "CCL19",
+    "type": "molecule or complex",
+    "definition": "A ligand for CCR7 that can guide dendritic cells and T cells within lymphoid tissues.",
+    "apart": "A change in CCL19 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "ELC",
+      "C-C motif chemokine 19"
+    ]
+  },
+  {
+    "id": "mol.ccl20",
+    "label": "CCL20",
+    "type": "molecule or complex",
+    "definition": "A ligand for CCR6 involved in communication between epithelial surfaces and immune cells.",
+    "apart": "The reference list includes CCL20. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "MIP-3α",
+      "LARC",
+      "C-C motif chemokine 20"
+    ]
+  },
+  {
+    "id": "mol.ccl21",
+    "label": "CCL21",
+    "type": "molecule or complex",
+    "definition": "A CCR7 ligand that can form guidance cues along lymphatic vessels and within lymphoid tissue.",
+    "apart": "The reference list includes CCL21. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "SLC",
+      "6Ckine",
+      "C-C motif chemokine 21"
+    ]
+  },
+  {
+    "id": "mol.ccl22",
+    "label": "CCL22",
+    "type": "molecule or complex",
+    "definition": "A chemokine that can guide CCR4-bearing cells, including some regulatory T cells.",
+    "apart": "A change in CCL22 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MDC",
+      "Macrophage-derived chemokine",
+      "C-C motif chemokine 22"
+    ]
+  },
+  {
+    "id": "mol.ccl23",
+    "label": "CCL23",
+    "type": "molecule or complex",
+    "definition": "A chemokine that can act on CCR1-bearing cells. Protein processing can affect its activity.",
+    "apart": "A change in CCL23 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MPIF-1",
+      "C-C motif chemokine 23"
+    ]
+  },
+  {
+    "id": "mol.ccl24",
+    "label": "CCL24",
+    "type": "molecule or complex",
+    "definition": "One of the eotaxins, a group of chemokines that can attract eosinophils.",
+    "apart": "CCL11 and CCL26 are other eotaxins. A report about one ligand need not apply to the other two.",
+    "aliases": [
+      "Eotaxin-2",
+      "Eotaxin 2",
+      "C-C motif chemokine 24"
+    ]
+  },
+  {
+    "id": "mol.ccl25",
+    "label": "CCL25",
+    "type": "molecule or complex",
+    "definition": "A CCR9 ligand associated with cell traffic in the small intestine and thymus.",
+    "apart": "The reference list includes CCL25. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "TECK",
+      "C-C motif chemokine 25"
+    ]
+  },
+  {
+    "id": "mol.ccl26",
+    "label": "CCL26",
+    "type": "molecule or complex",
+    "definition": "An eotaxin family chemokine produced by several tissue cell types, including epithelial cells.",
+    "apart": "CCL24 is eotaxin-2 and CCL11 is eotaxin-1.",
+    "aliases": [
+      "Eotaxin-3",
+      "Eotaxin 3",
+      "C-C motif chemokine 26"
+    ]
+  },
+  {
+    "id": "mol.ccl27",
+    "label": "CCL27",
+    "type": "molecule or complex",
+    "definition": "A chemokine associated with the positioning of skin-homing lymphocytes.",
+    "apart": "The reference list includes CCL27. A listing alone provides no human migration comparison.",
+    "aliases": [
+      "CTACK",
+      "C-C motif chemokine 27"
+    ]
+  },
+  {
+    "id": "mol.ccl28",
+    "label": "CCL28",
+    "type": "molecule or complex",
+    "definition": "A chemokine associated with mucosal tissues that can guide some antibody-secreting cells.",
+    "apart": "A change in CCL28 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "MEC",
+      "C-C motif chemokine 28"
+    ]
+  },
+  {
+    "id": "mol.cx3cl1",
+    "label": "CX3CL1",
+    "type": "molecule or complex",
+    "definition": "A chemokine with a surface form involved in adhesion and a released form that can guide movement.",
+    "apart": "A soluble measurement alone cannot establish cell adhesion.",
+    "aliases": [
+      "Fractalkine"
+    ]
+  },
+  {
+    "id": "mol.xcl1",
+    "label": "XCL1",
+    "type": "molecule or complex",
+    "definition": "An XC chemokine associated with communication between cytotoxic lymphocytes and XCR1-bearing dendritic cells.",
+    "apart": "A change in XCL1 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "Lymphotactin",
+      "SCM-1 alpha"
+    ]
+  },
+  {
+    "id": "mol.xcl2",
+    "label": "XCL2",
+    "type": "molecule or complex",
+    "definition": "A second human XC chemokine related to XCL1 and able to interact with XCR1.",
+    "apart": "A change in XCL2 RNA cannot establish protein release, a tissue gradient or cell movement.",
+    "aliases": [
+      "SCM-1 beta",
+      "Cytokine SCM-1 beta"
+    ]
+  },
+  {
+    "id": "mol.stat1",
+    "label": "Signal transducer and activator of transcription 1",
+    "type": "molecule or complex",
+    "definition": "A transcription factor that can relay signals from interferon receptors. Investigators can measure phosphate groups on STAT1 soon after stimulation.",
+    "apart": "An increase in phosphorylated STAT1 can occur before any measurable change in RNA. It does not identify which interferon was present without information about the exposure.",
+    "aliases": [
+      "STAT1",
+      "STAT-1"
+    ]
+  },
+  {
+    "id": "mol.mx1",
+    "label": "MX dynamin like GTPase 1",
+    "type": "molecule or complex",
+    "definition": "An interferon-responsive gene whose product is the protein MxA. A study can use its transcript as a marker of a cellular response.",
+    "apart": "The amount of MX1 RNA does not measure MxA activity.",
+    "aliases": [
+      "MX1",
+      "MxA",
+      "Myxovirus resistance protein 1"
+    ]
+  },
+  {
+    "id": "cell.early-blood",
+    "label": "CD34-positive CD38-negative lineage-negative blood precursors",
+    "type": "cell or cell state",
+    "definition": "A population of early blood-forming cells selected for CD34 and the absence of detectable CD38 and specified lineage markers. It can include both stem cells and more restricted progenitors.",
+    "apart": "The marker combination depends on the panel and gating. The number of cells after culture cannot establish long-term self-renewal.",
+    "aliases": [
+      "CD34+CD38−Lin−",
+      "CD34+ CD38- Lin-"
+    ]
+  },
+  {
+    "id": "mol.txlna",
+    "label": "Alpha-taxilin",
+    "type": "molecule or complex",
+    "definition": "A vesicle-associated protein encoded by TXLNA. An earlier paper proposed the name IL-14 for a B-cell growth factor. The reviewed protein record flags that historical assignment.",
+    "apart": "The historical name is included for lookup. It does not establish that alpha-taxilin is a secreted B-cell cytokine.",
+    "aliases": [
+      "TXLNA",
+      "IL-14",
+      "IL14",
+      "Interleukin 14",
+      "HMW-BCGF",
+      "α-taxilin"
+    ]
+  },
+  {
+    "id": "mol.il39",
+    "label": "Proposed interleukin 39",
+    "type": "molecule or complex",
+    "definition": "A proposed pairing of the IL-23 p19 chain with EBI3. Human studies have tested preparations labeled IL-39. Evidence for a naturally secreted, functional human cytokine remains uncertain.",
+    "apart": "Measuring two transcripts does not show that their products form a secreted complex. A test of a fusion protein also cannot settle the existence of a native human ligand.",
+    "aliases": [
+      "IL-39",
+      "IL39",
+      "p19/EBI3",
+      "IL-23p19/EBI3",
+      "Interleukin-39"
+    ]
+  },
+  {
+    "id": "mol.il40",
+    "label": "Interleukin 40",
+    "type": "molecule or complex",
+    "definition": "A protein encoded by C17orf99 and studied in B cells and other immune populations. Investigators have tested recombinant preparations on human neutrophils.",
+    "apart": "Responses to an added preparation and estimates of endogenous protein concentration are separate questions. Different immunoassays have given discordant measurements.",
+    "aliases": [
+      "IL-40",
+      "IL40",
+      "C17orf99",
+      "Interleukin-40"
+    ]
+  },
+  {
+    "id": "mol.metrnl",
+    "label": "Meteorin-like protein",
+    "type": "molecule or complex",
+    "definition": "A secreted protein also called meteorin-beta. Its transcript has been measured in human skin cells after cytokine exposure.",
+    "apart": "IL-41 appears as an alternative name in the literature. METRNL is distinct from METRN. An RNA result cannot establish the concentration of secreted protein.",
+    "aliases": [
+      "METRNL",
+      "Meteorin beta",
+      "Meteorin-β",
+      "IL-41",
+      "IL41",
+      "Interleukin-41",
+      "Subfatin"
+    ]
+  },
+  {
+    "id": "mol.adipoq",
+    "label": "Adiponectin",
+    "type": "molecule or complex",
+    "definition": "An adipose-derived signal that circulates in assemblies of different sizes. Investigators have compared their effects on chemokine release from human cells.",
+    "apart": "A response to a high molecular weight preparation does not describe all forms of adiponectin or their abundance in a person.",
+    "aliases": [
+      "ADIPOQ",
+      "Acrp30"
+    ]
+  },
+  {
+    "id": "mol.il18bp",
+    "label": "Interleukin 18 binding protein",
+    "type": "molecule or complex",
+    "definition": "A soluble binding protein that can limit the IL-18 available to receptors. It is distinct from a signaling receptor on the surface of a cell.",
+    "apart": "Total circulating IL-18 and the unbound portion need not track together. An IFN-γ assay reads a downstream response.",
+    "aliases": [
+      "IL18BP",
+      "IL-18BP",
+      "IL-18 binding protein",
+      "IL18 binding protein"
+    ]
+  },
+  {
+    "id": "mol.lta3",
+    "label": "Lymphotoxin alpha homotrimer",
+    "type": "molecule or complex",
+    "definition": "Three lymphotoxin alpha chains can form a soluble signaling complex. LTA encodes the shared alpha chain.",
+    "apart": "A homotrimer differs from the two alpha/beta combinations in the blood screen. A measurement of LTA RNA alone cannot establish complex composition.",
+    "aliases": [
+      "LTα3",
+      "LT-alpha3",
+      "LTalpha3",
+      "LTα homotrimer",
+      "LTA",
+      "TNF-beta",
+      "TNF-β"
+    ]
+  },
+  {
+    "id": "mol.mif",
+    "label": "Macrophage migration inhibitory factor",
+    "type": "molecule or complex",
+    "definition": "A protein with cytokine activity that can affect leukocyte adhesion and movement. Its historical name describes one experimental setting.",
+    "apart": "The name alone cannot establish the direction of an effect on movement in another setting. MIF-2 is a distinct protein.",
+    "aliases": [
+      "MIF",
+      "MIF-1"
+    ]
+  },
+  {
+    "id": "mol.ddt",
+    "label": "D-dopachrome tautomerase",
+    "type": "molecule or complex",
+    "definition": "A protein encoded by DDT, also called MIF-2. It has been studied as a signal in human monocyte migration assays.",
+    "apart": "Shared names and activities do not make the two MIF proteins interchangeable.",
+    "aliases": [
+      "DDT",
+      "MIF-2",
+      "MIF2",
+      "D-DT"
+    ]
+  },
+  {
+    "id": "mol.xcr1",
+    "label": "X-C motif chemokine receptor 1",
+    "type": "molecule or complex",
+    "definition": "A receptor for XCL1 and XCL2. Human studies have measured a calcium signal in a receptor-bearing cell line and movement in subsets of dendritic cells.",
+    "apart": "A calcium readout in a cell line cannot establish the migration of human dendritic cells.",
+    "aliases": [
+      "XCR1",
+      "GPR5"
+    ]
+  },
+  {
+    "id": "mol.camp",
+    "label": "Cathelicidin antimicrobial peptide precursor",
+    "type": "molecule or complex",
+    "definition": "The human CAMP gene encodes a precursor that can be processed into the peptide LL-37. The keratinocyte comparison measured the transcript.",
+    "apart": "A change in CAMP RNA cannot establish how much precursor was translated or how much mature LL-37 was released.",
+    "aliases": [
+      "CAMP",
+      "hCAP-18",
+      "LL-37 precursor"
+    ]
+  },
+  {
+    "id": "mol.stat6",
+    "label": "Signal transducer and activator of transcription 6",
+    "type": "molecule or complex",
+    "definition": "A transcription factor that relays some cytokine signals. Investigators can measure phosphorylation as an early response.",
+    "apart": "Absence of detectable STAT6 phosphorylation under one condition does not exclude responses through other signals.",
+    "aliases": [
+      "STAT6",
+      "STAT-6"
+    ]
+  },
+  {
+    "id": "mol.il17af",
+    "label": "Interleukin-17A/F heterodimer",
+    "type": "molecule or complex",
+    "definition": "A cytokine formed from one IL-17A chain and one IL-17F chain. Human skin-cell experiments tested this preparation separately.",
+    "apart": "The heterodimer is distinct from either homodimer. A transcript for a single component cannot identify the assembled ligand.",
+    "aliases": [
+      "IL-17A/F",
+      "IL17AF",
+      "IL-17AF",
+      "IL-17A–F",
+      "IL17A/F"
     ]
   }
 ]

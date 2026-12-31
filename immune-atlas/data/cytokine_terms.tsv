@@ -1,0 +1,187 @@
+row	term	name	genes	group	subgroup
+2	mol.il1a	IL-1-α	IL1A	interleukin	IL-1
+3	mol.il1b	IL-1-β	IL1B	interleukin	IL-1
+4	mol.il1ra	IL-1Ra	IL1RN	interleukin	IL-1
+5	mol.il18	IL-18	IL18	interleukin	IL-1
+6	mol.il33	IL-33	IL33	interleukin	IL-1
+7	mol.il36a	IL-36-α	IL36A	interleukin	IL-1
+8	mol.il36b	IL-36-β	IL36B	interleukin	IL-1
+9	mol.il36g	IL-36-γ	IL36G	interleukin	IL-1
+10	mol.il36ra	IL-36Ra	IL36RN	interleukin	IL-1
+11	mol.il37	IL-37	IL37	interleukin	IL-1
+12	mol.il38	IL-38	IL1F10	interleukin	IL-1
+13	mol.il2	IL-2	IL2	interleukin	Common γ chain
+14	mol.il7	IL-7	IL7	interleukin	Common γ chain
+15	mol.il9	IL-9	IL9	interleukin	Common γ chain
+16	mol.il15	IL-15	IL15	interleukin	Common γ chain
+17	mol.il21	IL-21	IL21	interleukin	Common γ chain
+18	mol.il4	IL-4	IL4	interleukin	IL4/IL13
+19	mol.il13	IL-13	IL13	interleukin	IL4/IL13
+20	mol.il3	IL-3	IL3	interleukin	Common β chain
+21	mol.il5	IL-5	IL5	interleukin	Common β chain
+22	mol.csf2	GM-CSF	CSF2	interleukin	Common β chain
+23	mol.il6	IL-6	IL6	interleukin	IL-6/IL-12
+24	mol.il11	IL-11	IL11	interleukin	IL-6/IL-12
+25	mol.il27	IL-27	IL27,EBI3	interleukin	IL-6/IL-12
+26	mol.il30	IL-30	IL27	interleukin	IL-6/IL-12
+27	mol.il31	IL-31	IL31	interleukin	IL-6/IL-12
+28	mol.lif	LIF	LIF	interleukin	IL-6/IL-12
+29	mol.osm	OSM	OSM	interleukin	IL-6/IL-12
+30	mol.ctf1	CT-1	CTF1	interleukin	IL-6/IL-12
+31	mol.il12	IL-12	IL12A,IL12B	interleukin	IL-6/IL-12
+32	mol.il23	IL-23	IL23A,IL12B	interleukin	IL-6/IL-12
+33	mol.il35	IL-35	EBI3,IL12A	interleukin	IL-6/IL-12
+34	mol.il10	IL-10	IL10	interleukin	IL-10
+35	mol.il19	IL-19	IL19	interleukin	IL-10
+36	mol.il20	IL-20	IL20	interleukin	IL-10
+37	mol.il22	IL-22	IL22	interleukin	IL-10
+38	mol.il24	IL-24	IL24	interleukin	IL-10
+39	mol.il26	IL-26	IL26	interleukin	IL-10
+40	mol.il17	IL-17A	IL17A	interleukin	IL-17
+41	mol.il17b	IL-17B	IL17B	interleukin	IL-17
+42	mol.il17c	IL-17C	IL17C	interleukin	IL-17
+43	mol.il17d	IL-17D	IL17D	interleukin	IL-17
+44	mol.il25	IL-17E	IL25	interleukin	IL-17
+45	mol.il17f	IL-17F	IL17F	interleukin	IL-17
+46	mol.il16	IL-16	IL16	interleukin	other IL
+47	mol.il32-beta	IL-32-β	IL32	interleukin	other IL
+48	mol.tslp	TSLP	TSLP	interleukin	other IL
+49	mol.ifna1	IFN-α1	IFNA1	interferon	TypeI IFNs
+50	mol.ifna2	IFN-α2	IFNA2	interferon	TypeI IFNs
+51	mol.ifna4	IFN-α4	IFNA4	interferon	TypeI IFNs
+52	mol.ifna5	IFN-α5	IFNA5	interferon	TypeI IFNs
+53	mol.ifna6	IFN-α6	IFNA6	interferon	TypeI IFNs
+54	mol.ifna7	IFN-α7	IFNA7	interferon	TypeI IFNs
+55	mol.ifna8	IFN-α8	IFNA8	interferon	TypeI IFNs
+56	mol.ifna10	IFN-α10	IFNA10	interferon	TypeI IFNs
+57	mol.ifna13	IFN-α13	IFNA13	interferon	TypeI IFNs
+58	mol.ifna14	IFN-α14	IFNA14	interferon	TypeI IFNs
+59	mol.ifna16	IFN-α16	IFNA16	interferon	TypeI IFNs
+60	mol.ifna17	IFN-α17	IFNA17	interferon	TypeI IFNs
+61	mol.ifna21	IFN-α21	IFNA21	interferon	TypeI IFNs
+62	mol.ifnb	IFN-β	IFNB1	interferon	TypeI IFNs
+63	mol.ifne	IFN-ε	IFNE	interferon	TypeI IFNs
+64	mol.ifnk	IFN-κ	IFNK	interferon	TypeI IFNs
+65	mol.ifnw	IFN-ω	IFNW1	interferon	TypeI IFNs
+66	mol.ifng	IFN-γ	IFNG	interferon	TypeII IFNs
+67	mol.ifnl1	IFN-λ1	IFNL1	interferon	TypeIII IFNs
+68	mol.ifnl2	IFN-λ2	IFNL2	interferon	TypeIII IFNs
+69	mol.ifnl3	IFN-λ3	IFNL3	interferon	TypeIII IFNs
+70	mol.ifnl4	IFN-λ4	IFNL4	interferon	TypeIII IFNs
+71	mol.tnf	TNF-α	TNF	TNF family	core TNF
+72	mol.lt-a1b2	LT-α1-β2	LTA,LTB	TNF family	core TNF
+73	mol.lt-a2b1	LT-α2-β1	LTA,LTB	TNF family	core TNF
+74	mol.fasl	FasL	FASLG	TNF family	death ligands
+75	mol.trail	TRAIL	TNFSF10	TNF family	death ligands
+76	mol.cd70	CD27L	CD70	TNF family	costimulatory
+77	mol.cd30l	CD30L	TNFSF8	TNF family	costimulatory
+78	mol.cd40l	CD40L	CD40LG	TNF family	costimulatory
+79	mol.ox40l	OX40L	TNFSF4	TNF family	costimulatory
+80	mol.4-1bbl	4-1BBL	TNFSF9	TNF family	costimulatory
+81	mol.gitrl	GITRL	TNFSF18	TNF family	costimulatory
+82	mol.april	APRIL	TNFSF13	TNF family	B cell regulators
+83	mol.baff	BAFF	TNFSF13B	TNF family	B cell regulators
+84	mol.light	LIGHT	TNFSF14	TNF family	other TNF
+85	mol.tl1a	TL1A	TNFSF15	TNF family	other TNF
+86	mol.rankl	RANKL	TNFSF11	TNF family	other TNF
+87	mol.tweak	TWEAK	TNFSF12	TNF family	other TNF
+88	mol.eda	EDA	EDA	TNF family	other TNF
+89	mol.c1q	C1q	C1QA,C1QB,C1QC	complement	complement
+90	mol.c3a	C3a	C3	complement	complement
+91	mol.c4a-isotype	C4a	C4A	complement	complement
+92	mol.c4b-isotype	C4b	C4B	complement	complement
+93	mol.c5a	C5a	C5	complement	complement
+94	mol.cfp	Properdin	CFP	complement	complement
+95	mol.csf1	M-CSF	CSF1	growth factor	colony stimulating
+96	mol.csf3	G-CSF	CSF3	growth factor	colony stimulating
+97	mol.tgfb1	TGF-β1	TGFB1	growth factor	TGF-beta family
+98	mol.tgfb2	TGF-β2	TGFB2	growth factor	TGF-beta family
+99	mol.tgfb3	TGF-β3	TGFB3	growth factor	TGF-beta family
+100	mol.bmp2	BMP2	BMP2	growth factor	TGF-beta family
+101	mol.bmp4	BMP4	BMP4	growth factor	TGF-beta family
+102	mol.bmp6	BMP6	BMP6	growth factor	TGF-beta family
+103	mol.bmp7	BMP7	BMP7	growth factor	TGF-beta family
+104	mol.gdf5	GDF5	GDF5	growth factor	TGF-beta family
+105	mol.gdf15	GDF15	GDF15	growth factor	TGF-beta family
+106	mol.egf	EGF	EGF	growth factor	EGF family
+107	mol.tgfa	TGF-α	TGFA	growth factor	EGF family
+108	mol.fgf1	FGF-α	FGF1	growth factor	FGF family
+109	mol.fgf2	FGF-β	FGF2	growth factor	FGF family
+110	mol.fgf7	FGF7	FGF7	growth factor	FGF family
+111	mol.fgf9	FGF9	FGF9	growth factor	FGF family
+112	mol.fgf21	FGF21	FGF21	growth factor	FGF family
+113	mol.pdgfa	PDGF-AA	PDGFA	growth factor	PDGF family
+114	mol.pdgfb	PDGF-BB	PDGFB	growth factor	PDGF family
+115	mol.pdgfc	PDGF-CC	PDGFC	growth factor	PDGF family
+116	mol.pdgfd	PDGF-DD	PDGFD	growth factor	PDGF family
+117	mol.vegfa	VEGF	VEGFA	growth factor	VEGF family
+118	mol.vegfb	VEGF-B	VEGFB	growth factor	VEGF family
+119	mol.vegfc	VEGF-C	VEGFC	growth factor	VEGF family
+120	mol.vegfd	VEGF-D	VEGFD	growth factor	VEGF family
+121	mol.igf1	IGF-1	IGF1	growth factor	IGF family
+122	mol.igf2	IGF-2	IGF2	growth factor	IGF family
+123	mol.gdnf	GDNF	GDNF	growth factor	neurotrophic
+124	mol.pspn	PSPN	PSPN	growth factor	neurotrophic
+125	mol.hgf	HGF	HGF	growth factor	other growth factors
+126	mol.kitlg	SCF	KITLG	growth factor	other growth factors
+127	mol.flt3lg	FLT3L	FLT3LG	growth factor	other growth factors
+128	mol.il34	IL-34	IL34	growth factor	other growth factors
+129	mol.epo	EPO	EPO	growth factor	other growth factors
+130	mol.mydgf	MYDGF	MYDGF	growth factor	other growth factors
+131	mol.prl	PRL	PRL	other	other
+132	mol.lep	Leptin	LEP	other	other
+133	mol.retn	ADSF	RETN	other	other
+134	mol.nog	Noggin	NOG	other	other
+135	mol.dcn	Decorin	DCN	other	other
+136	mol.thpo	TPO	THPO	other	other
+137	mol.cxcl1	CXCL1	CXCL1	chemokine	ELR+ CXCL
+138	mol.cxcl2	CXCL2	CXCL2	chemokine	ELR+ CXCL
+139	mol.cxcl3	CXCL3	CXCL3	chemokine	ELR+ CXCL
+140	mol.cxcl5	CXCL5	CXCL5	chemokine	ELR+ CXCL
+141	mol.cxcl6	CXCL6	CXCL6	chemokine	ELR+ CXCL
+142	mol.cxcl7	CXCL7	PPBP	chemokine	ELR+ CXCL
+143	mol.cxcl8	IL-8	CXCL8	chemokine	ELR+ CXCL
+144	mol.cxcl14	CXCL14	CXCL14	chemokine	ELR+ CXCL
+145	mol.cxcl4	CXCL4	PF4	chemokine	ELR- CXCL
+146	mol.cxcl4v1	CXCL4V1	PF4V1	chemokine	ELR- CXCL
+147	mol.cxcl9	CXCL9	CXCL9	chemokine	ELR- CXCL
+148	mol.cxcl10	CXCL10	CXCL10	chemokine	ELR- CXCL
+149	mol.cxcl11	CXCL11	CXCL11	chemokine	ELR- CXCL
+150	mol.cxcl12	CXCL12	CXCL12	chemokine	ELR- CXCL
+151	mol.cxcl13	CXCL13	CXCL13	chemokine	ELR- CXCL
+152	mol.cxcl16	CXCL16	CXCL16	chemokine	ELR- CXCL
+153	mol.cxcl17	CXCL17	CXCL17	chemokine	ELR- CXCL
+154	mol.ccl1	CCL1	CCL1	chemokine	CCL
+155	mol.ccl2	CCL2	CCL2	chemokine	CCL
+156	mol.ccl3	CCL3	CCL3	chemokine	CCL
+157	mol.ccl3l1	CCL3L1	CCL3L1	chemokine	CCL
+158	mol.ccl3l3	CCL3L3	CCL3L3	chemokine	CCL
+159	mol.ccl4	CCL4	CCL4	chemokine	CCL
+160	mol.ccl4l1	CCL4L1	CCL4L1	chemokine	CCL
+161	mol.ccl4l2	CCL4L2	CCL4L2	chemokine	CCL
+162	mol.ccl5	CCL5	CCL5	chemokine	CCL
+163	mol.ccl7	CCL7	CCL7	chemokine	CCL
+164	mol.ccl8	CCL8	CCL8	chemokine	CCL
+165	mol.ccl11	CCL11	CCL11	chemokine	CCL
+166	mol.ccl13	CCL13	CCL13	chemokine	CCL
+167	mol.ccl14	CCL14a	CCL14	chemokine	CCL
+168	mol.ccl15	CCL15	CCL15	chemokine	CCL
+169	mol.ccl16	CCL16	CCL16	chemokine	CCL
+170	mol.ccl17	CCL17	CCL17	chemokine	CCL
+171	mol.ccl18	CCL18	CCL18	chemokine	CCL
+172	mol.ccl19	CCL19	CCL19	chemokine	CCL
+173	mol.ccl20	CCL20	CCL20	chemokine	CCL
+174	mol.ccl21	CCL21	CCL21	chemokine	CCL
+175	mol.ccl22	CCL22	CCL22	chemokine	CCL
+176	mol.ccl23	CCL23	CCL23	chemokine	CCL
+177	mol.ccl24	CCL24	CCL24	chemokine	CCL
+178	mol.ccl25	CCL25	CCL25	chemokine	CCL
+179	mol.ccl26	CCL26	CCL26	chemokine	CCL
+180	mol.ccl27	CCL27	CCL27	chemokine	CCL
+181	mol.ccl28	CCL28	CCL28	chemokine	CCL
+182	mol.cx3cl1	CX3CL1	CX3CL1	chemokine	CX3C
+183	mol.xcl1	XCL1	XCL1	chemokine	XCL
+184	mol.xcl2	XCL2	XCL2	chemokine	XCL
+-	mol.c3	C3	C3	complement	complement
+-	mol.c5	C5	C5	complement	complement
+-	mol.il32	IL-32	IL32	interleukin	other IL

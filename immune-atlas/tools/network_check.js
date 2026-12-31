@@ -55,7 +55,53 @@ async function checkNetwork(){
   }
   for(const [s,k] of [["Neutrophils","cell.neutrophil"],["T cells","cell.t"],["B cells","cell.b"],
     ["IgA","mol.iga"],["γδ T cell","cell.gd"],["PMID 16421365","s/16421365"],
-    ["C3a and C5a","fn.activate-complement~fn.trigger-inflammation"],["IFN-β","mol.ifnb"]])search(s,k);
+    ["C3a and C5a","fn.activate-complement~fn.trigger-inflammation"],["IFN-β","mol.ifnb"],
+    ["RANTES","mol.ccl5"],["IL-17E","mol.il25"],["CSF2","mol.csf2"],["IFNL3","mol.ifnl3"],
+    ["Cytokine Dictionary","cytokines"]])search(s,k);
+  jump("cytokines");
+  check(all(".cy-grid tbody .cy-dot").length===1080 && all(".cy-grid tbody .hit").length===349,
+    "cytokine matrix has missing or misclassified pairs");
+  const gridRows=()=>all(".cy-grid tr[data-cy-key]").map(r=>r.dataset.cyKey);
+  jump("cytokines?call=no");
+  check(gridRows().length===37 && gridRows().includes("mol.il22"),"omitted below-threshold results");
+  jump("cytokines?cell=cell.mono14&call=yes");
+  check(gridRows().includes("mol.il23")&&!gridRows().includes("mol.il35"),"recipient filter");
+  jump("cytokines?cell=cell.mono14&call=all");
+  check(gridRows().length===11 && by("#cy-filters select[name=call]").value==="all",
+    "highlighting a cell hid the all-population filter");
+  jump("cytokines?signal=mol.cd40l&who=cell.nkt");
+  check(by(".cy-focus").textContent.includes("Met criterion") && by(".cy-note").textContent.includes("NKT"),
+    "CD40L disagreement lost");
+  jump("cytokines?q=CSF2RB");
+  check(gridRows().length===3&&gridRows().includes("mol.csf2"),"receptor group search");
+  jump("cytokines?signal=mol.il22");
+  check(by('#map-panel a[href="#network/experiment/colon-signal-flux"]'),"missing tissue comparison");
+  jump("cytokines?view=rna&target=mol.cxcl8&row=2652");
+  check(by(".cy-focus").textContent.includes("+5.133")&&by("#map-panel").textContent.includes("Table 8, row 2652"),
+    "incorrect RNA measurement");
+  jump("cytokines?view=rna&call=neither");
+  check(by(".cy-line b").textContent==="1,821 rows" && by(".cy-pages a"),"RNA pagination or neither count");
+  jump("cytokines?view=index&signal=mol.il38");
+  check(all(".cy-list tbody tr").length===196 && all("#map-panel .ex-ref .ex-line").length===2,
+    "reference index or IL-38 comparisons");
+  jump("cytokines?view=index&call=listed");
+  check(all(".cy-index tbody tr").length===49,"reference-only names must exclude the extra atlas names");
+  jump("cytokines?view=index&call=gap&signal=mol.ifna13");
+  check(all(".cy-index tbody tr").length===2 && by(".cy-note").textContent.includes("resolves") &&
+    !by("#map-panel .ex-ref"),"unresolved genes acquired unsupported comparisons");
+  jump("cytokines?view=index&signal=mol.ccl4l1");
+  check(by("#map-panel a[href='#network/experiment/ccl4l-groups']"),"donor comparison missing for CCL4L1");
+  jump("cytokines?view=index&call=other&signal=mol.il39");
+  check(all(".cy-index tbody tr").length===10 && by('#map-panel a[href="#network/experiment/candidate-pair"]') &&
+    !by('#map-panel a[href="#network/s/41446101"]'),"outside ligand credited to the screen");
+  jump("cytokines?view=index&q=PF4V1&signal=mol.cxcl4v1");
+  check(by('#map-panel a[href="#network/experiment/platelet-pair"]'),"variant lacks linked comparison");
+  jump("cytokines?view=index&q=RANTES");
+  check(all(".cy-list tbody tr").length===1 && by('[data-cy-key="mol.ccl5"]'),"chemokine alias");
+  jump("cytokines?view=index&q=%3Cscript%3Ezzx");
+  check(!by("#cy-screen script")&&by(".cy-empty"),"unsafe search term");
+  jump("mol.il23");
+  check(by('#map-panel a[href^="#network/cytokines?signal=mol.il23"]'),"profile unreachable from molecule");
   jump("full");
   const peek=by(".m-edge");
   peek.dispatchEvent(new PointerEvent("pointerover",{bubbles:true,pointerType:"mouse"}));
@@ -349,12 +395,22 @@ async function checkNetwork(){
   try{
     URL.createObjectURL=b=>{blob=b;return "blob:test";};
     HTMLAnchorElement.prototype.click=function(){saved.set(this.download,blob);};
-    for(const key of ["poster","table","contrasts"])by("[data-map="+key+"]").click();
+    for(const key of ["poster","table","contrasts","matrix","rna","signals"])by("[data-map="+key+"]").click();
   }finally{URL.createObjectURL=create;HTMLAnchorElement.prototype.click=click;}
   const poster=new DOMParser().parseFromString(await saved.get("ikhis-network.svg").text(),"image/svg+xml");
   check(!poster.querySelector("parsererror") && poster.querySelectorAll(".m-node").length===net.nodes.length &&
     poster.querySelectorAll(".m-edge").length===net.links.length,"bad standalone SVG");
   const csv=await saved.get("ikhis-relationships.csv").text();
+  for(const [key,n] of [["matrix",1080],["rna",3162],["signals",196]]){
+    const table=await saved.get("ikhis-cytokines-"+key+".csv").text();
+    check(table.trim().split("\r\n").length===n+1 && table.includes(data.cytokines.doi) &&
+      !table.includes("undefined"),"cytokine CSV "+key);
+    if(key==="signals"){
+      const outside=table.split("\r\n").find(line=>line.includes("mol.il39"));
+      check(outside.includes("33259477") && !outside.includes(data.cytokines.doi),
+        "independent comparison provenance in molecule export");
+    }
+  }
   check(csv.split("\r\n").length===net.links.length+1 && csv.includes("cftr") && !csv.includes("undefined"),"bad relationship CSV");
   function rowsOf(text){
     const [first,...lines]=text.trim().split("\r\n"), names=first.split(",");

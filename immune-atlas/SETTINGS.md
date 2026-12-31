@@ -1,8 +1,8 @@
 # IKHIS · Clinical settings
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -1084,7 +1084,7 @@ Stem cell transplant recipients entered trials of antifungal prevention or growt
 
 **Limits** — The interventions, clinical rules and eligibility criteria differ. A treatment change can result from clinical suspicion or toxicity as well as confirmed disease.
 
-Dictionary · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Antifungal prophylaxis](DICTIONARY.md#pt.antifungal-prophylaxis) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf)
+Dictionary · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Antifungal prophylaxis](DICTIONARY.md#pt.antifungal-prophylaxis) · [GM-CSF treatment](DICTIONARY.md#drug.gmcsf) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf)
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
@@ -2720,7 +2720,7 @@ Adults entered intensive care with sepsis or another critical illness. Some stud
 
 **Limits** — Early discharge or death changes the time available for observation. A measurement made during a developing complication may be a consequence rather than an earlier predictor.
 
-Dictionary · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf)
+Dictionary · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [GM-CSF treatment](DICTIONARY.md#drug.gmcsf)
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Variation across people](ATLAS.md#response-spread) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 

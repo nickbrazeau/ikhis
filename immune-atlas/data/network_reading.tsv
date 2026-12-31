@@ -143,3 +143,49 @@ diet-profile	Fecal composition and diversity in the same dietary study, Figure 4
 cell-tracks	Neutrophil speed, velocity and directional accuracy, Figure 2A, C and E	PMC3888290	https://pmc.ncbi.nlm.nih.gov/articles/PMC3888290/
 movement-groups	Movement in two groups of older donors, Figure 1	PMC4929133	https://pmc.ncbi.nlm.nih.gov/articles/PMC4929133/
 cytokine-dictionary	Human Cytokine Dictionary	PMC12724453	https://pmc.ncbi.nlm.nih.gov/articles/PMC12724453/
+il36-skin	IL-36 in human monocytes and keratinocytes	PMC4048788	https://pmc.ncbi.nlm.nih.gov/articles/PMC4048788/
+il38-early	IL-38 and early chemokine RNA in keratinocytes	PMC6207563	https://pmc.ncbi.nlm.nih.gov/articles/PMC6207563/
+il38-late	IL-38 and chemokine release in keratinocytes	PMC11744908	https://pmc.ncbi.nlm.nih.gov/articles/PMC11744908/
+il37-blood	IL-37 and cytokine RNA in lupus blood cells	PMC4003851	https://pmc.ncbi.nlm.nih.gov/articles/PMC4003851/
+type-i-stat	Early STAT phosphorylation in human blood cells	PMC13172048	https://pmc.ncbi.nlm.nih.gov/articles/PMC13172048/
+lambda-stat	Phosphorylated STAT1 over time in a human hepatic line	PMC8636442	https://pmc.ncbi.nlm.nih.gov/articles/PMC8636442/
+kappa-skin	IFN-κ and RNA markers in human keratinocytes	PMC6890215	https://pmc.ncbi.nlm.nih.gov/articles/PMC6890215/
+platelet-pair	CXCL4 and its variant in monocyte cultures	PMC5102431	https://pmc.ncbi.nlm.nih.gov/articles/PMC5102431/
+neutrophil-tracks	CXCL17 and the direction of neutrophil movement	PMC10628517	https://pmc.ncbi.nlm.nih.gov/articles/PMC10628517/
+brak-blood	Migration of primary human monocytes toward CXCL14	PMC2195966	https://pmc.ncbi.nlm.nih.gov/articles/PMC2195966/
+ccr7-traffic	CCL19 and CCL21 in dendritic cell migration	PMC5145889	https://pmc.ncbi.nlm.nih.gov/articles/PMC5145889/
+skin-homing	Chemokine responses in human blood T-cell subsets	PMC2211907	https://pmc.ncbi.nlm.nih.gov/articles/PMC2211907/
+gut-homing	Migration of human intestinal lymphocytes toward CCL25	PMC2193265	https://pmc.ncbi.nlm.nih.gov/articles/PMC2193265/
+hcc-blood	Primary blood monocyte migration toward CCL14	PMC2212473	https://pmc.ncbi.nlm.nih.gov/articles/PMC2212473/
+processed-cc	Chemokine processing and migration in a human monocytic line	PMC3285354	https://pmc.ncbi.nlm.nih.gov/articles/PMC3285354/
+fractalkine	Monocyte apoptosis and soluble fractalkine	PMC4236230	https://pmc.ncbi.nlm.nih.gov/articles/PMC4236230/
+cxcl6-traffic	CXCL6 and migration in a mixed human tissue sample	PMC8236123	https://pmc.ncbi.nlm.nih.gov/articles/PMC8236123/
+liver-chemokine	CCL16 and chemokine release by human monocytes	PMID15888256	https://pubmed.ncbi.nlm.nih.gov/15888256/
+c4-complex	Human complement isotypes and immune complex binding	PMC1905463	https://pmc.ncbi.nlm.nih.gov/articles/PMC1905463/
+blood-precursors	Bone morphogenetic proteins and cord blood precursor counts	PMC2193014	https://pmc.ncbi.nlm.nih.gov/articles/PMC2193014/
+igf-fibroblast	IGF-II and two TGF-β isoforms in human lung fibroblasts	PMC10378869	https://pmc.ncbi.nlm.nih.gov/articles/PMC10378869/
+tgf-release	TGF-β isoforms and mediator release by human fibroblasts	PMC13114339	https://pmc.ncbi.nlm.nih.gov/articles/PMC13114339/
+lymphatic-traffic	VEGF-C and VEGF-D in human lymphatic endothelial cells	PMC8052438	https://pmc.ncbi.nlm.nih.gov/articles/PMC8052438/
+gdf-adhesion	GDF-15 and human T-cell attachment under flow	PMC10359308	https://pmc.ncbi.nlm.nih.gov/articles/PMC10359308/
+fgf-lung	Fibroblast movement in a combined FGF1 and heparin condition	PMC4495640	https://pmc.ncbi.nlm.nih.gov/articles/PMC4495640/
+kgf-trial	Palifermin and blood CD4 counts in the A5212 randomized trial	PMC4216663	https://pmc.ncbi.nlm.nih.gov/articles/PMC4216663/
+fgf-plasma	FGF21 in plasma during two human challenge visits	PMC9753437	https://pmc.ncbi.nlm.nih.gov/articles/PMC9753437/
+gdf-cartilage	GDF-5 and IL-8 in a human cartilage cell model	PMC9971624	https://pmc.ncbi.nlm.nih.gov/articles/PMC9971624/
+alpha-labels	Why the mature IFN-α1 and IFN-α13 products are grouped	PMC3442264	https://pmc.ncbi.nlm.nih.gov/articles/PMC3442264/
+cc-labels	Closely related CCL3L and CCL4L gene copies and transcripts	PMC2929972	https://pmc.ncbi.nlm.nih.gov/articles/PMC2929972/
+bcgf-name	Original proposal of the name IL-14 for a B-cell growth factor	PMC46922	https://pmc.ncbi.nlm.nih.gov/articles/PMC46922/
+candidate-pair	Tests of a proposed IL-39 preparation in human neutrophils	PMC7707563	https://pmc.ncbi.nlm.nih.gov/articles/PMC7707563/
+il40-assays	IL-40 concentrations differ between commercial assays	PMC12967690	https://pmc.ncbi.nlm.nih.gov/articles/PMC12967690/
+il40-release	Neutrophil responses to recombinant IL-40	PMC10201233	https://pmc.ncbi.nlm.nih.gov/articles/PMC10201233/
+meteorin-skin	METRNL expression in primary human keratinocytes	PMC4336607	https://pmc.ncbi.nlm.nih.gov/articles/PMC4336607/
+adiponectin-forms	Adiponectin preparations and CCL2 release by human blood cells	PMC2727280	https://pmc.ncbi.nlm.nih.gov/articles/PMC2727280/
+binding-protein	IL-18 binding protein in human blood-cell cultures	PMC400411	https://pmc.ncbi.nlm.nih.gov/articles/PMC400411/
+lymphotoxin-trimer	Soluble lymphotoxin alpha in human macrophages	PMC12250361	https://pmc.ncbi.nlm.nih.gov/articles/PMC12250361/
+mif-movement	MIF family signals in two human cell systems	PMC11889166	https://pmc.ncbi.nlm.nih.gov/articles/PMC11889166/
+cc-transcripts	CCL4-like RNA in CD8 T cells by donor group	PMID15843566	https://pubmed.ncbi.nlm.nih.gov/15843566/
+b-traffic	Migration of activated human B cells	PMC2659635	https://pmc.ncbi.nlm.nih.gov/articles/PMC2659635/
+xc-receptor	Calcium responses to the two human XC chemokines	PMC4297508	https://pmc.ncbi.nlm.nih.gov/articles/PMC4297508/
+xc-dc	XCL1 and migration of human blood dendritic cells	PMC2882837	https://pmc.ncbi.nlm.nih.gov/articles/PMC2882837/
+airway-stats	Early STAT responses to IL-9 in airway smooth muscle	PMC2820544	https://pmc.ncbi.nlm.nih.gov/articles/PMC2820544/
+il17-skin	IL-17 family cytokines in human keratinocyte subsets	PMC11988555	https://pmc.ncbi.nlm.nih.gov/articles/PMC11988555/
+skin-architecture	Epidermal thickness after separate interleukin exposures	PMID17277128	https://pubmed.ncbi.nlm.nih.gov/17277128/

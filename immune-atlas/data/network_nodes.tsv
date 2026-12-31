@@ -71,17 +71,17 @@ mol.inflammasome	F03	1	4	Inflammasome
 mol.il1b	F03	2	4	IL-1β
 mol.il1	F03	3	4	IL-1
 mol.il1ra	F03	4	4	IL-1Ra
-mol.ifna	F13	0	0	IFN-α
-fn.respond-to-type-i-interferon	F13	1	0	Type I IFN response
-mol.ifnb	F13	2	0	IFN-β
+mol.ifna	F13	2	1	IFN-α
+fn.respond-to-type-i-interferon	F13	1	2	Type I IFN response
+mol.ifnb	F13	2	2	IFN-β
 fn.circulate	F04	1	0	Circulation
-fn.release-mediators	F13	1	1	Mediator release
-mol.ifng	F13	4	0	IFN-γ
-mol.cxcl9	F13	3	1	CXCL9
-mol.cxcl10	F13	4	1	CXCL10
-mol.chemokine	F13	4	2	Chemokine
-mol.il6	F13	0	3	IL-6
-mol.tnf	F13	2	2	TNF
+fn.release-mediators	F13	1	3	Mediator release
+mol.ifng	F13	4	2	IFN-γ
+mol.cxcl9	F13	3	3	CXCL9
+mol.cxcl10	F13	4	3	CXCL10
+mol.chemokine	F13	4	4	Chemokine
+mol.il6	F13	0	5	IL-6
+mol.tnf	F13	2	4	TNF
 mol.icam1	F04	2	1	ICAM-1
 fn.recruit-cells-into-tissue	F04	3	1	Recruitment
 fn.respond-chemokine	F04	4	1	Chemokine response
@@ -262,7 +262,7 @@ site.alveoli	F12	2	4	Alveolar space
 site.lung	F12	3	4	Lung
 mol.csf3	F01	1	3	G-CSF
 mol.rara	F01	3	2	RARα
-mol.il13	F13	0	1	IL-13
+mol.il13	F13	0	3	IL-13
 mol.sele	F04	0	1	E-selectin
 cell.endothelium	F04	1	1	Endothelial cell
 mol.cd80	F05	0	1	CD80
@@ -286,19 +286,19 @@ mol.humanin	F12	4	4	Humanin
 mol.il4	F06	0	0	IL-4
 mol.cd34	F01	2	5	CD34
 mol.thpo	F01	1	5	Thrombopoietin
-mol.il5	F13	1	2	IL-5
-mol.ccl11	F13	3	2	CCL11
-mol.cxcl8	F13	4	3	CXCL8
+mol.il5	F13	1	4	IL-5
+mol.ccl11	F13	3	4	CCL11
+mol.cxcl8	F13	4	5	CXCL8
 site.phagosome	F07	0	5	Phagosome
 cell.gc-b	F06	4	4	GC B cell
 fn.affinity-maturation	F06	0	3	Affinity maturation
 fn.block-ige	F11	3	4	IgE competition
 site.airway-matrix	F12	4	3	Airway matrix
-mol.il31	F13	0	2	IL-31
+mol.il31	F13	0	4	IL-31
 mol.nlrp3	F03	1	5	NLRP3
 site.lumen	F02	2	5	Gut lumen
-mol.il6r	F13	1	3	IL-6 receptor α
-fn.receive-signal	F13	2	3	Signal reception
+mol.il6r	F13	1	5	IL-6 receptor α
+fn.receive-signal	F13	2	5	Signal reception
 cell.hepatocyte	F14	1	0	Hepatocyte
 fn.acute-phase	F14	2	0	Acute-phase response
 mol.haptoglobin	F14	3	1	Haptoglobin
@@ -309,4 +309,181 @@ fn.incorporate-iron	F14	4	2	Iron incorporation
 mol.pge2	F14	1	3	Prostaglandin E₂
 site.hypothalamus	F14	2	3	Hypothalamus
 fn.fever	F14	3	3	Fever generation
-mol.il32-beta	F13	3	3	IL-32β
+mol.il32-beta	F13	3	5	IL-32β
+cell.mait	F02	5	6	MAIT cell
+cell.nkt	F08	5	0	NKT cell
+cell.nk-hi	F13	0	6	NK · CD56 high
+cell.nk-low	F08	5	1	NK · CD56 low
+cell.cdc	F05	0	5	Conventional DC
+cell.mono14	F13	3	6	CD14 monocyte
+cell.mono16	F03	4	6	CD16 monocyte
+mol.il3	F01	0	6	IL-3
+mol.csf2	F01	0	5	GM-CSF
+mol.kitlg	F01	3	5	SCF
+mol.flt3lg	F01	5	1	FLT3L
+mol.epo	F01	5	2	EPO
+mol.igf1	F01	2	6	IGF-1
+mol.igf2	F01	3	6	IGF-2
+mol.gdf5	F01	5	5	GDF5
+mol.bmp2	F01	4	6	BMP2
+mol.bmp4	F01	5	6	BMP4
+mol.bmp7	F01	1	6	BMP7
+mol.il36a	F02	5	4	IL-36α
+mol.il36b	F02	5	3	IL-36β
+mol.il36g	F02	5	2	IL-36γ
+mol.il36ra	F02	5	0	IL-36Ra
+mol.il19	F02	5	5	IL-19
+mol.il20	F02	3	5	IL-20
+mol.il24	F02	4	6	IL-24
+mol.il17c	F02	2	6	IL-17C
+mol.il17f	F02	1	6	IL-17F
+mol.ifnk	F02	3	6	IFN-κ
+mol.eda	F02	4	5	EDA
+mol.ccl20	F02	5	1	CCL20
+mol.ccl25	F02	1	5	CCL25
+mol.ccl27	F02	0	6	CCL27
+mol.ccl28	F02	0	5	CCL28
+mol.il1a	F03	3	6	IL-1α
+mol.il18	F03	0	6	IL-18
+mol.il33	F03	4	5	IL-33
+mol.il25	F03	5	6	IL-25
+mol.il17b	F03	0	5	IL-17B
+mol.il17d	F03	1	6	IL-17D
+mol.il32	F03	2	6	IL-32
+mol.cxcl1	F03	3	5	CXCL1
+mol.cxcl2	F03	3	3	CXCL2
+mol.cxcl3	F03	2	5	CXCL3
+mol.cxcl5	F03	5	3	CXCL5
+mol.cxcl6	F03	5	2	CXCL6
+mol.cxcl7	F03	5	4	CXCL7
+mol.ccl3	F03	5	5	CCL3
+mol.ccl3l1	F03	5	1	CCL3L1
+mol.ccl3l3	F03	5	0	CCL3L3
+mol.il16	F04	4	6	IL-16
+mol.vegfa	F04	5	6	VEGF-A
+mol.vegfb	F04	0	0	VEGF-B
+mol.vegfc	F04	5	3	VEGF-C
+mol.vegfd	F04	5	2	VEGF-D
+mol.cxcl4	F04	4	4	CXCL4
+mol.cxcl4v1	F04	5	4	CXCL4V1
+mol.cxcl11	F04	2	5	CXCL11
+mol.cxcl14	F04	3	4	CXCL14
+mol.cxcl16	F04	4	2	CXCL16
+mol.cxcl17	F04	0	5	CXCL17
+mol.ccl1	F04	0	6	CCL1
+mol.ccl2	F04	1	4	CCL2
+mol.ccl5	F04	2	0	CCL5
+mol.ccl7	F04	5	5	CCL7
+mol.ccl8	F04	2	6	CCL8
+mol.ccl13	F04	5	1	CCL13
+mol.ccl14	F04	4	5	CCL14
+mol.ccl15	F04	3	5	CCL15
+mol.ccl16	F04	3	6	CCL16
+mol.ccl23	F04	0	2	CCL23
+mol.ccl24	F04	1	5	CCL24
+mol.ccl26	F04	1	6	CCL26
+mol.cx3cl1	F04	0	4	CX3CL1
+mol.il12	F05	1	5	IL-12
+mol.il23	F05	2	5	IL-23
+mol.il27	F05	0	6	IL-27
+mol.il30	F05	1	6	IL-30
+mol.rankl	F05	2	6	RANKL
+mol.ccl19	F05	3	5	CCL19
+mol.ccl21	F05	3	6	CCL21
+mol.xcl1	F05	4	4	XCL1
+mol.xcl2	F05	4	5	XCL2
+mol.ccl17	F05	5	0	CCL17
+mol.ccl22	F05	3	2	CCL22
+mol.il9	F06	0	6	IL-9
+mol.4-1bbl	F06	1	6	4-1BBL
+mol.cd30l	F06	2	6	CD30L
+mol.light	F06	0	5	LIGHT
+mol.tl1a	F06	1	5	TL1A
+mol.cxcl13	F06	5	0	CXCL13
+mol.c3a	F07	5	3	C3a
+mol.c4a-isotype	F07	3	5	C4A isotype
+mol.c4b-isotype	F07	3	6	C4B isotype
+mol.c5a	F07	5	0	C5a
+mol.cfp	F07	5	1	Properdin
+mol.csf1	F07	1	5	M-CSF
+mol.il34	F07	1	6	IL-34
+mol.fasl	F08	4	0	FasL
+mol.trail	F08	4	1	TRAIL
+mol.il26	F08	5	2	IL-26
+mol.ccl4	F08	5	3	CCL4
+mol.ccl4l1	F08	5	5	CCL4L1
+mol.ccl4l2	F08	5	4	CCL4L2
+mol.lt-a1b2	F09	0	6	LTα1β2
+mol.lt-a2b1	F09	5	0	LTα2β1
+mol.prl	F09	5	1	PRL
+mol.cd70	F10	1	4	CD27L
+mol.il7	F10	0	5	IL-7
+mol.il15	F10	0	3	IL-15
+mol.il35	F11	5	0	IL-35
+mol.il37	F11	2	0	IL-37
+mol.il38	F11	5	2	IL-38
+mol.gitrl	F11	5	1	GITRL
+mol.tgfb2	F11	0	0	TGF-β2
+mol.tgfb3	F11	1	0	TGF-β3
+mol.il11	F12	5	4	IL-11
+mol.egf	F12	5	6	EGF
+mol.tgfa	F12	4	5	TGF-α
+mol.fgf1	F12	2	5	FGF1
+mol.fgf2	F12	3	5	FGF2
+mol.fgf7	F12	1	5	FGF7
+mol.fgf9	F12	1	6	FGF9
+mol.hgf	F12	2	2	HGF
+mol.pdgfa	F12	5	0	PDGF-AA
+mol.pdgfb	F12	5	1	PDGF-BB
+mol.pdgfc	F12	5	2	PDGF-CC
+mol.pdgfd	F12	4	6	PDGF-DD
+mol.mydgf	F12	2	6	MYDGF
+mol.nog	F12	3	6	Noggin
+mol.dcn	F12	5	5	Decorin
+mol.ccl18	F12	5	3	CCL18
+mol.tweak	F12	0	5	TWEAK
+mol.ifna1	F13	2	3	IFN-α1
+mol.ifna2	F13	0	0	IFN-α2
+mol.ifna4	F13	1	0	IFN-α4
+mol.ifna5	F13	2	0	IFN-α5
+mol.ifna6	F13	3	0	IFN-α6
+mol.ifna7	F13	4	0	IFN-α7
+mol.ifna8	F13	5	0	IFN-α8
+mol.ifna10	F13	0	1	IFN-α10
+mol.ifna13	F13	1	1	IFN-α13
+mol.ifna14	F13	0	2	IFN-α14
+mol.ifna16	F13	3	1	IFN-α16
+mol.ifna17	F13	4	1	IFN-α17
+mol.ifna21	F13	5	1	IFN-α21
+mol.ifne	F13	4	6	IFN-ε
+mol.ifnw	F13	5	6	IFN-ω
+mol.ifnl1	F13	5	2	IFN-λ1
+mol.ifnl2	F13	5	3	IFN-λ2
+mol.ifnl3	F13	5	4	IFN-λ3
+mol.ifnl4	F13	5	5	IFN-λ4
+mol.osm	F14	5	0	OSM
+mol.lif	F14	5	6	LIF
+mol.ctf1	F14	4	1	CT-1
+mol.bmp6	F14	5	1	BMP6
+mol.gdf15	F14	5	2	GDF15
+mol.fgf21	F14	0	5	FGF21
+mol.gdnf	F14	5	3	GDNF
+mol.pspn	F14	5	5	PSPN
+mol.lep	F14	5	4	Leptin
+mol.retn	F14	0	2	Resistin
+mol.stat1	F13	2	6	STAT1
+mol.mx1	F13	1	6	MX1
+cell.early-blood	F01	4	5	Early precursors
+mol.txlna	F06	3	6	α-taxilin
+mol.il39	F05	4	6	IL-39 · proposed
+mol.il40	F06	4	6	IL-40
+mol.metrnl	F13	3	2	Meteorin-like
+mol.adipoq	F14	0	4	Adiponectin
+mol.il18bp	F11	1	5	IL-18BP
+mol.lta3	F09	0	5	LTα3
+mol.mif	F10	2	5	MIF
+mol.ddt	F10	3	5	MIF-2
+mol.xcr1	F05	5	5	XCR1
+mol.camp	F03	4	3	Cathelicidin
+mol.stat6	F06	4	5	STAT6
+mol.il17af	F11	3	5	IL-17A/F

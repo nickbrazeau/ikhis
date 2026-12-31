@@ -170,6 +170,7 @@ function sourcePage(s) {
   return `<div class="page narrow">
     <a class="return" href="#sources">${icon("left")} Sources</a>
     ${sectionHead("Source record · "+s.id,sourceLabel(s))}${immuneMap.backlink("s/"+s.id)}${sourceNote(s)}
+    ${cytokineView.entry(s.id)}
     ${hostEvidence.links(hostEvidence.forRecords(observationsBySource.get(s.id)),"Experiments in this report")}
     ${summaryFields([["Study labels",groups.join(" · ")],...profile(s),
       ...(s.includes?.length?[["Overlap noted",s.includes.join(" · ")]]:[])])}

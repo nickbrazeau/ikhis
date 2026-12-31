@@ -549,3 +549,373 @@ fn.receive-signal	Broader category	GO:0007267	cell-cell signaling	QuickGO	2026-1
 cell.hepatocyte	Concept	CL:0000182	hepatocyte	2026-11-13	2026-12-29	-	-
 site.hypothalamus	Concept	UBERON:0001898	hypothalamus	2026-11-05	2026-12-29	-	-
 site.lumen	Concept	UBERON:0018543	lumen of intestine	2026-11-05	2026-12-29	-	-
+cell.mait	Concept	CL:0000940	mucosal-associated invariant T cell	2026-12-22	2026-12-31	-	-
+cell.nkt	Broader category	CL:0000084	T cell	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+cell.nk-hi	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+cell.nk-low	Broader category	CL:0000623	natural killer cell	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+cell.cdc	Concept	CL:0000990	conventional dendritic cell	2026-12-22	2026-12-31	-	-
+cell.mono14	Broader category	CL:0000576	monocyte	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+cell.mono16	Broader category	CL:0000576	monocyte	2026-12-22	2026-12-31	This record covers the parent population. The more specific label follows the blood study.	-
+mol.il1a	Encoding gene	HGNC:5991	IL1A	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01583
+mol.il1a	Human protein	UniProtKB:P01583	Interleukin-1 alpha	Reviewed human record	2026-12-31	-	HGNC:5991
+mol.il18	Encoding gene	HGNC:5986	IL18	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q14116
+mol.il18	Human protein	UniProtKB:Q14116	Interleukin-18	Reviewed human record	2026-12-31	-	HGNC:5986
+mol.il33	Encoding gene	HGNC:16028	IL33	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O95760
+mol.il33	Human protein	UniProtKB:O95760	Interleukin-33	Reviewed human record	2026-12-31	-	HGNC:16028
+mol.il36a	Encoding gene	HGNC:15562	IL36A	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UHA7
+mol.il36a	Human protein	UniProtKB:Q9UHA7	Interleukin-36 alpha	Reviewed human record	2026-12-31	-	HGNC:15562
+mol.il36b	Encoding gene	HGNC:15564	IL36B	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NZH7
+mol.il36b	Human protein	UniProtKB:Q9NZH7	Interleukin-36 beta	Reviewed human record	2026-12-31	-	HGNC:15564
+mol.il36g	Encoding gene	HGNC:15741	IL36G	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NZH8
+mol.il36g	Human protein	UniProtKB:Q9NZH8	Interleukin-36 gamma	Reviewed human record	2026-12-31	-	HGNC:15741
+mol.il36ra	Encoding gene	HGNC:15561	IL36RN	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UBH0
+mol.il36ra	Human protein	UniProtKB:Q9UBH0	Interleukin-36 receptor antagonist protein	Reviewed human record	2026-12-31	-	HGNC:15561
+mol.il37	Encoding gene	HGNC:15563	IL37	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NZH6
+mol.il37	Human protein	UniProtKB:Q9NZH6	Interleukin-37	Reviewed human record	2026-12-31	-	HGNC:15563
+mol.il38	Encoding gene	HGNC:15552	IL1F10	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q8WWZ1
+mol.il38	Human protein	UniProtKB:Q8WWZ1	Interleukin-1 family member 10	Reviewed human record	2026-12-31	-	HGNC:15552
+mol.il7	Encoding gene	HGNC:6023	IL7	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P13232
+mol.il7	Human protein	UniProtKB:P13232	Interleukin-7	Reviewed human record	2026-12-31	-	HGNC:6023
+mol.il9	Encoding gene	HGNC:6029	IL9	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P15248
+mol.il9	Human protein	UniProtKB:P15248	Interleukin-9	Reviewed human record	2026-12-31	-	HGNC:6029
+mol.il15	Encoding gene	HGNC:5977	IL15	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P40933
+mol.il15	Human protein	UniProtKB:P40933	Interleukin-15	Reviewed human record	2026-12-31	-	HGNC:5977
+mol.il3	Encoding gene	HGNC:6011	IL3	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P08700
+mol.il3	Human protein	UniProtKB:P08700	Interleukin-3	Reviewed human record	2026-12-31	-	HGNC:6011
+mol.csf2	Encoding gene	HGNC:2434	CSF2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P04141
+mol.csf2	Human protein	UniProtKB:P04141	Granulocyte-macrophage colony-stimulating factor	Reviewed human record	2026-12-31	-	HGNC:2434
+mol.il11	Encoding gene	HGNC:5966	IL11	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P20809
+mol.il11	Human protein	UniProtKB:P20809	Interleukin-11	Reviewed human record	2026-12-31	-	HGNC:5966
+mol.il27	Subunit gene	HGNC:19157	IL27	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q8NEV9
+mol.il27	Protein subunit	UniProtKB:Q8NEV9	Interleukin-27 subunit alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:19157
+mol.il27	Subunit gene	HGNC:3129	EBI3	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q14213
+mol.il27	Protein subunit	UniProtKB:Q14213	Interleukin-27 subunit beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:3129
+mol.il30	Encoding gene	HGNC:19157	IL27	UniProtKB cross-reference	2026-12-31	This is the p28 chain. The same gene also contributes one chain to IL-27.	UniProtKB:Q8NEV9
+mol.il30	Human protein	UniProtKB:Q8NEV9	Interleukin-27 subunit alpha	Reviewed human record	2026-12-31	This is the p28 chain. The same gene also contributes one chain to IL-27.	HGNC:19157
+mol.lif	Encoding gene	HGNC:6596	LIF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P15018
+mol.lif	Human protein	UniProtKB:P15018	Leukemia inhibitory factor	Reviewed human record	2026-12-31	-	HGNC:6596
+mol.osm	Encoding gene	HGNC:8506	OSM	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P13725
+mol.osm	Human protein	UniProtKB:P13725	Oncostatin-M	Reviewed human record	2026-12-31	-	HGNC:8506
+mol.ctf1	Encoding gene	HGNC:2499	CTF1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q16619
+mol.ctf1	Human protein	UniProtKB:Q16619	Cardiotrophin-1	Reviewed human record	2026-12-31	-	HGNC:2499
+mol.il12	Subunit gene	HGNC:5969	IL12A	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P29459
+mol.il12	Protein subunit	UniProtKB:P29459	Interleukin-12 subunit alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:5969
+mol.il12	Subunit gene	HGNC:5970	IL12B	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P29460
+mol.il12	Protein subunit	UniProtKB:P29460	Interleukin-12 subunit beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:5970
+mol.il23	Subunit gene	HGNC:15488	IL23A	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q9NPF7
+mol.il23	Protein subunit	UniProtKB:Q9NPF7	Interleukin-23 subunit alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:15488
+mol.il23	Subunit gene	HGNC:5970	IL12B	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P29460
+mol.il23	Protein subunit	UniProtKB:P29460	Interleukin-12 subunit beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:5970
+mol.il35	Subunit gene	HGNC:3129	EBI3	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q14213
+mol.il35	Protein subunit	UniProtKB:Q14213	Interleukin-27 subunit beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:3129
+mol.il35	Subunit gene	HGNC:5969	IL12A	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P29459
+mol.il35	Protein subunit	UniProtKB:P29459	Interleukin-12 subunit alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:5969
+mol.il19	Encoding gene	HGNC:5990	IL19	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UHD0
+mol.il19	Human protein	UniProtKB:Q9UHD0	Interleukin-19	Reviewed human record	2026-12-31	-	HGNC:5990
+mol.il20	Encoding gene	HGNC:6002	IL20	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NYY1
+mol.il20	Human protein	UniProtKB:Q9NYY1	Interleukin-20	Reviewed human record	2026-12-31	-	HGNC:6002
+mol.il24	Encoding gene	HGNC:11346	IL24	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q13007
+mol.il24	Human protein	UniProtKB:Q13007	Interleukin-24	Reviewed human record	2026-12-31	-	HGNC:11346
+mol.il26	Encoding gene	HGNC:17119	IL26	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NPH9
+mol.il26	Human protein	UniProtKB:Q9NPH9	Interleukin-26	Reviewed human record	2026-12-31	-	HGNC:17119
+mol.il17b	Encoding gene	HGNC:5982	IL17B	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UHF5
+mol.il17b	Human protein	UniProtKB:Q9UHF5	Interleukin-17B	Reviewed human record	2026-12-31	-	HGNC:5982
+mol.il17c	Encoding gene	HGNC:5983	IL17C	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9P0M4
+mol.il17c	Human protein	UniProtKB:Q9P0M4	Interleukin-17C	Reviewed human record	2026-12-31	-	HGNC:5983
+mol.il17d	Encoding gene	HGNC:5984	IL17D	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q8TAD2
+mol.il17d	Human protein	UniProtKB:Q8TAD2	Interleukin-17D	Reviewed human record	2026-12-31	-	HGNC:5984
+mol.il25	Encoding gene	HGNC:13765	IL25	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9H293
+mol.il25	Human protein	UniProtKB:Q9H293	Interleukin-25	Reviewed human record	2026-12-31	-	HGNC:13765
+mol.il17f	Encoding gene	HGNC:16404	IL17F	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q96PD4
+mol.il17f	Human protein	UniProtKB:Q96PD4	Interleukin-17F	Reviewed human record	2026-12-31	-	HGNC:16404
+mol.il16	Encoding gene	HGNC:5980	IL16	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q14005
+mol.il16	Human protein	UniProtKB:Q14005	Pro-interleukin-16	Reviewed human record	2026-12-31	-	HGNC:5980
+mol.il32-beta	Example gene	HGNC:16830	IL32	UniProtKB cross-reference	2026-12-31	The gene and protein record cover multiple forms. The study identifies the added form as IL-32 beta.	UniProtKB:P24001
+mol.il32-beta	Example protein	UniProtKB:P24001	Interleukin-32	Reviewed human record	2026-12-31	The gene and protein record cover multiple forms. The study identifies the added form as IL-32 beta.	HGNC:16830
+mol.ifna1	Encoding gene	HGNC:5417	IFNA1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P0DY56
+mol.ifna1	Human protein	UniProtKB:P0DY56	Interferon alpha-1	Reviewed human record	2026-12-31	-	HGNC:5417
+mol.ifna2	Encoding gene	HGNC:5423	IFNA2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01563
+mol.ifna2	Human protein	UniProtKB:P01563	Interferon alpha-2	Reviewed human record	2026-12-31	-	HGNC:5423
+mol.ifna4	Encoding gene	HGNC:5425	IFNA4	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05014
+mol.ifna4	Human protein	UniProtKB:P05014	Interferon alpha-4	Reviewed human record	2026-12-31	-	HGNC:5425
+mol.ifna5	Encoding gene	HGNC:5426	IFNA5	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01569
+mol.ifna5	Human protein	UniProtKB:P01569	Interferon alpha-5	Reviewed human record	2026-12-31	-	HGNC:5426
+mol.ifna6	Encoding gene	HGNC:5427	IFNA6	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05013
+mol.ifna6	Human protein	UniProtKB:P05013	Interferon alpha-6	Reviewed human record	2026-12-31	-	HGNC:5427
+mol.ifna7	Encoding gene	HGNC:5428	IFNA7	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01567
+mol.ifna7	Human protein	UniProtKB:P01567	Interferon alpha-7	Reviewed human record	2026-12-31	-	HGNC:5428
+mol.ifna8	Encoding gene	HGNC:5429	IFNA8	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P32881
+mol.ifna8	Human protein	UniProtKB:P32881	Interferon alpha-8	Reviewed human record	2026-12-31	-	HGNC:5429
+mol.ifna10	Encoding gene	HGNC:5418	IFNA10	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01566
+mol.ifna10	Human protein	UniProtKB:P01566	Interferon alpha-10	Reviewed human record	2026-12-31	-	HGNC:5418
+mol.ifna13	Encoding gene	HGNC:5419	IFNA13	UniProtKB cross-reference	2026-12-31	-	UniProtKB:A0A087WWS6
+mol.ifna13	Human protein	UniProtKB:A0A087WWS6	Interferon alpha-13	Reviewed human record	2026-12-31	-	HGNC:5419
+mol.ifna14	Encoding gene	HGNC:5420	IFNA14	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01570
+mol.ifna14	Human protein	UniProtKB:P01570	Interferon alpha-14	Reviewed human record	2026-12-31	-	HGNC:5420
+mol.ifna16	Encoding gene	HGNC:5421	IFNA16	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05015
+mol.ifna16	Human protein	UniProtKB:P05015	Interferon alpha-16	Reviewed human record	2026-12-31	-	HGNC:5421
+mol.ifna17	Encoding gene	HGNC:5422	IFNA17	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01571
+mol.ifna17	Human protein	UniProtKB:P01571	Interferon alpha-17	Reviewed human record	2026-12-31	-	HGNC:5422
+mol.ifna21	Encoding gene	HGNC:5424	IFNA21	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01568
+mol.ifna21	Human protein	UniProtKB:P01568	Interferon alpha-21	Reviewed human record	2026-12-31	-	HGNC:5424
+mol.ifne	Encoding gene	HGNC:18163	IFNE	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q86WN2
+mol.ifne	Human protein	UniProtKB:Q86WN2	Interferon epsilon	Reviewed human record	2026-12-31	-	HGNC:18163
+mol.ifnk	Encoding gene	HGNC:21714	IFNK	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9P0W0
+mol.ifnk	Human protein	UniProtKB:Q9P0W0	Interferon kappa	Reviewed human record	2026-12-31	-	HGNC:21714
+mol.ifnw	Encoding gene	HGNC:5448	IFNW1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05000
+mol.ifnw	Human protein	UniProtKB:P05000	Interferon omega-1	Reviewed human record	2026-12-31	-	HGNC:5448
+mol.ifnl1	Encoding gene	HGNC:18363	IFNL1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q8IU54
+mol.ifnl1	Human protein	UniProtKB:Q8IU54	Interferon lambda-1	Reviewed human record	2026-12-31	-	HGNC:18363
+mol.ifnl2	Encoding gene	HGNC:18364	IFNL2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q8IZJ0
+mol.ifnl2	Human protein	UniProtKB:Q8IZJ0	Interferon lambda-2	Reviewed human record	2026-12-31	-	HGNC:18364
+mol.ifnl3	Encoding gene	HGNC:18365	IFNL3	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q8IZI9
+mol.ifnl3	Human protein	UniProtKB:Q8IZI9	Interferon lambda-3	Reviewed human record	2026-12-31	-	HGNC:18365
+mol.ifnl4	Encoding gene	HGNC:44480	IFNL4	UniProtKB cross-reference	2026-12-31	-	UniProtKB:K9M1U5
+mol.ifnl4	Human protein	UniProtKB:K9M1U5	Interferon lambda-4	Reviewed human record	2026-12-31	-	HGNC:44480
+mol.lt-a1b2	Subunit gene	HGNC:6709	LTA	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P01374
+mol.lt-a1b2	Protein subunit	UniProtKB:P01374	Lymphotoxin-alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:6709
+mol.lt-a1b2	Subunit gene	HGNC:6711	LTB	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q06643
+mol.lt-a1b2	Protein subunit	UniProtKB:Q06643	Lymphotoxin-beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:6711
+mol.lt-a2b1	Subunit gene	HGNC:6709	LTA	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P01374
+mol.lt-a2b1	Protein subunit	UniProtKB:P01374	Lymphotoxin-alpha	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:6709
+mol.lt-a2b1	Subunit gene	HGNC:6711	LTB	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:Q06643
+mol.lt-a2b1	Protein subunit	UniProtKB:Q06643	Lymphotoxin-beta	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:6711
+mol.fasl	Encoding gene	HGNC:11936	FASLG	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P48023
+mol.fasl	Human protein	UniProtKB:P48023	Tumor necrosis factor ligand superfamily member 6	Reviewed human record	2026-12-31	-	HGNC:11936
+mol.trail	Encoding gene	HGNC:11925	TNFSF10	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P50591
+mol.trail	Human protein	UniProtKB:P50591	Tumor necrosis factor ligand superfamily member 10	Reviewed human record	2026-12-31	-	HGNC:11925
+mol.cd70	Encoding gene	HGNC:11937	CD70	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P32970
+mol.cd70	Human protein	UniProtKB:P32970	CD70 antigen	Reviewed human record	2026-12-31	-	HGNC:11937
+mol.cd30l	Encoding gene	HGNC:11938	TNFSF8	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P32971
+mol.cd30l	Human protein	UniProtKB:P32971	Tumor necrosis factor ligand superfamily member 8	Reviewed human record	2026-12-31	-	HGNC:11938
+mol.4-1bbl	Encoding gene	HGNC:11939	TNFSF9	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P41273
+mol.4-1bbl	Human protein	UniProtKB:P41273	Tumor necrosis factor ligand superfamily member 9	Reviewed human record	2026-12-31	-	HGNC:11939
+mol.gitrl	Encoding gene	HGNC:11932	TNFSF18	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UNG2
+mol.gitrl	Human protein	UniProtKB:Q9UNG2	Tumor necrosis factor ligand superfamily member 18	Reviewed human record	2026-12-31	-	HGNC:11932
+mol.light	Encoding gene	HGNC:11930	TNFSF14	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O43557
+mol.light	Human protein	UniProtKB:O43557	Tumor necrosis factor ligand superfamily member 14	Reviewed human record	2026-12-31	-	HGNC:11930
+mol.tl1a	Encoding gene	HGNC:11931	TNFSF15	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O95150
+mol.tl1a	Human protein	UniProtKB:O95150	Tumor necrosis factor ligand superfamily member 15	Reviewed human record	2026-12-31	-	HGNC:11931
+mol.rankl	Encoding gene	HGNC:11926	TNFSF11	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O14788
+mol.rankl	Human protein	UniProtKB:O14788	Tumor necrosis factor ligand superfamily member 11	Reviewed human record	2026-12-31	-	HGNC:11926
+mol.tweak	Encoding gene	HGNC:11927	TNFSF12	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O43508
+mol.tweak	Human protein	UniProtKB:O43508	Tumor necrosis factor ligand superfamily member 12	Reviewed human record	2026-12-31	-	HGNC:11927
+mol.eda	Encoding gene	HGNC:3157	EDA	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q92838
+mol.eda	Human protein	UniProtKB:Q92838	Ectodysplasin-A	Reviewed human record	2026-12-31	-	HGNC:3157
+mol.c1q	Subunit gene	HGNC:1241	C1QA	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P02745
+mol.c1q	Protein subunit	UniProtKB:P02745	Complement C1q subcomponent subunit A	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:1241
+mol.c1q	Subunit gene	HGNC:1242	C1QB	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P02746
+mol.c1q	Protein subunit	UniProtKB:P02746	Complement C1q subcomponent subunit B	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:1242
+mol.c1q	Subunit gene	HGNC:1245	C1QC	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	UniProtKB:P02747
+mol.c1q	Protein subunit	UniProtKB:P02747	Complement C1q subcomponent subunit C	Reviewed human record	2026-12-31	This record identifies a constituent. The intact complex and its chain proportions require separate evidence.	HGNC:1245
+mol.c3a	Precursor gene	HGNC:1318	C3	UniProtKB cross-reference	2026-12-31	The record covers the whole complement precursor. The atlas term identifies its released fragment.	UniProtKB:P01024
+mol.c3a	Precursor protein	UniProtKB:P01024	Complement C3	Reviewed human record	2026-12-31	The record covers the whole complement precursor. The atlas term identifies its released fragment.	HGNC:1318
+mol.c4a-isotype	Encoding gene	HGNC:1323	C4A	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P0C0L4
+mol.c4a-isotype	Human protein	UniProtKB:P0C0L4	Complement C4-A	Reviewed human record	2026-12-31	-	HGNC:1323
+mol.c4b-isotype	Encoding gene	HGNC:1324	C4B	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P0C0L5
+mol.c4b-isotype	Human protein	UniProtKB:P0C0L5	Complement C4-B	Reviewed human record	2026-12-31	-	HGNC:1324
+mol.c5a	Precursor gene	HGNC:1331	C5	UniProtKB cross-reference	2026-12-31	The record covers the whole complement precursor. The atlas term identifies its released fragment.	UniProtKB:P01031
+mol.c5a	Precursor protein	UniProtKB:P01031	Complement C5	Reviewed human record	2026-12-31	The record covers the whole complement precursor. The atlas term identifies its released fragment.	HGNC:1331
+mol.cfp	Encoding gene	HGNC:8864	CFP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P27918
+mol.cfp	Human protein	UniProtKB:P27918	Properdin	Reviewed human record	2026-12-31	-	HGNC:8864
+mol.csf1	Encoding gene	HGNC:2432	CSF1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P09603
+mol.csf1	Human protein	UniProtKB:P09603	Macrophage colony-stimulating factor 1	Reviewed human record	2026-12-31	-	HGNC:2432
+mol.tgfb2	Encoding gene	HGNC:11768	TGFB2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P61812
+mol.tgfb2	Human protein	UniProtKB:P61812	Transforming growth factor beta-2 proprotein	Reviewed human record	2026-12-31	-	HGNC:11768
+mol.tgfb3	Encoding gene	HGNC:11769	TGFB3	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P10600
+mol.tgfb3	Human protein	UniProtKB:P10600	Transforming growth factor beta-3 proprotein	Reviewed human record	2026-12-31	-	HGNC:11769
+mol.bmp2	Encoding gene	HGNC:1069	BMP2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P12643
+mol.bmp2	Human protein	UniProtKB:P12643	Bone morphogenetic protein 2	Reviewed human record	2026-12-31	-	HGNC:1069
+mol.bmp4	Encoding gene	HGNC:1071	BMP4	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P12644
+mol.bmp4	Human protein	UniProtKB:P12644	Bone morphogenetic protein 4	Reviewed human record	2026-12-31	-	HGNC:1071
+mol.bmp6	Encoding gene	HGNC:1073	BMP6	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P22004
+mol.bmp6	Human protein	UniProtKB:P22004	Bone morphogenetic protein 6	Reviewed human record	2026-12-31	-	HGNC:1073
+mol.bmp7	Encoding gene	HGNC:1074	BMP7	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P18075
+mol.bmp7	Human protein	UniProtKB:P18075	Bone morphogenetic protein 7	Reviewed human record	2026-12-31	-	HGNC:1074
+mol.gdf5	Encoding gene	HGNC:4220	GDF5	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P43026
+mol.gdf5	Human protein	UniProtKB:P43026	Growth/differentiation factor 5	Reviewed human record	2026-12-31	-	HGNC:4220
+mol.gdf15	Encoding gene	HGNC:30142	GDF15	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q99988
+mol.gdf15	Human protein	UniProtKB:Q99988	Growth/differentiation factor 15	Reviewed human record	2026-12-31	-	HGNC:30142
+mol.egf	Encoding gene	HGNC:3229	EGF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01133
+mol.egf	Human protein	UniProtKB:P01133	Pro-epidermal growth factor	Reviewed human record	2026-12-31	-	HGNC:3229
+mol.tgfa	Encoding gene	HGNC:11765	TGFA	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01135
+mol.tgfa	Human protein	UniProtKB:P01135	Protransforming growth factor alpha	Reviewed human record	2026-12-31	-	HGNC:11765
+mol.fgf1	Encoding gene	HGNC:3665	FGF1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05230
+mol.fgf1	Human protein	UniProtKB:P05230	Fibroblast growth factor 1	Reviewed human record	2026-12-31	-	HGNC:3665
+mol.fgf2	Encoding gene	HGNC:3676	FGF2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P09038
+mol.fgf2	Human protein	UniProtKB:P09038	Fibroblast growth factor 2	Reviewed human record	2026-12-31	-	HGNC:3676
+mol.fgf7	Encoding gene	HGNC:3685	FGF7	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P21781
+mol.fgf7	Human protein	UniProtKB:P21781	Fibroblast growth factor 7	Reviewed human record	2026-12-31	-	HGNC:3685
+mol.fgf9	Encoding gene	HGNC:3687	FGF9	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P31371
+mol.fgf9	Human protein	UniProtKB:P31371	Fibroblast growth factor 9	Reviewed human record	2026-12-31	-	HGNC:3687
+mol.fgf21	Encoding gene	HGNC:3678	FGF21	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NSA1
+mol.fgf21	Human protein	UniProtKB:Q9NSA1	Fibroblast growth factor 21	Reviewed human record	2026-12-31	-	HGNC:3678
+mol.pdgfa	Subunit gene	HGNC:8799	PDGFA	UniProtKB cross-reference	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	UniProtKB:P04085
+mol.pdgfa	Protein subunit	UniProtKB:P04085	Platelet-derived growth factor subunit A	Reviewed human record	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	HGNC:8799
+mol.pdgfb	Subunit gene	HGNC:8800	PDGFB	UniProtKB cross-reference	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	UniProtKB:P01127
+mol.pdgfb	Protein subunit	UniProtKB:P01127	Platelet-derived growth factor subunit B	Reviewed human record	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	HGNC:8800
+mol.pdgfc	Subunit gene	HGNC:8801	PDGFC	UniProtKB cross-reference	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	UniProtKB:Q9NRA1
+mol.pdgfc	Protein subunit	UniProtKB:Q9NRA1	Platelet-derived growth factor C	Reviewed human record	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	HGNC:8801
+mol.pdgfd	Subunit gene	HGNC:30620	PDGFD	UniProtKB cross-reference	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	UniProtKB:Q9GZP0
+mol.pdgfd	Protein subunit	UniProtKB:Q9GZP0	Platelet-derived growth factor D	Reviewed human record	2026-12-31	This record identifies the precursor of each identical chain. RNA abundance does not establish dimer formation.	HGNC:30620
+mol.vegfa	Encoding gene	HGNC:12680	VEGFA	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P15692
+mol.vegfa	Human protein	UniProtKB:P15692	Vascular endothelial growth factor A, long form	Reviewed human record	2026-12-31	-	HGNC:12680
+mol.vegfb	Encoding gene	HGNC:12681	VEGFB	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P49765
+mol.vegfb	Human protein	UniProtKB:P49765	Vascular endothelial growth factor B	Reviewed human record	2026-12-31	-	HGNC:12681
+mol.vegfc	Encoding gene	HGNC:12682	VEGFC	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P49767
+mol.vegfc	Human protein	UniProtKB:P49767	Vascular endothelial growth factor C	Reviewed human record	2026-12-31	-	HGNC:12682
+mol.vegfd	Encoding gene	HGNC:3708	VEGFD	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O43915
+mol.vegfd	Human protein	UniProtKB:O43915	Vascular endothelial growth factor D	Reviewed human record	2026-12-31	-	HGNC:3708
+mol.igf1	Encoding gene	HGNC:5464	IGF1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P05019
+mol.igf1	Human protein	UniProtKB:P05019	Insulin-like growth factor 1	Reviewed human record	2026-12-31	-	HGNC:5464
+mol.igf2	Encoding gene	HGNC:5466	IGF2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01344
+mol.igf2	Human protein	UniProtKB:P01344	Insulin-like growth factor 2	Reviewed human record	2026-12-31	-	HGNC:5466
+mol.gdnf	Encoding gene	HGNC:4232	GDNF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P39905
+mol.gdnf	Human protein	UniProtKB:P39905	Glial cell line-derived neurotrophic factor	Reviewed human record	2026-12-31	-	HGNC:4232
+mol.pspn	Encoding gene	HGNC:9579	PSPN	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O60542
+mol.pspn	Human protein	UniProtKB:O60542	Persephin	Reviewed human record	2026-12-31	-	HGNC:9579
+mol.hgf	Encoding gene	HGNC:4893	HGF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P14210
+mol.hgf	Human protein	UniProtKB:P14210	Hepatocyte growth factor	Reviewed human record	2026-12-31	-	HGNC:4893
+mol.kitlg	Encoding gene	HGNC:6343	KITLG	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P21583
+mol.kitlg	Human protein	UniProtKB:P21583	Kit ligand	Reviewed human record	2026-12-31	-	HGNC:6343
+mol.flt3lg	Encoding gene	HGNC:3766	FLT3LG	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P49771
+mol.flt3lg	Human protein	UniProtKB:P49771	Fms-related tyrosine kinase 3 ligand	Reviewed human record	2026-12-31	-	HGNC:3766
+mol.il34	Encoding gene	HGNC:28529	IL34	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q6ZMJ4
+mol.il34	Human protein	UniProtKB:Q6ZMJ4	Interleukin-34	Reviewed human record	2026-12-31	-	HGNC:28529
+mol.epo	Encoding gene	HGNC:3415	EPO	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01588
+mol.epo	Human protein	UniProtKB:P01588	Erythropoietin	Reviewed human record	2026-12-31	-	HGNC:3415
+mol.mydgf	Encoding gene	HGNC:16948	MYDGF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q969H8
+mol.mydgf	Human protein	UniProtKB:Q969H8	Myeloid-derived growth factor	Reviewed human record	2026-12-31	-	HGNC:16948
+mol.prl	Encoding gene	HGNC:9445	PRL	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P01236
+mol.prl	Human protein	UniProtKB:P01236	Prolactin	Reviewed human record	2026-12-31	-	HGNC:9445
+mol.lep	Encoding gene	HGNC:6553	LEP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P41159
+mol.lep	Human protein	UniProtKB:P41159	Leptin	Reviewed human record	2026-12-31	-	HGNC:6553
+mol.retn	Encoding gene	HGNC:20389	RETN	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9HD89
+mol.retn	Human protein	UniProtKB:Q9HD89	Resistin	Reviewed human record	2026-12-31	-	HGNC:20389
+mol.nog	Encoding gene	HGNC:7866	NOG	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q13253
+mol.nog	Human protein	UniProtKB:Q13253	Noggin	Reviewed human record	2026-12-31	-	HGNC:7866
+mol.dcn	Encoding gene	HGNC:2705	DCN	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P07585
+mol.dcn	Human protein	UniProtKB:P07585	Decorin	Reviewed human record	2026-12-31	-	HGNC:2705
+mol.cxcl1	Encoding gene	HGNC:4602	CXCL1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P09341
+mol.cxcl1	Human protein	UniProtKB:P09341	Growth-regulated alpha protein	Reviewed human record	2026-12-31	-	HGNC:4602
+mol.cxcl2	Encoding gene	HGNC:4603	CXCL2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P19875
+mol.cxcl2	Human protein	UniProtKB:P19875	C-X-C motif chemokine 2	Reviewed human record	2026-12-31	-	HGNC:4603
+mol.cxcl3	Encoding gene	HGNC:4604	CXCL3	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P19876
+mol.cxcl3	Human protein	UniProtKB:P19876	C-X-C motif chemokine 3	Reviewed human record	2026-12-31	-	HGNC:4604
+mol.cxcl5	Encoding gene	HGNC:10642	CXCL5	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P42830
+mol.cxcl5	Human protein	UniProtKB:P42830	C-X-C motif chemokine 5	Reviewed human record	2026-12-31	-	HGNC:10642
+mol.cxcl6	Encoding gene	HGNC:10643	CXCL6	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P80162
+mol.cxcl6	Human protein	UniProtKB:P80162	C-X-C motif chemokine 6	Reviewed human record	2026-12-31	-	HGNC:10643
+mol.cxcl7	Encoding gene	HGNC:9240	PPBP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P02775
+mol.cxcl7	Human protein	UniProtKB:P02775	Platelet basic protein	Reviewed human record	2026-12-31	-	HGNC:9240
+mol.cxcl14	Encoding gene	HGNC:10640	CXCL14	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O95715
+mol.cxcl14	Human protein	UniProtKB:O95715	C-X-C motif chemokine 14	Reviewed human record	2026-12-31	-	HGNC:10640
+mol.cxcl4	Encoding gene	HGNC:8861	PF4	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P02776
+mol.cxcl4	Human protein	UniProtKB:P02776	Platelet factor 4	Reviewed human record	2026-12-31	-	HGNC:8861
+mol.cxcl4v1	Encoding gene	HGNC:8862	PF4V1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P10720
+mol.cxcl4v1	Human protein	UniProtKB:P10720	Platelet factor 4 variant	Reviewed human record	2026-12-31	-	HGNC:8862
+mol.cxcl11	Encoding gene	HGNC:10638	CXCL11	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O14625
+mol.cxcl11	Human protein	UniProtKB:O14625	C-X-C motif chemokine 11	Reviewed human record	2026-12-31	-	HGNC:10638
+mol.cxcl13	Encoding gene	HGNC:10639	CXCL13	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O43927
+mol.cxcl13	Human protein	UniProtKB:O43927	C-X-C motif chemokine 13	Reviewed human record	2026-12-31	-	HGNC:10639
+mol.cxcl16	Encoding gene	HGNC:16642	CXCL16	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9H2A7
+mol.cxcl16	Human protein	UniProtKB:Q9H2A7	C-X-C motif chemokine 16	Reviewed human record	2026-12-31	-	HGNC:16642
+mol.cxcl17	Encoding gene	HGNC:19232	CXCL17	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q6UXB2
+mol.cxcl17	Human protein	UniProtKB:Q6UXB2	C-X-C motif chemokine 17	Reviewed human record	2026-12-31	-	HGNC:19232
+mol.ccl1	Encoding gene	HGNC:10609	CCL1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P22362
+mol.ccl1	Human protein	UniProtKB:P22362	C-C motif chemokine 1	Reviewed human record	2026-12-31	-	HGNC:10609
+mol.ccl2	Encoding gene	HGNC:10618	CCL2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P13500
+mol.ccl2	Human protein	UniProtKB:P13500	C-C motif chemokine 2	Reviewed human record	2026-12-31	-	HGNC:10618
+mol.ccl3	Encoding gene	HGNC:10627	CCL3	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P10147
+mol.ccl3	Human protein	UniProtKB:P10147	C-C motif chemokine 3	Reviewed human record	2026-12-31	-	HGNC:10627
+mol.ccl3l1	Encoding gene	HGNC:10628	CCL3L1	UniProtKB cross-reference	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	UniProtKB:P16619
+mol.ccl3l1	Human protein	UniProtKB:P16619	C-C motif chemokine 3-like 1	Reviewed human record	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	HGNC:10628
+mol.ccl3l3	Encoding gene	HGNC:30554	CCL3L3	UniProtKB cross-reference	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	UniProtKB:P16619
+mol.ccl3l3	Human protein	UniProtKB:P16619	C-C motif chemokine 3-like 1	Reviewed human record	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	HGNC:30554
+mol.ccl4	Encoding gene	HGNC:10630	CCL4	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P13236
+mol.ccl4	Human protein	UniProtKB:P13236	C-C motif chemokine 4	Reviewed human record	2026-12-31	-	HGNC:10630
+mol.ccl4l1	Encoding gene	HGNC:10631	CCL4L1	UniProtKB cross-reference	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	UniProtKB:Q8NHW4
+mol.ccl4l1	Human protein	UniProtKB:Q8NHW4	C-C motif chemokine 4-like	Reviewed human record	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	HGNC:10631
+mol.ccl4l2	Encoding gene	HGNC:24066	CCL4L2	UniProtKB cross-reference	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	UniProtKB:Q8NHW4
+mol.ccl4l2	Human protein	UniProtKB:Q8NHW4	C-C motif chemokine 4-like	Reviewed human record	2026-12-31	The human protein record covers closely related loci. This entry follows the study’s gene label.	HGNC:24066
+mol.ccl5	Encoding gene	HGNC:10632	CCL5	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P13501
+mol.ccl5	Human protein	UniProtKB:P13501	C-C motif chemokine 5	Reviewed human record	2026-12-31	-	HGNC:10632
+mol.ccl7	Encoding gene	HGNC:10634	CCL7	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P80098
+mol.ccl7	Human protein	UniProtKB:P80098	C-C motif chemokine 7	Reviewed human record	2026-12-31	-	HGNC:10634
+mol.ccl8	Encoding gene	HGNC:10635	CCL8	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P80075
+mol.ccl8	Human protein	UniProtKB:P80075	C-C motif chemokine 8	Reviewed human record	2026-12-31	-	HGNC:10635
+mol.ccl13	Encoding gene	HGNC:10611	CCL13	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q99616
+mol.ccl13	Human protein	UniProtKB:Q99616	C-C motif chemokine 13	Reviewed human record	2026-12-31	-	HGNC:10611
+mol.ccl14	Encoding gene	HGNC:10612	CCL14	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q16627
+mol.ccl14	Human protein	UniProtKB:Q16627	C-C motif chemokine 14	Reviewed human record	2026-12-31	-	HGNC:10612
+mol.ccl15	Encoding gene	HGNC:10613	CCL15	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q16663
+mol.ccl15	Human protein	UniProtKB:Q16663	C-C motif chemokine 15	Reviewed human record	2026-12-31	-	HGNC:10613
+mol.ccl16	Encoding gene	HGNC:10614	CCL16	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O15467
+mol.ccl16	Human protein	UniProtKB:O15467	C-C motif chemokine 16	Reviewed human record	2026-12-31	-	HGNC:10614
+mol.ccl17	Encoding gene	HGNC:10615	CCL17	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q92583
+mol.ccl17	Human protein	UniProtKB:Q92583	C-C motif chemokine 17	Reviewed human record	2026-12-31	-	HGNC:10615
+mol.ccl18	Encoding gene	HGNC:10616	CCL18	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P55774
+mol.ccl18	Human protein	UniProtKB:P55774	C-C motif chemokine 18	Reviewed human record	2026-12-31	-	HGNC:10616
+mol.ccl19	Encoding gene	HGNC:10617	CCL19	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q99731
+mol.ccl19	Human protein	UniProtKB:Q99731	C-C motif chemokine 19	Reviewed human record	2026-12-31	-	HGNC:10617
+mol.ccl20	Encoding gene	HGNC:10619	CCL20	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P78556
+mol.ccl20	Human protein	UniProtKB:P78556	C-C motif chemokine 20	Reviewed human record	2026-12-31	-	HGNC:10619
+mol.ccl21	Encoding gene	HGNC:10620	CCL21	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O00585
+mol.ccl21	Human protein	UniProtKB:O00585	C-C motif chemokine 21	Reviewed human record	2026-12-31	-	HGNC:10620
+mol.ccl22	Encoding gene	HGNC:10621	CCL22	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O00626
+mol.ccl22	Human protein	UniProtKB:O00626	C-C motif chemokine 22	Reviewed human record	2026-12-31	-	HGNC:10621
+mol.ccl23	Encoding gene	HGNC:10622	CCL23	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P55773
+mol.ccl23	Human protein	UniProtKB:P55773	C-C motif chemokine 23	Reviewed human record	2026-12-31	-	HGNC:10622
+mol.ccl24	Encoding gene	HGNC:10623	CCL24	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O00175
+mol.ccl24	Human protein	UniProtKB:O00175	C-C motif chemokine 24	Reviewed human record	2026-12-31	-	HGNC:10623
+mol.ccl25	Encoding gene	HGNC:10624	CCL25	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O15444
+mol.ccl25	Human protein	UniProtKB:O15444	C-C motif chemokine 25	Reviewed human record	2026-12-31	-	HGNC:10624
+mol.ccl26	Encoding gene	HGNC:10625	CCL26	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9Y258
+mol.ccl26	Human protein	UniProtKB:Q9Y258	C-C motif chemokine 26	Reviewed human record	2026-12-31	-	HGNC:10625
+mol.ccl27	Encoding gene	HGNC:10626	CCL27	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9Y4X3
+mol.ccl27	Human protein	UniProtKB:Q9Y4X3	C-C motif chemokine 27	Reviewed human record	2026-12-31	-	HGNC:10626
+mol.ccl28	Encoding gene	HGNC:17700	CCL28	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9NRJ3
+mol.ccl28	Human protein	UniProtKB:Q9NRJ3	C-C motif chemokine 28	Reviewed human record	2026-12-31	-	HGNC:17700
+mol.cx3cl1	Encoding gene	HGNC:10647	CX3CL1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P78423
+mol.cx3cl1	Human protein	UniProtKB:P78423	Fractalkine	Reviewed human record	2026-12-31	-	HGNC:10647
+mol.xcl1	Encoding gene	HGNC:10645	XCL1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P47992
+mol.xcl1	Human protein	UniProtKB:P47992	Lymphotactin	Reviewed human record	2026-12-31	-	HGNC:10645
+mol.xcl2	Encoding gene	HGNC:10646	XCL2	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q9UBD3
+mol.xcl2	Human protein	UniProtKB:Q9UBD3	Cytokine SCM-1 beta	Reviewed human record	2026-12-31	-	HGNC:10646
+mol.il32	Encoding gene	HGNC:16830	IL32	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P24001
+mol.il32	Human protein	UniProtKB:P24001	Interleukin-32	Reviewed human record	2026-12-31	-	HGNC:16830
+mol.stat1	Encoding gene	HGNC:11362	STAT1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P42224
+mol.stat1	Human protein	UniProtKB:P42224	Signal transducer and activator of transcription 1-alpha/beta	Reviewed human record	2026-12-31	-	HGNC:11362
+mol.mx1	Encoding gene	HGNC:7532	MX1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P20591
+mol.mx1	Human protein	UniProtKB:P20591	Interferon-induced GTP-binding protein Mx1	Reviewed human record	2026-12-31	-	HGNC:7532
+mol.txlna	Encoding gene	HGNC:30685	TXLNA	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P40222
+mol.txlna	Human protein	UniProtKB:P40222	Alpha-taxilin	Reviewed human record	2026-12-31	-	HGNC:30685
+mol.il39	Subunit gene	HGNC:3129	EBI3	UniProtKB cross-reference	2026-12-31	Proposed constituent only. This identifier provides no evidence of an intact human IL-39 cytokine.	UniProtKB:Q14213
+mol.il39	Protein subunit	UniProtKB:Q14213	Interleukin-27 subunit beta	Reviewed human record	2026-12-31	Proposed constituent only. This identifier provides no evidence of an intact human IL-39 cytokine.	HGNC:3129
+mol.il39	Subunit gene	HGNC:15488	IL23A	UniProtKB cross-reference	2026-12-31	Proposed constituent only. This identifier provides no evidence of an intact human IL-39 cytokine.	UniProtKB:Q9NPF7
+mol.il39	Protein subunit	UniProtKB:Q9NPF7	Interleukin-23 subunit alpha	Reviewed human record	2026-12-31	Proposed constituent only. This identifier provides no evidence of an intact human IL-39 cytokine.	HGNC:15488
+mol.il40	Encoding gene	HGNC:34490	C17orf99	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q6UX52
+mol.il40	Human protein	UniProtKB:Q6UX52	Protein IL-40	Reviewed human record	2026-12-31	-	HGNC:34490
+mol.metrnl	Encoding gene	HGNC:27584	METRNL	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q641Q3
+mol.metrnl	Human protein	UniProtKB:Q641Q3	Meteorin-like protein	Reviewed human record	2026-12-31	-	HGNC:27584
+mol.adipoq	Encoding gene	HGNC:13633	ADIPOQ	UniProtKB cross-reference	2026-12-31	-	UniProtKB:Q15848
+mol.adipoq	Human protein	UniProtKB:Q15848	Adiponectin	Reviewed human record	2026-12-31	-	HGNC:13633
+mol.il18bp	Encoding gene	HGNC:5987	IL18BP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:O95998
+mol.il18bp	Human protein	UniProtKB:O95998	Interleukin-18-binding protein	Reviewed human record	2026-12-31	-	HGNC:5987
+mol.lta3	Subunit gene	HGNC:6709	LTA	UniProtKB cross-reference	2026-12-31	LTA encodes the alpha chain. Protein mapping alone cannot identify the trimer assembly.	UniProtKB:P01374
+mol.lta3	Protein subunit	UniProtKB:P01374	Lymphotoxin-alpha	Reviewed human record	2026-12-31	LTA encodes the alpha chain. Protein mapping alone cannot identify the trimer assembly.	HGNC:6709
+mol.mif	Encoding gene	HGNC:7097	MIF	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P14174
+mol.mif	Human protein	UniProtKB:P14174	Macrophage migration inhibitory factor	Reviewed human record	2026-12-31	-	HGNC:7097
+mol.ddt	Encoding gene	HGNC:2732	DDT	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P30046
+mol.ddt	Human protein	UniProtKB:P30046	D-dopachrome decarboxylase	Reviewed human record	2026-12-31	-	HGNC:2732
+cell.early-blood	Example	CL:0001024	CD34-positive, CD38-negative hematopoietic stem cell	2026-12-22	2026-12-31	A possible member of the selected precursor fraction. Surface phenotype alone does not identify a functionally defined stem cell.	-
+mol.xcr1	Encoding gene	HGNC:1625	XCR1	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P46094
+mol.xcr1	Human protein	UniProtKB:P46094	Chemokine XC receptor 1	Reviewed human record	2026-12-31	-	HGNC:1625
+mol.camp	Encoding gene	HGNC:1472	CAMP	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P49913
+mol.camp	Human protein	UniProtKB:P49913	Cathelicidin antimicrobial peptide	Reviewed human record	2026-12-31	-	HGNC:1472
+mol.stat6	Encoding gene	HGNC:11368	STAT6	UniProtKB cross-reference	2026-12-31	-	UniProtKB:P42226
+mol.stat6	Human protein	UniProtKB:P42226	Signal transducer and activator of transcription 6	Reviewed human record	2026-12-31	-	HGNC:11368
+mol.il17af	Subunit gene	HGNC:5981	IL17A	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	UniProtKB:Q16552
+mol.il17af	Protein subunit	UniProtKB:Q16552	Interleukin-17A	Reviewed human record	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	HGNC:5981
+mol.il17af	Subunit gene	HGNC:16404	IL17F	UniProtKB cross-reference	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	UniProtKB:Q96PD4
+mol.il17af	Protein subunit	UniProtKB:Q96PD4	Interleukin-17F	Reviewed human record	2026-12-31	This record identifies a constituent. A chain alone cannot identify the intact heterodimer.	HGNC:16404

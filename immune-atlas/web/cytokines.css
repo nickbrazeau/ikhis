@@ -1,0 +1,179 @@
+/* Keep the study as another view of the same map and its reading panel. */
+#map-shell.map-cytokines :is(.map-stage,.map-bottom,.map-zoom,#map-context,#map-hover) { display:none; }
+.map-tools,.map-field,.map-modes { min-width:0; }
+#map-shell .map-modes { flex:none; }
+#map-shell .map-tools { column-gap:clamp(6px,1.2vw,18px); }
+#cy-screen {
+  grid-row:2/4; display:flex; flex-direction:column; gap:10px; min-height:0; min-width:0;
+  padding:18px var(--space) 10px; container-type:inline-size; overflow:auto;
+}
+#cy-screen :is(.cy-header,.cy-line,.cy-foot,nav,#cy-filters,.cy-pages) { display:flex; align-items:center; gap:12px; }
+#cy-screen .cy-header { justify-content:space-between; align-items:baseline; flex-wrap:wrap; }
+#cy-screen h2 { font-size:clamp(24px,2.4vw,36px); }
+#cy-screen .cy-method { color:var(--sub); font:13px/1.45 var(--sans); border-top:0; }
+#cy-screen .cy-method summary { color:var(--teal); cursor:pointer; font-weight:600; display:block; padding:3px 0; }
+#cy-screen .cy-method summary::after { content:" +"; }
+#cy-screen .cy-method[open] summary::after { content:" −"; }
+#cy-screen .cy-method[open] { padding:12px 16px; background:var(--faint); }
+#cy-screen .cy-method[open] p { margin:6px 0; max-width:95ch; }
+#cy-screen nav { position:static; background:none; border-bottom:1px solid var(--hair); gap:22px; padding:0; }
+#cy-screen nav a { padding:0 0 7px; font-size:14px; font-weight:600; color:var(--sub); white-space:nowrap; border-bottom:0; }
+#cy-screen nav a:is([aria-current],:hover) { color:var(--teal); box-shadow:inset 0 -3px var(--teal); }
+#cy-screen #cy-filters { gap:8px; flex-wrap:wrap; }
+#cy-filters :is(input,select) {
+  flex:1 1 100px; width:0; min-width:0; height:36px; padding:0 9px; border-radius:5px;
+  border:1px solid #c6d4ce; background:#fff; font:13px var(--sans); overflow:hidden; text-overflow:ellipsis;
+}
+#cy-filters input { flex:1.5 1 144px; }
+#cy-screen .cy-line,#cy-screen .cy-foot,.cy-reset { font-size:12.5px; color:var(--sub); }
+#cy-screen .cy-line { line-height:1.35; }
+.cy-line b { color:var(--ink); flex:none; font-variant-numeric:tabular-nums; }
+#cy-screen .cy-line button { margin-left:auto; font-size:13px; white-space:nowrap; }
+.cy-foot { justify-content:space-between; flex-wrap:wrap; }
+.cy-foot a svg { width:14px; height:14px; }
+#cy-screen .cy-reset { color:var(--teal); padding:4px; font-weight:600; }
+#cy-screen :is(.cy-reset,.cy-foot a,.cy-pages a,.cy-list a,.cy-line button):hover { text-decoration:underline; }
+.cy-scroll {
+  flex:1 0 135px; min-height:0; min-width:0; overflow:auto; overscroll-behavior:contain; background:white;
+  border:1px solid #ccdad5; border-radius:8px; outline-offset:-3px; scroll-padding:48px 0 8px;
+}
+.cy-scroll:focus:not(:focus-visible) { outline:none; }
+.cy-scroll table {
+  width:100%; margin:0; border-collapse:separate; border-spacing:0; font-size:14px;
+  text-align:left; font-variant-numeric:tabular-nums; background:white;
+}
+.cy-scroll :is(td,th) {
+  padding:0; color:var(--ink); background:transparent; text-align:center; vertical-align:middle;
+  border:0; border-bottom:1px solid #e7eeea; font-size:inherit; text-transform:none; letter-spacing:0;
+}
+.cy-scroll th { font-weight:600; }
+.cy-scroll thead th {
+  background:#f0f4f1; position:sticky; top:0; z-index:2; color:#385753;
+  font-size:13px; height:39px; box-shadow:0 1px #cddbd4;
+}
+.cy-scroll tbody tr:is(:hover,:focus-within) { background:#f0f8f5; }
+.cy-scroll .cy-chosen,.cy-scroll .cy-chosen:is(:hover,:focus-within) { background:#d8eee8; }
+.cy-grid { table-layout:fixed; min-width:630px; }
+.cy-grid a { display:flex; height:100%; min-height:34px; justify-content:center; align-items:center; color:inherit; }
+.cy-grid tbody tr:not(.cy-group) { height:35px; }
+.cy-grid tr:not(.cy-group) th:first-child {
+  width:124px; text-align:left; padding-left:15px; position:sticky; left:0;
+  z-index:1; background:#fbfcfa; box-shadow:1px 0 #dce6df; color:#114e4b;
+}
+.cy-grid tr:not(.cy-group) th:first-child a { justify-content:flex-start; }
+.cy-grid thead tr:not(.cy-group) th:first-child { z-index:3; background:#f0f4f1; }
+.cy-grid .cy-chosen:not(.cy-group) th:first-child { background:#d8eee8; box-shadow:inset 4px 0 #087468; }
+.cy-grid thead th:last-child { width:65px; }
+.cy-grid .cy-number { font-weight:600; color:var(--teal); }
+.cy-grid .cy-col { background:#e2efeb; }
+.cy-grid td a:is(:hover,:focus-visible,[aria-current]) { background:#c6e3df; box-shadow:inset 0 0 0 2px #25867a; }
+.cy-dot {
+  display:inline-block; width:11px; height:11px; vertical-align:-.5px; border-radius:50%;
+  border:1.4px solid #8ba49f; background:#fff; flex:none;
+}
+.cy-dot.hit { background:#08776d; border:1px solid #076057; width:15px; height:15px; vertical-align:-2px; }
+.cy-line .cy-dot { margin:0 4px 0 8px; }
+.cy-grid .cy-group th { text-align:left; background:#f4f3ed; color:#635b47; font-size:12.5px; padding:4px 0; }
+.cy-group span { position:sticky; left:15px; }
+.cy-list { min-width:474px; }
+.cy-list :is(th,td) { text-align:left; padding:6px 11px; }
+.cy-list td { font-size:13px; }
+.cy-list a { display:inline-block; padding:3px 0; }
+.cy-list svg { width:14px; height:14px; }
+.cy-rna { min-width:512px; }
+.cy-rna thead th,.cy-rna td:nth-child(n+4) { white-space:nowrap; }
+.cy-compact { display:none; }
+.cy-rna td:nth-child(4),.cy-rna td:nth-child(5) { font-family:var(--mono); }
+.cy-rna .cy-upregulated { color:#066a5f; }
+.cy-rna .cy-downregulated { color:#97401f; }
+.cy-rna .cy-neither { color:var(--sub); }
+.cy-pages { position:sticky; left:0; bottom:0; padding:10px 15px; background:#f3f7f4; border-top:1px solid var(--hair); justify-content:center; }
+.cy-empty { padding:24px; }
+.cy-open {
+  display:block; margin:12px 0; padding:10px 12px; color:#0b615a; background:#e6f2ee;
+  font:600 14px/1.45 var(--sans); border-radius:5px;
+}
+.cy-open::after { content:" →"; }
+.cy-open:hover { background:#d7ebe5; }
+#map-copy .cy-focus { border-top:1px solid #c6dbd1; margin:0 0 12px; padding:13px 15px; background:#eff6f1; }
+.cy-focus strong { display:block; font-size:17px; margin:4px 0; }
+.cy-focus p { font-variant-numeric:tabular-nums; color:var(--sub); }
+#map-copy .cy-focus a,.cy-links a { font-size:13px; font-weight:600; margin:7px 12px 0 0; display:inline-block; }
+#map-copy .cy-note { color:#7d4325; background:#fbf1df; border-left:3px solid #b26932; padding:9px 12px; font-size:14px; }
+.cy-pair { display:grid; grid-template-columns:18px 1fr auto; align-items:center; column-gap:6px; padding:7px 4px; border-bottom:1px solid var(--hair); }
+.cy-pair b { font:12px var(--mono); }
+.cy-pair.active,.cy-pair:hover { background:#edf4ef; }
+@media (min-width:761px) and (max-width:1300px) {
+  .map-body:has(#map-panel:not([hidden])) .map-modes a { padding-inline:9px; }
+  .map-body:has(#map-panel:not([hidden])) .map-tools { flex-wrap:wrap; }
+}
+@media (min-width:761px) and (max-width:1060px) {
+  .map-body:has(#map-panel:not([hidden])) .map-modes a { padding-inline:6px; font-size:12px; }
+  .map-body:has(#map-panel:not([hidden])) .map-modes a span { display:none; }
+}
+@media (max-width:760px) {
+  #cy-screen { padding:10px 12px 7px; gap:7px; }
+  #map-shell .map-tools { flex-wrap:wrap; row-gap:4px; }
+  #map-shell .map-modes a { font-size:12px; padding-inline:8px; }
+}
+@media (max-width:495px) {
+  #map-shell .map-modes { width:100%; justify-content:space-around; }
+  #map-shell .map-modes a { font-size:12px; padding:5px 4px; }
+  #map-shell:not(.map-cytokines) .map-tools #map-context {
+    display:block; flex:1; width:auto; order:initial; text-align:left; padding-left:6px; font-size:11px;
+  }
+  #map-shell:not(.map-cytokines) .map-tools #map-context a span { display:none; }
+}
+@media (max-width:355px) {
+  #map-shell .map-tools .map-modes a { padding-inline:2px; font-size:11.5px; }
+}
+@container (max-width:660px) {
+  #cy-screen h2 { font-size:22px; }
+  #cy-screen .cy-header { gap:2px; }
+  #cy-screen nav { gap:14px; }
+  #cy-screen nav a { font-size:12.5px; }
+  #cy-screen #cy-filters { gap:5px; }
+  #cy-filters :is(input,select) { font-size:12px; padding:0 4px; height:31px; flex:1 1 27%; }
+  #cy-filters input { flex-basis:44%; }
+  #cy-screen .cy-line,#cy-screen .cy-foot { font-size:11.5px; gap:5px; }
+  .cy-line span,.cy-foot span { display:none; }
+  .cy-line .cy-compact { display:inline; }
+  .cy-line .cy-dot { margin-inline:3px; }
+  .cy-scroll .cy-grid { min-width:358px; font-size:12px; }
+  .cy-grid tr:not(.cy-group) th:first-child { width:78px; padding-left:6px; }
+  .cy-grid thead th:last-child { width:27px; line-height:1.1; font-size:11px; }
+  .cy-grid thead th { height:54px; font-size:11.5px; }
+  .cy-grid thead th a { writing-mode:vertical-rl; transform:rotate(180deg); width:100%; }
+  .cy-list :is(td,th) { padding:5px; font-size:12px; }
+  .cy-list { min-width:338px; }
+  .cy-rna { min-width:340px; }
+  .cy-rna :is(td,th) { font-size:11.5px; padding:5px 3px; }
+  .cy-rna td:nth-child(4),.cy-rna td:nth-child(5) { font:11px var(--sans); font-variant-numeric:tabular-nums; }
+  .cy-list svg { display:none; }
+}
+@container (max-width:390px) {
+  .cy-scroll .cy-rna { min-width:0; }
+  .cy-rna tr > :nth-child(5) { display:none; }
+  .cy-rna :is(td,th) { padding-inline:3px; }
+  .cy-rna thead th { font-size:11px; }
+  /* The detail panel also links to the map. Preserve the study columns here. */
+  .cy-index { min-width:0; table-layout:fixed; }
+  .cy-index tr > :last-child { display:none; }
+  .cy-index thead th:first-child { width:26%; }
+  .cy-index thead th:nth-child(2) { width:24%; }
+  .cy-index :is(td,th) { padding:5px 3px; }
+  .cy-index thead th { font-size:11.5px; }
+}
+@container (max-width:350px) {
+  #cy-screen nav { gap:6px; }
+  #cy-screen nav a { font-size:11.5px; }
+  .cy-scroll .cy-grid { min-width:292px; }
+  .cy-grid tr:not(.cy-group) th:first-child { width:69px; padding-left:4px; font-size:11.5px; }
+  .cy-grid thead th:last-child { width:21px; }
+  .cy-grid .cy-dot { width:8px; height:8px; }
+  .cy-grid .cy-dot.hit { width:12px; height:12px; }
+}
+@media (max-width:760px), (max-height:600px) {
+  .map-cytokines .map-body:has(#map-panel:not([hidden])) :is(.cy-header,#cy-filters,.cy-foot) { display:none!important; }
+  #map-shell.map-cytokines .map-body:has(#map-panel:not([hidden])) #cy-screen { padding-block:5px; gap:4px; }
+}

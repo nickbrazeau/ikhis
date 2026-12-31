@@ -15,7 +15,8 @@ DESIGNS = {
 GROUP = {design: name for name, values in DESIGNS.items() for design in values}
 SYSTEMS = {"People", "Cell assays", "Human samples", "Human tissue"}
 DIRECTIONS = {"Higher", "Lower", "Earlier", "Faster", "Mixed", "No clear difference",
-              "Inconclusive", "Response detected", "No response detected"}
+              "Inconclusive", "Response detected", "No response detected",
+              "Threshold met", "Below threshold"}
 FITS = {
     "Input varied": "The investigators varied the named input and recorded a relevant response.",
     "Response measured": "The study measured the indicated response or feature. It may have varied a different input.",

@@ -12,6 +12,7 @@ from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
+import cytokines  # noqa: E402
 import experiments  # noqa: E402
 import diagram  # noqa: E402
 import immune_network as network  # noqa: E402
@@ -44,7 +45,7 @@ class NetworkTests(unittest.TestCase):
     def test_scope_of_network(self):
         self.assertEqual(set(self.nodes), {k for k, v in self.terms.items() if v["type"] in network.BIOLOGY})
         self.assertEqual(Counter(network.BIOLOGY[self.terms[k]["type"]] for k in self.nodes),
-                         dict(function=82, molecule=125, cell=58, site=46))
+                         dict(function=82, molecule=294, cell=66, site=46))
         self.assertEqual(len(self.regions), 14)
         self.assertEqual(set(self.paths), set(self.links))
         self.assertEqual(set(self.centers), set(self.nodes))
@@ -117,7 +118,7 @@ class NetworkTests(unittest.TestCase):
 
     def test_link_types_and_connectivity(self):
         self.assertEqual(Counter(e["kind"] for e in self.links.values()),
-                         dict(action=242, restraint=15, context=235, observation=37))
+                         dict(action=242, restraint=15, context=309, observation=255))
         self.assertEqual(set(diagram.STYLES), network.KINDS)
         found = {next(iter(self.nodes))}
         while True:
@@ -127,13 +128,13 @@ class NetworkTests(unittest.TestCase):
             found.update(add)
         self.assertEqual(found, self.nodes.keys())
         self.assertEqual(sum(self.nodes[a]["family"] != self.nodes[b]["family"]
-                             for a, b in self.links), 154)
+                             for a, b in self.links), 323)
 
     def test_missing_repeated_and_unknown_endpoints(self):
         self.invalid(lambda g: g["nodes"].pop(), "every function")
         self.invalid(lambda g: g["links"].append(g["links"][0]), "Repeated")
         self.invalid(lambda g: g["links"][0].update(target="fn.x"), "Invalid endpoints")
-        self.invalid(lambda g: g["nodes"][0].update(col=5), "Bad map position")
+        self.invalid(lambda g: g["nodes"][0].update(col=layout.COLUMNS), "Bad map position")
         self.invalid(lambda g: g["overview"][0].update(target="fn.x"), "Overview link missing")
         self.invalid(lambda g: g["regions"][0].update(example="not-a-question"), "Wrong example")
 
@@ -178,13 +179,13 @@ class NetworkTests(unittest.TestCase):
     def test_experiments_cover_each_family_and_keep_comparators_separate(self):
         comparisons = self.net["experiments"]
         self.assertEqual(Counter(x["group"] for x in comparisons),
-                         {"Controlled": 287, "Over time": 43, "Group comparison": 50, "Model reference": 1})
+                         {"Controlled": 431, "Over time": 44, "Group comparison": 52, "Model reference": 1})
         self.assertEqual({x["family"] for x in comparisons if x["group"] == "Controlled"}, self.regions.keys())
         ids = [r["observation"] for x in comparisons for r in x["results"]]
-        self.assertEqual(len(ids), 535)
+        self.assertEqual(len(ids), 745)
         self.assertEqual(len(set(ids)), len(ids))
-        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 286)
-        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 282)
+        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 327)
+        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 323)
         self.assertEqual(sum(k.startswith("NCT") for k in {self.obs[k]["source"] for k in ids}), 2)
         self.assertEqual({self.obs[k]["arm"] for k in ids}, {"HOST"})
         for x in comparisons:
@@ -287,7 +288,7 @@ class NetworkTests(unittest.TestCase):
         grouped = experiments.by_link(self.net)
         ranked = experiments.markers(self.net)
         self.assertEqual(Counter(ranked.values()),
-                         {"Input varied": 126, "Response measured": 236, "Related readout": 27})
+                         {"Input varied": 342, "Response measured": 238, "Related readout": 27})
         for k in ("cascade-epithelium", "pegasus-transfusion", "hlh-assays"):
             self.assertFalse(any(k in b["observations"] for rows in grouped.values() for _, b in rows))
         self.assertEqual([x["id"] for x, _ in grouped["cell.epithelium", "mol.tslp"]], ["epithelial-tslp"])
@@ -305,6 +306,106 @@ class NetworkTests(unittest.TestCase):
             self.assertEqual(g.find(SVG+"g/"+SVG+"circle") is not None, role == "Response measured")
             for _, b in grouped[pair]:
                 self.assertIn(b["scope"], g.find(SVG+"title").text)
+
+    def test_cytokine_grid_keeps_the_same_twelve_populations_and_published_calls(self):
+        sc = self.data["cytokines"]
+        stimuli = {p["stimulus"]: p for p in sc["profiles"]}
+        cells = [c["term"] for c in sc["cells"]]
+        self.assertEqual((len(stimuli), len(cells)), (90, 12))
+        self.assertNotIn("cell.pdc", cells)  # Table 3 only. Its column shifts the monocytes and HSPCs.
+        calls = Counter(v["strong"] for p in stimuli.values() for v in p["values"])
+        self.assertEqual(calls, {True: 349, False: 731})
+        for p in stimuli.values():
+            self.assertEqual([v["cell"] for v in p["values"]], cells)
+            self.assertEqual(self.obs[p["result"]]["arm"], "HOST")
+            # TPO reuses an existing contextual link to progenitors with two separate studies.
+            kind = "context" if p["stimulus"] == "mol.thpo" else "observation"
+            self.assertEqual(self.links[p["stimulus"], p["example"]]["kind"], kind)
+        self.assertEqual([v for v in stimuli["mol.thpo"]["values"] if v["strong"]],
+                         [dict(cell="cell.hspc", magnitude=0.6108, strong=True)])
+        self.assertEqual(stimuli["mol.cd70"]["receptors"], [["CD27"]])
+        self.assertEqual({v["cell"] for v in stimuli["mol.cd40l"]["values"] if v["strong"]},
+                         {"cell.b", "cell.cdc", "cell.nkt"})
+        self.assertIn("NKT", stimuli["mol.cd40l"]["note"])
+        self.assertEqual(stimuli["mol.il22"]["count"], 0)
+        self.assertIn("colon-signal-flux", sc["comparisons"]["mol.il22"])
+
+    def test_cytokine_catalog_distinguishes_a_listed_gene_from_a_tested_product(self):
+        sc = self.data["cytokines"]
+        added = {p["stimulus"] for p in sc["profiles"]}
+        outputs = {r["target"] for r in sc["rna"]}
+        listed = {t["term"] for t in sc["terms"]} - added - outputs
+        self.assertEqual((len(listed), len(outputs), len(sc["other"])), (49, 85, 10))
+        gaps = {k for k in listed if not sc["comparisons"][k]}
+        self.assertEqual(gaps, {"mol.ifna13", "mol.ccl3l3"})
+        self.assertEqual(sc["comparisons"]["mol.ifna1"], ["type-i-stat"])
+        self.assertEqual(sc["comparisons"]["mol.ccl4l1"], ["ccl4l-groups"])
+        self.assertIn("ccl4l-groups", sc["comparisons"]["mol.ccl4l2"])
+        self.assertEqual(experiments.markers(self.net)["mol.ccl4l1", "mol.ccl4l2"], "Response measured")
+        self.assertIn("52%", self.obs["ccl4l-fraction"]["estimate"])
+        self.assertFalse(gaps.intersection(self.obs["type-i-stat1"]["terms"]))
+        self.assertIn("One donor", self.obs["type-i-stat1"]["denominator"])
+        self.assertNotIn("mol.il39", added | outputs | listed)
+        self.assertEqual(sc["comparisons"]["mol.il39"], ["candidate-pair"])
+        self.assertEqual(sc["comparisons"]["mol.txlna"], [])
+        bad = copy.deepcopy(sc)
+        bad["comparisons"]["mol.ifna13"].append("type-i-stat")
+        with self.assertRaisesRegex(ValueError, "outside comparisons"):
+            cytokines.validate(dict(self.data, cytokines=bad))
+
+    def test_cytokine_rna_preserves_signed_values_subunits_and_prior_identifiers(self):
+        rows = {r["row"]: r for r in self.data["cytokines"]["rna"]}
+        self.assertEqual(len(rows), 3162)
+        for i, marker, value in ((2652, "cxcl8", 5.13277), (2654, "cxcl10", -4.31719)):
+            row = rows[i]
+            self.assertEqual((row["stimulus"], row["cell"], row["target"]),
+                             ("mol.il32-beta", "cell.mono14", "mol." + marker))
+            self.assertEqual(row["log2fc"], value)
+            self.assertEqual(row["result"], "hcd-il32-" + marker)
+            self.assertIn("cell.mono14", self.obs[row["result"]]["terms"])
+        r = rows[1593]  # Different signs on the two IL-27 subunits.
+        self.assertEqual((r["stimulus"], r["cell"], r["target"]), ("mol.ifna1", "cell.cdc", "mol.il27"))
+        self.assertEqual((r["classification"], r["log2fc"], r["subunit_log2fc"]),
+                         ("neither", 0, [0.859992, -0.546226]))
+
+    def test_non_screen_experiments_keep_forms_cell_subsets_and_readouts_separate(self):
+        sc = self.data["cytokines"]
+        assays = build.index(self.net["experiments"])
+        inputs = {p["stimulus"] for p in sc["profiles"]}
+        self.assertTrue({"mol.il17", "mol.il17f"} <= inputs)
+        self.assertNotIn("mol.il17af", inputs)
+        self.assertEqual(sc["comparisons"]["mol.il17af"], ["il17af-skin-subsets"])
+        self.assertEqual({self.links["mol.il17af", k]["kind"] for k in ("mol.il17", "mol.il17f")},
+                         {"context"})
+        outcomes = assays["il17d-skin-subsets"]["results"]
+        self.assertEqual({(r["observation"], r["direction"]) for r in outcomes},
+                         {("il17d-skin-ksc", "Higher"), ("il17d-skin-eta", "Lower")})
+        for r in outcomes:
+            self.assertIn("mol.camp", self.obs[r["observation"]]["terms"])
+        self.assertEqual(sc["comparisons"]["mol.xcl2"], ["xc-calcium"])
+        self.assertIn("xcl1-dendritic", sc["comparisons"]["mol.xcl1"])
+        self.assertIn("ccl28-b-cells", sc["comparisons"]["mol.ccl28"])
+        tagged = {k for o in self.obs.values() for k in o["terms"]}
+        self.assertEqual(self.nodes.keys() - tagged, {"mol.txlna", "mol.ifna13", "mol.ccl3l3"})
+
+    def test_cytokine_measurements_remain_separate_from_mechanistic_arrows(self):
+        for role, count, prefix, target in (("screen_response", 1080, "result.", "cell."),
+                                             ("rna_readout", 3162, "experiment.", "mol.")):
+            found = [(a, b, d) for a, b, d in self.edges if d["relation"] == role]
+            self.assertEqual(len(found), count)
+            for a, b, attrs in found:
+                self.assertTrue(a.startswith(prefix) and b.startswith(target))
+                self.assertEqual(attrs["screen_doi"], cytokines.DOI)
+                self.assertIn("by-nc", attrs["dataset_terms"])
+        self.assertEqual([(a, b, d["population"], d["log2fc"]) for a, b, d in self.edges
+                          if d.get("source_row") == "Table 8 row 2652"],
+                         [("experiment.hcd-il32-myeloid", "mol.cxcl8", "cell.mono14", "5.13277")])
+        pair = ("mol.il38", "mol.cxcl8")
+        self.assertEqual(self.links[pair]["kind"], "observation")
+        self.assertEqual({(self.obs[r["observation"]]["role"], r["direction"])
+                          for x, b in experiments.by_link(self.net)[pair] for r in x["results"]
+                          if r["observation"] in b["observations"]},
+                         {("RNA response", "Lower"), ("Protein release", "No clear difference")})
 
     def test_graph_preserves_exact_support_and_separates_related_questions(self):
         vertices = dict(self.vertices)
@@ -408,7 +509,7 @@ class NetworkTests(unittest.TestCase):
         nodes = graph.findall(GM+"node")
         ids = {v.attrib["id"] for v in nodes}
         self.assertEqual(len(nodes), len(ids))
-        self.assertEqual((len(ids), len(self.edges)), (5481, 22672))
+        self.assertEqual((len(ids), len(self.edges)), (6057, 28551))
         self.assertEqual(len(ids), len(self.vertices))
         self.assertEqual(len(graph.findall(GM+"edge")), len(self.edges))
         for e in graph.findall(GM+"edge"):

@@ -2,7 +2,7 @@
 
 **[Interactive network](immune-atlas/index.html)** · **[One-page poster](output/pdf/IKHIS-immune-network.pdf)** · [Scalable diagram](immune-atlas/network.svg) · [GraphML](immune-atlas/network.graphml)
 
-The atlas connects **311 immune concepts** through **529 labeled relationships** across **14 families**. Choose a family to zoom in, select a line to read what it means, or follow one of fourteen paths from a biological process to a human study.
+The atlas connects **488 immune concepts** through **821 labeled relationships** across **14 families**. Choose a family to zoom in, select a line to read what it means, or follow one of fourteen paths from a biological process to a human study.
 
 [![Fourteen illustrated immune families connected by 21 examples from the full network.](immune-atlas/overview.svg)](immune-atlas/network.svg)
 
@@ -10,9 +10,15 @@ Download [index.html](immune-atlas/index.html) and open it in a browser. The ent
 
 The [family review](immune-atlas/FAMILIES.md) explains the changes. Try three different questions about a signal. [Which cell responds?](immune-atlas/index.html#network/path/F13) [Which cells move?](immune-atlas/index.html#network/path/F04) [What changes in the circulation?](immune-atlas/index.html#network/path/F14)
 
+## Cytokines and related signals
+
+Open **[Cytokines](immune-atlas/index.html#network/cytokines)** to compare 90 stimuli across 12 blood-cell populations in the [Human Cytokine Dictionary](immune-atlas/CYTOKINES.md). Choose a cell to see the authors’ RNA result after 24 hours, then follow the links to the experiment and the main map. Try [IL-22](immune-atlas/index.html#network/cytokines?signal=mol.il22). None of the twelve blood populations met the study’s strong-response criterion. A [separate experiment in a human colon model](immune-atlas/EXPERIMENTS.md#colon-signal-flux) addressed a different question.
+
+The [196-entry molecule index](immune-atlas/index.html#network/cytokines?view=index) distinguishes what investigators added, which transcripts they reported and which names appeared only on their reference list. [Other human studies](immune-atlas/CYTOKINES.md#other-studies) cover 47 of those 49 reference-only names. **IFNA13 and CCL3L3** still lack a separate gene-specific comparison here.
+
 ## Human experiments on the map
 
-Choose **Experiments** in the [offline reader](immune-atlas/index.html#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It connects **381 comparisons** to **535 human measurements** from 286 source records across all fourteen families. A diamond beside a label means investigators varied an input. A hollow circle means they measured a response. A related measurement alone earns neither mark.
+Choose **Experiments** in the [offline reader](immune-atlas/index.html#network/experiments) or browse the [study guide](immune-atlas/EXPERIMENTS.md). It connects **528 comparisons** to **745 human measurements** from 327 source records across all fourteen families. A diamond beside a label means investigators varied an input. A hollow circle means they measured a response. A related measurement alone earns neither mark.
 
 Try [how airways move mucus](immune-atlas/index.html#network/path/F02). Choose **Compare two results** to see how often the cilia beat and how fast the mucus moved in the same cultures. On [the B-cell path](immune-atlas/index.html#network/path/F06), compare the largest clone with the clones that grew in relative frequency. Each pair includes the reference group, sample size, uncertainty and a route back to the diagram.
 
@@ -22,13 +28,13 @@ Across [all fourteen families](immune-atlas/EXPERIMENTAL_REVIEW.md#families), **
 
 [Show the three open questions on the map](immune-atlas/index.html#network/experiments?review=other) or [read the evidence](immune-atlas/EXPERIMENTAL_REVIEW.md#other). The remaining comparisons concern precursors entering the thymus from marrow, liver macrophages clearing immune complexes and prostaglandin E₂ acting in the hypothalamus. In each case, the atlas records a measurement and identifies what a control would need to resolve.
 
-## Evidence behind the map · 0.7.1 · 30 December 2026
+## Evidence behind the map · 0.8.0 · 31 December 2026
 
 [Study questions](immune-atlas/ATLAS.md) · [Dictionary](immune-atlas/DICTIONARY.md) · [Evidence reference PDF](output/pdf/IKHIS-human-immune-atlas.pdf) · [Map key, scope and rebuild](immune-atlas/README.md)
 
 The [14 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,415 observations, 1,098 source records and 1,287 dictionary terms. The 0.7.0 expansion added 211 HOST observations. Edition 0.7.1 adds five results from the [Human Cytokine Dictionary](immune-atlas/index.html#network/experiment/hcd-il32-myeloid). All 286 questions and their clinical readings remain. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 2,625 observations, 1,139 source records and 1,465 dictionary terms. Edition 0.8.0 adds 210 HOST observations, 147 comparisons and 41 source records. All 286 questions and their clinical readings remain. A report can contribute to several questions. The same participants can appear in multiple reports.
 
 The [evidence review](immune-atlas/VERIFICATION.md) follows the 245 observations that relied on abstracts in edition 0.2.0. We checked 75 in articles or author manuscripts. Additional material supports 153 more, sometimes only part of a result. The remaining 17 and 15 later observations still rely on abstracts. The [limited access list](immune-atlas/EXPERIMENTAL_REVIEW.md#limited) identifies two arrows whose current labels depend on an abstract or a supporting account. The [fever comparison](immune-atlas/index.html#network/site.hypothalamus~fn.fever) shows why access matters. The full article describes a time course. Only a conference abstract was available for the comparison with saline.
 

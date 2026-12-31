@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import immune_network  # noqa: E402
 import diagram  # noqa: E402
 import experiments  # noqa: E402
+import cytokines  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
@@ -113,7 +114,8 @@ def add_mappings(terms):
 
 def validate_mappings(t):
     ids = set()
-    pairs = {"Encoding gene": "Human protein", "Example gene": "Example protein"}
+    pairs = {"Encoding gene": "Human protein", "Example gene": "Example protein",
+             "Subunit gene": "Protein subunit", "Precursor gene": "Precursor protein"}
     pairs.update({v: k for k, v in pairs.items()})
     all_refs = {m["identifier"]: m for m in t["mappings"]}
     for r in t["mappings"]:
@@ -126,8 +128,8 @@ def validate_mappings(t):
                  "molecule or complex": {"GO", "HGNC", "UniProtKB"}, "function": {"GO"},
                  "immune state": {"MONDO"}, "perturbation": {"RxNorm"}}
         require(db in start.get(t["type"], set()), f"{t['id']} invalid identifier type")
-        relations = {"UniProtKB": {"Human protein", "Example protein"},
-                     "HGNC": {"Encoding gene", "Example gene"}, "RxNorm": {"Ingredient"},
+        relations = {"UniProtKB": {"Human protein", "Example protein", "Protein subunit", "Precursor protein"},
+                     "HGNC": {"Encoding gene", "Example gene", "Subunit gene", "Precursor gene"}, "RxNorm": {"Ingredient"},
                      "MONDO": {"Concept", "Broader category", "Example"}}
         allowed = relations.get(db, {"Concept", "Example", "Related process", "Related structure",
                                      "Broader category"})
@@ -232,6 +234,10 @@ def registry_results(key):
 
 def enrich(observations, studies, fields):
     context = annotations("context", fields, "observation")
+    for o in observations:
+        if o.get("screen") and o["id"] not in context:
+            context[o["id"]] = dict.fromkeys(fields, "") | {
+                "experiment": "Cell or tissue assay", "site": "Blood or serum", "readout": "Gene expression"}
     profiles = annotations("source_context", ("population_groups", "population_basis",
                            "study_setting", "age_headings", "registrations"), "source")
     regs = annotations("registrations", ("name", "eligibility", "sites"), "id")
@@ -833,6 +839,9 @@ def collection():
         # curated terms for this result. Retain the older tags in history below.
         observations.append(obs)
     observations.extend(curated("observations"))
+    net = immune_network.collection()
+    screen = cytokines.collection()
+    cytokines.assign(screen, net, observations)
     # Each earlier record is linked to current evidence or retained for reference.
     review = index(curated("inventory_review"))
     require(review.keys() <= inventory.keys(), "Unknown historical reference")
@@ -887,7 +896,8 @@ def collection():
                 families=families(), entries=entries,
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
-    data["network"] = immune_network.collection()
+    data["network"] = net
+    data["cytokines"] = screen
     data["experiment_coverage"] = experiments.coverage(data, lookup)
     data["function_coverage"] = experiments.function_coverage(data["network"])
     data["experimental_review"] = experiments.review(data["network"], curated("experimental_baseline"),
@@ -1080,6 +1090,7 @@ def validate(data):
         require(set(info["terms"]) <= observed_terms, f"{k} tissue terms need a cited observation")
     require(data["verification"] == evidence_review(data), "Stale evidence review")
     immune_network.validate(data)
+    cytokines.validate(data)
     require(data["experiment_coverage"] == experiments.coverage(data, obs), "Stale experimental coverage")
     require(data["function_coverage"] == experiments.function_coverage(data["network"]), "Stale function coverage")
     baseline = curated("experimental_baseline")
@@ -1143,7 +1154,7 @@ def start(data, title):
     info = data["edition"]
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
-            "[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
+            "[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
             "[Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
@@ -2245,6 +2256,119 @@ def paths_md(net, nodes, links):
     return out
 
 
+def cytokines_md(data):
+    sc = data["cytokines"]
+    names = {n["id"]: n["name"] for n in data["network"]["nodes"]}
+    profiles = {p["stimulus"]: p for p in sc["profiles"]}
+    targets = Counter(r["target"] for r in sc["rna"])
+    route = "index.html#network/cytokines"
+    out = start(data, "Cytokines and related signals")
+    out += [f"[Explore the grid]({route}) · [Find an RNA measurement]({route}?view=rna) · "
+            f"[Look up a molecule]({route}?view=index) · [Outside the screen](#other-studies)", "",
+            "The [49 names listed only for reference](index.html#network/cytokines?view=index&call=listed) "
+            "in the blood study include 47 with other human comparisons in this atlas. "
+            "Two genes remain unresolved. The [ten additional names](index.html#network/cytokines?view=index&call=other) "
+            "come from separate literature. Each link leads back to the same immune network.", "",
+            "In one human blood-cell screen, 53 of 90 stimuli met the authors’ strong RNA criterion "
+            "in at least one of twelve populations. Eleven met it in all twelve. The other 37 stimuli "
+            "met it in none. These counts describe this assay. They do not measure potency or clinical risk.", "",
+            "The authors compared mixed peripheral blood mononuclear cells from 12 healthy donors with PBS "
+            "controls after 24 hours. They aggregated RNA by donor, population and condition. The same donors "
+            "contributed to multiple comparisons. Individual cell counts are not independent samples.", "",
+            "## Ways to read the map", "",
+            "- [IL-4 and IL-13](EXPERIMENTS.md#hcd-type2-similarity) had similar RNA patterns in CD14 monocytes. "
+            "Across populations, IL-4 met the criterion in twelve and IL-13 in four. Breadth and similarity address different questions.",
+            "- [IL-22](EXPERIMENTS.md#hcd-il22) had no strong population here. "
+            "[A separate colon model](EXPERIMENTS.md#colon-signal-flux) measured epithelial signaling and permeability.",
+            "- For IL-38, compare [early RNA](EXPERIMENTS.md#il38-skin-rna) and "
+            "[later protein release](EXPERIMENTS.md#il38-skin-protein) in different skin-cell studies. "
+            "The blood screen did not supply IL-38.",
+            "- [IL-17A/F](EXPERIMENTS.md#il17af-skin-subsets) was studied as an assembled heterodimer in human keratinocytes. "
+            "The blood screen supplied [IL-17A](EXPERIMENTS.md#hcd-il17) and [IL-17F](EXPERIMENTS.md#hcd-il17f) separately.",
+            "- [XCL1 and XCL2](EXPERIMENTS.md#xc-calcium) triggered a calcium signal in a human cell line. "
+            "The [dendritic cell study](EXPERIMENTS.md#xcl1-dendritic) measured migration after XCL1 exposure.", "",
+            "## All 90 inputs", "",
+            "A filled dot marks a strong Table 4 response and an open circle a result below that criterion. "
+            "The total counts populations. Table 3 gives a separate unsigned score that summarizes changes "
+            "in RNA abundance. The classifier comes directly from Table 4. "
+            "Table 3 also includes pDCs. The authors omitted these, plasmablasts, granulocytes and innate "
+            "lymphoid cells from the twelve-population analysis. The grid joins columns by name.", "",
+            cytokines.DISPUTE, "",
+            "The input opens its network profile and the count opens the HOST comparison. "
+            "On the wall map, a single example illustrates each input. We chose a population meeting the "
+            "criterion where possible. Use this complete grid to assess breadth. "
+            "Study groups follow Table 2. Receptor gene annotations give context only. "
+            "For example, the screen places TSLP alongside common gamma chain cytokines but lists CRLF2 and IL7R for it.", "",
+            "| Input | " + " | ".join(link("DICTIONARY.md", c["term"], c["short"]) for c in sc["cells"]) +
+            " | Of 12 | Group |", "|---|" + ":---:|" * 13 + "---|"]
+    for k, p in profiles.items():
+        dots = " | ".join("●" if v["strong"] else "○" for v in p["values"])
+        count = link("EXPERIMENTS.md", p["experiment"], str(p["count"]))
+        name = md(names[k]) + (" (see note)" if p["note"] else "")
+        out.append(f'| [{name}]({route}?signal={k}) | {dots} | {count} | {md(p["group"])} |')
+    out += ["", "## Which molecules were added or measured?", "",
+            "The reference list contains 183 entries. The RNA table adds three distinct labels, C3, C5 and IL-32. "
+            "The corresponding inputs were the fragments C3a and C5a and the specific isoform IL-32 beta. "
+            "The authors report 3,162 RNA rows across 85 output labels. Of those rows, 925 are upregulated, "
+            "416 downregulated and 1,821 assigned neither direction. Neither differs from an unreported pair. "
+            "A dash below means the source has no separate entry in that role.", "",
+            "Gene-level changes cannot identify release, protein processing or assembly of a multi-chain cytokine. "
+            "C4A and C4B follow the gene symbols in Table 6. The source labels C4a and C4b are ambiguous about cleavage.", "",
+            "Other tests count distinct HOST comparisons with the molecule at a measured endpoint or as an input. "
+            "They exclude this screen, related readouts and untested links. A comparison can involve several molecules.", "",
+            "| Map | Study label | Gene symbols | Table 6 row | Added | Table 8 rows | Other tests |",
+            "|---|---|---|---:|---|---:|---:|"]
+    for t in sc["terms"]:
+        k = t["term"]
+        rows = f'[{targets[k]}]({route}?view=rna&target={k})' if k in targets else "—"
+        added = f'[Yes]({route}?signal={k})' if k in profiles else "—"
+        n = len(sc["comparisons"][k])
+        tests = f'[{n}]({route}?view=index&signal={k})' if n else "—"
+        out.append(f'| [{md(names[k])}](index.html#network/{k}) | {md(t["name"])} | '
+                   f'{t["genes"].replace(",", ", ")} | {t["row"]} | {added} | {rows} | {tests} |')
+    out += ["", anchor("other-studies"), "## Beyond the blood screen", "",
+            "The experiments below come from other publications. Where several inputs share a paper or "
+            "a control group, follow the linked comparison to see the unit of analysis.", "",
+            "### Names outside the preprint tables", "",
+            "| Map | Gene symbols | Interpretation | HOST comparisons |", "|---|---|---|---|"]
+    experiments_by_id = index(data["network"]["experiments"])
+    studies, observations = index(data["studies"]), index(data["observations"])
+
+    def studies_for(k):
+        refs = []
+        for key in sc["comparisons"][k]:
+            x = experiments_by_id[key]
+            study = studies[observations[x["results"][0]["observation"]]["source"]]
+            refs.append(link("EXPERIMENTS.md", key, f'{study["author"]} {study["year"]} · {x["title"]}'))
+        return " · ".join(refs)
+
+    for t in sc["other"]:
+        k = t["term"]
+        out.append(f'| [{md(names[k])}](index.html#network/{k}) | {t["genes"].replace(",", ", ")} | '
+                   f'{md(t["scope"])} | {studies_for(k) or "Historical name only"} |')
+    out += ["", "### Studies of the 49 reference-only names", "",
+            "The [two unresolved genes](" + route + "?view=index&call=gap) stay separate from related "
+            "measurements. IFNA1 and IFNA13 have the same mature protein. CCL3L1 and CCL3L3 also encode "
+            "identical proteins. A [separate donor comparison](EXPERIMENTS.md#ccl4l-groups) distinguishes "
+            "CCL4L splice groups by their RNA fractions. It cannot resolve individual protein products. "
+            "See [Hillyer et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3442264/) and "
+            "[Shostakovich-Koretskaya et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2929972/).", "",
+            "| Map | Gene symbols | Other HOST comparisons |", "|---|---|---|"]
+    for t in sc["terms"]:
+        k = t["term"]
+        if k not in profiles and k not in targets:
+            out.append(f'| [{md(names[k])}](index.html#network/{k}) | {t["genes"]} | '
+                       f'{studies_for(k) or "No gene-specific comparison"} |')
+    out += ["", anchor("source-and-reuse"), "## Source and reuse", "", sc["credit"], "",
+            f'[Preprint](https://doi.org/{sc["doi"]}) · [Workbook]({sc["url"]}) · '
+            f'[Source record](SOURCES.md#{sc["source"]}) · [Dataset terms, CC BY-NC 4.0]({sc["license"]})', "",
+            "The authors specify separate terms for the dataset and the manuscript. The manuscript carries "
+            "[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The atlas supplies original "
+            "summaries and diagrams. The workbook is external. See [verification instructions](README.md#cytokine-screen).", "",
+            "Workbook SHA-256 " + chr(96) + sc["sha256"] + chr(96), ""]
+    return out
+
+
 def experiments_md(data, obs, studies):
     net = data["network"]
     items = net["experiments"]
@@ -2259,6 +2383,10 @@ def experiments_md(data, obs, studies):
             "Each comparison specifies the condition and its reference. A single report can supply several "
             "measurements or comparisons. Multiple links to a measurement reuse that result. "
             "The counts do not measure independence or certainty.", "",
+            "The [cytokine grid](CYTOKINES.md) shows one study with 90 stimuli compared with PBS. "
+            "Threshold met means at least one of twelve populations met the authors’ RNA criterion. "
+            "Below threshold means none did. Both categories describe response breadth. "
+            "An individual transcript can still change in a population below this criterion.", "",
             "Read higher and lower relative to the reference. Earlier and faster refer to timing. "
             "A mixed result varies by outcome, time or subgroup. A response can be present in both groups. "
             "An undetected response or a difference that is unclear does not establish equivalence.", "",
@@ -2555,6 +2683,7 @@ def markdown(data):
         if history[k]:
             book += ["Prior inventory · " + ", ".join(link("INVENTORY.md", rs, rs) for rs in history[k]), ""]
     ledgers = {
+        "CYTOKINES.md": cytokines_md(data),
         "EXPERIMENTS.md": experiments_md(data, obs, studies),
         "EXPERIMENTAL_REVIEW.md": experiment_review_md(data, questions, obs, studies, terms),
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
@@ -2580,9 +2709,10 @@ def offline(data, sheet=None):
     html = read(ROOT / "web/index.html")
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     scripts = ("app.js", "guides.js", "references.js", "explore.js", "experiments.js",
-               "focus.js", "network.js", "navigation.js")
+               "cytokines.js", "focus.js", "network.js", "navigation.js")
     javascript = "\n".join(read(ROOT / "web" / name) for name in scripts)
-    style = "\n".join(read(ROOT / "web" / name) for name in ("style.css", "network.css", "experiments.css"))
+    style = "\n".join(read(ROOT / "web" / name)
+                      for name in ("style.css", "network.css", "experiments.css", "cytokines.css"))
     for marker, body in (("STYLE", style), ("NETWORK", diagram.templates(data, sheet or diagram.poster(data))),
                          ("SCRIPT", javascript), ("CATALOG", encoded)):
         token = f"/*{marker}*/"

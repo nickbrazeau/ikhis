@@ -1,8 +1,8 @@
 # IKHIS · Experimental evidence on the diagram
 
-**Research draft · 2026-12-30 · v0.7.1**
+**Research draft · 2026-12-31 · v0.8.0**
 
-[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -27,7 +27,7 @@ The unit is a directed link. A **controlled input** means the study varied the n
 
 Count each action or restraint once, in the family where the arrow starts. The two columns with edition numbers count arrows with a control. The last three columns divide all the arrows by the comparison available now. An arrow can be studied in another family’s experiment.
 
-| Starting family | Arrows | With control in v0.6.0 | With control in v0.7.1 | Controlled input | Controlled response | Still without a control |
+| Starting family | Arrows | With control in v0.6.0 | With control in v0.8.0 | Controlled input | Controlled response | Still without a control |
 |---|---:|---:|---:|---:|---:|---:|
 | [F01 · Cell renewal](index.html#network/region/F01) | 19 | 7 | 18 | 8 | 10 | [Bone marrow → Thymus](index.html#network/site.marrow~site.thymus) |
 | [F02 · Barriers](index.html#network/region/F02) | 13 | 8 | 13 | 3 | 10 | — |

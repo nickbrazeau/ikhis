@@ -1,0 +1,13 @@
+label	term	name	short
+B cell	cell.b	B cells	B
+CD4 T cell	cell.cd4	CD4 T cells	CD4
+CD8 T cell	cell.cd8	CD8 T cells	CD8
+Treg	cell.treg	regulatory T cells	Treg
+MAIT	cell.mait	MAIT cells	MAIT
+NKT	cell.nkt	NKT cells	NKT
+NK CD56hi	cell.nk-hi	CD56-high NK cells	NK hi
+NK CD56low	cell.nk-low	CD56-low NK cells	NK lo
+cDC	cell.cdc	conventional dendritic cells	cDC
+CD14 Mono	cell.mono14	CD14 monocytes	CD14
+CD16 Mono	cell.mono16	CD16 monocytes	CD16
+HSPC	cell.hspc	stem and progenitor cells	HSPC

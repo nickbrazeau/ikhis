@@ -304,6 +304,7 @@ function termPage(t) {
       ${t.previous.parent?`<p>Previously indexed in ${esc(t.previous.parent)}.</p>`:""}
       ${t.previous.definition?`<p>${esc(t.previous.definition)}</p>`:""}</details>`:""}
     ${immuneMap.backlink(t.id)}
+    ${cytokineView.entry(t.id)}
     ${t.apart ? `<p class="notice"><b>Keep distinct</b> ${esc(t.apart)}</p>`:""}
     <dl class="term-info">
       ${t.aliases.length?`<dt>Also indexed as</dt><dd>${esc(t.aliases.join(" · "))}</dd>`:""}

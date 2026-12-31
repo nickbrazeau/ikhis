@@ -10,13 +10,14 @@ from functools import lru_cache
 from heapq import heappop, heappush
 from math import hypot
 
-COLUMNS, MAX_ROWS = 5, 6
-DX, DY = 282, 166
+COLUMNS, MAX_ROWS = 6, 7
+# Leave space for labeled local links and a vertical route on either side.
+DX, DY = 330, 166
 # A half-region offset for the short row must preserve the routing lattice.
-W, H = (COLUMNS+1) * DX, 1216
+W, H = (COLUMNS+2) * DX, MAX_ROWS * DY + 306
 REGION_ROWS = (5, 5, 4)
 WIDTH, HEIGHT = max(REGION_ROWS) * W, len(REGION_ROWS) * H
-LEFT, TOP = DX, 235
+LEFT, TOP = 3 * DX // 2, 272
 HALF_W, HALF_H = 79, 28
 HORIZONTAL, VERTICAL = 1, 2
 # Keep ports apart from the diagonal links that enter at ±56.
@@ -90,16 +91,16 @@ class Router:
         self.used_steps = set()
         # Several tracks between neighboring concepts, with a wider space at
         # region boundaries. Offsets let two edges enter a node independently.
-        self.xs = sorted({x+offset for x, y in centers.values()
+        # Continue the same pitch through the wider gutters. A separate grid
+        # there would cross arrowheads in the staggered bottom row.
+        self.xs = sorted({x+offset for x in range(DX//2, WIDTH, DX)
                           for offset in (-165, -153, -141, -129, -117, -104, -94, *VERTICAL_PORTS,
-                                         94, 104, 117, 129, 141, 153, 165)}
-                         | {m*W+i for m in range(max(REGION_ROWS)+1)
-                            for i in (-104, -94, -80, -68, *VERTICAL_PORTS, 68, 80, 94, 104)
-                            if 0 < m*W+i < WIDTH})
+                                         94, 104, 117, 129, 141, 153, 165)
+                          if 0 < x+offset < WIDTH})
         self.ys = sorted({y+offset for x, y in centers.values()
                           for offset in (-120, -108, -96, -83, -70, -58, -46, -15, 0, 15,
                                          46, 58, 70, 83, 96, 108, 120)}
-                         | {m*H+i for m in range(len(REGION_ROWS)+1) for i in range(-30, 31, 15)
+                         | {m*H+i for m in range(len(REGION_ROWS)+1) for i in range(-72, 31, 12)
                             if 0 < m*H+i < HEIGHT})
         for rect in self.plates:
             self.reserve(rect, 0)

@@ -240,6 +240,7 @@ const hostEvidence=(()=>{
     const body=`<a class="ex-back" href="#network/experiments${esc(opts)}">${icon("left")} ${opts?"Filtered comparisons":"All experiments"}</a>
       <div class="ex-meta">${meta(x)} · ${esc(sourceLabel(s))}</div>
       ${compare(x)}
+      ${cytokineView.entry(x.id)}
       <p class="map-note">${byGroup[x.group]}</p>
       ${join(x.results,(r,i)=>{
         const o=records[i];
