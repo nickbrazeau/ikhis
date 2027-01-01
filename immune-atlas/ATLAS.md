@@ -1,16 +1,16 @@
 # IKHIS · Human immune atlas
 
-**Research draft · 2026-12-31 · v0.10.0**
+**Research draft · 2027-01-01 · v0.11.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 14 families · 2795 observations · 1202 source records · 1561 terms
+286 questions across 14 families · 2859 observations · 1230 source records · 1561 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 1202 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 1230 source records, 21 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -9225,7 +9225,7 @@ Read the comparisons · [Positive C. difficile nucleic acid test at presentation
 
 After interleukin-2 treatment, a selected naive-like fraction showed limited suppressive function. A broader CD25-positive fraction suppressed proliferation in a separate report. Two large trials found higher CD4 counts without a clear difference in opportunistic illness. The experiments show how the expanded cells differed but cannot explain the trial outcomes by themselves.
 
-Read the comparisons · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Responder proliferation with and without the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
+Read the comparisons · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Proliferation after removing the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
 
 **Who gets tested?**
 
@@ -10422,7 +10422,7 @@ Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [
 
 **HOST** — Increased counts coexisted with lower measured proliferation. One experiment found limited suppression in a selected naive-like population. A broader CD25-positive fraction showed suppressive activity in another study.
 
-Evidence · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation) · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Responder proliferation with and without the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
+Evidence · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation) · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Proliferation after removing the CD25-positive fraction](EVIDENCE.md#il2-functional) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
 
 **PATHOGEN** — SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The intervals for opportunistic disease both included no difference. The case lists included cancers.
 

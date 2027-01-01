@@ -145,18 +145,42 @@ async function checkNetwork(){
     check(params.get("pick")===r.cell && params.get("via")===r.function &&
       params.get("result")===r.example && evidenceByPair.get(pair).has(r.example),"wrong link result "+pair);
   }
-  for(const [filter,n] of [["No control",25],["New controls",35],["One report",157],
-    ["Multiple controlled reports",31],["Shared study ID",5],["Controlled",202],["Input varied",29],
-    ["Response measured",173]]){
+  for(const [filter,n] of [["No control",6],["New controls",54],["One report",136],
+    ["Multiple controlled reports",36],["Shared study ID",5],["Controlled",221],["Input varied",29],
+    ["Response measured",192],["v0.10 gaps",25],["New since v0.10",19],["Independent agreement",1],
+    ["Separate collections",2],["Inconclusive trials",2],["Shared study",2],["Overlap unknown",4],
+    ["Different tests",33],["Related outcome",1]]){
     jump("cells?view=links&filter="+encodeURIComponent(filter));
     check(all(".cell-pair").length===n,"cell evidence filter "+filter);
+    if(Object.hasOwn(data.cell_evidence.assessments,filter)||filter==="Related outcome"){
+      check(all(".cell-verdict").every(v=>v.textContent===filter),"mismatched review label "+filter);
+      followCell(".cell-pair");
+      check(by(".cell-compare").textContent.includes(filter),"review priority "+filter);
+    }
+  }
+  const gapLinks=Object.entries(cellEvidence).filter(([,r])=>r.gap);
+  jump("cells?view=links&filter=v0.10+gaps");
+  same(all(".cell-pair").map(a=>a.dataset.key),gapLinks.map(([k])=>k),"v0.10 gaps");
+  const gapRoutes=all(".cell-pair").map(a=>[a.dataset.key,a.hash.slice("#network/".length)]);
+  for(const [k,path] of gapRoutes){
+    jump(path);
+    const {gap,role}=cellEvidence[k];
+    check(by(".cell-gap")?.textContent.includes(gap.note)&&by(".cell-gap").dataset.open===String(!role)&&
+      by('.cell-gap a[href="#network/o/'+gap.example+'"]')&&by('.cell-gap a[href="#network/o/'+gap.focus+'"]'),
+      "missing gap evidence "+k);
+    if(role)check(by(".cell-result a.map-line").hash==="#network/o/"+gap.focus,"wrong new control "+k);
+    if(gap.fit==="Related readout")check(!by('.cell-result a[href="#network/o/'+gap.focus+'"]'),"near miss promoted "+k);
   }
   jump("cells?view=links&filter=No+control");
-  check(by('.cell-pair[data-key="cell.hspc~fn.variable-assembly"]')&&
-    !by('.cell-pair[data-key="cell.hspc~fn.renew-cells"]'),"control borrowed from another HSPC link");
+  check(by('.cell-pair[data-key="cell.tc17~fn.store-granules"]')&&
+    !by('.cell-pair[data-key="cell.tc171~fn.store-granules"]'),"control borrowed from another CD8 population");
+  followCell('.cell-pair[data-key="cell.tc22~fn.release-mediators"]');
+  check(by(".cell-depth").textContent.includes("no controlled comparison")&&
+    by(".cell-gap").textContent.includes("Related readout"),"adjacent CD8 readout promoted");
+  jump("cells?view=links&filter=New+since+v0.10");
   followCell('.cell-pair[data-key="fn.expand~cell.plasmablast"]');
   check(by(".cell-on-map").hash==="#network/fn.expand~cell.plasmablast" &&
-    by(".cell-depth").textContent.includes("no controlled comparison") &&
+    by('.cell-result a[href="#network/o/plasmablast-yield"]') &&
     !by('.cell-result a[href="#network/o/blood-b-il21-plasmablast"]'),"plasmablast related result promoted");
   jump("cells?view=links&filter=Shared+study+ID");
   followCell('.cell-pair[data-key="cell.llpc~fn.persist"]');
@@ -164,12 +188,13 @@ async function checkNetwork(){
     by(".cell-sources").textContent.includes("GOMEZ-THYMUS") &&
     all(".cell-sources a").length===3,"lost shared study");
   jump("cells?view=links&filter=New+controls&group=F13");
-  check(all(".cell-pair").length===11&&by(".cell-status b").textContent==="11 of 28"&&
-    by("#cell-filters [name=filter] option:checked").textContent==="New controls (11)",
+  check(all(".cell-pair").length===13&&by(".cell-status b").textContent==="13 of 28"&&
+    by("#cell-filters [name=filter] option:checked").textContent==="New since v0.9.0 (13)",
     "wrong function family or filtered denominator");
   followCell('.cell-pair[data-key="cell.th9~fn.release-mediators"]');
   check(by('.cell-result a[href="#network/o/th9-extra-il4"]') &&
-    by(".cell-compare").hash==="#compare/th9-extra-il4,th9-second-il4?link=cell.th9~fn.release-mediators",
+    all(".cell-compare").length===10&&
+    all(".cell-compare").some(a=>a.hash==="#compare/th9-extra-il4,th9-second-il4?link=cell.th9~fn.release-mediators"),
     "missing exact cross-report link");
   followCell('.cell-alternate[href*="th9-il-23-release"]');
   check(by(".cell-row[aria-current]")?.dataset.key==="cell.th9~fn.release-mediators" &&
@@ -559,12 +584,19 @@ async function checkNetwork(){
       row.example_experiment===(history?.example||"")&&row.open_question===(history?.open_question||""),
       "wrong review columns "+row.source_id);
     check(row.controlled_role===control(here),"wrong controlled role "+row.source_id);
-    const cell=cellEvidence[row.source_id+"~"+row.target_id];
+    const cell=cellEvidence[row.source_id+"~"+row.target_id], first=cell?.comparisons[0], gap=cell?.gap;
     check(row.cell_baseline===(cell?.prior?data.cell_evidence.edition:"") &&
       row.cell_previous_role===(cell?.prior?(cell.prior.role||"No control"):"") &&
-      row.cell_example===(cell?.example||"") && row.cell_note===(cell?.compare?.note||"") &&
-      row.cell_compare===(cell?.compare?[cell.compare.first,cell.compare.second].join(" "):""),
+      row.cell_example===(cell?.example||"") && row.cell_note===(first?.note||"") &&
+      row.cell_assessment===(first?.assessment||"") && row.cell_reviews===(first?JSON.stringify(cell.comparisons):"") &&
+      row.cell_compare===(first?[first.first,first.second].join(" "):""),
       "missing cell baseline or comparison "+row.source_id);
+    check(row.cell_review_edition===(gap?data.cell_evidence.review.edition:"") &&
+      row.cell_review_reports===(gap?.reports.join(" ")||"") && row.cell_review_previous_result===(gap?.example||"") &&
+      row.cell_review_focus===(gap?.focus||"") && row.cell_review_fit===(gap?.fit||"") &&
+      row.cell_review_note===(gap?.note||""),"missing gap export "+row.source_id);
+    check(row.cell_related_reviews===(cell?.related.length?JSON.stringify(cell.related):""),
+      "wrong related outcome in cell export "+row.source_id);
     for(const [name,ids] of [["cell_reports",cell?.reports],["cell_studies",cell?.studies],
       ["cell_controlled_reports",cell?.controlled],["cell_controlled_studies",cell?.controlled_studies]]){
       check(row[name]===(ids||[]).join(" "),"wrong cell CSV "+name+" "+row.source_id);

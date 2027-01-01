@@ -186,10 +186,14 @@ class NetworkTests(unittest.TestCase):
                          {"Input varied": 28, "Response measured": 139, "": 60})
         self.assertEqual(sum(len(r["reports"]) == 1 for r in old["links"].values()), 180)
         self.assertEqual(build.cells.counts(self.data),
-                         dict(total=227, controlled=202, new=35, open=25, single=157, multiple=31))
-        self.assertEqual(sum(len(r["controlled_studies"]) > 1 for r in rows.values()), 30)
+                         dict(total=227, controlled=221, new=54, open=6, single=136, multiple=36,
+                              gaps=25, gained=19, reviews=78, distinct=71,
+                              assessments={"Independent agreement": 1, "Inconclusive trials": 1,
+                                           "Separate collections": 3, "Overlap unknown": 6,
+                                           "Shared study": 1, "Different tests": 59}))
+        self.assertEqual(sum(len(r["controlled_studies"]) > 1 for r in rows.values()), 35)
         self.assertEqual(Counter(r["role"] for r in rows.values()),
-                         {"Input varied": 29, "Response measured": 173, "": 25})
+                         {"Input varied": 29, "Response measured": 192, "": 6})
         binding = experiments.by_link(self.net)
         edges = {a+"~"+b: attrs for a, b, attrs in self.edges if attrs["relation"] in network.KINDS}
         for pair, row in rows.items():
@@ -201,6 +205,24 @@ class NetworkTests(unittest.TestCase):
             self.assertEqual(len(chosen), 1, pair)
             self.assertEqual(chosen[0]["group"] == "Controlled", bool(row["role"]), pair)
             self.assertEqual(edges[pair]["cell_example"], "result." + row["example"])
+            reviews = json.loads(edges[pair].get("cell_reviews", "[]"))
+            self.assertEqual(reviews, [dict(c, first="result." + c["first"], second="result." + c["second"])
+                                       for c in row["comparisons"]])
+            related = json.loads(edges[pair].get("cell_related_reviews", "[]"))
+            self.assertEqual(related, [dict(c, first="result." + c["first"], second="result." + c["second"])
+                                       for c in row["related"]])
+            if reviews:
+                self.assertEqual(edges[pair]["cell_compare"], reviews[0]["first"] + " " + reviews[0]["second"])
+                self.assertEqual(edges[pair]["cell_assessment"], reviews[0]["assessment"])
+                self.assertEqual(edges[pair]["cell_note"], reviews[0]["note"])
+            self.assertEqual("cell_review_focus" in edges[pair], bool(row["gap"]))
+            if gap := row["gap"]:
+                self.assertEqual(edges[pair]["cell_review_edition"], audit["review"]["edition"])
+                self.assertEqual(edges[pair]["cell_review_reports"].split(), gap["reports"])
+                self.assertEqual(edges[pair]["cell_review_previous_result"], "result." + gap["example"])
+                self.assertEqual(edges[pair]["cell_review_focus"], "result." + gap["focus"])
+                self.assertEqual(edges[pair]["cell_review_fit"], gap["fit"])
+                self.assertEqual(edges[pair]["cell_review_note"], gap["note"])
             for reports, studies in [("reports", "studies"), ("controlled", "controlled_studies")]:
                 obs = [self.obs[i] for x, b in matches if reports == "reports" or x["group"] == "Controlled"
                        for i in b["observations"]]
@@ -210,18 +232,65 @@ class NetworkTests(unittest.TestCase):
                 self.assertEqual(edges[pair][key].split(), row[reports])
                 self.assertEqual(edges[pair]["cell_"+studies].split(), row[studies])
         self.assertEqual(rows["cell.llpc~fn.persist"]["controlled_studies"], ["GOMEZ-THYMUS"])
+        self.assertEqual(self.obs["mart-damage"]["study"], self.obs["mart-recognition"]["study"])
         self.assertEqual(rows["cell.hspc~fn.renew-cells"]["studies"], ["NCT02730299"])
-        self.assertFalse(rows["cell.hspc~fn.variable-assembly"]["role"])
-        self.assertEqual(rows["fn.expand~cell.plasmablast"]["reports"], ["37367734"])
-        self.assertFalse(rows["fn.expand~cell.plasmablast"]["controlled"])
+        self.assertEqual(rows["cell.hspc~fn.variable-assembly"]["controlled"], ["40829114"])
+        self.assertEqual(rows["fn.expand~cell.plasmablast"]["reports"], ["29129929", "37367734"])
+        self.assertEqual(rows["fn.expand~cell.plasmablast"]["controlled"], ["29129929"])
         self.assertIn("blood-b-il21-plasmablast", edges["fn.expand~cell.plasmablast"]["evidence_links"])
+
+    def test_opening_examples_are_the_exact_uncontrolled_links_from_v010(self):
+        audit = self.data["cell_evidence"]
+        self.assertEqual(audit["review"], {"edition": "0.10.0", "commit": "90628c069400da1eb178e950b8705cb496f55f17"})
+        opening = {k: {key: r["gap"][key] for key in ("reports", "example")}
+                   for k, r in audit["links"].items() if r["gap"]}
+        frozen = json.dumps(opening, sort_keys=True, separators=(",", ":")).encode()
+        self.assertEqual(hashlib.sha256(frozen).hexdigest(),
+                         "77b94285e0d1c7cfe71060a984c3a6378e2453d7281553b8544ab2c20179e86e")
+        remaining = {"cell.kupffer~fn.complex-disposal", "cell.tc17~fn.store-granules",
+                     "cell.tc22~fn.release-mediators", "cell.tc22~fn.store-granules",
+                     "cell.unswitched-b~fn.hypermutation", "cell.igm-only~fn.hypermutation"}
+        self.assertEqual({k for k, r in audit["links"].items() if not r["role"]}, remaining)
+        self.assertLess(remaining, set(opening))
+        for pair in opening.keys() - remaining:
+            r = audit["links"][pair]
+            self.assertEqual((r["role"], r["gap"]["fit"]), ("Response measured", "Response measured"))
+        baseline = build.curated("cell_baseline")
+        for field, value in [("focus", "blood-b-il21-plasmablast"), ("focus", "monocyte-return"),
+                             ("example", "plasmablast-yield"), ("reports", ["29129929"]), ("note", "")]:
+            gaps = build.curated("cell_gaps")
+            gaps["links"]["fn.expand~cell.plasmablast"][field] = value
+            with self.subTest(field=field, value=value), self.assertRaisesRegex(ValueError, "Invalid"):
+                build.cells.evidence(self.data, baseline, gaps=gaps)
 
     def test_cell_report_comparisons_require_two_sources_with_controls_on_the_same_link(self):
         audit = self.data["cell_evidence"]
         baseline = build.curated("cell_baseline")
-        selected = [dict(link=k, **r["compare"]) for k, r in audit["links"].items() if "compare" in r]
-        self.assertEqual(len(selected), 3)
+        selected = [dict(link=k, **c) for k, r in audit["links"].items() for c in r["comparisons"]]
+        self.assertEqual(len(selected), 78)
+        selected += [dict(link=k, **c) for k, c in build.cells.related_pairs(self.data)]
         self.assertEqual(build.cells.evidence(self.data, baseline, selected), audit)
+        self.assertEqual({(c["first"], c["second"]) for c in selected if c["assessment"] == "Independent agreement"},
+                         {("marrow-anc", "marrow-tunis-anc")})
+        for c in selected:
+            if c["assessment"] == "Shared study":
+                self.assertEqual({self.obs[c[i]]["study"] for i in ("first", "second")}, {"GOMEZ-THYMUS"})
+        with self.assertRaisesRegex(ValueError, "each pair"):
+            build.cells.evidence(self.data, baseline, selected[1:])
+        reverse = dict(selected[0], first=selected[0]["second"], second=selected[0]["first"])
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            build.cells.evidence(self.data, baseline, [*selected, reverse])
+        for key, changes, error in [
+                ("Shared study", {"assessment": "Independent agreement"}, "shared study"),
+                ("Inconclusive trials", {"assessment": "Independent agreement"}, "outcome and direction"),
+                ("Independent agreement", {"assessment": "Inconclusive trials"}, "inconclusive results"),
+                ("Separate collections", {"sampling": ""}, "incomplete"),
+                ("Overlap unknown", {"assessment": "Shared study"}, "shared study"),
+                ("Shared study", {"sampling": "Different participants"}, "Inconsistent")]:
+            bad = copy.deepcopy(selected)
+            next(c for c in bad if c["assessment"] == key).update(changes)
+            with self.subTest(key=key, changes=changes), self.assertRaisesRegex(ValueError, error):
+                build.cells.evidence(self.data, baseline, bad)
         for other in ["th9-il-23-release", "th9-extra-il4", "skin-th9-fluid", "nk-primed-ifng"]:
             bad = dict(link="cell.th9~fn.release-mediators", first="th9-extra-il4", second=other, note="Test")
             with self.assertRaisesRegex(ValueError, "two controlled reports"):
@@ -229,6 +298,24 @@ class NetworkTests(unittest.TestCase):
         baseline["links"]["cell.hspc~fn.nonexistent"] = {}
         with self.assertRaisesRegex(ValueError, "retired"):
             build.cells.evidence(self.data, baseline)
+
+    def test_tissue_remission_is_neither_recruitment_nor_an_extra_control(self):
+        key = "cell.eosinophil~fn.recruit-cells-into-tissue"
+        r = self.data["cell_evidence"]["links"][key]
+        self.assertEqual(r["reports"], ["12193745", "9300720"])
+        self.assertEqual(r["controlled"], r["reports"])
+        self.assertEqual(len(r["comparisons"]), 1)
+        self.assertEqual(len(r["related"]), 1)
+        c = r["related"][0]
+        self.assertEqual((c["first"], c["second"]), ("eoe-treet", "eoe-kids-high"))
+        for k in ("eoe-treet", "eoe-kids-high", "eoe-kids-low"):
+            self.assertIn("read.tissue-eos", self.obs[k]["terms"])
+            self.assertNotIn("fn.recruit-cells-into-tissue", self.obs[k]["terms"])
+        self.assertEqual(self.obs["eoe-kids-high"]["study"], self.obs["eoe-kids-low"]["study"])
+        self.assertNotEqual(self.obs["eoe-kids-high"]["study"], self.obs["eoe-treet"]["study"])
+        row = dict(c, link=key, assessment="Independent agreement")
+        with self.assertRaisesRegex(ValueError, "two controlled reports"):
+            build.cells.evidence(self.data, build.curated("cell_baseline"), [row])
 
     def test_edition_additions_cannot_replace_an_arrow_in_the_frozen_comparison(self):
         baseline = build.curated("experimental_baseline")
@@ -330,13 +417,13 @@ class NetworkTests(unittest.TestCase):
     def test_experiments_cover_each_family_and_keep_comparators_separate(self):
         comparisons = self.net["experiments"]
         self.assertEqual(Counter(x["group"] for x in comparisons),
-                         {"Controlled": 511, "Over time": 51, "Group comparison": 80, "Model reference": 1})
+                         {"Controlled": 549, "Over time": 53, "Group comparison": 84, "Model reference": 1})
         self.assertEqual({x["family"] for x in comparisons if x["group"] == "Controlled"}, self.regions.keys())
         ids = [r["observation"] for x in comparisons for r in x["results"]]
-        self.assertEqual(len(ids), 926)
+        self.assertEqual(len(ids), 990)
         self.assertEqual(len(set(ids)), len(ids))
-        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 400)
-        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 395)
+        self.assertEqual(len({self.obs[k]["source"] for k in ids}), 429)
+        self.assertEqual(len({self.obs[k]["study"] for k in ids}), 424)
         self.assertEqual(sum(k.startswith("NCT") for k in {self.obs[k]["source"] for k in ids}), 2)
         self.assertEqual({self.obs[k]["arm"] for k in ids}, {"HOST"})
         for x in comparisons:
@@ -439,7 +526,7 @@ class NetworkTests(unittest.TestCase):
         grouped = experiments.by_link(self.net)
         ranked = experiments.markers(self.net)
         self.assertEqual(Counter(ranked.values()),
-                         {"Input varied": 386, "Response measured": 449, "Related readout": 32})
+                         {"Input varied": 386, "Response measured": 449, "Related readout": 34})
         for k in ("cascade-epithelium", "pegasus-transfusion", "hlh-assays"):
             self.assertFalse(any(k in b["observations"] for rows in grouped.values() for _, b in rows))
         self.assertEqual([x["id"] for x, _ in grouped["cell.epithelium", "mol.tslp"]], ["epithelial-tslp"])
@@ -667,7 +754,7 @@ class NetworkTests(unittest.TestCase):
         nodes = graph.findall(GM+"node")
         ids = {v.attrib["id"] for v in nodes}
         self.assertEqual(len(nodes), len(ids))
-        self.assertEqual((len(ids), len(self.edges)), (6501, 30325))
+        self.assertEqual((len(ids), len(self.edges)), (6637, 30905))
         self.assertEqual(len(ids), len(self.vertices))
         self.assertEqual(len(graph.findall(GM+"edge")), len(self.edges))
         for e in graph.findall(GM+"edge"):

@@ -933,6 +933,11 @@ def validate(data):
     fam, entries, obs, sources, terms, history = (
         index(data[k]) for k in ("families", "entries", "observations", "studies", "terms", "history"))
     safe_url(data["edition"]["guidance"])
+    # The coverage tables use one exact value for abstract-only access.
+    for record in (*sources.values(), *obs.values()):
+        access = record.get("access", "")
+        if re.fullmatch(r"abstract(?:[- ]only)?", access.strip(), re.I):
+            require(access == "Abstract", f"{record['id']} use Abstract for abstract-only access")
     for guide in index(data["edition"]["references"]).values():
         nonempty(guide, ("title", "date", "role"))
         safe_url(guide["url"])
@@ -1724,10 +1729,13 @@ def cell_coverage_md(data):
             f"The [cell index](CELLS.md#controls) follows {stats['total']} measured links. "
             f"{stats['controlled']} have a controlled comparison. "
             f"[{stats['new']} gained one]({route}&filter=New+controls) since v{audit['edition']}. "
+            f"Of the [{stats['gaps']} gaps in v{audit['review']['edition']}](CELLS.md#gaps), "
+            f"{stats['gained']} gained a controlled comparison and "
             f"[{stats['open']} lack a control]({route}&filter=No+control) in this edition.", "",
             f"[{stats['single']} have a single report]({route}&filter=One+report) across all designs. "
             f"[{stats['multiple']} have more than one controlled report]({route}&filter=Multiple+controlled+reports). "
-            "Reports can share participants, even with different study IDs.", ""]
+            "Reports can share participants, even with different study IDs. "
+            f"[Check the {stats['distinct']} distinct result pairs](CELLS.md#replication).", ""]
 
 
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
@@ -2303,6 +2311,7 @@ def cells_md(data, obs, studies, terms):
             f"{link_count} measured links between them**", "",
             "[Start with a cell](#cells) · [Start with a function](#functions) · "
             "[Check the controls on each link](#controls) · "
+            "[Track the gaps](#gaps) · [Check replication](#replication) · "
             "[Explore the interactive map](index.html#network/cells)", "",
             "Each entry starts with one human comparison. Follow the result for its comparator, denominator, "
             "timing and uncertainty. The last column lists every cell–function link with an input varied "
@@ -2360,17 +2369,68 @@ def cells_md(data, obs, studies, terms):
             "Each row counts only measurements attached to this cell and function. A study can measure "
             "the response while changing a different input. A control can yield an inconclusive result. "
             "Counts are reports / study IDs. A registry and a paper can share an ID. Different IDs can "
-            "include the same people. Neither count establishes replication.", "",
-            "### Compare reports", ""]
+            "include the same people. Neither count establishes replication.", ""]
+    previous = audit["review"]
+    version = "v" + previous["edition"].removesuffix(".0")
+    out += [anchor("gaps"), "### What changed on the open links?", "",
+            f"[{version}](https://github.com/nickbrazeau/ikhis/tree/{previous['commit']}/immune-atlas) "
+            f"had [{stats['gaps']} links without a control]({route}&filter={version}+gaps). "
+            f"[{stats['gained']} now have a controlled response]({route}&filter=New+since+{version}). "
+            "A change in a related population or a different outcome cannot close a gap. "
+            "Each row links the original example and a result used in the review.", "",
+            "| Cell and function | Current control | Earlier example | Result checked | What the comparison establishes |",
+            "|---|---|---|---|---|"]
+
+    def title(row):
+        return md(f"{nodes[row['cell']]['name']} · {nodes[row['function']]['name']}")
+
+    def cite(oid):
+        s = studies[obs[oid]["source"]]
+        return link("EVIDENCE.md", oid, f"{s['author']} {s['year']}".strip())
+
+    for pair, r in sorted(audit["links"].items(), key=lambda kv: (bool(kv[1]["role"]), title(kv[1]))):
+        if not (gap := r["gap"]):
+            continue
+        result = gap["focus"] if r["role"] else r["example"]
+        url = f"{route}&filter={version}+gaps&pick={r['cell']}&via={r['function']}&result={result}"
+        label = "Related readout" if gap["fit"] == "Related readout" else "Uncontrolled"
+        detail = "" if r["role"] else f" · {label}"
+        out.append(f"| [{title(r)}]({url}) | {r['role'] or '**Still open**'} | {cite(gap['example'])} "
+                   f"| {cite(gap['focus'])}{detail} | {md(gap['note'])} |")
+    out += ["", anchor("replication"), "### Do the controlled reports agree?", "",
+            f"On each of the [{stats['multiple']} links with multiple controlled reports]"
+            f"({route}&filter=Multiple+controlled+reports), one result from each report represents "
+            "each possible report pair. "
+            f"The {stats['reviews']} comparisons use {stats['distinct']} distinct pairs of results. "
+            "Some support two links. Each pair appears once below, with a link to each side-by-side view. "
+            "Different pairs can reuse a report or participants. Ratings apply only to these outcomes, "
+            "comparators and populations. Agreement in direction does not establish a common effect size.", ""]
+    previous_label = None
+    for group in cells.review_pairs(data):
+        c = group[0][1]
+        label = c["assessment"]
+        if label != previous_label:
+            out += ["", f"#### [{md(label)}]({route}&filter={quote(label)}) · {stats['assessments'][label]}", "",
+                    md(audit["assessments"][label]), "",
+                    "| Compare on the map | Results | What was tested | Evidence about participants |",
+                    "|---|---|---|---|"]
+            previous_label = label
+        urls = [f"[{title(audit['links'][key])}](index.html#compare/{row['first']},{row['second']}?link={key})"
+                for key, row in group]
+        notes = " ".join(dict.fromkeys(md(row["note"]) for key, row in group))
+        out.append(f"| {' · '.join(urls)} | {cite(c['first'])} · {cite(c['second'])} | {notes} | {md(c['sampling'])} |")
+    if nearby := cells.related_pairs(data):
+        out += ["", anchor("related-outcomes"), "#### Agreement on a related outcome", "",
+                "These comparisons sit outside the counts above. The reports agree on a different outcome "
+                "from the process shown on the link.", ""]
+        for key, c in nearby:
+            url = f"index.html#compare/{c['first']},{c['second']}?link={key}"
+            out += [f"[{title(audit['links'][key])}]({url}) · {cite(c['first'])} · {cite(c['second'])}", "",
+                    f"{md(c['note'])} {md(c['sampling'])}", ""]
+    out += ["", "### All measured links by family", ""]
     groups = defaultdict(list)
     for pair, r in audit["links"].items():
         groups[guide[r["function"]]["group"]].append((pair, r))
-        if "compare" in r:
-            c = r["compare"]
-            title = f"{nodes[r['cell']]['name']} · {nodes[r['function']]['name']}"
-            url = f"index.html#compare/{c['first']},{c['second']}?link={pair}"
-            out.append(f"- [{md(title)}]({url}) · {md(c['note'])}")
-    out.append("")
     for group, rows in sorted(groups.items()):
         out += [f"### {md(group)}", "",
                 f"| Cell and function | v{audit['edition']} | Current control | All | Controlled | Example result |",

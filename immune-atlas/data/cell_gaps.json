@@ -1,0 +1,206 @@
+{
+  "edition": "0.10.0",
+  "commit": "90628c069400da1eb178e950b8705cb496f55f17",
+  "links": {
+    "cell.hspc~fn.variable-assembly": {
+      "reports": [
+        "41413562"
+      ],
+      "example": "b-dj-products",
+      "focus": "progenitor-trb",
+      "note": "Matched cultures show receptor joining in descendants of three people’s progenitors. The experiment does not measure successful joins in every cell."
+    },
+    "cell.classical~fn.renew-cells": {
+      "reports": [
+        "28606987"
+      ],
+      "example": "monocyte-return",
+      "focus": "monocyte-tracer-early",
+      "note": "A tracer distinguished recently formed classical monocytes from the whole population returning to blood. The reference series had different sampling times."
+    },
+    "cell.intermediate~fn.renew-cells": {
+      "reports": [
+        "28606987"
+      ],
+      "example": "monocyte-return",
+      "focus": "cap-intermediate",
+      "note": "Randomized follow-up tracked recovery of absolute counts. Counts alone cannot separate new production from redistribution or survival."
+    },
+    "cell.nonclassical~fn.renew-cells": {
+      "reports": [
+        "28606987"
+      ],
+      "example": "monocyte-return",
+      "focus": "cap-nonclassical",
+      "note": "The groups started at different counts and the medians crossed. The blood measurements leave the source of returning cells unresolved."
+    },
+    "cell.kupffer~fn.complex-disposal": {
+      "reports": [
+        "7014347"
+      ],
+      "example": "liver-complex-capture",
+      "focus": "sinusoidal-sites",
+      "note": "Human sections show binding on both macrophages and endothelium. The illustrated fragment control used rat tissue. Receptor staining and liver uptake cannot assign a share of clearance to human Kupffer cells."
+    },
+    "cell.tem~fn.maintain-repertoire": {
+      "reports": [
+        "36322629"
+      ],
+      "example": "adult-overlap",
+      "focus": "lilacs-tem-clones",
+      "note": "The trial locates larger clones in the CD4 effector memory population. Diversity statistics cover a broader group, and long-term persistence is unknown."
+    },
+    "fn.recognize-cell~cell.ctl": {
+      "reports": [
+        "22754765"
+      ],
+      "example": "melanoma-cd107",
+      "focus": "mart-recognition",
+      "note": "Changing the peptide on the same target line changed lysis. Lysis is a functional readout that includes steps after recognition."
+    },
+    "cell.tc1~fn.store-granules": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "tc-memory-contents",
+      "focus": "tc1-iowa-granzyme",
+      "note": "A type 1 culture series measured total granzyme B positivity. A separate cord blood example measured joint staining with IFN-γ. Neither estimates a change within the resting memory gate."
+    },
+    "cell.tc2~fn.store-granules": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "tc-memory-contents",
+      "focus": "type2-gzmb",
+      "note": "The comparison measured granzyme B intensity after partial type 2 differentiation. The cultures contained cells without detectable IL-4."
+    },
+    "cell.tc17~fn.store-granules": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "tc-memory-contents",
+      "focus": "induced-tc17-gzmb",
+      "note": "Granzyme B was common after culture. The two IL-17A-positive groups had the same exposure. The resting study used receptors and required two proteins, so it cannot serve as an unstimulated control."
+    },
+    "cell.tc171~fn.store-granules": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "tc-memory-contents",
+      "focus": "tc171-gzm",
+      "note": "The two-receptor memory gate showed no clear change in positivity for either protein. It lacked the earlier CCR4 restriction and did not report joint positivity."
+    },
+    "cell.tc22~fn.release-mediators": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "il22-tc22",
+      "focus": "adult-memory-il22",
+      "note": "Sorted Tc22 cultures have a subset comparison only. Controlled measurements pooled all CD45RO-positive CD8 cells. A separate CCR10 study measured intracellular IL-22, leaving release from the specified cells unresolved."
+    },
+    "cell.tc22~fn.store-granules": {
+      "reports": [
+        "33311473"
+      ],
+      "example": "tc-memory-contents",
+      "focus": "cord-dual-il22",
+      "note": "The controlled dual stain used initially naive cord cells. A separate study compared CCR10 groups without the full receptor panel. Neither measures a controlled change in granule protein in Tc22 memory cells."
+    },
+    "cell.tumor-cd8~fn.polyfunction": {
+      "reports": [
+        "30327458"
+      ],
+      "example": "breast-cytokine-index",
+      "focus": "lung-paired-double",
+      "note": "Individual plots show simultaneous cytokine signals in CD8 cells. The published totals of responsive cultures combine CD4 and CD8 cells."
+    },
+    "cell.exhausted~fn.store-granules": {
+      "reports": [
+        "33781741"
+      ],
+      "example": "tumor-storage",
+      "focus": "cd8-standard-gzmb",
+      "note": "Human CD8 cultures with exhaustion features retained granule proteins. The measurements depend on oxygen conditions and cannot quantify killing."
+    },
+    "cell.exhausted~fn.protein-response": {
+      "reports": [
+        "33781741"
+      ],
+      "example": "tumor-ifng",
+      "focus": "cd8-standard-ifng",
+      "note": "Intracellular cytokines were measured separately in an exhaustion model. The response depended on which marker and culture conditions were assessed."
+    },
+    "cell.gc-b~fn.affinity-maturation": {
+      "reports": [
+        "38935072"
+      ],
+      "example": "node-affinity",
+      "focus": "node-kd-class",
+      "note": "Paired antibodies differ in binding strength, sometimes in opposite directions. The reconstructed precursor was measured, but its ancestral position is inferred. Within-person selection remains unresolved."
+    },
+    "cell.gc-b~fn.bind": {
+      "reports": [
+        "38935072"
+      ],
+      "example": "node-affinity",
+      "focus": "node-kd-late",
+      "note": "Matched protein forms were compared against the same antigen. Only 16 of 88 lymph node measurements had a match, and several values reached the assay limit."
+    },
+    "cell.memory-b~fn.recall-antigen": {
+      "reports": [
+        "31087382"
+      ],
+      "example": "booster-memory-b",
+      "focus": "menc-six-day",
+      "note": "Assigned vaccine histories were compared after a common booster. Early memory counts and one-month responses answer distinct questions."
+    },
+    "cell.unswitched-b~fn.hypermutation": {
+      "reports": [
+        "9802980"
+      ],
+      "example": "b-igd-mutations",
+      "focus": "igm-double-families",
+      "note": "Mutations were counted before and after vaccination in selected families. No parallel group was available. Another study pooled the two vaccine schedules and used four later samples as reference measurements."
+    },
+    "cell.igm-only~fn.hypermutation": {
+      "reports": [
+        "9802980"
+      ],
+      "example": "b-igm-only-mutations",
+      "focus": "igm-only-families",
+      "note": "No donor showed a clear increase in the selected families. These before-and-after data and the separate pooled subset comparison do not isolate an effect of vaccination."
+    },
+    "cell.switched-b~fn.recall-b": {
+      "reports": [
+        "34162886"
+      ],
+      "example": "tt-memory-count",
+      "focus": "pneumo-recall-switched",
+      "note": "Vaccine schedules were compared in a phenotyped subset. The separate culture assay measured reactivation and secretion under different conditions."
+    },
+    "fn.expand~cell.plasmablast": {
+      "reports": [
+        "37367734"
+      ],
+      "example": "flu-clone-states",
+      "focus": "plasmablast-yield",
+      "note": "The investigators counted newly divided plasmablasts and normalized the yield within experiments. A proportion of expanding clones alone would not establish a change in cell number."
+    },
+    "cell.plasma~fn.local-antibody": {
+      "reports": [
+        "28104812"
+      ],
+      "example": "mucosal-iga",
+      "focus": "intestine-integrity-output",
+      "note": "IgA-secreting cells remained detectable at day 20 in the intact-tissue example. A separate experiment measured antibody output from a mixed cell population. Neither tracked transfer to the intestinal surface."
+    },
+    "cell.melanocyte~fn.kill-cell": {
+      "reports": [
+        "19242513"
+      ],
+      "example": "vitiligo-target",
+      "focus": "melanocyte-margin",
+      "note": "The study measured apoptosis of melanocytes exposed to CD8 cells from the same person. The number of donors contributing to the figure is uncertain."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # IKHIS · Inborn immune disorders and acquired phenocopies
 
-**Research draft · 2026-12-31 · v0.10.0**
+**Research draft · 2027-01-01 · v0.11.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -42,7 +42,7 @@ Both T-cell and antibody responses can be affected. Compare the measured step in
 - PATHOGEN · [Survival according to infection status at transplantation](EVIDENCE.md#scid-survival) · NCT01186913
 - Population · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
-[All indexed observations](DICTIONARY.md#state.scid) · 3 HOST · 1 PATHOGEN · 2 context
+[All indexed observations](DICTIONARY.md#state.scid) · 4 HOST · 1 PATHOGEN · 2 context
 
 <a id="dx-state.cd40l"></a>
 ### CD40 ligand deficiency

@@ -1895,7 +1895,7 @@
     "id": "20498045",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20498045/",
     "access": "Article results and figures",
-    "catalog_note": "Thirty-one participants treated with interleukin-2 contributed to different analyses. The phenotyping and functional figures have separate sample sizes."
+    "catalog_note": "The study selected 15 long-term IL-2 recipients for functional testing. Figure 3C and the Results give different counts. Figure 3D specifies the sample size separately for each stimulus."
   },
   {
     "title": "Risk factors for severe infections in patients with rheumatoid arthritis treated with rituximab in the autoimmunity and rituximab registry.",
@@ -14966,7 +14966,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/36454825/",
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103259/",
-    "catalog_note": "The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39.",
+    "catalog_note": "The main randomized comparison concerns receptor-defined responses. The counts of inferred lineages in Figure 3 describe the two vaccine cohorts. Repeated samples contribute to both analyses. Figure 2 and the authors’ table label the second node visit week 11. The aspiration methods say week 9. Table S39 identifies week 9 as a blood plasmablast visit. The two node samples are not independent cohorts. The placebo group was pooled for the comparisons in Table S39. The paired affinity counts are an IKHIS reading of the authors’ Figure 7 data. The reference set for the published medians is larger. A reconstructed precursor is a measured protein with an inferred history.",
     "checks": [
       {
         "label": "Main article, including the response and lineage analyses",
@@ -14982,7 +14982,10 @@
           "node-class-lower-11",
           "node-class-higher-11",
           "node-share-first",
-          "node-share-second"
+          "node-share-second",
+          "node-kd-class",
+          "node-kd-other",
+          "node-kd-late"
         ]
       },
       {
@@ -15002,6 +15005,24 @@
         "results": [
           "node-share-first",
           "node-share-second"
+        ]
+      },
+      {
+        "label": "Figure 7 binding data for sampled forms",
+        "url": "https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/figures/binding/mature_spr.feather",
+        "results": [
+          "node-kd-class",
+          "node-kd-other",
+          "node-kd-late"
+        ]
+      },
+      {
+        "label": "Figure 7 binding data for corresponding inferred precursors",
+        "url": "https://github.com/SchiefLab/G001/blob/cbd5f6d8294e5eecfafd8778be75de05dce6b4a0/data/figures/binding/igl_spr.feather",
+        "results": [
+          "node-kd-class",
+          "node-kd-other",
+          "node-kd-late"
         ]
       }
     ]
@@ -17730,5 +17751,413 @@
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2211963/",
     "catalog_note": "Only the tetanus toxoid comparison is used. The reference condition is specified in Methods and described in Results. The control distributions are not pictured. Figure 6C illustrates one donor. The frequency plot in Figure 6D selects seven responders."
+  },
+  {
+    "id": "40829114",
+    "pmc": "PMC12666348",
+    "author": "Meng",
+    "title": "RAG1 lentiviral gene therapy restores T-cell development of RAG1-SCID patient cells in artificial thymic organoids.",
+    "journal": "Blood advances",
+    "doi": "10.1182/bloodadvances.2025016970",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40829114/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12666348/",
+    "catalog_note": "The three matched comparisons are measurements in organoids. The trial identifier describes the collection protocol. The study does not compare clinical outcomes after treatment."
+  },
+  {
+    "id": "40461772",
+    "pmc": "PMC12170346",
+    "author": "Case",
+    "title": "Low-dose interleukin-2 induces clonal expansion of BACH2-repressed effector regulatory T cells following acute coronary syndrome.",
+    "journal": "Nature cardiovascular research",
+    "doi": "10.1038/s44161-025-00652-y",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40461772/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170346/",
+    "catalog_note": "This single-cell analysis concerns 16 participants in Part B. The full trial had more participants. The plots of clone size by cell state and the diversity summaries for all CD4 cells have different denominators."
+  },
+  {
+    "id": "29129929",
+    "pmc": "PMC5682283",
+    "author": "Hipp",
+    "title": "IL-2 imprints human naive B cell fate towards plasma cell through ERK/ELK1-mediated BACH2 repression.",
+    "journal": "Nature communications",
+    "doi": "10.1038/s41467-017-01475-7",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29129929/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5682283/",
+    "catalog_note": "The study distinguishes absolute cell yield from the percentage of cells with a plasmablast phenotype. The count comparison in Figure 2f uses a common reference of 100 within each experiment."
+  },
+  {
+    "id": "23042234",
+    "pmc": "PMC3572717",
+    "author": "Wu",
+    "title": "CD8+ T cells from vitiligo perilesional margins induce autologous melanocyte apoptosis.",
+    "journal": "Molecular medicine reports",
+    "doi": "10.3892/mmr.2012.1117",
+    "year": "2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23042234/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572717/",
+    "catalog_note": "The lesion-margin and blood comparisons have different plotted controls. The table of ten patients concerns activation markers and does not state the denominator for the apoptosis figure."
+  },
+  {
+    "id": "30036571",
+    "pmc": "",
+    "author": "Ben Othman",
+    "title": "Filgrastim following HLA-Identical Allogeneic Bone Marrow Transplantation: Long-Term Outcomes of a Randomized Trial.",
+    "journal": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
+    "doi": "10.1016/j.bbmt.2018.07.024",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30036571/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "The trial enrolled first-time marrow recipients from July 2005 to November 2013. One participant was excluded after randomization. The neutrophil endpoint was secondary to the prespecified graft-versus-host disease endpoint.",
+    "reading": "https://doi.org/10.1016/j.bbmt.2018.07.024"
+  },
+  {
+    "id": "41886620",
+    "pmc": "PMC13266348",
+    "author": "de Blas",
+    "title": "Enhancing Proteasome Activity in T Cells Alleviates Exhaustion and Improves Antitumor Immunity.",
+    "journal": "Cancer research",
+    "doi": "10.1158/0008-5472.CAN-25-1246",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41886620/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13266348/",
+    "catalog_note": "The atlas uses primary human blood CD8 cells in Figure 2 and Extended Data Figure 6. Several inhibitory receptors, transcriptional features and functional changes characterize these cultures. The separate animal experiments do not enter the comparison."
+  },
+  {
+    "id": "12584220",
+    "pmc": "PMC1773543",
+    "author": "Medina",
+    "title": "Isolation, maturational level, and functional capacity of human colon lamina propria plasma cells.",
+    "journal": "Gut",
+    "doi": "10.1136/gut.52.3.383",
+    "year": "2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12584220/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "Figure 2 gives experiment counts. Panel A reports concentrations and panel B reports percentages of the corresponding control. The number of distinct tissue donors in each panel is unclear.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1773543/"
+  },
+  {
+    "id": "21841131",
+    "pmc": "",
+    "author": "Mesin",
+    "title": "Long-lived plasma cells from human small intestine biopsies secrete immunoglobulins for many weeks in vitro.",
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "doi": "10.4049/jimmunol.1003181",
+    "year": "2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21841131/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "The article separates IgA-secreting cells recovered after culture of intact tissue from the amount secreted by isolated intestinal cells. The single illustration from a five-donor series in Figure 3A and eight experiments from four donors in Figure 2B have different denominators. Donor overlap across figures is unclear.",
+    "reading": "https://doi.org/10.4049/jimmunol.1003181",
+    "checks": [
+      {
+        "label": "Published article text · pages 2868–69, Figures 2B and 3A and their legends",
+        "url": "https://www.researchgate.net/publication/51571009_Long-Lived_Plasma_Cells_from_Human_Small_Intestine_Biopsies_Secrete_Immunoglobulins_for_Many_Weeks_In_Vitro",
+        "results": [
+          "intestine-integrity-output",
+          "intestine-iga-amount"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "31646094",
+    "pmc": "PMC6791436",
+    "author": "De Groot",
+    "title": "Polyfunctional tumor-reactive T cells are effectively expanded from non-small cell lung cancers, and correlate with an immune-engaged T cell profile.",
+    "journal": "Oncoimmunology",
+    "doi": "10.1080/2162402X.2019.1648170",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31646094/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791436/",
+    "catalog_note": "The right panel of Figure 4b separates cytokine combinations and T-cell lineages in paired cultures. The left panel combines lineages and counts responses involving even one cytokine. The two panels answer different questions."
+  },
+  {
+    "id": "35965844",
+    "pmc": "PMC9372740",
+    "author": "Castenmiller",
+    "title": "Effective generation of tumor-infiltrating lymphocyte products from metastatic non-small-cell lung cancer (NSCLC) lesions irrespective of location and previous treatments.",
+    "journal": "Immuno-oncology technology",
+    "doi": "10.1016/j.iotech.2022.100090",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35965844/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372740/",
+    "catalog_note": "This series studied metastatic lesions between October 2017 and April 2020 at the same institution as the earlier lung report. It used medium controls. The 22 in the methods and legend differ from the 21 products with tumor material in Results."
+  },
+  {
+    "id": "42297975",
+    "pmc": "PMC13414572",
+    "author": "Matz",
+    "title": "mRNA-based influenza vaccine expands the B cell response breadth in humans.",
+    "journal": "Nature immunology",
+    "doi": "10.1038/s41590-026-02569-5",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42297975/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13414572/",
+    "catalog_note": "WU397 was observational. The 21 pairs came from three mRNA vaccine recipients. No comparable week 26 pairs were available for the other vaccine, so this analysis does not compare vaccines. The journal article updates an earlier preprint."
+  },
+  {
+    "id": "22457293",
+    "pmc": "PMC3324398",
+    "author": "Clutterbuck",
+    "title": "Pneumococcal conjugate and plain polysaccharide vaccines have divergent effects on antigen-specific B cells.",
+    "journal": "The Journal of infectious diseases",
+    "doi": "10.1093/infdis/jis212",
+    "year": "2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22457293/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324398/",
+    "catalog_note": "The comparison uses only the two groups with the same second vaccine in Figure 2A. The paper gives ISRCTN78768849. The registry title and age range were confirmed in the DOI metadata. The registry website itself was unavailable."
+  },
+  {
+    "id": "19675172",
+    "pmc": "PMC2765874",
+    "author": "Henn",
+    "title": "Modulation of single-cell IgG secretion frequency and rates in human memory B cells by CpG DNA, CD40L, IL-21, and cell division.",
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "doi": "10.4049/jimmunol.0804233",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19675172/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2765874/",
+    "catalog_note": "The authors assayed reactivated CD27-positive memory cells depleted of IgM-positive cells. Some remaining cells expressed IgA. Separate high and low secretion groups were defined by an IgG spot calibration. Wells and repeat experiments are not donor counts."
+  },
+  {
+    "id": "40164501",
+    "pmc": "PMC12093334",
+    "author": "Yang",
+    "title": "Reconstitution of CXCR3+ CCR6+ Th17.1-Like T Cells in Response to Ofatumumab Therapy in Patients With Multiple Sclerosis.",
+    "journal": "Annals of clinical and translational neurology",
+    "doi": "10.1002/acn3.70042",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40164501/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12093334/",
+    "catalog_note": "This is an ex vivo comparison using blood from untreated patients in Tianjin. The prospective treatment cohort in the same paper is single arm. Its reported eligibility was 18–55, narrower than the registry entry for demyelinating diseases. The 17 trial participants and estimated registry enrollment of 34 are not the assay denominator."
+  },
+  {
+    "id": "37908353",
+    "pmc": "PMC10613704",
+    "author": "Carreira-Santos",
+    "title": "Enhanced expression of natural cytotoxicity receptors on cytokine-induced memory-like natural killer cells correlates with effector function.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2023.1256404",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37908353/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10613704/",
+    "catalog_note": "The authors identify the blood donation center in Mérida, Spain, as the source of fresh buffy coats. Ethics reference 118/2020 and the material described support a separate collection from the earlier platelet study. Donor identities cannot be cross-checked."
+  },
+  {
+    "id": "29892290",
+    "pmc": "PMC5985406",
+    "author": "Fox",
+    "title": "Exposure of Human CD8+ T Cells to Type-2 Cytokines Impairs Division and Differentiation and Induces Limited Polarization.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2018.01141",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29892290/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5985406/",
+    "catalog_note": "Healthy volunteers contributed blood under a University of Melbourne protocol. The authors report partial polarization and repeated samples from some donors. Their resting memory and newly differentiated populations are separate experiments."
+  },
+  {
+    "id": "36706172",
+    "pmc": "PMC7614366",
+    "author": "Weller",
+    "title": "T-independent responses to polysaccharides in humans mobilize marginal zone B cells prediversified against gut bacterial antigens.",
+    "journal": "Science immunology",
+    "doi": "10.1126/sciimmunol.ade1413",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36706172/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614366/",
+    "catalog_note": "Six adults aged 18–40 received polysaccharide vaccine. Three contributed the longitudinal subset analysis. The paper reports a single vaccinated series. The naive-cell reference lines in Figure 6 are measurements of a different population."
+  },
+  {
+    "id": "21214545",
+    "pmc": "PMC3075507",
+    "author": "Liu",
+    "title": "Interleukin-21 induces the differentiation of human Tc22 cells via phosphorylation of signal transducers and activators of transcription.",
+    "journal": "Immunology",
+    "doi": "10.1111/j.1365-2567.2010.03399.x",
+    "year": "2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21214545/",
+    "access": "Article results and figures",
+    "catalog_note": "The article reports two blood sources at Sun Yat-sen University. Figure 5b uses cord blood from full-term newborns. Figure 3d uses peripheral blood cells from adults aged 20–26. The panels measure different populations and outcomes.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3075507/"
+  },
+  {
+    "id": "37367825",
+    "pmc": "PMC10711358",
+    "author": "Gray",
+    "title": "Human in vitro-induced IL-17A+ CD8+ T-cells exert pro-inflammatory effects on synovial fibroblasts.",
+    "journal": "Clinical and experimental immunology",
+    "doi": "10.1093/cei/uxad068",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37367825/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10711358/",
+    "catalog_note": "The investigators collected blood from healthy adults at King’s College London. Supplementary Figure 8 compares gates from a common culture. Other panels vary stimulation, but do not report granzyme B by condition in the IL-17A-positive gate."
+  },
+  {
+    "id": "27099151",
+    "pmc": "",
+    "author": "Michel",
+    "title": "Single- vs double-unit cord blood transplantation for children and young adults with acute leukemia or myelodysplastic syndrome.",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2016-01-694349",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27099151/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "This French study excluded people with prior allogeneic transplantation. The paper reports 153 randomized and two withdrawals in Figure 1, 151 in the intention-to-treat analysis and 137 transplanted. The estimated 198 in the registry and the abstract’s 151 do not give the denominator for engraftment. The registry has no posted results used here.",
+    "reading": "https://doi.org/10.1182/blood-2016-01-694349"
+  },
+  {
+    "id": "39622295",
+    "pmc": "PMC11972900",
+    "author": "Rao",
+    "title": "Inborn errors of immunity reveal molecular requirements for generation and maintenance of human CD4+ IL-9-expressing cells.",
+    "journal": "The Journal of allergy and clinical immunology",
+    "doi": "10.1016/j.jaci.2024.11.031",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39622295/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972900/",
+    "catalog_note": "Only the healthy-donor cultures in Figure 1C contribute to this comparison. The studies of immune disorders later in the article use different populations. The authors specify a distinct blood service. Donor identities are unavailable."
+  },
+  {
+    "id": "30589077",
+    "pmc": "PMC7012944",
+    "author": "Schaper-Gerhardt",
+    "title": "Stimulation of histamine H4 receptors increases the production of IL-9 in Th9 polarized cells.",
+    "journal": "British journal of pharmacology",
+    "doi": "10.1111/bph.14566",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30589077/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "The study describes healthy donor buffy coats without a named collection center in the isolation section. This contrast comes from the initial comparison before the histamine receptor experiments.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012944/"
+  },
+  {
+    "id": "33193343",
+    "pmc": "PMC7657266",
+    "author": "Renavikar",
+    "title": "IL-12-Induced Immune Suppressive Deficit During CD8+ T-Cell Differentiation.",
+    "journal": "Frontiers in immunology",
+    "doi": "10.3389/fimmu.2020.568630",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33193343/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7657266/",
+    "catalog_note": "Only the blood-donor experiments are used here. Figure 3 groups six conditions according to IL-12 exposure. Supplementary Figure 2B reports total marker-positive fractions. Figure 3E and F instead exclude double-positive cells. The granzyme comparison does not include the Tc17 cultures shown elsewhere in the paper."
+  },
+  {
+    "id": "25976772",
+    "pmc": "PMC4551417",
+    "author": "Galson",
+    "title": "BCR repertoire sequencing: different patterns of B-cell activation after two Meningococcal vaccines.",
+    "journal": "Immunology and cell biology",
+    "doi": "10.1038/icb.2015.57",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25976772/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4551417/",
+    "catalog_note": "The authors pooled reference samples from day 0 and day 28 after sorting failed at the initial visit for four donors. Vaccine-specific analyses in plasma cells cannot supply a vaccine control for these two memory subsets."
+  },
+  {
+    "id": "33452865",
+    "pmc": "PMC8362143",
+    "author": "Leijten",
+    "title": "Tissue-Resident Memory CD8+ T Cells From Skin Differentiate Psoriatic Arthritis From Psoriasis.",
+    "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+    "doi": "10.1002/art.41652",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33452865/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362143/",
+    "catalog_note": "The Utrecht investigators used several cohorts and assay subsets. The numerator for each cytokine belongs to its own receptor gate. Figure 5F reports intracellular IL-22. The upper plots in Supplementary Figure 11 show protein staining in one of three samples."
+  },
+  {
+    "id": "19380868",
+    "pmc": "PMC2710926",
+    "author": "Sereti",
+    "title": "IL-7 administration drives T cell-cycle entry and expansion in HIV-1 infection.",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2008-10-186601",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19380868/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "The article gives a shortened registry number, NCT0099671. The full registry identifier NCT00099671 matches ACTG A5214, dates, enrollment and intervention. One participant lacked flow data and was replaced. Each count in Figure 2C is a change from baseline.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2710926/"
+  },
+  {
+    "id": "36546624",
+    "pmc": "",
+    "author": "Dellon",
+    "title": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis.",
+    "journal": "The New England journal of medicine",
+    "doi": "10.1056/NEJMoa2205982",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "Part A and Part B were separate randomized comparisons within one protocol. The atlas uses Part A for comparison with the later pediatric trial. Its results were publicly available before the pediatric study began. Regeneron sponsored both trials.",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa2205982",
+    "checks": [
+      {
+        "label": "NCT03633617 · First primary outcome, Part A analysis set and estimated difference",
+        "url": "https://clinicaltrials.gov/study/NCT03633617?tab=results",
+        "results": [
+          "eoe-treet"
+        ]
+      },
+      {
+        "label": "Sponsor announcement dated 22 May 2020 · Part A enrollment and age for the timing check",
+        "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312520151283/d875487dex992.htm",
+        "results": [
+          "eoe-treet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "38924731",
+    "pmc": "",
+    "author": "Chehade",
+    "title": "Dupilumab for Eosinophilic Esophagitis in Patients 1 to 11 Years of Age.",
+    "journal": "The New England journal of medicine",
+    "doi": "10.1056/NEJMoa2312282",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38924731/",
+    "access": "Abstract and article excerpts",
+    "catalog_note": "The two pediatric exposure groups shared the pooled placebo group. The higher exposure was intended to approximate the weekly regimen in the older population. Enrollment began in September 2020. Both protocols list Regeneron as sponsor.",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312282",
+    "checks": [
+      {
+        "label": "NCT04394351 · Part A biopsy endpoint, group definitions and pooled placebo",
+        "url": "https://clinicaltrials.gov/study/NCT04394351?tab=results",
+        "results": [
+          "eoe-kids-high",
+          "eoe-kids-low"
+        ]
+      },
+      {
+        "label": "NCT04394351 · Actual start date and age range at enrollment",
+        "url": "https://clinicaltrials.gov/study/NCT04394351",
+        "results": [
+          "eoe-kids-high",
+          "eoe-kids-low"
+        ]
+      }
+    ]
   }
 ]

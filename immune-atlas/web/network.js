@@ -432,7 +432,7 @@ const immuneMap = (() => {
     } else {
       const rows=net.links.map(e=>{
         const key=edgeKey(e), review=data.experimental_review, row=review.links[key]||review.introduced[key];
-        const cell=data.cell_evidence.links[key], prior=cell?.prior;
+        const cell=data.cell_evidence.links[key], prior=cell?.prior, gap=cell?.gap, first=cell?.comparisons[0];
         return [e.source,netName(e.source),e.kind,e.verb,e.target,netName(e.target),e.explanation,
           e.reading.filter(k=>!k.startsWith("@")).map(k=>refs.get(k).url).join(" "),
           e.reading.filter(k=>k.startsWith("@")).map(k=>k.slice(1)).join(" "),
@@ -443,10 +443,14 @@ const immuneMap = (() => {
           prior?data.cell_evidence.edition:"",prior?(prior.role||"No control"):"",
           cell?.reports.join(" ")||"",cell?.studies.join(" ")||"",
           cell?.controlled.join(" ")||"",cell?.controlled_studies.join(" ")||"",cell?.example||"",
-          cell?.compare?[cell.compare.first,cell.compare.second].join(" "):"",cell?.compare?.note||""];
+          first?[first.first,first.second].join(" "):"",first?.note||"",first?.assessment||"",
+          first?JSON.stringify(cell.comparisons):"",gap?data.cell_evidence.review.edition:"",
+          gap?.example||"",gap?.reports.join(" ")||"",gap?.focus||"",gap?.fit||"",gap?.note||"",
+          cell?.related.length?JSON.stringify(cell.related):""];
       });
       body="\uFEFF"+["source_id,source,kind,relationship,target_id,target,explanation,reading_urls,related_questions,input_varied,response_measured,related_readout,controlled_role,path_steps,baseline_edition,baseline_evidence,current_evidence,measured_access,example_experiment,current_access,open_question,introduced_in,"+
-        "cell_baseline,cell_previous_role,cell_reports,cell_studies,cell_controlled_reports,cell_controlled_studies,cell_example,cell_compare,cell_note",
+        "cell_baseline,cell_previous_role,cell_reports,cell_studies,cell_controlled_reports,cell_controlled_studies,cell_example,cell_compare,cell_note,cell_assessment,cell_reviews,"+
+        "cell_review_edition,cell_review_previous_result,cell_review_reports,cell_review_focus,cell_review_fit,cell_review_note,cell_related_reviews",
         ...rows.map(r=>r.map(csvValue).join(","))].join("\r\n");
       type="text/csv";name="relationships.csv";
     }

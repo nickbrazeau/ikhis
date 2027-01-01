@@ -126,8 +126,10 @@ function checkPages() {
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
     jump("coverage");
-    check($('a[href="#network/cells?view=links&filter=No+control"]')?.textContent.includes("25 still lack one")&&
-      $('a[href="#network/cells?view=links&filter=New+controls"]')?.textContent.includes("35 gained controls"),
+    check($('a[href="#network/cells?view=links&filter=No+control"]')?.textContent.includes("6 still lack one")&&
+      $('a[href="#network/cells?view=links&filter=v0.10+gaps"]')?.textContent.includes("25 gaps")&&
+      $('a[href="#network/cells?view=links&filter=New+since+v0.10"]')?.textContent.includes("19 gained a control")&&
+      $('a[href="#network/cells?view=links&filter=Independent+agreement"]'),
       "missing link control counts");
     const guide=all(".function-coverage a").map(a=>a.hash.slice("#network/".length));
     const functions=terms.filter(t=>t.type==="function");
@@ -284,14 +286,14 @@ function checkPages() {
       check(options.length===ids.length && prefixes.size===ids.length,"ambiguous short choices "+key);
       check(options.every(o=>o.textContent.includes(O.get(o.value).outcome)),"missing outcome "+key);
     }
-    for(const [key,r] of Object.entries(data.cell_evidence.links)){
-      if(!r.compare)continue;
-      const c=r.compare;
+    for(const [key,r] of Object.entries(data.cell_evidence.links))for(const c of [...r.comparisons,...r.related]){
       jump("compare/"+[c.first,c.second].join(",")+"?link="+key);
-      check($(".cell-reading")?.textContent.includes(c.note),"missing cell comparison note "+key);
+      const reading=()=>[c.note,c.assessment,c.sampling].every(s=>$(".cell-reading")?.textContent.includes(s));
+      check(reading(),"missing cell comparison note "+key);
       jump($("[data-swap]").hash.slice(1));
-      check($(".cell-reading")?.textContent.includes(c.note),"swap lost cell comparison note "+key);
-      const other=all("[data-side='0'] option").find(o=>o.value!==c.first&&o.value!==c.second);
+      check(reading(),"swap lost cell comparison note "+key);
+      const other=all("[data-side='0'] option").find(o=>o.value!==c.first&&
+        ![...r.comparisons,...r.related].some(v=>[c.first,o.value].every(i=>[v.first,v.second].includes(i))));
       if(other){
         jump("compare/"+[c.first,other.value].join(",")+"?link="+key);
         check(!$(".cell-reading"),"note leaked to different pair "+key);

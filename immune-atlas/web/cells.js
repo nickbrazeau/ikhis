@@ -20,11 +20,18 @@ const cellView=(()=>{
   const lists={cells,functions,links:pairs};
   const filters=["Controlled","Over time","Group comparison","RNA screen only","No measured cell link"];
   const newControl=r=>r.prior&&!r.prior.role&&r.role;
+  const previous="v"+audit.review.edition.replace(/\.0$/,"");
+  const gapFilter=previous+" gaps", gainedFilter="New since "+previous;
+  const verdicts=Object.keys(audit.assessments);
   const linkFilters={
     "No control":r=>!r.role,
+    [gapFilter]:r=>r.gap,
+    [gainedFilter]:r=>r.gap&&r.role,
     "New controls":newControl,
     "One report":r=>r.reports.length===1,
     "Multiple controlled reports":r=>r.controlled.length>1,
+    ...Object.fromEntries(verdicts.map(label=>[label,r=>r.comparisons.some(c=>c.assessment===label)])),
+    "Related outcome":r=>r.related.length,
     "Shared study ID":r=>r.shared,
     "Controlled":r=>r.role,
     "Input varied":r=>r.role==="Input varied",
@@ -57,18 +64,48 @@ const cellView=(()=>{
     const r=evidence[pair], keys=[r.cell,r.function];
     const details=measured(pair).flatMap(({x,b})=>[x.title,x.change,x.reference,
       ...b.observations.map(id=>O.get(id).outcome)]);
-    return [pair,normalize([pair,termIndex(keys),...keys.map(label),...r.reports,...r.studies,
+    const review=r.gap?[r.gap.note,r.gap.focus,O.get(r.gap.focus).source,O.get(r.gap.focus).outcome]:[];
+    return [pair,normalize([pair,termIndex(keys),...keys.map(label),...r.reports,...r.studies,...review,
+      ...[...r.comparisons,...r.related].flatMap(c=>[c.assessment,c.first,c.second,c.note,c.sampling,
+        ...[c.first,c.second].flatMap(id=>[O.get(id).source,O.get(id).contrast,sourceLabel(S.get(O.get(id).source))])]),
       ...r.reports.map(id=>sourceLabel(S.get(id))),...details].join(" "))];
   }));
   const labelCount=(n,word)=>n+" "+word+(n===1?"":"s");
   const status=r=>!r.role?"No control":newControl(r)?"New control":"Controlled";
   const depth=r=>labelCount(r.reports.length,"report")+" · "+labelCount(r.studies.length,"study ID");
-  const lead=(r,state={view:"links"})=>url({...state,pick:r.cell,via:r.function,result:r.example});
+  const preferred=(r,filter)=>filter==="Related outcome"&&r.related.length?r.related[0]:
+    r.comparisons.find(c=>c.assessment===filter)||r.comparisons[0];
+  const lead=(r,state={view:"links"})=>{
+    const result=verdicts.includes(state.filter)?preferred(r,state.filter)?.first:
+      [gapFilter,gainedFilter].includes(state.filter)&&r.role&&r.gap?r.gap.focus:r.example;
+    return url({...state,pick:r.cell,via:r.function,result});
+  };
+  function reportComparison(pair,c){
+    const ids=[c.first,c.second];
+    const names=ids.map(id=>sourceLabel(S.get(O.get(id).source))).join(" / ");
+    return `<a class="map-line cell-compare" data-assessment="${esc(c.assessment)}" href="${esc(hostEvidence.linkedPair(pair,ids).url(ids))}">
+      <span>${esc(c.assessment)}<small>${esc(names)}</small><small>${esc(c.note)}</small>
+        <small class="cell-open">Compare the results and samples</small></span>${icon("right")}</a>`;
+  }
+  function review(pair,filter){
+    const r=evidence[pair], gap=r.gap, first=preferred(r,filter);
+    const more=r.comparisons.filter(c=>c!==first);
+    const record=(id,text)=>`<a href="#network/o/${id}">${esc(text)} · ${esc(sourceLabel(S.get(O.get(id).source)))}</a>`;
+    return `${gap?`<div class="cell-gap" data-open="${!r.role}">
+      <b>${previous} gap · ${r.role?"Control added":"Still open"}</b>
+      <span>${esc(gap.note)}</span>${record(gap.example,"Earlier result")}
+      ${record(gap.focus,r.role?"Controlled result":gap.fit==="Related readout"?gap.fit:"Uncontrolled result")}
+      </div>`:""}
+      ${first?reportComparison(pair,first):""}
+      ${more.length?`<details class="cell-more"><summary>${labelCount(more.length,"more report pair")}</summary>
+        ${join(more,c=>reportComparison(pair,c))}</details>`:""}
+      ${join(r.related.filter(c=>c!==first),c=>reportComparison(pair,c))}`;
+  }
   function onMap(pair){
     const r=evidence[pair];
     if(!r)return "";
     return `<a class="map-line cell-summary" href="${esc(lead(r))}"><span>${status(r)} · ${depth(r)}
-      <small>Inspect this cell–function link</small></span>${icon("right")}</a>`;
+      <small>Inspect this cell–function link</small></span>${icon("right")}</a>${review(pair)}`;
   }
   function coverage(){
     const show=(filter,text)=>`<a href="${esc(url({view:"links",filter}))}">${text}</a>`;
@@ -76,22 +113,23 @@ const cellView=(()=>{
       <p>Of ${show("",pairs.length+" measured links")}, ${show("Controlled",totals.Controlled+" have controls")}.
       Investigators varied the named input on ${show("Input varied",totals["Input varied"])} and measured a response
       on ${show("Response measured",totals["Response measured"]+" more")}.
-      ${show("New controls",totals["New controls"]+" gained controls")} since v${esc(audit.edition)}.
+      Of the ${show(gapFilter,totals[gapFilter]+" gaps in "+previous)},
+      ${show(gainedFilter,totals[gainedFilter]+" gained a control")} and
       ${show("No control",totals["No control"]+" still lack one")} in this atlas.</p>
       <p>${show("One report",totals["One report"]+" links have a single report")}.
       ${show("Multiple controlled reports",totals["Multiple controlled reports"]+" have multiple controlled reports")}.
-      ${show("Shared study ID","Some reports share a study ID")}. Different IDs can also include the same donors.</p>`;
+      Inspect ${show("Independent agreement","independent agreement")}, ${show("Separate collections","separate collections")}
+      and ${show("Shared study","shared studies")}. Different IDs can include the same donors.</p>`;
   }
-  function summary(pair){
+  function summary(pair,filter,showReview=true){
     const r=evidence[pair];
     if(!r)return "";
-    const c=r.compare, ids=c&&[c.first,c.second];
     const items=measured(pair);
     const ctrl=r.role?`${labelCount(r.controlled.length,"controlled report")} · ${labelCount(r.controlled_studies.length,"study ID")}`:
       "This link has no controlled comparison in the atlas.";
     return `<div class="cell-depth"><b>${depth(r)} overall</b>
       <span>${ctrl}</span>
-      ${newControl(r)?`<span>Control added since v${esc(audit.edition)}</span>`:""}
+      ${newControl(r)&&!r.gap?`<span>Control added since v${esc(audit.edition)}</span>`:""}
       ${r.shared?"<span>Some reports share a study ID.</span>":""}
       ${r.reports.length>1?"<span>Different IDs can still include the same people.</span>":""}
       <details class="cell-sources"><summary>Study IDs and reports</summary>
@@ -104,8 +142,7 @@ const cellView=(()=>{
           })}</div>`;
         })}
       </details>
-      ${c?`<a class="map-line cell-compare" href="${esc(hostEvidence.linkedPair(pair,ids).url(ids))}">
-        <span>Compare two reports<small>${esc(c.note)}</small></span>${icon("right")}</a>`:""}</div>`;
+      ${showReview?review(pair,filter):""}</div>`;
   }
   function example(k,via,result){
     const row=guide.get(k), incoming=row.pairs.find(pair=>counterpart(k,pair)===via);
@@ -128,14 +165,15 @@ const cellView=(()=>{
     const others=b.observations.filter(id=>id!==o.id);
     const alternate=measured(pair).filter(item=>item.x!==x);
     const related=r.pairs.map(p=>counterpart(k,p));
-    return `<p class="map-intro">${esc(t.definition)}</p>
+    const reviewing=state.view==="links";
+    return `${reviewing?review(pair,state.filter):""}<p class="map-intro">${esc(t.definition)}</p>
       ${t.apart?`<p class="map-note">${esc(t.apart)}</p>`:""}
       ${r.screen_only||guide.get(partner)?.screen_only?'<p class="cell-caution">RNA screen only. The cells were studied in a mixture. A change in RNA cannot establish a direct signal or a protein response.</p>':""}
       ${!r.pairs.length?'<p class="cell-caution">No measured cell link. The comparison below concerns a different level of the map.</p>':""}
       <h3>Example · ${esc(x.group)}</h3>
       <a class="map-line cell-on-map" href="#network/${pair}"><span>${esc(label(e.source))} ${hostEvidence.arrow[e.kind]} ${esc(label(e.target))}
         <small>${esc(e.verb)} · ${esc(b.fit)} · View link on map</small></span>${icon("join")}</a>
-      ${summary(pair)}
+      ${summary(pair,state.filter,!reviewing)}
       <p>${esc(b.scope)}</p>
       <div class="cell-result">
         <p>${esc(o.contrast)}</p>
@@ -193,12 +231,13 @@ const cellView=(()=>{
     const blocks=grouped(hits,k=>[section(k)]);
     const option=(value,name,selected)=>`<option value="${esc(value)}"${value===selected?" selected":""}>${esc(name)}</option>`;
     function linkRow(pair){
-      const r=evidence[pair], href=esc(lead(r,state));
+      const r=evidence[pair], href=esc(lead(r,state)), c=preferred(r,state.filter);
       return `<a class="cell-row cell-pair" data-key="${pair}" href="${href}"${chosen===pair?' aria-current="true"':""}>
         <span class="cell-name"><b>${esc(nameOf(r.cell))}</b><small>${depth(r)}</small></span>
         <span>${esc(nameOf(r.function))}</span>
         <span class="cell-support"><span><b data-status="${status(r)}">${status(r)}</b>
-          <small>${r.role?esc(r.role)+" · "+labelCount(r.controlled.length,"report"):esc(measured(pair)[0].x.design)}</small></span>
+          <small>${r.role?esc(r.role)+" · "+labelCount(r.controlled.length,"report"):esc(measured(pair)[0].x.design)}</small>
+          ${c?`<small class="cell-verdict">${esc(c.assessment)}</small>`:""}</span>
           ${icon("right")}</span></a>`;
     }
     function row(k){
@@ -215,6 +254,11 @@ const cellView=(()=>{
          <small>${esc(x.group)} · ${esc(sourceLabel(S.get(sample.source)))}</small></span>${icon("right")}</a>
       </div>`;
     }
+    const shortcut=(filter,label)=>`<a class="cell-shortcut" href="${esc(url({...state,filter}))}">${label} (${counts[filter]})</a>`;
+    const help=verdicts.includes(state.filter)?audit.assessments[state.filter]+" A link can have several report pairs.":
+      state.filter==="Related outcome"?"These pairs agree on a neighboring outcome. They are excluded from the controlled report count for the link.":
+      [gapFilter,gainedFilter].includes(state.filter)?`These links lacked a control in ${previous}. Open a row to inspect both results and the limits of the comparison.`:
+      "A control can test another input while measuring this response. Reports can share participants. No control means none is mapped here.";
     box.innerHTML=`<div class="cell-heading"><h2>Cells and functions</h2>
       <nav aria-label="Start with">${join(Object.entries(modeNames),([key,name])=>
         `<a href="${url({view:key})}"${key===view?' aria-current="true"':""}>${name} <b>${lists[key].length}</b></a>`)}
@@ -224,10 +268,11 @@ const cellView=(()=>{
         <select name="group" aria-label="Group"><option value="">${byCell?"All cell groups":"All families"}</option>
           ${join([...groups],([key,name])=>option(key,name,state.group))}</select>
         <select name="filter" aria-label="${byLink?"Link evidence":"Featured comparison"}"><option value="">${byLink?"All evidence":"All examples"}</option>
-          ${join(controls,v=>option(v,byLink?v+" ("+counts[v]+")":v,state.filter))}</select>
+          ${join(controls,v=>option(v,byLink?(v==="New controls"?"New since v"+audit.edition:v)+" ("+counts[v]+")":v,state.filter))}</select>
       </form>
       <div class="cell-status"><b aria-live="polite">${hits.length} of ${byLink&&state.filter?scope.length:keys.length}</b>
-        ${byLink?`<span>${scope.length===keys.length?"All links":"In selection"} · ${counts.Controlled} controlled · ${counts["New controls"]} gained controls since v${esc(audit.edition)}</span>`:
+        ${byLink?state.filter?`<span>${esc(state.filter)} · ${hits.filter(k=>evidence[k].role).length} controlled among matches</span>`:
+          `<span>${counts.Controlled} controlled</span>${shortcut(gapFilter,gapFilter)}${shortcut("Multiple controlled reports","Compare reports")}`:
           `<a class="cell-all-links" href="${url({view:"links"})}">Review ${pairs.length} measured links</a>`}
         ${state.filter||state.group||state.q?`<a href="${url({view})}">Clear filters</a>`:""}
       </div>
@@ -238,7 +283,7 @@ const cellView=(()=>{
         ${!hits.length?`<p>No entries match. <a href="${url({view})}">Show all ${view}</a></p>`:""}
       </div>
       <p class="cell-help">${byLink?
-        "Each row follows one measured link. A control can test another input while measuring this response. Reports can share participants. No control means none is mapped here.":
+        esc(help):
         "Filters apply to featured examples. Choose a name for the comparison or follow a link to switch directions. Cells can be sources, responders or targets."}</p>`;
     const panel=box.querySelector(".cell-scroll");
     function reveal(){

@@ -8146,6 +8146,15 @@
           "menc-six-day"
         ],
         "scope": "The readout used MenC-specific IgG secretion in culture. Circulating protective activity was a different outcome."
+      },
+      {
+        "source": "cell.memory-b",
+        "target": "fn.recall-antigen",
+        "fit": "Response measured",
+        "observations": [
+          "menc-six-day"
+        ],
+        "scope": "At the same six-day visit, investigators compared MenC-specific memory after a repeat encounter in primed infants and a first MenC vaccination in controls."
       }
     ],
     "see_also": [
@@ -8202,6 +8211,15 @@
           "menc-crm-tt"
         ],
         "scope": "The readout used MenC-specific IgG secretion in culture. Circulating protective activity was a different outcome."
+      },
+      {
+        "source": "cell.memory-b",
+        "target": "fn.recall-antigen",
+        "fit": "Response measured",
+        "observations": [
+          "menc-crm-tt"
+        ],
+        "scope": "Both primed groups encountered the antigen again. The comparison measures MenC-specific memory one month later and cannot isolate the carrier effect."
       }
     ],
     "see_also": [
@@ -8258,6 +8276,15 @@
           "menc-tt-control"
         ],
         "scope": "The readout used MenC-specific IgG secretion in culture. Circulating protective activity was a different outcome."
+      },
+      {
+        "source": "cell.memory-b",
+        "target": "fn.recall-antigen",
+        "fit": "Response measured",
+        "observations": [
+          "menc-tt-control"
+        ],
+        "scope": "The investigators compared MenC-specific memory one month after vaccination in children with or without earlier MenC priming."
       }
     ],
     "see_also": [
@@ -8314,6 +8341,15 @@
           "menc-crm-control"
         ],
         "scope": "The readout used MenC-specific IgG secretion in culture. Circulating protective activity was a different outcome."
+      },
+      {
+        "source": "cell.memory-b",
+        "target": "fn.recall-antigen",
+        "fit": "Response measured",
+        "observations": [
+          "menc-crm-control"
+        ],
+        "scope": "At one month the MenC-specific memory comparison with an unprimed group was inconclusive. The early response and the one-month response are distinct."
       }
     ],
     "see_also": [
@@ -23553,6 +23589,1660 @@
           "tt-recall-tem"
         ],
         "scope": "The reference was the same type of preparation without antigen. The authors describe background responses in the text without a separate value for each gate."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "progenitor-tcr",
+    "family": "F01",
+    "title": "Did descendants of the same blood progenitors assemble a T-cell receptor beta gene?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Descendants of patient CD34-positive cells after RAG1 correction",
+    "reference": "descendants of uncorrected cells from the same patients",
+    "results": [
+      {
+        "observation": "progenitor-trb",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.hspc",
+        "target": "fn.variable-assembly",
+        "fit": "Response measured",
+        "observations": [
+          "progenitor-trb"
+        ],
+        "scope": "The same three sources provided progenitors for both conditions. T-cell receptor joins were assessed in the descendants, separately from the B-cell example."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lilacs-tem",
+    "family": "F01",
+    "title": "Which receptor clones were prominent in the effector memory compartment?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Higher study dose of interleukin-2 in Part B",
+    "reference": "saline placebo in Part B",
+    "results": [
+      {
+        "observation": "lilacs-tem-clones",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tem",
+        "target": "fn.maintain-repertoire",
+        "fit": "Response measured",
+        "observations": [
+          "lilacs-tem-clones"
+        ],
+        "scope": "T-cell receptor sequences identified expanded clones within the effector memory region. The trial did not report a diversity index specific to that region."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "plasmablast-yield",
+    "family": "F06",
+    "title": "Did cultures produce different numbers of plasmablasts after early IL-2 exposure?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "B-cell cultures with early interleukin-2 exposure",
+    "reference": "cultures without that exposure, both with the same non-targeting control",
+    "results": [
+      {
+        "observation": "plasmablast-yield",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.expand",
+        "target": "cell.plasmablast",
+        "fit": "Response measured",
+        "observations": [
+          "plasmablast-yield"
+        ],
+        "scope": "The comparison uses the number of division-marked plasmablasts produced by day 7. The original culture contains naive B cells. This does not establish self-renewal of the final population."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "melanocyte-apoptosis",
+    "family": "F08",
+    "title": "Did melanocyte apoptosis differ when CD8 cells were present?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Melanocytes with an equal number of CD8 cells from the same person",
+    "reference": "melanocytes alone in the corresponding series",
+    "results": [
+      {
+        "observation": "melanocyte-margin",
+        "direction": "Higher"
+      },
+      {
+        "observation": "melanocyte-blood",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.melanocyte",
+        "target": "fn.kill-cell",
+        "fit": "Response measured",
+        "observations": [
+          "melanocyte-margin",
+          "melanocyte-blood"
+        ],
+        "scope": "The experiment measured apoptosis of the target cells with and without autologous CD8 cells. It did not test which antigen was recognized."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "mart-recognition",
+    "family": "F08",
+    "title": "Could the same CD8 cells discriminate between otherwise similar target cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Targets presenting the melanoma-associated peptide",
+    "reference": "the same target line presenting an unrelated peptide",
+    "results": [
+      {
+        "observation": "mart-recognition",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.recognize-cell",
+        "target": "cell.ctl",
+        "fit": "Response measured",
+        "observations": [
+          "mart-recognition"
+        ],
+        "scope": "The targets differed in the peptide presented on the same cell line. Differential lysis provides a functional test of discrimination. Receptor binding was not measured directly."
+      },
+      {
+        "source": "cell.ctl",
+        "target": "fn.kill-cell",
+        "fit": "Response measured",
+        "observations": [
+          "mart-recognition"
+        ],
+        "scope": "The peptide comparison and the nutrient comparison read two contrasts from the same lysis experiment."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "regulatory-addition",
+    "family": "F11",
+    "title": "Did adding the CD25-positive population change proliferation of CD4 responders?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Equal numbers of CD25-positive CD4 cells and CD25-negative CD4 responders",
+    "reference": "responders without the added population in the same antigen assay",
+    "results": [
+      {
+        "observation": "regulatory-add-ppd",
+        "direction": "Lower"
+      },
+      {
+        "observation": "regulatory-add-p24",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.treg",
+        "target": "fn.expand",
+        "fit": "Input varied",
+        "observations": [
+          "regulatory-add-ppd",
+          "regulatory-add-p24"
+        ],
+        "scope": "The readout was inhibition of responder proliferation with a broad CD25-positive population. The related depletion experiment used a different reference."
+      },
+      {
+        "source": "cell.treg",
+        "target": "fn.regulatory",
+        "fit": "Input varied",
+        "observations": [
+          "regulatory-add-ppd",
+          "regulatory-add-p24"
+        ],
+        "scope": "A marker-enriched population was added and its suppressive effect measured. The experiment cannot assign suppression to one regulatory phenotype."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "marrow-tunis",
+    "family": "F01",
+    "title": "Did the time to neutrophil recovery change in a second randomized transplant trial?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Filgrastim from day 7 after marrow transplantation",
+    "reference": "placebo from day 7 after the same procedure",
+    "results": [
+      {
+        "observation": "marrow-tunis-anc",
+        "direction": "Earlier"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.neutrophil",
+        "target": "fn.maintain-neutrophil-supply",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-tunis-anc"
+        ],
+        "scope": "The trial measured the first day above the count threshold. Participants were assigned treatment rather than cell numbers."
+      },
+      {
+        "source": "fn.maintain-neutrophil-supply",
+        "target": "site.blood",
+        "fit": "Response measured",
+        "observations": [
+          "marrow-tunis-anc"
+        ],
+        "scope": "Circulating counts mark recovery in blood. They do not measure the rate of production in marrow."
+      },
+      {
+        "source": "mol.csf3",
+        "target": "cell.neutrophil",
+        "fit": "Input varied",
+        "observations": [
+          "marrow-tunis-anc"
+        ],
+        "scope": "Trial participants received filgrastim or placebo. The comparison addresses time to neutrophil recovery in the graft setting."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "monocyte-tracer",
+    "family": "F01",
+    "title": "Did recently labeled classical monocytes reach blood earlier during inflammation?",
+    "system": "People",
+    "design": "Parallel conditions",
+    "change": "A transient inflammatory challenge during follow-up of a human tracer study",
+    "reference": "a separate tracer series without the challenge",
+    "results": [
+      {
+        "observation": "monocyte-tracer-early",
+        "direction": "Earlier"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.classical",
+        "target": "fn.renew-cells",
+        "fit": "Response measured",
+        "observations": [
+          "monocyte-tracer-early"
+        ],
+        "scope": "The two tracer series compare entry of recently generated classical monocytes. The separate counts follow all three subsets, but only the classical subset has this tracer comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cap-monocytes",
+    "family": "F01",
+    "title": "Did low monocyte counts recover during randomized follow-up in CAPTIVATE?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Continued ibrutinib after combination therapy and confirmed undetectable residual disease",
+    "reference": "placebo after the same therapy and confirmation",
+    "results": [
+      {
+        "observation": "cap-intermediate",
+        "direction": "Inconclusive"
+      },
+      {
+        "observation": "cap-nonclassical",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.intermediate",
+        "target": "fn.renew-cells",
+        "fit": "Response measured",
+        "observations": [
+          "cap-intermediate"
+        ],
+        "scope": "Absolute counts track the extent of recovery from low levels during randomized follow-up. Both medians remained below the donor median. The origin of returning cells was not traced."
+      },
+      {
+        "source": "cell.nonclassical",
+        "target": "fn.renew-cells",
+        "fit": "Response measured",
+        "observations": [
+          "cap-nonclassical"
+        ],
+        "scope": "Absolute counts track the extent of recovery from low levels during randomized follow-up. Both medians remained below the donor median. The origin of returning cells was not traced."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd8-repeat-standard",
+    "family": "F08",
+    "title": "Which proteins changed in an exhaustion model under standard oxygen?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Repeated stimulation of human CD8 cells with later metabolic stress under standard oxygen",
+    "reference": "the singly stimulated human CD8 reference",
+    "results": [
+      {
+        "observation": "cd8-standard-gzmb",
+        "direction": "Higher"
+      },
+      {
+        "observation": "cd8-standard-perforin",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "cd8-standard-ifng",
+        "direction": "Lower"
+      },
+      {
+        "observation": "cd8-standard-tnf",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.exhausted",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-standard-gzmb",
+          "cd8-standard-perforin"
+        ],
+        "scope": "The study documents an exhaustion phenotype and measures both proteins within the CD8 cultures under standard oxygen. Granzyme B and perforin have separate estimates. The two oxygen comparisons share their reference."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "mol.ifng",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-standard-ifng"
+        ],
+        "scope": "The human culture comparison measures intracellular signal under standard oxygen. Protein collected from the medium is a separate endpoint."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "mol.tnf",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-standard-tnf"
+        ],
+        "scope": "The human culture comparison measures intracellular signal under standard oxygen. Protein collected from the medium is a separate endpoint."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "fn.protein-response",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-standard-ifng",
+          "cd8-standard-tnf"
+        ],
+        "scope": "Separate intracellular signals after repeated stimulation under standard oxygen share one reference. The histograms and normalized intensities address protein accumulation in this culture model."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd8-repeat-low",
+    "family": "F08",
+    "title": "Which proteins changed in an exhaustion model under low oxygen?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Repeated stimulation of human CD8 cells with later metabolic stress under low oxygen",
+    "reference": "the singly stimulated human CD8 reference",
+    "results": [
+      {
+        "observation": "cd8-low-gzmb",
+        "direction": "Inconclusive"
+      },
+      {
+        "observation": "cd8-low-perforin",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "cd8-low-ifng",
+        "direction": "Lower"
+      },
+      {
+        "observation": "cd8-low-tnf",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.exhausted",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-low-gzmb",
+          "cd8-low-perforin"
+        ],
+        "scope": "The study documents an exhaustion phenotype and measures both proteins within the CD8 cultures under low oxygen. Granzyme B and perforin have separate estimates. The two oxygen comparisons share their reference."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "mol.ifng",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-low-ifng"
+        ],
+        "scope": "The human culture comparison measures intracellular signal under low oxygen. Protein collected from the medium is a separate endpoint."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "mol.tnf",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-low-tnf"
+        ],
+        "scope": "The human culture comparison measures intracellular signal under low oxygen. Protein collected from the medium is a separate endpoint."
+      },
+      {
+        "source": "cell.exhausted",
+        "target": "fn.protein-response",
+        "fit": "Response measured",
+        "observations": [
+          "cd8-low-ifng",
+          "cd8-low-tnf"
+        ],
+        "scope": "Separate intracellular signals after repeated stimulation under low oxygen share one reference. The histograms and normalized intensities address protein accumulation in this culture model."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "colon-synthesis",
+    "family": "F02",
+    "title": "Did IgA in colon plasma cell cultures depend on ongoing protein synthesis?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Inhibition of protein synthesis",
+    "reference": "cultures without the inhibitor",
+    "results": [
+      {
+        "observation": "colon-iga-synthesis",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasma",
+        "target": "fn.local-antibody",
+        "fit": "Response measured",
+        "observations": [
+          "colon-iga-synthesis"
+        ],
+        "scope": "Local cells supplied the antibody. The experiment measured secreted IgA in culture fluid, without measuring delivery to the mucosal surface."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "mol.iga",
+        "fit": "Response measured",
+        "observations": [
+          "colon-iga-synthesis"
+        ],
+        "scope": "IgA in culture fluid was measured in the colon study. The earlier intestinal study reports shares of total secretion."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "colon-cd95",
+    "family": "F02",
+    "title": "Did engaging CD95 alter IgA output from colon plasma cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "An antibody engaging CD95",
+    "reference": "cultures without the antibody",
+    "results": [
+      {
+        "observation": "colon-iga-cd95",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasma",
+        "target": "fn.local-antibody",
+        "fit": "Response measured",
+        "observations": [
+          "colon-iga-cd95"
+        ],
+        "scope": "Local cells supplied the antibody. The experiment measured secreted IgA in culture fluid, without measuring delivery to the mucosal surface."
+      },
+      {
+        "source": "cell.plasma",
+        "target": "mol.iga",
+        "fit": "Response measured",
+        "observations": [
+          "colon-iga-cd95"
+        ],
+        "scope": "IgA in culture fluid was measured in the colon study. The earlier intestinal study reports shares of total secretion."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "intestine-integrity",
+    "family": "F02",
+    "title": "Were IgA-secreting cells still detectable in intestinal tissue after 20 days?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "Small-intestine biopsies originally kept intact",
+    "reference": "the tissue prepared as a cell suspension at the start",
+    "results": [
+      {
+        "observation": "intestine-integrity-output",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasma",
+        "target": "fn.local-antibody",
+        "fit": "Response measured",
+        "observations": [
+          "intestine-integrity-output"
+        ],
+        "scope": "The endpoint was detection of cells still secreting IgA. It does not quantify antibody production per cell or measure delivery to the intestinal lumen."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "lung-paired",
+    "family": "F13",
+    "title": "Did CD8 cells respond with several cytokines to tumor tissue and distant lung?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Tumor material from the same person added to expanded tumor lymphocytes",
+    "reference": "nonmalignant distal lung material from that person added to the same lymphocyte preparation",
+    "results": [
+      {
+        "observation": "lung-paired-double",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tumor-cd8",
+        "target": "fn.polyfunction",
+        "fit": "Response measured",
+        "observations": [
+          "lung-paired-double"
+        ],
+        "scope": "The same expanded preparation received either tumor or nonmalignant tissue from its donor. CD8 segments identify cells positive for two or three cytokines. The response varies among products."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "metastasis-paired",
+    "family": "F13",
+    "title": "Did expanded CD8 lymphocytes from metastatic lesions produce multiple cytokines together?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Autologous tumor material added to expanded lymphocytes",
+    "reference": "medium alone with the same preparation",
+    "results": [
+      {
+        "observation": "metastasis-paired-double",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tumor-cd8",
+        "target": "fn.polyfunction",
+        "fit": "Response measured",
+        "observations": [
+          "metastasis-paired-double"
+        ],
+        "scope": "Same-cell cytokine combinations were scored after tumor exposure and in matched medium controls. The overall product count includes CD4 responses as well."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-pair-class",
+    "family": "F06",
+    "title": "How did binding compare with the matched precursor at week 3 (VRC01 class)?",
+    "system": "Human samples",
+    "design": "Paired samples",
+    "change": "Antibodies representing human germinal center B cells",
+    "reference": "the corresponding inferred unmutated antibody forms measured against the same vaccine antigen",
+    "results": [
+      {
+        "observation": "node-kd-class",
+        "direction": "Mixed"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.gc-b",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-class"
+        ],
+        "scope": "Both antibody forms were tested for binding to one antigen. Only matched node-derived pairs contribute, including pairs at the assay limit."
+      },
+      {
+        "source": "cell.gc-b",
+        "target": "fn.affinity-maturation",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-class"
+        ],
+        "scope": "Each measured node antibody has its own measured precursor model. This tests the change in affinity associated with that sequence history. The ancestral form is inferred and the cell’s selection history remains unknown."
+      },
+      {
+        "source": "fn.affinity-maturation",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-class"
+        ],
+        "scope": "The paired binding measurements compare two antibody forms. Their direction can differ from a comparison of unmatched class medians."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-pair-other",
+    "family": "F06",
+    "title": "How did binding compare with the matched precursor at week 3 (other site-specific receptors)?",
+    "system": "Human samples",
+    "design": "Paired samples",
+    "change": "Antibodies representing human germinal center B cells",
+    "reference": "the corresponding inferred unmutated antibody forms measured against the same vaccine antigen",
+    "results": [
+      {
+        "observation": "node-kd-other",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.gc-b",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-other"
+        ],
+        "scope": "Both antibody forms were tested for binding to one antigen. Only matched node-derived pairs contribute, including pairs at the assay limit."
+      },
+      {
+        "source": "cell.gc-b",
+        "target": "fn.affinity-maturation",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-other"
+        ],
+        "scope": "Each measured node antibody has its own measured precursor model. This tests the change in affinity associated with that sequence history. The ancestral form is inferred and the cell’s selection history remains unknown."
+      },
+      {
+        "source": "fn.affinity-maturation",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-other"
+        ],
+        "scope": "The paired binding measurements compare two antibody forms. Their direction can differ from a comparison of unmatched class medians."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "node-pair-late",
+    "family": "F06",
+    "title": "How did binding compare with the matched precursor at week 11 (other site-specific receptors)?",
+    "system": "Human samples",
+    "design": "Paired samples",
+    "change": "Antibodies representing human germinal center B cells",
+    "reference": "the corresponding inferred unmutated antibody forms measured against the same vaccine antigen",
+    "results": [
+      {
+        "observation": "node-kd-late",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.gc-b",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-late"
+        ],
+        "scope": "Both antibody forms were tested for binding to one antigen. Only matched node-derived pairs contribute, including pairs at the assay limit."
+      },
+      {
+        "source": "cell.gc-b",
+        "target": "fn.affinity-maturation",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-late"
+        ],
+        "scope": "Each measured node antibody has its own measured precursor model. This tests the change in affinity associated with that sequence history. The ancestral form is inferred and the cell’s selection history remains unknown."
+      },
+      {
+        "source": "fn.affinity-maturation",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "node-kd-late"
+        ],
+        "scope": "The paired binding measurements compare two antibody forms. Their direction can differ from a comparison of unmatched class medians."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "late-gc-pairs",
+    "family": "F06",
+    "title": "Did a higher mutation frequency go with stronger binding in related cells?",
+    "system": "Human samples",
+    "design": "Repeated sampling",
+    "change": "Antibodies representing week 26 lymph node germinal center cells",
+    "reference": "related week 1 blood plasmablast antibodies from the same vaccine recipients",
+    "results": [
+      {
+        "observation": "late-gc-heavy",
+        "direction": "Higher"
+      },
+      {
+        "observation": "late-gc-light",
+        "direction": "Higher"
+      },
+      {
+        "observation": "late-gc-affinity",
+        "direction": "Inconclusive"
+      },
+      {
+        "observation": "late-gc-binding",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.gc-b",
+        "target": "fn.affinity-maturation",
+        "fit": "Response measured",
+        "observations": [
+          "late-gc-affinity"
+        ],
+        "scope": "Affinity was measured in antibody fragments representing observed relatives. Despite greater mutation frequencies, a group increase in binding strength remained uncertain."
+      },
+      {
+        "source": "cell.gc-b",
+        "target": "fn.bind",
+        "fit": "Response measured",
+        "observations": [
+          "late-gc-affinity",
+          "late-gc-binding"
+        ],
+        "scope": "The study assessed both fragment affinity and intact-antibody binding, in paired lineages from three people."
+      },
+      {
+        "source": "fn.hypermutation",
+        "target": "fn.affinity-maturation",
+        "fit": "Related readout",
+        "observations": [
+          "late-gc-heavy",
+          "late-gc-light",
+          "late-gc-affinity"
+        ],
+        "scope": "Sequence variation and binding were assessed in the same lineages. This comparison does not assign a binding change to a particular mutation."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "pneumo-recall",
+    "family": "F10",
+    "title": "After the same second dose, did the switched memory response differ by first vaccine?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Plain polysaccharide vaccine followed by conjugate vaccine",
+    "reference": "conjugate vaccine at both visits",
+    "results": [
+      {
+        "observation": "pneumo-recall-switched",
+        "direction": "Inconclusive"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.switched-b",
+        "target": "fn.recall-b",
+        "fit": "Response measured",
+        "observations": [
+          "pneumo-recall-switched"
+        ],
+        "scope": "The common booster followed different first vaccines. The readout is the switched, antigen-binding memory population after recall. Secreted antibody from these cells was not traced."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "recall-receptors",
+    "family": "F10",
+    "title": "Did receptor engagement affect the number of reactivated memory cells releasing IgG?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Additional cross-linking of surface IgG during polyclonal reactivation",
+    "reference": "the same reactivation without cross-linking",
+    "results": [
+      {
+        "observation": "recall-receptors-high",
+        "direction": "Lower"
+      },
+      {
+        "observation": "recall-receptors-low",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.switched-b",
+        "target": "fn.recall-b",
+        "fit": "Response measured",
+        "observations": [
+          "recall-receptors-high",
+          "recall-receptors-low"
+        ],
+        "scope": "The starting cells were IgM-depleted memory cells. The assay measures a new IgG response after reactivation. It does not attribute the output to a particular vaccine."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "recall-il21",
+    "family": "F10",
+    "title": "Did adding IL-21 change IgG secretion by reactivated switched memory B cells?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-21 added during CD40 ligand and IL-4 stimulation",
+    "reference": "the same stimulation without IL-21",
+    "results": [
+      {
+        "observation": "recall-il21-output",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.switched-b",
+        "target": "fn.recall-b",
+        "fit": "Response measured",
+        "observations": [
+          "recall-il21-output"
+        ],
+        "scope": "This experiment tests reactivation of an existing switched memory population. It measures IgG release without assigning a prior antigen."
+      },
+      {
+        "source": "mol.il21",
+        "target": "fn.secrete",
+        "fit": "Input varied",
+        "observations": [
+          "recall-il21-output"
+        ],
+        "scope": "The study varied IL-21 in a common background and measured the distribution of IgG output from individual responding cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tc171-intracellular",
+    "family": "F08",
+    "title": "Did the fraction of Tc17.1 cells containing each granule protein change?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Blood cells exposed to ofatumumab",
+    "reference": "vehicle-treated blood cells in the matched stimulation assay",
+    "results": [
+      {
+        "observation": "tc171-gzm",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "tc171-prf",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc171",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "tc171-gzm",
+          "tc171-prf"
+        ],
+        "scope": "The Tc17.1 memory gate shares CXCR3 and CCR6 with the Tc17+1 definition. This study scored the two proteins separately, without the earlier CCR4 restriction. Joint positivity and release were not tested."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "nk-spain-k562",
+    "family": "F10",
+    "title": "How did NK cells respond later to K562 cells?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Earlier IL-12, IL-15 and IL-18 exposure",
+    "reference": "IL-15 alone in a parallel sample from the same preparation",
+    "results": [
+      {
+        "observation": "nk-spain-k562-ifng",
+        "direction": "Higher"
+      },
+      {
+        "observation": "nk-spain-k562-tnf",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.memory-nk",
+        "target": "fn.innate-recall",
+        "fit": "Response measured",
+        "observations": [
+          "nk-spain-k562-ifng",
+          "nk-spain-k562-tnf"
+        ],
+        "scope": "The same comparison was read against two targets. The IFN-γ difference appeared on K562 alone. Neither target showed a clear TNF-α difference."
+      },
+      {
+        "source": "cell.memory-nk",
+        "target": "mol.ifng",
+        "fit": "Response measured",
+        "observations": [
+          "nk-spain-k562-ifng"
+        ],
+        "scope": "Intracellular IFN-γ was measured after the later encounter with K562. The other target in this report uses the same collection."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "nk-spain-mamel56",
+    "family": "F10",
+    "title": "How did NK cells respond later to MaMel56 cells?",
+    "system": "Cell assays",
+    "design": "Paired samples",
+    "change": "Earlier IL-12, IL-15 and IL-18 exposure",
+    "reference": "IL-15 alone in a parallel sample from the same preparation",
+    "results": [
+      {
+        "observation": "nk-spain-mamel56-ifng",
+        "direction": "No clear difference"
+      },
+      {
+        "observation": "nk-spain-mamel56-tnf",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.memory-nk",
+        "target": "fn.innate-recall",
+        "fit": "Response measured",
+        "observations": [
+          "nk-spain-mamel56-ifng",
+          "nk-spain-mamel56-tnf"
+        ],
+        "scope": "The same comparison was read against two targets. The IFN-γ difference appeared on K562 alone. Neither target showed a clear TNF-α difference."
+      },
+      {
+        "source": "cell.memory-nk",
+        "target": "mol.ifng",
+        "fit": "Response measured",
+        "observations": [
+          "nk-spain-mamel56-ifng"
+        ],
+        "scope": "Intracellular IFN-γ was measured after the later encounter with MaMel56. The other target in this report uses the same collection."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cd8-induction",
+    "family": "F08",
+    "title": "How much granzyme B remained in CD8 cells with a type 2 bias?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "CD8 cells differentiated under type 2 conditions",
+    "reference": "CD8 cells differentiated under neutral conditions and assessed after the same restimulation",
+    "results": [
+      {
+        "observation": "type2-gzmb",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc2",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "type2-gzmb"
+        ],
+        "scope": "Granzyme B protein was measured in an induced type 2 CD8 population. Partial differentiation limits attribution to individual Tc2 cells. The earlier resting memory study used receptors and counted cells positive for two proteins."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "igm-families",
+    "family": "F06",
+    "title": "Did the mutation burden change in the same IgM memory families?",
+    "system": "Human samples",
+    "design": "Repeated sampling",
+    "change": "Day 56 after pneumococcal polysaccharide vaccination",
+    "reference": "the same clonal families before vaccination",
+    "results": [
+      {
+        "observation": "igm-double-families",
+        "direction": "Mixed"
+      },
+      {
+        "observation": "igm-only-families",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.unswitched-b",
+        "target": "fn.hypermutation",
+        "fit": "Response measured",
+        "observations": [
+          "igm-double-families"
+        ],
+        "scope": "The authors tracked mutation counts in IgM and IgD double-positive families at two visits. No parallel vaccination control was included, so attribution to vaccination remains open."
+      },
+      {
+        "source": "cell.igm-only",
+        "target": "fn.hypermutation",
+        "fit": "Response measured",
+        "observations": [
+          "igm-only-families"
+        ],
+        "scope": "The authors tracked mutation counts in IgM-only families at two visits. No parallel vaccination control was included, so attribution to vaccination remains open."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cord-dual",
+    "family": "F08",
+    "title": "Did the fraction of CD8 cells containing both a cytokine and granzyme B differ?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Initial activation with added IL-21",
+    "reference": "the same activation without added IL-21",
+    "results": [
+      {
+        "observation": "cord-dual-ifng",
+        "direction": "Higher"
+      },
+      {
+        "observation": "cord-dual-il22",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc1",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "cord-dual-ifng"
+        ],
+        "scope": "The IFN-γ and granzyme B signals are in the same cells. This defines the induced type 1 response by its cytokine. The denominator is all displayed CD8 cells, so the contrast cannot isolate a change within a fixed Tc1 gate."
+      },
+      {
+        "source": "fn.store-granules",
+        "target": "mol.gzmb",
+        "fit": "Response measured",
+        "observations": [
+          "cord-dual-ifng",
+          "cord-dual-il22"
+        ],
+        "scope": "Granzyme B was measured inside the same cells as each cytokine. The two plots use the same underlying comparison."
+      },
+      {
+        "source": "cell.tc22",
+        "target": "fn.store-granules",
+        "fit": "Related readout",
+        "observations": [
+          "cord-dual-il22"
+        ],
+        "scope": "The IL-22 and granzyme B signals occur together in some cord cells. Their differentiation from initially naive cells leaves the receptor-defined memory population untested."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "adult-memory-il22",
+    "family": "F13",
+    "title": "Did adult memory CD8 cultures release more IL-22 with added IL-21?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Activation with added IL-21",
+    "reference": "activation without added IL-21",
+    "results": [
+      {
+        "observation": "adult-memory-il22",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc22",
+        "target": "fn.release-mediators",
+        "fit": "Related readout",
+        "observations": [
+          "adult-memory-il22"
+        ],
+        "scope": "These adult cultures included memory CD8 cells. Without selection by the Tc22 receptor panel, the source of the released IL-22 remains uncertain."
+      },
+      {
+        "source": "cell.tc22",
+        "target": "mol.il22",
+        "fit": "Related readout",
+        "observations": [
+          "adult-memory-il22"
+        ],
+        "scope": "Total memory-cell output is relevant to interpreting the sorted cultures. It does not quantify output from Tc22 cells alone."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "induced-tc17",
+    "family": "F08",
+    "title": "Did induced IL-17A-positive CD8 populations contain granzyme B?",
+    "system": "Cell assays",
+    "design": "Cell subsets",
+    "change": "IL-17A-positive CD8 cells without Vα7.2",
+    "reference": "IL-17A-positive CD8 cells with Vα7.2 from the same cultures",
+    "results": [
+      {
+        "observation": "induced-tc17-gzmb",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc17",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "induced-tc17-gzmb"
+        ],
+        "scope": "Protein staining identifies granzyme B within two induced IL-17A-positive populations. Both had the same earlier exposure. The two gates are a subset comparison."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "cord-france",
+    "family": "F01",
+    "title": "Did two units improve neutrophil recovery in the French cord transplant trial?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Assignment to two cord blood units",
+    "reference": "assignment to one cord blood unit",
+    "results": [
+      {
+        "observation": "cord-france-anc",
+        "direction": "No clear difference"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.hspc",
+        "target": "fn.maintain-neutrophil-supply",
+        "fit": "Input varied",
+        "observations": [
+          "cord-france-anc"
+        ],
+        "scope": "The assigned number of cord grafts varied. The neutrophil outcome concerns the transplanted subset. The study did not assign an isolated progenitor-cell dose."
+      },
+      {
+        "source": "cell.neutrophil",
+        "target": "fn.maintain-neutrophil-supply",
+        "fit": "Response measured",
+        "observations": [
+          "cord-france-anc"
+        ],
+        "scope": "Investigators tracked blood neutrophil recovery in transplanted recipients. The day 60 percentages describe this trial alone."
+      },
+      {
+        "source": "site.cord",
+        "target": "cell.hspc",
+        "fit": "Related readout",
+        "observations": [
+          "cord-france-anc"
+        ],
+        "scope": "Both groups received cord grafts. Neither is a comparator for a different tissue source."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "th9-stanford-pair",
+    "family": "F13",
+    "title": "Did two added cytokines together change IL-9 output compared with activation alone?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-4 and TGF-β together during activation",
+    "reference": "activation without either added cytokine",
+    "results": [
+      {
+        "observation": "th9-stanford-neutral",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.th9",
+        "target": "fn.release-mediators",
+        "fit": "Response measured",
+        "observations": [
+          "th9-stanford-neutral"
+        ],
+        "scope": "Both cytokines varied together. The study measured released IL-9 during differentiation, with activation alone as the reference."
+      },
+      {
+        "source": "cell.th9",
+        "target": "mol.il9",
+        "fit": "Response measured",
+        "observations": [
+          "th9-stanford-neutral"
+        ],
+        "scope": "Both cytokines varied together. The study measured released IL-9 during differentiation, with activation alone as the reference."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "th9-australia",
+    "family": "F13",
+    "title": "Did the combined cytokines increase released IL-9 in Australian blood samples?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "IL-4 and TGF-β together during activation",
+    "reference": "the same activation without either added cytokine",
+    "results": [
+      {
+        "observation": "th9-australia-neutral",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.th9",
+        "target": "fn.release-mediators",
+        "fit": "Response measured",
+        "observations": [
+          "th9-australia-neutral"
+        ],
+        "scope": "Both cytokines varied together. The study measured released IL-9 during differentiation, with activation alone as the reference."
+      },
+      {
+        "source": "cell.th9",
+        "target": "mol.il9",
+        "fit": "Response measured",
+        "observations": [
+          "th9-australia-neutral"
+        ],
+        "scope": "Both cytokines varied together. The study measured released IL-9 during differentiation, with activation alone as the reference."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "th9-further-il4",
+    "family": "F13",
+    "title": "Did an additional IL-4 signal affect released IL-9 after prior activation?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "TGF-β and IL-4 in previously activated cultures",
+    "reference": "TGF-β alone following the same activation",
+    "results": [
+      {
+        "observation": "th9-further-il4",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.th9",
+        "target": "fn.release-mediators",
+        "fit": "Response measured",
+        "observations": [
+          "th9-further-il4"
+        ],
+        "scope": "This report measured IL-9 in fluid after a separate activation period. The initial cell state differs from simultaneous exposure."
+      },
+      {
+        "source": "cell.th9",
+        "target": "mol.il9",
+        "fit": "Response measured",
+        "observations": [
+          "th9-further-il4"
+        ],
+        "scope": "The investigators assessed release after further differentiation."
+      },
+      {
+        "source": "mol.il4",
+        "target": "mol.il9",
+        "fit": "Input varied",
+        "observations": [
+          "th9-further-il4"
+        ],
+        "scope": "The comparison adds IL-4 to TGF-β in previously activated cells."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "tc1-iowa",
+    "family": "F08",
+    "title": "Did the intracellular and surface markers move together in CD8 cultures?",
+    "system": "Cell assays",
+    "design": "Parallel conditions",
+    "change": "Four conditions with IL-12 during type 1 differentiation",
+    "reference": "two comparison conditions without IL-12",
+    "results": [
+      {
+        "observation": "tc1-iowa-granzyme",
+        "direction": "Higher"
+      },
+      {
+        "observation": "tc1-iowa-surface",
+        "direction": "Lower"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc1",
+        "target": "fn.store-granules",
+        "fit": "Response measured",
+        "observations": [
+          "tc1-iowa-granzyme"
+        ],
+        "scope": "The study measured intracellular granzyme B in pooled type 1 conditions. This percentage includes cells regardless of IFN-γ staining."
+      },
+      {
+        "source": "fn.store-granules",
+        "target": "mol.gzmb",
+        "fit": "Response measured",
+        "observations": [
+          "tc1-iowa-granzyme"
+        ],
+        "scope": "The assay measured all granzyme B-positive cells, including those displaying the surface marker."
+      },
+      {
+        "source": "fn.release-granule",
+        "target": "mol.cd107",
+        "fit": "Response measured",
+        "observations": [
+          "tc1-iowa-surface"
+        ],
+        "scope": "The investigators counted cells displaying the surface marker regardless of granzyme B staining."
+      },
+      {
+        "source": "fn.store-granules",
+        "target": "fn.release-granule",
+        "fit": "Related readout",
+        "observations": [
+          "tc1-iowa-granzyme",
+          "tc1-iowa-surface"
+        ],
+        "scope": "These cultures had more cells with intracellular granzyme B and fewer with surface CD107a. The study measured the two markers without varying stored content directly."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "igm-baseline",
+    "family": "F06",
+    "title": "Did the two CD27-positive IgM memory populations differ in mutation frequency?",
+    "system": "Human samples",
+    "design": "Cell subsets",
+    "change": "IgM-only memory cells",
+    "reference": "IgM and IgD double-positive memory cells in the same nine-person series",
+    "results": [
+      {
+        "observation": "igm-baseline",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.unswitched-b",
+        "target": "fn.hypermutation",
+        "fit": "Response measured",
+        "observations": [
+          "igm-baseline"
+        ],
+        "scope": "Variable-gene mutation frequencies were compared across two sorted IgM populations. Vaccine groups and visits were pooled for this figure."
+      },
+      {
+        "source": "cell.igm-only",
+        "target": "fn.hypermutation",
+        "fit": "Response measured",
+        "observations": [
+          "igm-baseline"
+        ],
+        "scope": "Variable-gene mutation frequencies were compared across two sorted IgM populations. Vaccine groups and visits were pooled for this figure."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccr10-il22",
+    "family": "F13",
+    "title": "Did IL-22 staining differ between CD8 cells with and without CCR10?",
+    "system": "Cell assays",
+    "design": "Cell subsets",
+    "change": "CD8 cells expressing CCR10",
+    "reference": "CD8 cells without CCR10 in the same stimulation series",
+    "results": [
+      {
+        "observation": "ccr10-il22",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.tc22",
+        "target": "fn.release-mediators",
+        "fit": "Related readout",
+        "observations": [
+          "ccr10-il22"
+        ],
+        "scope": "Intracellular staining in a broader receptor gate cannot identify extracellular release by the selected memory population."
+      },
+      {
+        "source": "cell.tc22",
+        "target": "mol.il22",
+        "fit": "Related readout",
+        "observations": [
+          "ccr10-il22"
+        ],
+        "scope": "The cytokine was measured inside cells sorted by a single receptor. The accompanying granule measurements used a smaller sample."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "ccr10-granules",
+    "family": "F08",
+    "title": "Did the CD8 cells with CCR10 also show granule proteins?",
+    "system": "Cell assays",
+    "design": "Cell subsets",
+    "change": "Cells expressing CCR10",
+    "reference": "cells lacking CCR10 in the same plots",
+    "results": [
+      {
+        "observation": "ccr10-gzm",
+        "direction": "Response detected"
+      },
+      {
+        "observation": "ccr10-prf",
+        "direction": "Response detected"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.store-granules",
+        "target": "mol.gzmb",
+        "fit": "Response measured",
+        "observations": [
+          "ccr10-gzm"
+        ],
+        "scope": "The plotted intracellular protein identifies a component of cytotoxic granules. The figure does not measure release."
+      },
+      {
+        "source": "fn.store-granules",
+        "target": "mol.perforin",
+        "fit": "Response measured",
+        "observations": [
+          "ccr10-prf"
+        ],
+        "scope": "The plotted intracellular protein identifies a component of cytotoxic granules. The figure does not measure release."
+      },
+      {
+        "source": "cell.tc22",
+        "target": "fn.store-granules",
+        "fit": "Related readout",
+        "observations": [
+          "ccr10-gzm",
+          "ccr10-prf"
+        ],
+        "scope": "These joint plots involve all CD8 cells. The CCR10-positive fraction includes cells outside the more narrowly defined Tc22 gate."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "actg-central-memory",
+    "family": "F06",
+    "title": "Did the number of central memory CD4 cells change after a single exposure to IL-7?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "One exposure to recombinant human IL-7, active groups pooled",
+    "reference": "placebo in the same trial",
+    "results": [
+      {
+        "observation": "actg-central-number",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "fn.expand",
+        "target": "cell.memory-t",
+        "fit": "Response measured",
+        "observations": [
+          "actg-central-number"
+        ],
+        "scope": "The trial measured the change in the number of circulating central memory CD4 cells at two weeks. The Ki-67 response in another trial is a separate measurement."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "eoe-treet",
+    "family": "F04",
+    "title": "Did more adolescents and adults reach the biopsy threshold?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Weekly dupilumab in Part A of LIBERTY EoE TREET",
+    "reference": "matching placebo in Part A",
+    "results": [
+      {
+        "observation": "eoe-treet",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.eosinophil",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Related readout",
+        "observations": [
+          "eoe-treet"
+        ],
+        "scope": "A biopsy threshold describes tissue burden. It cannot separate entry into the tissue from survival, retention or removal. The study did not track recruitment."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "eoe-kids-high",
+    "family": "F04",
+    "title": "Did children receiving the higher exposure reach the biopsy threshold more often?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Higher-exposure dupilumab in Part A of EoE KIDS",
+    "reference": "pooled matched placebo in Part A",
+    "results": [
+      {
+        "observation": "eoe-kids-high",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.eosinophil",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Related readout",
+        "observations": [
+          "eoe-kids-high"
+        ],
+        "scope": "A biopsy threshold describes tissue burden. It cannot separate entry into the tissue from survival, retention or removal. The study did not track recruitment."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "eoe-kids-low",
+    "family": "F04",
+    "title": "Did children receiving the lower exposure reach the biopsy threshold more often?",
+    "system": "People",
+    "design": "Randomized groups",
+    "change": "Lower-exposure dupilumab in Part A of EoE KIDS",
+    "reference": "pooled matched placebo in Part A",
+    "results": [
+      {
+        "observation": "eoe-kids-low",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.eosinophil",
+        "target": "fn.recruit-cells-into-tissue",
+        "fit": "Related readout",
+        "observations": [
+          "eoe-kids-low"
+        ],
+        "scope": "A biopsy threshold describes tissue burden. It cannot separate entry into the tissue from survival, retention or removal. The study did not track recruitment."
+      }
+    ],
+    "see_also": []
+  },
+  {
+    "id": "intestine-iga-amount",
+    "family": "F02",
+    "title": "How much new IgA did intestinal cells secrete with and without blood-cell support?",
+    "system": "Human tissue",
+    "design": "Parallel conditions",
+    "change": "Intestinal lamina propria cells with blood mononuclear cells from the same donor",
+    "reference": "intestinal cells alone",
+    "results": [
+      {
+        "observation": "intestine-iga-amount",
+        "direction": "Higher"
+      }
+    ],
+    "links": [
+      {
+        "source": "cell.plasma",
+        "target": "fn.local-antibody",
+        "fit": "Response measured",
+        "observations": [
+          "intestine-iga-amount"
+        ],
+        "scope": "The measured IgA came from cultures of intestinal cells. The rate refers to all input lamina propria cells, and secretion into the gut was not measured."
       }
     ],
     "see_also": []

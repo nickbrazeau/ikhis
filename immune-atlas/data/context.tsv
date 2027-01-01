@@ -2666,3 +2666,67 @@ blood-b-il21-division	Cell or tissue assay	Cellular activity	Blood or serum	-	-	
 blood-b-il21-plasmablast	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
 tt-recall-tcm	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 tt-recall-tem	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+progenitor-trb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+lilacs-tem-clones	Assigned treatment or comparison	Clonal composition	Blood or serum	-	-	-	-	-
+plasmablast-yield	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+melanocyte-margin	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+melanocyte-blood	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
+mart-recognition	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+regulatory-add-ppd	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+regulatory-add-p24	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+marrow-tunis-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+monocyte-tracer-early	Physiology or tracer study	Cell state or expression	Blood or serum	-	-	-	-	-
+cap-intermediate	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+cap-nonclassical	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+cd8-standard-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-standard-perforin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-standard-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-standard-tnf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-low-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-low-perforin	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-low-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cd8-low-tnf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+colon-iga-synthesis	Cell or tissue assay	Antibody amount or binding	Intestine	-	-	-	-	-
+colon-iga-cd95	Cell or tissue assay	Antibody amount or binding	Intestine	-	-	-	-	-
+intestine-integrity-output	Cell or tissue assay	Cell abundance	Intestine	-	-	-	-	-
+lung-paired-double	Cell or tissue assay	Cell state or expression	Lung	-	-	-	-	-
+metastasis-paired-double	Cell or tissue assay	Cell state or expression	Human cells or tissue	-	-	-	-	-
+node-kd-class	Functional test on a sample	Antibody amount or binding	Lymph node	-	-	-	-	-
+node-kd-other	Functional test on a sample	Antibody amount or binding	Lymph node	-	-	-	-	-
+node-kd-late	Functional test on a sample	Antibody amount or binding	Lymph node	-	-	-	-	-
+late-gc-heavy	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+late-gc-light	Vaccine probe	Clonal composition	Lymph node	-	-	-	-	-
+late-gc-affinity	Vaccine probe	Antibody amount or binding	Lymph node	-	-	-	-	-
+late-gc-binding	Vaccine probe	Antibody amount or binding	Lymph node	-	-	-	-	-
+pneumo-recall-switched	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+recall-receptors-high	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+recall-receptors-low	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+recall-il21-output	Cell or tissue assay	Cell abundance	Blood or serum	-	-	-	-	-
+tc171-gzm	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tc171-prf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-spain-k562-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-spain-k562-tnf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-spain-mamel56-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+nk-spain-mamel56-tnf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+type2-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+igm-double-families	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+igm-only-families	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+cord-dual-ifng	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cord-dual-il22	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+adult-memory-il22	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+induced-tc17-gzmb	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+cord-france-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+th9-stanford-neutral	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th9-australia-neutral	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+th9-further-il4	Cell or tissue assay	Soluble marker	Blood or serum	-	-	-	-	-
+tc1-iowa-granzyme	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+tc1-iowa-surface	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+igm-baseline	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+ccr10-il22	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+ccr10-gzm	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+ccr10-prf	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+actg-central-number	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+eoe-treet	Assigned treatment or comparison	Cell abundance	Human cells or tissue	-	-	-	-	-
+eoe-kids-high	Assigned treatment or comparison	Cell abundance	Human cells or tissue	-	-	-	-	-
+eoe-kids-low	Assigned treatment or comparison	Cell abundance	Human cells or tissue	-	-	-	-	-
+intestine-iga-amount	Cell or tissue assay	Antibody amount or binding	Intestine	-	-	-	-	-

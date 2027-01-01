@@ -1,6 +1,6 @@
 # IKHIS · Treatments, vaccines and other interventions
 
-**Research draft · 2026-12-31 · v0.10.0**
+**Research draft · 2027-01-01 · v0.11.0**
 
 [Overview](README.md) · [Experiments](EXPERIMENTS.md) · [Cells](CELLS.md) · [Cytokines](CYTOKINES.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Evidence review](VERIFICATION.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
@@ -138,7 +138,7 @@ The eczema score combines several signs. Individual safety labels in the trial a
 - Population · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 - IDSA · Supplementary Table 2, row 21 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.dupilumab) · 23 HOST · 23 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.dupilumab) · 26 HOST · 23 PATHOGEN · 0 context
 
 <a id="tx-drug.emapalumab"></a>
 ### Emapalumab
@@ -232,7 +232,7 @@ The added treatment raised average CD4 counts. The trial found no clear improvem
   - Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Population · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
-[All indexed observations](DICTIONARY.md#drug.il2) · 11 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.il2) · 14 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.secukinumab"></a>
 ### Secukinumab
@@ -428,7 +428,7 @@ Pooled monotherapy data compare cells and infections by blood-count measures. Th
 A donor-cell experiment tested antibody-dependent degranulation. The separate randomized trial added the antibody to a common regimen and tabulated people and events.
 
 - **HOST** · Direct comparison · [NK cells displaying a granule-associated surface marker](EVIDENCE.md#elo-release) · SLAMF7-NK
-  - Healthy blood donors in a study of antibody-dependent responses to myeloma targets · Myeloma target cells without versus with elotuzumab
+  - Healthy blood donors in a study of antibody-dependent responses to myeloma targets · Myeloma target cells with elotuzumab versus the same targets without elotuzumab
 - **PATHOGEN** · Direct comparison · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia) · NCT01239797
   - Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Lenalidomide and dexamethasone with versus without elotuzumab
 - Population · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
@@ -709,7 +709,7 @@ Paired IgA responses were selected by time on treatment. The randomized drug com
 - Population · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
 - IDSA · Supplementary Table 2, row 181 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.ibrutinib) · 14 HOST · 17 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ibrutinib) · 16 HOST · 17 PATHOGEN · 0 context
 
 <a id="tx-pt.jak-inhibitor"></a>
 ### Janus kinase inhibitor
@@ -857,7 +857,7 @@ In CAPTIVATE, both groups with confirmed response had first received the combina
 - Population · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
 - IDSA · Supplementary Table 2, row 167 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.venetoclax) · 2 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.venetoclax) · 4 HOST · 4 PATHOGEN · 0 context
 
 
 ## Steroids and skin treatments
@@ -1022,7 +1022,7 @@ The filgrastim trial compared early treatment with observation. The two group me
   - Severe chronic neutropenia, filgrastim trial · Immediate treatment vs observation
 - Population · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
-[All indexed observations](DICTIONARY.md#pt.g-csf) · 17 HOST · 24 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.g-csf) · 18 HOST · 24 PATHOGEN · 1 context
 
 <a id="tx-drug.gmcsf"></a>
 ### GM-CSF treatment
@@ -1342,7 +1342,7 @@ The trial compared two units with one. The report gives overall infection counts
   - Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Both groups combined for counts, with a separate comparison by randomized assignment
 - Population · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
-[All indexed observations](DICTIONARY.md#pt.cord-graft) · 6 HOST · 8 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.cord-graft) · 7 HOST · 8 PATHOGEN · 0 context
 
 
 ## Infection prevention and monitoring
@@ -1553,7 +1553,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 69 HOST · 30 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 73 HOST · 30 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease

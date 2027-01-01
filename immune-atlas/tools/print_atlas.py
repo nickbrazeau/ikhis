@@ -458,7 +458,7 @@ class Book:
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", f"The {len(self.F)} families", "Anatomy, physiology and a worked comparison in each chapter"),
-            ("cell-guide", "Cells and functions", "Find a measured example for each cell population and state"),
+            ("cell-guide", "Cells and functions", "Explore measured links, controls, remaining gaps and replication"),
             ("experiments", "Human experiments", f"{len(self.experiments)} HOST comparisons and the map links they inform"),
             ("cytokines", "Cytokine responses", "A grid of 90 stimuli across twelve human blood-cell populations"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to trace an event back to a measurement"),
@@ -515,6 +515,7 @@ class Book:
         self.function_guide()
         self.cell_guide()
         self.cell_links()
+        self.cell_reviews()
 
     def citation_tokens(self, oids, long=False):
         for oid in oids:
@@ -1000,6 +1001,9 @@ class Book:
                          "Choose a cell or function for its definition, the design for the comparison or the "
                          "E number for the exact result. Each row is one example. A cell can be a source, "
                          "responder or target. Groups can overlap. RNA alone does not establish a cell’s activity.")
+            page.line("cell-links", "Controls on individual links", BOLD, 9, GREEN)
+            page.line("cell-gaps", "Which gaps have gained a control?", BOLD, 9, GREEN)
+            page.line("cell-replication", "Do the controlled reports agree?", BOLD, 9, GREEN)
         self.pack("Part I   /   Functions", items, heading,
                   lambda a, b: f"Cells and functions   /   Groups {a}–{b}", separation=12)
 
@@ -1051,6 +1055,77 @@ class Book:
             span = a if a == b else f"{a}–{b}"
             return f"Cell links   /   {span}   /   Counts show reports and study IDs"
         self.pack("Part I   /   Functions", items, heading, label, separation=12)
+
+    def cell_reviews(self):
+        """Distinguish new controls from replication and retain every result denominator."""
+        audit = self.data["cell_evidence"]
+        counts = build.cells.counts(self.data)
+        version = audit["review"]["edition"]
+        section = "Part I   /   Functions"
+
+        def link_name(row):
+            return self.map_names[row["cell"]] + "   /   " + self.map_names[row["function"]]
+
+        def result(p, label, oid):
+            o = self.O[oid]
+            s = self.S[o["source"]]
+            name = f"{label}   ·   {self.obs_codes[oid]}   ·   {s['author']} {s['year']}   ·   {o['outcome']}"
+            p.line("o." + oid, name, SANS, 8.8, GREEN, after=1.5)
+
+        def heading(page):
+            page.mark("cell-gaps", "Review of gaps on cell and function links", 1)
+            page.heading("Reading the network", "Which gaps gained a control?",
+                         f"Of the {counts['gaps']} links without a controlled comparison in v{version}, "
+                         f"{counts['gained']} now have a controlled response. The first {counts['open']} remain open. "
+                         "An uncontrolled measurement or a related readout can help explain why. Follow the "
+                         "cell and function for all report counts, or either E number for the exact result.")
+
+        items = []
+        for pair, r in sorted(audit["links"].items(), key=lambda item: (bool(item[1]["role"]), link_name(item[1]))):
+            if not (gap := r["gap"]):
+                continue
+            p = Panel()
+            p.rule(GREEN if r["role"] else ORANGE, 1, 2)
+            p.gap(3)
+            label = "Control added" if r["role"] else "Still open"
+            p.line("cell-link." + pair, label + "   ·   " + link_name(r), BOLD, 10, after=3)
+            p.para(gap["note"], SANS, 9.5, after=4)
+            result(p, "Earlier example", gap["example"])
+            result(p, "Controlled result" if r["role"] else
+                   ("Related readout" if gap["fit"] == "Related readout" else "Uncontrolled result"), gap["focus"])
+            items.append((len(items) + 1, p))
+        self.pack(section, items, heading, lambda a, b: f"Review of gaps   /   Links {a}–{b}")
+
+        def comparisons_heading(page):
+            page.mark("cell-replication", "Comparing controlled reports", 1)
+            page.heading("Reading the network", "Do the controlled reports agree?",
+                         f"We compared each pair of controlled reports on {counts['multiple']} links using "
+                         "one result per report for each comparison. "
+                         f"The {counts['reviews']} comparisons use {counts['distinct']} distinct result pairs. "
+                         "A pair can inform two links and different pairs can reuse participants. "
+                         "Agreement here concerns the direction of the stated outcome. Effect sizes can differ.")
+
+        items = []
+        # Use a separate label for context without assigning it a numbered review.
+        groups = build.cells.review_pairs(self.data)
+        for group in groups + [[item] for item in build.cells.related_pairs(self.data)]:
+            c = group[0][1]
+            p = Panel()
+            p.rule(GREEN, 1, 2)
+            p.gap(3)
+            nearby = c["assessment"] == "Related outcome"
+            label = c["assessment"] + ("   /   Outside the measured link counts" if nearby else "")
+            p.tag(label, ORANGE if nearby else GREEN, after=2)
+            for pair, _ in group:
+                p.line("cell-link." + pair, link_name(audit["links"][pair]), BOLD, 10, after=2)
+            p.para(" ".join(dict.fromkeys(item["note"] for _, item in group)), SANS, 9.5, after=3)
+            p.pair("Participants", c["sampling"], color=SUB, size=9, col=68)
+            result(p, "First", c["first"])
+            result(p, "Second", c["second"])
+            items.append(("Context" if nearby else len(items) + 1, p))
+        self.pack(section, items, comparisons_heading,
+                  lambda a, b: f"Comparing reports   /   Result pairs {a}–{b}" if b != "Context"
+                  else "Comparing reports   /   Related outcomes and limits")
 
     def function_guide(self):
         counts = self.data["function_coverage"]

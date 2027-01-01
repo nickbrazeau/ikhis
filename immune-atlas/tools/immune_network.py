@@ -5,6 +5,7 @@ including results that appear in more than one question. No pairs are inferred b
 co-occurrence or by using a shared category as a causal intermediate.
 """
 import csv
+import json
 
 import experiments
 import cytokines
@@ -232,10 +233,22 @@ def graph_records(data):
                            cell_controlled_reports=" ".join(cell["controlled"]),
                            cell_controlled_studies=" ".join(cell["controlled_studies"]),
                            cell_example="result." + cell["example"])
-            if "compare" in cell:
-                comparison = cell["compare"]
+            for kind, field in (("comparisons", "cell_reviews"), ("related", "cell_related_reviews")):
+                if not cell[kind]:
+                    continue
+                reviews = [dict(c, first="result." + c["first"], second="result." + c["second"])
+                           for c in cell[kind]]
+                tracked[field] = json.dumps(reviews, ensure_ascii=False, separators=(",", ":"))
+            if cell["comparisons"]:
+                comparison = cell["comparisons"][0]
                 tracked.update(cell_compare=" ".join("result." + comparison[k] for k in ("first", "second")),
-                               cell_note=comparison["note"])
+                               cell_note=comparison["note"], cell_assessment=comparison["assessment"])
+            if gap := cell["gap"]:
+                tracked.update(cell_review_edition=data["cell_evidence"]["review"]["edition"],
+                               cell_review_previous_result="result." + gap["example"],
+                               cell_review_reports=" ".join(gap["reports"]),
+                               cell_review_focus="result." + gap["focus"], cell_review_fit=gap["fit"],
+                               cell_review_note=gap["note"])
         edge(l["source"], l["target"], l["kind"], l["verb"], description=l["explanation"],
              readings=" ".join(sources), questions=" ".join(examples),
              paths=" ".join(steps[key]), **tracked,

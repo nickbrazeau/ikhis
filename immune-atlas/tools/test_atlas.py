@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
+import check_binding_pairs as binding  # noqa: E402
 import check_cell_workbooks as workbooks  # noqa: E402
 
 
@@ -43,7 +44,7 @@ class AtlasTests(unittest.TestCase):
         measured = {r["observation"] for x in comparisons for r in x["results"]}
         questions = {k for q in self.entries.values() for k in q["observations"]}
         self.assertEqual(measured | questions, self.obs.keys())
-        self.assertEqual((len(measured - questions), len(measured & questions)), (816, 110))
+        self.assertEqual((len(measured - questions), len(measured & questions)), (880, 110))
         self.assertEqual({self.obs[k]["arm"] for k in measured - questions}, {"HOST"})
         for f in self.data["families"]:
             k = f["id"]
@@ -55,11 +56,11 @@ class AtlasTests(unittest.TestCase):
     def test_experimental_coverage_uses_unique_reports_and_measured_links(self):
         rows = self.data["experiment_coverage"]
         self.assertEqual([row["family"] for row in rows[:-1]], [f["id"] for f in self.data["families"]])
-        self.assertEqual(rows[-1], dict(family="", comparisons=643, controlled=511, unclear=128,
-                                        results=926, standalone=816, reports=400, marked=835))
+        self.assertEqual(rows[-1], dict(family="", comparisons=687, controlled=549, unclear=140,
+                                        results=990, standalone=880, reports=429, marked=835))
         self.assertGreater(sum(r["reports"] for r in rows[:-1]), rows[-1]["reports"])
         self.assertGreater(sum(r["marked"] for r in rows[:-1]), rows[-1]["marked"])
-        self.assertIn("| All distinct | 643 | 511 | 128 | 926 | 400 | 835 |", self.markdown["COVERAGE.md"])
+        self.assertIn("| All distinct | 687 | 549 | 140 | 990 | 429 | 835 |", self.markdown["COVERAGE.md"])
         self.assertIn("zero frequencies", self.obs["booster-memory-b"]["uncertainty"])
         self.assertIn("single activation condition", self.obs["ipex-suppression"]["qualification"])
 
@@ -71,18 +72,22 @@ class AtlasTests(unittest.TestCase):
                    f"&step={r['id']}/{r['step']}")
             self.assertIn(f"[{build.md(r['question'])}]({url}) | {build.md(r['reading'])}", guide)
         self.assertIn("42 of 42 distinct steps", self.markdown["COVERAGE.md"])
-        self.assertIn("400 source records", guide)
+        self.assertIn("429 source records", guide)
 
     def test_cell_directory_preserves_controls_and_cross_report_comparisons(self):
         guide = self.markdown["CELLS.md"]
         for pair, r in self.data["cell_evidence"]["links"].items():
             url = f"view=links&pick={r['cell']}&via={r['function']}&result={r['example']}"
             self.assertIn(url, guide)
-            if "compare" in r:
-                c = r["compare"]
+            if gap := r["gap"]:
+                self.assertIn(build.md(gap["note"]), guide)
+                for k in ("example", "focus"):
+                    self.assertIn("EVIDENCE.md#" + gap[k], guide)
+            for c in r["comparisons"] + r["related"]:
                 self.assertIn(f"index.html#compare/{c['first']},{c['second']}?link={pair}", guide)
                 self.assertIn(build.md(c["note"]), guide)
-        self.assertIn("202 of 227 measured links have a control", guide)
+                self.assertIn(build.md(c["sampling"]), guide)
+        self.assertIn("221 of 227 measured links have a control", guide)
         self.assertEqual(self.obs["exercise-crossover-mono"]["study"], self.obs["exercise-crossover-t"]["study"])
         self.assertIn("P = 0.071", self.obs["exercise-crossover-mono"]["uncertainty"])
         self.assertIn("CD107a", self.obs["decidua-metabolism-cd107"]["qualification"])
@@ -93,6 +98,42 @@ class AtlasTests(unittest.TestCase):
             self.assertEqual(results[oid], "No clear difference")
         self.assertEqual(results["decidua-rapamycin-cd107"], "Lower")
         self.assertEqual(results["tt-recall-tcm"], "Response detected")
+
+    def test_cell_review_preserves_sampling_and_access(self):
+        tissue = self.obs["intestine-integrity-output"]
+        output = self.obs["intestine-iga-amount"]
+        self.assertEqual(tissue["study"], output["study"])
+        self.assertIn("five donors", tissue["denominator"])
+        self.assertIn("Eight experiments from four donors", output["denominator"])
+        self.assertIn("Figure 3A", tissue["locator"])
+        self.assertIn("Figure 2B", output["locator"])
+        self.assertNotEqual(tissue["context"]["readout"], output["context"]["readout"])
+        self.assertIn("day 20", tissue["estimate"])
+        self.assertIn("20–30 ng", output["estimate"])
+        for field in ("studies", "observations"):
+            rows = self.data[field]
+            bad = dict(self.data, **{field: [dict(rows[0], access="Abstract only"), *rows[1:]]})
+            with self.assertRaisesRegex(ValueError, "abstract-only access"):
+                build.validate(bad)
+
+    def test_binding_pair_check_rejects_crossed_samples_and_respects_censoring(self):
+        row = dict(publish_analyte="GT8", Specimen_Type="FNA", weeks_post=3, is_vrc01_class=False,
+                   is_igl=False, cellid="a", PubID="one", KD_fix=binding.LIMIT)
+        pool = [row, dict(row, cellid="b", KD_fix=1e-6), dict(row, cellid="c", PubID="two")]
+        refs = [dict(item, is_igl=True, KD_fix=binding.LIMIT) for item in pool[:2]]
+        groups, total, matched = binding.summarize(pool, refs)
+        self.assertEqual((total, matched), (2, 1))
+        self.assertEqual(groups[3, False], (3, 2, 2, 1, 1, 0, 1, 0, 1, 2))
+        self.assertEqual(groups[11, True], (0,) * 10)
+        for field, value in (("PubID", "two"), ("weeks_post", 11), ("is_vrc01_class", True),
+                             ("KD_fix", float("nan")), ("KD_fix", -1), ("cellid", "missing")):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                binding.summarize(pool, [dict(refs[0], **{field: value})])
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            binding.summarize(pool + [row], refs)
+        for key in ("node-kd-class", "node-kd-other", "node-kd-late"):
+            self.assertIn("16 of the 88 node measurements from 16 participants", self.obs[key]["denominator"])
+            self.assertIn("16 pairs came from 11 participants", self.obs[key]["denominator"])
 
     def test_cell_workbooks_match_ids_and_use_within_donor_differences(self):
         header = ("Phenotype day 0", "Phenotype day 7", "Value", "DonorID", "Condition", "Division")
@@ -2090,13 +2131,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 2795, 1202, 1561))
+                         (286, 2859, 1230, 1561))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 1734, "PATHOGEN": 933, "CONTEXT": 128})
+                         {"HOST": 1798, "PATHOGEN": 933, "CONTEXT": 128})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 21)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 32)
-        self.assertEqual(len(self.data["registrations"]), 306)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 381)
+        self.assertEqual(len(self.data["registrations"]), 314)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 389)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
